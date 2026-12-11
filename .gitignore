@@ -1,0 +1,21 @@
+# OS metadata
+.DS_Store
+._*
+.AppleDouble/
+Thumbs.db
+Desktop.ini
+
+# Local caches and editor temporary files
+__pycache__/
+*.py[cod]
+.cache/
+*.swp
+*.swo
+*~
+node_modules/
+.venv/
+
+# Local secrets
+.env
+.env.*
+!.env.example

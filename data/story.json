@@ -1,0 +1,1532 @@
+{
+  "title": {
+    "en": "How Does a Machine Work?",
+    "zh": "一台机器是如何工作的？"
+  },
+  "intro": [
+    {
+      "en": "Imagine a small motor-driven lifting machine. An electric motor turns a shaft. A reducer changes speed and torque. Bearings support the shafts, while sensors and a controller help the machine follow a command. We will follow this machine from its power source to its design, manufacture, assembly, and control.",
+      "zh": "想象一台由电动机驱动的小型提升设备。电动机带动轴转动；减速器改变转速和转矩；轴承支承轴，传感器与控制器帮助设备执行指令。我们沿着这台设备，从动力来源讲到设计、制造、装配与控制。"
+    },
+    {
+      "en": "All ten chapters now connect power, motion, loading, materials, drawings, manufacturing, assembly, alternative drives and control at a general undergraduate level. Content construction is complete; independent professional review and publication are still pending.",
+      "zh": "十章现已按本科通用基础串起动力、运动、承载、材料、图纸、制造、装配、其他驱动与控制。内容建设已完成，独立专业审核和正式发布仍待进行。"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "power-source",
+      "title": {
+        "en": "Where Does Power Come From?",
+        "zh": "机器的动力从哪里来？"
+      },
+      "status": "complete",
+      "preview": {
+        "en": "A machine needs energy to do work. Follow electrical input through a motor to shaft rotation, then ask whether speed and torque suit the load.",
+        "zh": "机器需要能量才能做功。沿电输入追踪到电动机与轴的旋转，再看转速和转矩是否适合负载。"
+      },
+      "courseIds": [
+        "fundamentals-of-electrical-engineering",
+        "theoretical-mechanics",
+        "mechanical-design"
+      ],
+      "transition": {
+        "en": "The motor has a rotating output. How does that power reach the load at the needed speed and torque?",
+        "zh": "电机已经输出旋转。动力如何以所需的转速和转矩传到负载？"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "A load does not rise by itself",
+            "zh": "负载不会自行升起"
+          },
+          "paragraphs": [
+            {
+              "en": "Imagine a small lifting machine. Its drum pulls a load upward, so the force acts through an upward displacement. In mechanics, this is **work** (功): energy is transferred to the load. The raised load gains gravitational potential energy. Without an energy source, the machine cannot keep doing this work.",
+              "zh": "想象一台小型提升机。卷筒把负载向上拉，力沿向上位移方向作用。在力学中，这叫做**功**（work）：能量传递给负载。升高的负载获得重力势能。没有能量来源，机器就无法持续做功。"
+            },
+            {
+              "en": "**Power** (功率) tells how fast energy is transferred or converted. Two lifts can raise the same load through the same height and do similar useful work, but the one that finishes sooner needs higher average useful power. Real equipment also loses energy in its motor, gears, and bearings.",
+              "zh": "**功率**（power）说明能量传递或转换有多快。两台提升机把相同负载提升相同高度时，有用功相近；完成得更快的机器需要更高的平均有用功率。真实设备还会在电机、齿轮和轴承处损失能量。"
+            }
+          ],
+          "articleIds": [
+            "work-energy-power"
+          ]
+        },
+        {
+          "title": {
+            "en": "Bring electrical energy into the machine",
+            "zh": "把电能送入机器"
+          },
+          "paragraphs": [
+            {
+              "en": "Our machine receives electrical energy from a supply. **Voltage** (电压) is the potential difference that drives **current** (电流) through a closed circuit. The electrical input power depends on voltage and current under the appropriate sign convention. A battery can supply DC; an industrial motor may use AC. The supply must match the chosen drive.",
+              "zh": "这台机器从电源获得电能。**电压**（voltage）是驱动**电流**（current）通过闭合电路的电势差。在适当符号约定下，电输入功率与电压、电流有关。电池可提供直流电，工业电机可能使用交流电；电源必须与所选驱动匹配。"
+            },
+            {
+              "en": "An **electric motor** (电动机) converts part of this electrical input into mechanical output. Its stationary stator and rotating rotor interact magnetically. The resulting **torque** (转矩) turns the rotor and output shaft. Heat and friction take some input energy, so the shaft receives less power than the electrical input.",
+              "zh": "**电动机**（electric motor）把一部分电输入转为机械输出。静止的定子与旋转的转子通过磁场相互作用，产生的**转矩**（torque）使转子和输出轴转动。热与摩擦消耗一部分输入能量，因此轴功率低于电输入功率。"
+            }
+          ],
+          "articleIds": [
+            "voltage-current-resistance",
+            "electric-motors-drives"
+          ]
+        },
+        {
+          "title": {
+            "en": "Rotation must fit the job",
+            "zh": "旋转还要适合任务"
+          },
+          "paragraphs": [
+            {
+              "en": "The motor output is rotation, but a fast shaft is not automatically useful. To lift a load, the drum must provide enough torque at a suitable speed. At the same shaft, mechanical power is P = Tω, where T is torque and ω is angular speed. If the load needs more turning effect than the motor shaft can provide directly, the machine needs a suitable transmission.",
+              "zh": "电机输出的是旋转，但轴转得快不等于一定有用。提升负载时，卷筒必须在合适转速下提供足够转矩。在同一根轴上，机械功率 P = Tω，其中 T 为转矩、ω 为角速度。若负载需要的转动效应超过电机轴直接提供的能力，机器就需要合适的传动装置。"
+            },
+            {
+              "en": "A **reducer** (减速器) can lower output speed and raise output torque. It cannot create power: friction and other losses reduce output power. Mechanical design then checks shafts, gears, bearings, and connections under the loads. This is why choosing a motor and designing its transmission must be considered together.",
+              "zh": "**减速器**（reducer）可降低输出转速、提高输出转矩，但不能创造功率：摩擦等损耗会降低输出功率。机械设计还要检查轴、齿轮、轴承与连接件承受的载荷。因此电机选择和传动设计需要一并考虑。"
+            }
+          ],
+          "articleIds": [
+            "work-energy-power",
+            "power-transmission"
+          ]
+        },
+        {
+          "title": {
+            "en": "Follow the power into the next chapter",
+            "zh": "沿动力进入下一章"
+          },
+          "paragraphs": [
+            {
+              "en": "We can now trace the energy path: supply → motor → rotating shaft → transmission → lifting drum → raised load. Each stage has a physical role and some loss. The next question is how the motor rotation reaches the drum with the required speed, torque, and reliability.",
+              "zh": "现在可以沿能量路径追踪：电源 → 电机 → 旋转轴 → 传动装置 → 提升卷筒 → 升高的负载。每个环节都有物理作用，也存在一定损耗。下一步要问：电机的旋转如何以所需转速、转矩和可靠性到达卷筒？"
+            }
+          ],
+          "articleIds": [
+            "electric-motors-drives",
+            "gear-transmission"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "power-path",
+      "title": {
+        "en": "How Is Power Transmitted?",
+        "zh": "动力如何传递？"
+      },
+      "status": "complete",
+      "preview": {
+        "en": "Follow power from the motor, through a coupling, shafts, bearings, and a gear reducer, to the working part.",
+        "zh": "沿电动机、联轴器、轴、轴承和齿轮减速器，追踪到执行部件的动力路径。"
+      },
+      "courseIds": [
+        "mechanical-design",
+        "theory-of-machines-and-mechanisms",
+        "design-of-mechatronic-mechanical-systems"
+      ],
+      "sections": [
+        {
+          "title": {
+            "en": "Trace one path",
+            "zh": "先沿一条路径观察"
+          },
+          "paragraphs": [
+            {
+              "en": "A motor may spin faster than a lifting drum should turn. A **coupling** (联轴器) joins the motor shaft to the input shaft. The input gear drives a larger output gear. The output shaft then turns the drum. Each part has a job: connect, change rotation, support, or deliver it.",
+              "zh": "电动机可能比提升卷筒所需的转速快。**联轴器**（coupling）连接电机轴与输入轴。输入齿轮带动更大的输出齿轮，输出轴再带动卷筒。各零件分别负责连接、改变转动、支承或输出。"
+            },
+            {
+              "en": "The **shaft** (轴) transmits torque and carries gears. **Bearings** (轴承) hold its position while allowing rotation. Bearing reactions also affect shaft bending, so the shaft and its supports must be considered together.",
+              "zh": "**轴**（shaft）传递转矩并安装齿轮。**轴承**（bearings）保持轴的位置，同时允许转动。轴承反力也影响轴的弯曲，因此轴与支承应一起考虑。"
+            }
+          ],
+          "articleIds": [
+            "power-transmission",
+            "shafts-bearings"
+          ]
+        },
+        {
+          "title": {
+            "en": "Why a reducer changes speed and torque",
+            "zh": "减速器为何改变转速和转矩"
+          },
+          "paragraphs": [
+            {
+              "en": "For an ideal external gear pair, the larger driven gear turns more slowly and in the opposite direction. The speed ratio follows the tooth counts: n₁/n₂ = z₂/z₁. A 12-tooth driver and a 24-tooth driven gear give half the output speed. This is a kinematic relation; real tooth profiles must mesh correctly.",
+              "zh": "对理想外啮合齿轮副，较大的从动轮转得更慢，方向与主动轮相反。转速比由齿数决定：n₁/n₂ = z₂/z₁。12 齿主动轮带动 24 齿从动轮时，输出转速为输入的一半。这是运动关系；真实齿形还必须正确啮合。"
+            },
+            {
+              "en": "Power is torque times angular speed, P = Tω. If output speed falls and power were unchanged, output torque would rise. A real reducer loses some power through tooth contact, bearings, and lubrication. With efficiency η below 1, output torque is approximately η times the ideal value; it is never gained for free.",
+              "zh": "功率等于转矩乘角速度，P = Tω。若输出转速降低且功率不变，输出转矩就会增加。真实减速器在轮齿接触、轴承和润滑中损失部分功率。效率 η 小于 1 时，输出转矩约为理想值的 η 倍；转矩增加并非凭空获得能量。"
+            }
+          ],
+          "articleIds": [
+            "gear-transmission"
+          ]
+        },
+        {
+          "title": {
+            "en": "Keep the path working",
+            "zh": "让动力路径持续工作"
+          },
+          "paragraphs": [
+            {
+              "en": "Gears need alignment and lubrication. A coupling can tolerate only the misalignment it was designed for. Bearings must match the radial and axial loads. We choose a transmission by required motion, load, space, efficiency, life, and maintenance, not by speed ratio alone.",
+              "zh": "齿轮需要对中与润滑。联轴器只能容许其设计范围内的偏差。轴承应匹配径向和轴向载荷。选择传动方式时，除了传动比，还要看运动要求、载荷、空间、效率、寿命及维护。"
+            }
+          ],
+          "articleIds": [
+            "friction-wear-lubrication"
+          ]
+        }
+      ],
+      "transition": {
+        "en": "Power now reaches the output shaft. How can its rotation become the motion the machine actually needs?",
+        "zh": "动力已经到达输出轴。如何把旋转变成机器真正需要的运动？"
+      }
+    },
+    {
+      "id": "motion",
+      "title": {
+        "en": "How Is Motion Converted?",
+        "zh": "机器如何产生不同的运动？"
+      },
+      "status": "complete",
+      "preview": {
+        "en": "A mechanism constrains parts so one input motion produces a useful output. A crank and slider can turn rotation into back-and-forth travel; a gear train changes rotary motion.",
+        "zh": "机构通过约束零件，让一种输入运动产生有用的输出。曲柄滑块可把旋转变为往复直线运动；齿轮系可改变旋转运动。"
+      },
+      "courseIds": [
+        "theory-of-machines-and-mechanisms",
+        "mechanical-design",
+        "robotics-technology"
+      ],
+      "transition": {
+        "en": "Once the motion is chosen, can the shafts, teeth, and frame carry the loads without failing or moving too far?",
+        "zh": "运动方式确定后，轴、轮齿和机架能否承受载荷，而不损坏或变形过大？"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "From drive rotation to useful motion",
+            "zh": "从驱动旋转到有用运动"
+          },
+          "paragraphs": [
+            {
+              "en": "The motor and transmission deliver rotation to a shaft. A working machine may instead need a swing, a straight stroke, or a repeated pause. A **mechanism** (机构) connects links by joints so that one input motion gives a defined output motion.",
+              "zh": "电动机与传动系统把旋转送到轴上，而执行机构可能需要摆动、直线行程或周期停歇。**机构**（mechanism）通过运动副连接构件，使一种输入运动产生确定的输出运动。"
+            }
+          ],
+          "articleIds": [
+            "mechanisms-pairs",
+            "mechanism-mobility"
+          ]
+        },
+        {
+          "title": {
+            "en": "A crank can drive a swing or a stroke",
+            "zh": "曲柄可驱动摆动或行程"
+          },
+          "paragraphs": [
+            {
+              "en": "A **crank-rocker four-bar** (曲柄摇杆四杆机构) uses a fully rotating crank to make a rocker swing. A **slider-crank** (曲柄滑块机构) uses a connecting rod and straight guide to make a slider move back and forth. Their fixed lengths and joints determine the possible paths; one input does not mean uniform output speed.",
+              "zh": "**曲柄摇杆四杆机构**（crank-rocker four-bar）用整周转动的曲柄使摇杆摆动。**曲柄滑块机构**（slider-crank）用连杆和直导轨使滑块往复。固定杆长和运动副决定轨迹；单一输入不表示输出匀速。"
+            }
+          ],
+          "articleIds": [
+            "four-bar-linkages",
+            "slider-crank"
+          ]
+        },
+        {
+          "title": {
+            "en": "A cam can prescribe a pause",
+            "zh": "凸轮可安排停歇"
+          },
+          "paragraphs": [
+            {
+              "en": "A shaped **cam** (凸轮) can set follower rise, dwell and return when contact is maintained. A gear train instead connects rotations; a planetary train also has moving gear centers. Once the motion is chosen, links, pins, teeth and bearings carry loads. The next question is why those parts survive repeated loading.",
+              "zh": "特定轮廓的**凸轮**（cam）在保持接触时可规定从动件升程、停歇与回程。轮系则连接旋转；行星轮系还具有运动的齿轮中心。运动方案确定后，构件、销、轮齿和轴承都承受载荷。下一问是这些零件为何能承受反复载荷。"
+            }
+          ],
+          "articleIds": [
+            "cam-mechanisms",
+            "gear-trains"
+          ]
+        },
+        {
+          "title": {
+            "en": "A mechanism becomes a robot arm",
+            "zh": "从机构延伸到机械臂"
+          },
+          "paragraphs": [
+            {
+              "en": "The same rigid-link and joint ideas describe a robot arm. Two independent rotary joints give two motion coordinates in a simple planar open chain. Forward kinematics relates those joint angles to the tool position and orientation. Inverse kinematics works back from a desired tool pose and may give several solutions or none.",
+              "zh": "同样的刚性构件与关节概念也描述机械臂。简单平面开链的两个独立转动关节给出两个运动坐标。正运动学把关节角联系到工具位置与姿态；逆运动学从目标工具位姿反求关节，可能多解或无解。"
+            },
+            {
+              "en": "This extends the chapter’s mechanism geometry without changing its earlier transmission examples. A timed motion also needs drives, sensing and a controller; Chapter 10 follows that information and power path.",
+              "zh": "这在保留前述传动示例的基础上延伸了机构几何。有时间安排的运动还需要驱动、检测与控制器；第十章继续追踪信息和功率路径。"
+            }
+          ],
+          "articleIds": [
+            "robot-structure",
+            "robot-kinematics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "survival",
+      "title": {
+        "en": "Why Do Parts Resist Damage?",
+        "zh": "零件为什么不会轻易损坏？"
+      },
+      "status": "complete",
+      "preview": {
+        "en": "Follow a load into the parts. Check internal force, stress, deformation, fatigue, and support stability before choosing dimensions.",
+        "zh": "沿载荷进入零件的路径，依次检查内力、应力、变形、疲劳与支承稳定性，再确定尺寸。"
+      },
+      "courseIds": [
+        "mechanics-of-materials",
+        "mechanical-design",
+        "numerical-methods-and-optimization-design",
+        "fluid-mechanics-and-fundamentals-of-thermal-engineering",
+        "engineering-chemistry"
+      ],
+      "sections": [
+        {
+          "title": {
+            "en": "From outside load to inside response",
+            "zh": "从外载荷走向内部响应"
+          },
+          "paragraphs": [
+            {
+              "en": "The lifting drum pulls a load. Its shaft also receives torque and sideways forces from gears and bearings. Imagine cutting the shaft at one section. The forces and moments needed to balance one side are **internal forces and moments** (内力与内力矩). This cut helps us see what the material must carry.",
+              "zh": "提升卷筒拉起负载。轴同时承受转矩以及齿轮和轴承带来的横向力。想象在轴上截开一处；为使一侧平衡而需要的力与力矩，就是**内力与内力矩**（internal forces and moments）。这样才能看出材料实际承担什么。"
+            },
+            {
+              "en": "**Stress** (应力) describes internal force per area at a point; **strain** (应变) describes relative deformation. For a straight bar under centered axial load, average normal stress is σ = F/A. The same force on a smaller area gives larger average stress. This simple formula does not describe every local stress near a notch.",
+              "zh": "**应力**（stress）描述一点处单位面积的内力；**应变**（strain）描述相对变形。对中心轴向受载的直杆，平均正应力为 σ = F/A。相同力作用在较小面积上时，平均应力更大。这一简式不能描述缺口附近的全部局部应力。"
+            }
+          ],
+          "articleIds": [
+            "load-deformation",
+            "stress-strain"
+          ]
+        },
+        {
+          "title": {
+            "en": "Three different checks",
+            "zh": "三个不同的检查"
+          },
+          "paragraphs": [
+            {
+              "en": "**Strength** (强度) asks whether a part yields, fractures, or fails in another way. **Stiffness** (刚度) asks whether it deforms too much to work. **Stability** (稳定性) asks whether a compressed slender part can keep its shape. A part may pass one check and fail another.",
+              "zh": "**强度**（strength）检查零件是否屈服、断裂或发生其他失效；**刚度**（stiffness）检查变形是否大到影响工作；**稳定性**（stability）检查细长受压零件能否保持形状。通过其中一项，不代表其他项也通过。"
+            },
+            {
+              "en": "A rotating shaft sees torque and may also bend under gear force. Torque twists the shaft and produces shear stress. Bending curves it and produces normal stress. Repeated rotation may also make local stress cycle, so fatigue matters even when a single static load is safe.",
+              "zh": "旋转轴承受转矩，也可能因齿轮力而弯曲。转矩使轴扭转并产生剪应力；弯曲使轴弯曲并产生正应力。反复旋转还可能使局部应力循环变化，因此即使单次静载安全，也要考虑疲劳。"
+            }
+          ],
+          "articleIds": [
+            "strength-stiffness-stability",
+            "bending-torsion",
+            "fatigue-failure"
+          ]
+        },
+        {
+          "title": {
+            "en": "Use material behavior carefully",
+            "zh": "谨慎使用材料性能"
+          },
+          "paragraphs": [
+            {
+              "en": "A tensile test gives a stress–strain curve for a particular material and test condition. Its initial elastic slope gives Young’s modulus; yielding signals permanent deformation, while ultimate tensile strength is the maximum engineering stress. A ductile specimen may neck and then fracture. Other materials can show different curves.",
+              "zh": "拉伸试验给出特定材料及试验条件下的应力应变曲线。初始弹性段斜率给出杨氏模量；屈服意味着出现永久变形；抗拉强度是最大工程应力。延性试样可能发生颈缩，随后断裂。其他材料的曲线可能不同。"
+            },
+            {
+              "en": "A safe design also considers geometry, surface quality, load cycles, and the chosen failure criterion. It needs a margin for uncertainty, but the right margin depends on the application and standard.",
+              "zh": "可靠设计还要考虑几何形状、表面质量、载荷循环及所选失效准则，并为不确定性留出余量。具体余量取决于应用和相关标准。"
+            }
+          ],
+          "articleIds": [
+            "stress-strain-curve"
+          ]
+        },
+        {
+          "title": {
+            "en": "Choose a feasible lighter shaft",
+            "zh": "选择可行的轻量轴"
+          },
+          "paragraphs": [
+            {
+              "en": "A smaller shaft reduces mass, but strength and stiffness set limits. In the simplified optimization example, material, length and torque are fixed while diameter changes. The lightest feasible diameter satisfies both stress and twist limits. Real shaft design also checks bending, fatigue, vibration and manufacturing; the linked article states the model assumptions.",
+              "zh": "较细的轴可减轻质量，但强度和刚度规定限值。简化优化例子固定材料、长度与转矩，仅改变直径；最轻可行直径同时满足应力与扭转角限值。真实轴设计还需检查弯曲、疲劳、振动与制造；关联文章说明模型假设。"
+            }
+          ],
+          "articleIds": [
+            "engineering-optimization",
+            "shafts-bearings"
+          ]
+        },
+        {
+          "title": {
+            "en": "Consider temperature and chemical damage",
+            "zh": "考虑温度与化学损伤"
+          },
+          "paragraphs": [
+            {
+              "en": "A part’s response depends on its material condition and service environment. Heat can change dimensions or useful properties, while corrosion can reduce a load-bearing section and create local stress concentrations. A polymer seal can age even without metal rust.",
+              "zh": "零件响应取决于材料状态与使用环境。受热可改变尺寸或有用性能，腐蚀可减小承载截面并形成局部应力集中，高分子密封即使没有金属生锈也可老化。"
+            },
+            {
+              "en": "Add appropriate cooling, material compatibility and surface protection to the existing load, fatigue and stiffness checks. These links do not replace a complete design assessment for the actual temperature and environment.",
+              "zh": "应在既有载荷、疲劳与刚度检查中加入适当冷却、材料相容性及表面防护。这些关联不能替代按实际温度和环境进行的完整设计评估。"
+            }
+          ],
+          "articleIds": [
+            "heat-transfer-modes",
+            "metal-corrosion-protection",
+            "atoms-bonds-materials",
+            "fatigue-failure"
+          ]
+        }
+      ],
+      "transition": {
+        "en": "If the part must carry these loads, which material gives the needed properties and can also be manufactured?",
+        "zh": "零件需要承受这些载荷，哪种材料既具备所需性能，又适合制造？"
+      }
+    },
+    {
+      "id": "materials",
+      "title": {
+        "en": "How Do We Choose Materials?",
+        "zh": "如何选择合适的材料？"
+      },
+      "status": "complete",
+      "preview": {
+        "en": "Match a part’s function and loads with material properties, processing and service conditions. Follow the teaching shaft and housing from candidate families to a balanced requirement list.",
+        "zh": "将零件功能与载荷同材料性能、工艺及使用条件匹配。沿教学轴与箱体，从候选材料类别走到综合要求清单。"
+      },
+      "courseIds": [
+        "engineering-materials-and-forming-technology",
+        "introduction-to-materials-science",
+        "engineering-chemistry",
+        "mechanics-of-materials",
+        "mechanical-design",
+        "fundamentals-of-mechanical-manufacturing-technology",
+        "numerical-methods-and-optimization-design"
+      ],
+      "transition": {
+        "en": "After choosing a material and shape, how do we tell another engineer exactly what to make?",
+        "zh": "材料与形状确定后，怎样准确告诉其他工程师要制造什么？"
+      },
+      "articleIds": [
+        "engineering-materials",
+        "microstructure-heat-treatment",
+        "forming-joining",
+        "atoms-bonds-materials",
+        "metal-corrosion-protection",
+        "solutions-ph",
+        "shafts-bearings",
+        "strength-stiffness-stability",
+        "stress-strain-curve",
+        "fatigue-failure",
+        "friction-wear-lubrication",
+        "stress-strain",
+        "machining-cutting",
+        "cnc-process-planning",
+        "chemical-reactions-rates",
+        "heat-transfer-modes",
+        "engineering-optimization",
+        "part-drawings-models"
+      ],
+      "sections": [
+        {
+          "title": {
+            "en": "Different parts ask different questions",
+            "zh": "不同零件提出不同要求"
+          },
+          "paragraphs": [
+            {
+              "en": "Chapter 4 asked whether the lifting machine can carry its loads. Now compare its rotating shaft, gear teeth, gearbox housing and outer cover. The shaft transmits torque, teeth carry repeated contact, the housing locates supports, and the cover protects the mechanism. These are general teaching examples, not a validated machine design.",
+              "zh": "第四章讨论提升设备能否承载。现在比较旋转轴、轮齿、箱体与外罩：轴传递转矩，轮齿承受重复接触，箱体定位支承，外罩保护机构。这些是通用教学例子，不是经过验证的设备设计。"
+            },
+            {
+              "en": "The strongest or most expensive material need not be the best choice. A cover may need low mass and easy forming more than very high strength. A shaft needs a useful balance under its loads. Begin with function, loading, size, environment and expected life before comparing materials.",
+              "zh": "强度最高或价格最贵的材料不一定最合适。外罩可能更需要低质量与易成形，而非极高强度；轴则需要在其载荷下取得实用平衡。比较材料前，先明确功能、载荷、尺寸、环境与预期寿命。"
+            }
+          ],
+          "articleIds": [
+            "shafts-bearings",
+            "strength-stiffness-stability",
+            "engineering-materials"
+          ]
+        },
+        {
+          "title": {
+            "en": "Ask which property limits the part",
+            "zh": "找出限制零件的性能"
+          },
+          "paragraphs": [
+            {
+              "en": "**Strength** (强度) concerns resistance to yielding or failure under load. **Stiffness** (刚度) concerns resistance to elastic deformation; a part’s stiffness depends on both material and geometry. **Hardness** (硬度) concerns resistance to local indentation. A hard surface does not by itself prove that a shaft will twist little.",
+              "zh": "**强度**（strength）关注抵抗载荷下屈服或破坏；**刚度**（stiffness）关注抵抗弹性变形，零件刚度取决于材料和几何；**硬度**（hardness）关注抵抗局部压入。表面硬并不能单独证明轴的扭转变形小。"
+            },
+            {
+              "en": "**Toughness** (韧性) is the ability to absorb energy before fracture. **Ductility** (延性) is the ability to undergo plastic deformation before fracture. **Fatigue resistance** (抗疲劳性能) concerns repeated loading; **wear resistance** (耐磨性) concerns surface material loss during relative motion. Test conditions and service conditions matter. These properties are related, but they are not interchangeable measures.",
+              "zh": "**韧性**（toughness）是断裂前吸收能量的能力；**延性**（ductility）是断裂前发生塑性变形的能力；**抗疲劳性能**（fatigue resistance）针对重复载荷，**耐磨性**（wear resistance）针对相对运动中的表面材料损失。试验和使用条件很重要。这些性能有关联，但不能相互替代。"
+            }
+          ],
+          "articleIds": [
+            "engineering-materials",
+            "stress-strain-curve",
+            "fatigue-failure",
+            "friction-wear-lubrication"
+          ],
+          "visuals": [
+            {
+              "type": "image",
+              "section": 0,
+              "afterParagraph": 0,
+              "figure": "assets/svg/material-properties.svg",
+              "alt": {
+                "en": "Different properties answer different questions",
+                "zh": "不同性能回答不同问题"
+              },
+              "caption": {
+                "en": "Different properties answer different questions",
+                "zh": "不同性能回答不同问题"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Compare families without assuming identical grades",
+            "zh": "比较材料类别，避免把所有牌号视为相同"
+          },
+          "paragraphs": [
+            {
+              "en": "**Steel** (钢) offers many grades and treatment conditions for shafts and gears. **Cast iron** (铸铁) can suit complex housings; graphite form affects its behavior. Some cast irons have limited tensile ductility, while others behave differently. Neither family has one fixed set of properties.",
+              "zh": "**钢**（steel）有多种牌号和处理状态，可用于轴与齿轮；**铸铁**（cast iron）可适用于复杂箱体，石墨形态影响其行为。一些铸铁的拉伸延性有限，其他类型则不同；两类材料都没有一组固定性能。"
+            },
+            {
+              "en": "**Aluminum alloys** (铝合金) can reduce mass, but stiffness, strength and temperature limits still need checking. **Polymers** (高分子材料) can suit light covers or seals; long-term deformation, temperature and fluid compatibility may limit them. A family name is not a material specification.",
+              "zh": "**铝合金**（aluminum alloys）可降低质量，但仍须核查刚度、强度及温度限制；**高分子材料**（polymers）可用于轻型外罩或密封，但长期变形、温度与介质相容性可能限制其使用。材料类别名称不是材料规范。"
+            },
+            {
+              "en": "Many **ceramics** (陶瓷材料) are hard and useful against wear or heat, but brittle fracture and joining can limit use. **Composites** (复合材料) combine constituents, for example reinforcing fibers and a surrounding matrix. Their properties can depend strongly on direction and manufacturing quality. Specific grades must be compared under relevant conditions.",
+              "zh": "许多**陶瓷材料**（ceramics）较硬且可用于抗磨或耐热，但脆性断裂与连接可能限制用途；**复合材料**（composites）组合不同组分，例如增强纤维与包围它们的基体，性能可强烈依赖方向和制造质量。须在相关条件下比较具体牌号。"
+            }
+          ],
+          "articleIds": [
+            "engineering-materials",
+            "atoms-bonds-materials"
+          ],
+          "visuals": [
+            {
+              "type": "image",
+              "section": 1,
+              "afterParagraph": 0,
+              "figure": "assets/svg/material-families.svg",
+              "alt": {
+                "en": "Match material families to requirements",
+                "zh": "将材料类别与需求匹配"
+              },
+              "caption": {
+                "en": "Match material families to requirements",
+                "zh": "将材料类别与需求匹配"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Choose the material condition as well as the name",
+            "zh": "除材料名称外，还要选择材料状态"
+          },
+          "paragraphs": [
+            {
+              "en": "**Microstructure** (微观组织) describes grains, phases and their distribution at a small scale. Grains are small crystals; phases are regions with distinct structure or composition. Their arrangement influences deformation and fracture, so composition alone does not fully describe a material.",
+              "zh": "**微观组织**（microstructure）描述小尺度的晶粒、相及其分布。晶粒是小晶体，相是结构或成分有区别的区域。其安排影响变形与断裂，因此仅有成分不能完整描述材料。"
+            },
+            {
+              "en": "**Heat treatment** (热处理) controls heating, holding and cooling to change material condition. Suitable steel may be hardened and then tempered to balance hardness and toughness. Tempering reheats quenched steel under controlled conditions. Treatment response depends on grade and section; it does not greatly increase steel’s elastic modulus or replace a geometry check.",
+              "zh": "**热处理**（heat treatment）通过控制加热、保温和冷却改变材料状态。合适的钢可淬硬后回火，以平衡硬度与韧性；回火是在受控条件下重新加热淬火钢。响应取决于牌号与截面，不能靠它大幅提高钢的弹性模量，也不能代替几何检查。"
+            }
+          ],
+          "articleIds": [
+            "microstructure-heat-treatment",
+            "stress-strain"
+          ],
+          "visuals": [
+            {
+              "type": "image",
+              "section": 1,
+              "afterParagraph": 0,
+              "figure": "assets/svg/heat-treatment-cycle.svg",
+              "alt": {
+                "en": "A qualitative quench-and-temper cycle",
+                "zh": "淬火与回火定性温度过程"
+              },
+              "caption": {
+                "en": "A qualitative quench-and-temper cycle",
+                "zh": "淬火与回火定性温度过程"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Choose material and manufacturing route together",
+            "zh": "共同选择材料与制造路线"
+          },
+          "paragraphs": [
+            {
+              "en": "**Casting** (铸造) solidifies liquid metal in a mold; it can form a complex housing. **Forging** (锻造) deforms solid metal under compression and may provide a useful structure for a loaded part. **Machining** (机械加工) removes material to finish required features. These are possible routes, not prescriptions for every shaft or housing.",
+              "zh": "**铸造**（casting）使液态金属在铸型中凝固，可形成复杂箱体；**锻造**（forging）以压缩使固态金属变形，可为承载件形成有用组织；**机械加工**（machining）去除材料以精加工所需要素。这些是可能路线，不是所有轴或箱体的固定配方。"
+            },
+            {
+              "en": "**Welding** (焊接) joins material using heat, pressure or both. Material condition, joint access and distortion affect the choice. A material that meets a strength target may still be difficult to cast, forge, cut or weld into the required shape. Chapter 7 explains these processes in detail; Chapter 6 must first communicate the chosen requirements.",
+              "zh": "**焊接**（welding）通过热、压力或两者连接材料，材料状态、接头空间和变形会影响选择。满足强度目标的材料，仍可能难以铸造、锻造、切削或焊接成所需形状。第七章进一步解释这些工艺；在此前，第六章须先准确表达选定要求。"
+            }
+          ],
+          "articleIds": [
+            "forming-joining",
+            "machining-cutting",
+            "cnc-process-planning"
+          ],
+          "visuals": [
+            {
+              "type": "image",
+              "section": 1,
+              "afterParagraph": 0,
+              "figure": "assets/svg/forging-stages.svg",
+              "alt": {
+                "en": "Compression changes a solid shape",
+                "zh": "压缩使固体改变形状"
+              },
+              "caption": {
+                "en": "Compression changes a solid shape",
+                "zh": "压缩使固体改变形状"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Add chemical durability to the requirement list",
+            "zh": "在要求中加入化学耐久性"
+          },
+          "paragraphs": [
+            {
+              "en": "A strong shaft can still lose material by corrosion, and a polymer seal can age in a coolant. Chemical durability asks how structure and environment interact over time. It complements strength, stiffness, wear, cost and manufacturing checks rather than replacing them.",
+              "zh": "强度合格的轴仍可因腐蚀损失材料，高分子密封也可能在冷却介质中老化。化学耐久性考察结构与环境如何随时间相互作用；它补充强度、刚度、磨损、成本与制造检查，并不替代这些检查。"
+            },
+            {
+              "en": "Bonding influences material behavior. Metallic electrons help carry charge; polymer chains and their interactions affect flexibility and chemical resistance. Actual grade, formulation, temperature and exposure conditions must be checked. A material family name alone cannot prove suitability.",
+              "zh": "成键影响材料行为，金属电子帮助导电，高分子链与链间作用影响柔性和耐化学腐蚀性。须检查实际牌号、配方、温度与接触条件，仅凭材料类别名称不能证明适用。"
+            }
+          ],
+          "articleIds": [
+            "engineering-materials",
+            "atoms-bonds-materials"
+          ],
+          "visuals": [
+            {
+              "type": "image",
+              "section": 3,
+              "afterParagraph": 1,
+              "figure": "assets/svg/chem-polymer-aging.svg",
+              "alt": {
+                "en": "A repeated-unit chain can change during service; chain scission is one possible mechanism.",
+                "zh": "重复单元长链可在使用中改变；断链是一种可能机制。"
+              },
+              "caption": {
+                "en": "A repeated-unit chain can change during service; chain scission is one possible mechanism.",
+                "zh": "重复单元长链可在使用中改变；断链是一种可能机制。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Protect a material in its actual environment",
+            "zh": "在实际环境中保护材料"
+          },
+          "paragraphs": [
+            {
+              "en": "Wet iron can form anodic and cathodic regions. Corrosion protection may use a barrier coating, sacrificial zinc, a passive film or a more suitable material and joint layout. Different contacting metals can create galvanic corrosion when electrical and electrolyte paths are both present.",
+              "zh": "潮湿铁表面可形成阳极和阴极区，防护可使用屏障涂层、牺牲锌、钝化膜，或更合适的材料及接头布置。不同接触金属同时具备电子和电解质通道时，可发生电偶腐蚀。"
+            },
+            {
+              "en": "Cooling media and cleaning solutions also need compatibility checks. Concentration and pH describe a solution, but they do not alone predict corrosion or polymer aging. Compare the actual material, fluid, temperature and exposure time.",
+              "zh": "冷却介质和清洗溶液也需相容性检查。浓度与pH描述溶液，但不能单独预测腐蚀或高分子老化。须比较实际材料、介质、温度和接触时间。"
+            }
+          ],
+          "articleIds": [
+            "metal-corrosion-protection",
+            "solutions-ph",
+            "chemical-reactions-rates"
+          ],
+          "visuals": [
+            {
+              "type": "image",
+              "section": 0,
+              "afterParagraph": 0,
+              "figure": "assets/svg/corrosion-wet-cell.svg",
+              "alt": {
+                "en": "Electron flow stays in the metal; ionic conduction occurs in the water film.",
+                "zh": "电子流位于金属中，离子导电发生在水膜中。"
+              },
+              "caption": {
+                "en": "Electron flow stays in the metal; ionic conduction occurs in the water film.",
+                "zh": "电子流位于金属中，离子导电发生在水膜中。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Return to the shaft and compare feasible choices",
+            "zh": "回到轴，比较可行选择"
+          },
+          "paragraphs": [
+            {
+              "en": "For the teaching shaft, first check torque, bending, allowed deflection and repeated loading. Then compare actual material conditions and possible blank-making routes. **Corrosion** (腐蚀) is chemical or electrochemical deterioration; **fatigue** (疲劳) is damage from repeated loading; **wear** (磨损) is surface loss in relative contact. **Aging** (老化) changes properties over time through physical or chemical processes. They need different checks.",
+              "zh": "对教学轴，先核查转矩、弯曲、允许变形和重复载荷，再比较具体材料状态与可能毛坯路线。**腐蚀**（corrosion）是化学或电化学劣化，**疲劳**（fatigue）是重复载荷损伤，**磨损**（wear）是相对接触中的表面损失；**老化**（aging）通过物理或化学过程随时间改变性能，它们需要不同检查。"
+            },
+            {
+              "en": "**Thermal effects** (热影响) include expansion and temperature-dependent properties. Temperature, lubrication and moisture can change durability. Compare feasible choices for function, load, properties, processing, environment, reliability, quality and total cost. Reliability means performing the required function over the intended time and conditions. The simplified optimization article shows why a useful objective needs constraints; it cannot select a real grade for us.",
+              "zh": "**热影响**（thermal effects）包括膨胀和性能随温度变化。温度、润滑与湿度可改变耐久性。应按功能、载荷、性能、工艺、环境、可靠性、质量与总成本比较可行方案；可靠性指在预定时间与条件下完成所需功能。简化优化文章说明目标为何需要约束，却不能替我们选定实际牌号。"
+            },
+            {
+              "en": "We have not chosen a production material. The result is a requirement list and candidates needing evidence. Now record material condition, geometry and technical requirements clearly on drawings. That moves our reasoning from Chapter 4’s loading through this material choice to Chapter 6’s design communication.",
+              "zh": "这里没有选定生产用材料，结果是要求清单与需要证据支持的候选方案。接下来把材料状态、几何和技术要求清楚写入图纸，便把第四章的承载分析，经本章选材，连到第六章的设计表达。"
+            }
+          ],
+          "articleIds": [
+            "fatigue-failure",
+            "friction-wear-lubrication",
+            "heat-transfer-modes",
+            "engineering-optimization",
+            "part-drawings-models"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drawing",
+      "title": {
+        "en": "How Is a Design Represented?",
+        "zh": "如何把设计表达在图纸上？"
+      },
+      "status": "complete",
+      "preview": {
+        "en": "Connect checked views and requirements to a digital model, then carry that information into manufacturing planning.",
+        "zh": "把经检查的视图与要求联系到数字模型，再把信息传入制造规划。"
+      },
+      "courseIds": [
+        "mechanical-drawing-and-digital-representation-part-i",
+        "mechanical-drawing-and-digital-representation-part-ii",
+        "cad-cam-technology"
+      ],
+      "transition": {
+        "en": "The drawing is ready. Which processes turn raw material into the specified parts?",
+        "zh": "图纸已经明确。哪些工艺能把原材料变成指定零件？"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "Communicate a designed part",
+            "zh": "把设计零件传达给制造人员"
+          },
+          "paragraphs": [
+            {
+              "en": "After choosing shape and material, an engineer must tell a maker what to build. An **engineering drawing** (工程图纸) communicates shape and size with agreed views and dimensions. An axonometric picture helps us imagine the part, but orthographic views make its features easier to locate.",
+              "zh": "确定形状和材料后，工程师须把制造要求传达给制造人员。**工程图纸**（engineering drawing）通过约定的视图与尺寸表达形状和大小。轴测图有助于想象零件，正投影视图更便于定位特征。"
+            }
+          ],
+          "articleIds": [
+            "engineering-drawings",
+            "solids-axonometric"
+          ]
+        },
+        {
+          "title": {
+            "en": "Read the same part from three directions",
+            "zh": "从三个方向读同一零件"
+          },
+          "paragraphs": [
+            {
+              "en": "**Orthographic projection** (正投影) uses perpendicular parallel sight lines. The front, top and right-side views of one stepped block share width, height and depth in pairs. First-angle and third-angle projection use the same view shapes but place them differently on the sheet; the convention must be identified.",
+              "zh": "**正投影**（orthographic projection）使用垂直于投影面的平行视线。同一台阶块的主、俯、右视图两两对应宽、高、深。第一角法和第三角法的视图形状相同，但图纸位置不同；必须先识别投影法。"
+            }
+          ],
+          "articleIds": [
+            "three-views"
+          ]
+        },
+        {
+          "title": {
+            "en": "Add lines and dimensions",
+            "zh": "补充图线与尺寸"
+          },
+          "paragraphs": [
+            {
+              "en": "Visible, hidden and center lines identify visible edges, covered features and axes. Dimension values state required sizes and positions; do not measure a printed outline as the manufacturing size. The lifting machine’s sleeve also needs a section to reveal its bore and wall.",
+              "zh": "可见轮廓线、虚线与中心线说明可见边、遮挡特征与轴线。尺寸数值规定所需大小与位置，不可量取打印轮廓作为制造尺寸。提升设备的套筒还需剖视，以显示内孔与壁。"
+            }
+          ],
+          "articleIds": [
+            "drawing-lines-dimensions"
+          ]
+        },
+        {
+          "title": {
+            "en": "Reveal internal shape and assembly relationships",
+            "zh": "显示内部形状与装配关系"
+          },
+          "paragraphs": [
+            {
+              "en": "A sectional view imagines a cut through the sleeve, exposing material and empty bore. A part drawing defines that single component; an assembly drawing explains how the sleeve, shaft and fasteners fit together. A fastener is a component used to hold parts together. Views and item information must refer to the same assembly.",
+              "zh": "剖视图假想切开套筒，显示材料与空孔。零件图定义这一个零件，装配图说明套筒、轴与紧固件如何配合；紧固件是用于连接零件的元件。视图与零件信息须对应同一装配体。"
+            },
+            {
+              "en": "Geometry must be joined with material, allowed size variation and surface requirements that can be inspected. These requirements follow function. An automatically generated view does not supply missing engineering decisions.",
+              "zh": "几何还须结合材料、允许的尺寸变化及可检测的表面要求。这些要求由功能决定，自动生成视图不能补齐缺失的工程决策。"
+            }
+          ],
+          "articleIds": [
+            "sectional-views",
+            "part-drawings-models",
+            "assembly-drawings-fasteners"
+          ]
+        },
+        {
+          "title": {
+            "en": "Build and update the digital shape",
+            "zh": "建立并更新数字形状"
+          },
+          "paragraphs": [
+            {
+              "en": "CAD stores a spatial model. A sketch can be extruded, or a profile revolved, to form a body; cuts form holes. Parametric modeling uses dimensions and rules so a change updates related geometry. Keeping a plate hole at half its length preserves its centered position when length changes.",
+              "zh": "CAD保存空间模型。草图可拉伸、轮廓可旋转成形以形成形体，切除可成孔。参数化建模用尺寸和规则，使修改更新关联几何；孔保持在板长一半处，可在板长改变时继续居中。"
+            },
+            {
+              "en": "Check the revised model and drawing together before CAM uses them. CAD defines geometry, CAE helps analyze behavior under stated assumptions, and CAM prepares manufacturing information. The same nominal shape may need different process plans on different equipment.",
+              "zh": "CAM使用前应一同检查修改后的模型与图纸。CAD定义几何，CAE在指定假设下辅助分析响应，CAM准备制造信息。同一名义形状在不同设备上可能需要不同工艺规划。"
+            }
+          ],
+          "articleIds": [
+            "parametric-solid-modeling",
+            "cad-cam-cae",
+            "digital-manufacturing-workflow"
+          ]
+        }
+      ],
+      "articleIds": [
+        "sectional-views",
+        "part-drawings-models",
+        "assembly-drawings-fasteners",
+        "parametric-solid-modeling",
+        "cad-cam-cae",
+        "digital-manufacturing-workflow"
+      ]
+    },
+    {
+      "id": "manufacture",
+      "title": {
+        "en": "How Are Mechanical Parts Made?",
+        "zh": "机械零件如何制造出来？"
+      },
+      "status": "complete",
+      "preview": {
+        "en": "Follow a part from material and blank choice through machining planning, CAM, CNC motion and inspection.",
+        "zh": "沿零件从材料与毛坯选择，走过加工规划、CAM、CNC运动和检测。"
+      },
+      "courseIds": [
+        "fundamentals-of-mechanical-manufacturing-technology",
+        "cad-cam-technology",
+        "numerical-control-machining-processes",
+        "engineering-materials-and-forming-technology",
+        "numerical-control-technology-and-systems"
+      ],
+      "transition": {
+        "en": "Made parts still vary within tolerances. How can they fit and work together?",
+        "zh": "制造出的零件仍存在允许范围内的偏差。怎样让它们装得上、运转好？"
+      },
+      "articleIds": [
+        "machining-cutting",
+        "turning-milling",
+        "drilling-grinding",
+        "machining-quality-planning",
+        "forming-joining",
+        "cam-toolpaths-post",
+        "cnc-machines-systems",
+        "cnc-coordinates-programs",
+        "cnc-interpolation",
+        "cnc-servo-control",
+        "digital-manufacturing-workflow",
+        "cnc-process-planning",
+        "workpiece-locating-clamping",
+        "roughing-finishing-inspection"
+      ],
+      "sections": [
+        {
+          "title": {
+            "en": "Start with a suitable blank",
+            "zh": "从合适毛坯开始"
+          },
+          "paragraphs": [
+            {
+              "en": "The sleeve starts from stock or a formed blank, the starting shape before final machining. Casting solidifies liquid material; forging shapes solid material by force. Select a route suited to material, shape, quantity and required properties; heat treatment may change the material condition.",
+              "zh": "套筒从原料或成形毛坯开始，即最终加工前的起始形状。铸造使液体材料凝固，锻造通过力改变固态材料形状。路线须适合材料、形状、数量和性能要求；热处理可改变材料状态。"
+            }
+          ],
+          "articleIds": [
+            "engineering-materials",
+            "forming-joining",
+            "microstructure-heat-treatment"
+          ]
+        },
+        {
+          "title": {
+            "en": "Plan surfaces, tools and checks",
+            "zh": "规划表面、刀具与检查"
+          },
+          "paragraphs": [
+            {
+              "en": "Turning can produce the sleeve’s round surfaces, while suitable drilling, boring or grinding operations make or finish holes. Boring enlarges and corrects an existing hole. Process planning chooses operation order, tools, locating surfaces and holding. Roughing removes bulk stock; finishing aims at final requirements.",
+              "zh": "车削可加工套筒回转表面，合适的钻削、镗削或磨削可制孔或精加工孔；镗削扩大并修正已有孔。工艺规划选择工序顺序、刀具、定位面及夹持。粗加工去除主要余量，精加工面向最终要求。"
+            }
+          ],
+          "articleIds": [
+            "machining-cutting",
+            "turning-milling",
+            "drilling-grinding",
+            "machining-quality-planning"
+          ]
+        },
+        {
+          "title": {
+            "en": "Carry digital geometry into machining information",
+            "zh": "把数字几何传入加工信息"
+          },
+          "paragraphs": [
+            {
+              "en": "CAM combines the CAD model with stock, tools and a machining strategy. Toolpaths describe planned tool motion relative to the workpiece. A suitable post-processor creates instructions for the specific machine and controller. The CAD shape itself is not a ready-to-run machining program.",
+              "zh": "CAM结合CAD模型、毛坯、刀具与加工策略。刀具路径描述刀具相对工件的规划运动，适当后置处理器生成特定机床与控制器所需指令。CAD形状本身不是可直接运行的加工程序。"
+            }
+          ],
+          "articleIds": [
+            "cam-toolpaths-post",
+            "digital-manufacturing-workflow"
+          ]
+        },
+        {
+          "title": {
+            "en": "Coordinate axes and control actual motion",
+            "zh": "协调各轴并控制实际运动"
+          },
+          "paragraphs": [
+            {
+              "en": "The CNC controller reads positions in a stated coordinate system. Interpolation generates coordinated axis references along a straight line or arc. Drives and motors move the machine; feedback, where used, compares measured motion with its command. Reference points do not mean that a machine stops at each point.",
+              "zh": "数控控制器读取明确坐标系中的位置，插补沿直线或圆弧生成协调的轴参考值。驱动与电机使机床运动，采用反馈时会比较测量运动与指令。参考点不意味着机床逐点停顿。"
+            }
+          ],
+          "articleIds": [
+            "cnc-machines-systems",
+            "cnc-coordinates-programs",
+            "cnc-interpolation",
+            "cnc-servo-control"
+          ]
+        },
+        {
+          "title": {
+            "en": "Inspect the result and review its cause",
+            "zh": "检测结果并追踪原因"
+          },
+          "paragraphs": [
+            {
+              "en": "Compare the actual part with drawing size, form and surface requirements. Cutting heat, deformation, wear and setup can affect the result even when commanded motion is correct. Inspection closes this manufacturing chain; the next chapter will explain fitting parts together within allowed variation.",
+              "zh": "将实际零件与图纸尺寸、形状及表面要求比较。即使运动指令正确，切削热、变形、磨损与装夹也会影响结果。检测完成制造知识链，下一章继续解释如何在允许偏差内装配零件。"
+            }
+          ],
+          "articleIds": [
+            "machining-quality-planning",
+            "digital-manufacturing-workflow"
+          ]
+        },
+        {
+          "title": {
+            "en": "Make the route capable of meeting the drawing",
+            "zh": "让工艺路线具备满足图纸的能力"
+          },
+          "paragraphs": [
+            {
+              "en": "CNC process planning now adds the missing setup detail to our earlier digital path. Start from requirements, choose stock, establish references, plan locating and clamping, then select tools and stages. In the teaching 60 mm stepped shaft, rough diameters 24.6/18.6 mm leave 0.3 mm radial stock before final 24/18 mm diameters. The 40/20 mm axial lengths are already established and remain fixed in this model.",
+              "zh": "数控加工工艺规划为前面的数字路径补上装夹细节。由要求出发，选料、建立参考、规划定位夹紧，再选刀具和阶段。教学60毫米阶梯轴的粗加工直径24.6/18.6毫米，在最终24/18毫米直径前保留0.3毫米径向余量。本模型中的40/20毫米轴向长度已建立并保持不变。"
+            },
+            {
+              "en": "Tool wear, heat and regripping can alter results even when commands are correct. In-process checks catch changes before the final cut; final inspection compares actual results with specified size, geometry and surface requirements. Chapter 8 explains why these checks matter when independently manufactured parts meet.",
+              "zh": "即使指令正确，刀具磨损、热及重新装夹仍可改变结果。工序检查在最终切削前发现变化，最终检验把实际结果与规定尺寸、几何及表面要求比较。第八章解释这些检查对独立制造零件配合的重要性。"
+            }
+          ],
+          "articleIds": [
+            "cnc-process-planning",
+            "workpiece-locating-clamping",
+            "roughing-finishing-inspection"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assembly",
+      "title": {
+        "en": "How Do Parts Assemble Accurately?",
+        "zh": "零件如何准确地装配在一起？"
+      },
+      "status": "complete",
+      "preview": {
+        "en": "Follow a shaft and sleeve from manufacturing variation through size limits, fits, geometry and measurement to functional assembly. The drawing and process in Chapters 6 and 7 now meet at inspection.",
+        "zh": "沿轴与套筒，从制造差异经过尺寸极限、配合、几何与测量，走向满足功能的装配。第六章图纸与第七章工艺在检验处会合。"
+      },
+      "courseIds": [
+        "interchangeability-and-technical-measurement",
+        "mechanical-design",
+        "mechanical-drawing-and-digital-representation-part-ii",
+        "fundamentals-of-mechanical-manufacturing-technology",
+        "numerical-control-machining-processes",
+        "sensing-and-intelligent-testing-technology"
+      ],
+      "transition": {
+        "en": "A gear reducer is one way to move power. What other drive systems might fit the task?",
+        "zh": "齿轮减速器只是传递动力的一种方式。还有哪些驱动系统适合任务？"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "Why do two parts from one drawing differ?",
+            "zh": "同一图纸的两个零件为什么不同？"
+          },
+          "paragraphs": [
+            {
+              "en": "In Chapter 6 we described the lifting machine’s parts on drawings. Chapter 7 turned stock into a shaft and a sleeve. Yet two shafts made from the same drawing need not have identical actual dimensions. Tool condition, loads and temperature cause variation. Measurement also depends on contact position and conditions. The practical question is whether another shaft can replace the first and still work.",
+              "zh": "第六章用图纸表达提升设备零件，第七章把原料加工成轴与套筒。但同图加工的两根轴并不一定具有完全相同的实际尺寸；刀具状态、载荷和温度都会造成差异，测量也受接触位置与条件影响。实际问题是另一根轴能否替换原轴并正常工作。"
+            },
+            {
+              "en": "Interchangeability means replacement without individual fitting while the specified function is retained. It requires controlled variation, not perfect identity. The following hole-and-shaft numbers form a separate 20 mm fit example; they are not the 24/18 mm machining example or standard table values.",
+              "zh": "互换性意味着无需逐个修配即可更换，并保持规定功能。它需要受控差异，而非绝对相同。下面孔轴数值是独立的20毫米配合教学例，并非24/18毫米加工例，也不是标准表值。"
+            }
+          ],
+          "articleIds": [
+            "part-drawings-models",
+            "cnc-process-planning",
+            "interchangeability-dimensional-tolerances"
+          ]
+        },
+        {
+          "title": {
+            "en": "Give manufacturing an allowed range",
+            "zh": "为制造规定允许范围"
+          },
+          "paragraphs": [
+            {
+              "en": "The nominal size identifies the feature; upper and lower limits state an allowed size interval. A nominal 20 mm shaft with limits 19.980 and 20.000 mm has a tolerance of 0.020 mm. A measured local diameter of 19.990 mm has deviation −0.010 mm from nominal. The tolerance is the range width, not that part’s deviation.",
+              "zh": "公称尺寸标识尺寸要素，最大和最小极限给出允许尺寸区间。公称20毫米轴的极限若为19.980和20.000毫米，其公差为0.020毫米。测得局部直径19.990毫米时，相对公称的偏差为−0.010毫米。公差是范围宽度，不是该零件的偏差。"
+            },
+            {
+              "en": "Suitable limits can help shafts from different batches meet a common assembly requirement. Choosing very tight limits without a functional need can increase manufacturing and inspection difficulty. Geometry and surface requirements must be specified as well.",
+              "zh": "适当极限有助于不同批次的轴满足共同装配要求。缺乏功能需要时选择过严极限，会增加制造与检验难度；还须规定几何及表面要求。"
+            }
+          ],
+          "articleIds": [
+            "interchangeability-dimensional-tolerances",
+            "machining-quality-planning"
+          ]
+        },
+        {
+          "title": {
+            "en": "Choose the relationship between hole and shaft",
+            "zh": "选择孔与轴的尺寸关系"
+          },
+          "paragraphs": [
+            {
+              "en": "The sleeve’s hole diameter D minus shaft diameter d gives signed difference C. Positive C means clearance; negative C means interference. A clearance fit may allow motion; an interference fit may hold a connection through contact pressure. The design depends on loads, thermal conditions, assembly and maintenance. A bearing seat has no single fit that suits all applications.",
+              "zh": "套筒孔径D减轴径d得到有符号差C：正值为间隙，负值为过盈。间隙配合可允许运动，过盈配合可通过接触压力保持连接。设计取决于载荷、温度条件、装配及维护；所有轴承座并不存在统一适用的一种配合。"
+            },
+            {
+              "en": "For a 20.000–20.020 mm hole, a 19.990–20.030 mm shaft band allows either result: it is a transition fit. D=20.010 and d=20.000 give 0.010 mm clearance; d=20.020 gives 0.010 mm interference instead. One pair does not classify the whole design. A zero limiting difference is neither positive clearance nor interference and can be a boundary of a clearance or interference fit.",
+              "zh": "孔为20.000–20.020毫米、轴带为19.990–20.030毫米时，允许两种结果，属于过渡配合。D=20.010、d=20.000时有0.010毫米间隙；若d=20.020则有0.010毫米过盈。一组零件不能决定整个设计类别。极限差为零时既无正间隙也无过盈，可成为间隙或过盈配合的边界。"
+            }
+          ],
+          "articleIds": [
+            "clearance-transition-interference-fits",
+            "shafts-bearings",
+            "mechanical-connections"
+          ]
+        },
+        {
+          "title": {
+            "en": "Size is only part of assembly quality",
+            "zh": "尺寸只是装配质量的一部分"
+          },
+          "paragraphs": [
+            {
+              "en": "Even a measured diameter inside its limits does not prove the shaft is straight or its shoulder is correctly oriented. Straightness controls a line’s form; perpendicularity controls orientation relative to a datum. A datum is an ideal reference established from specified part features. A bowed seating face can prevent useful contact even when a few size readings pass.",
+              "zh": "即使测得直径在极限内，也不能证明轴是直的或轴肩方向正确。直线度控制线的形状，垂直度控制相对基准的方向；基准是从指定零件要素建立的理想参考。几个尺寸读数合格时，弯曲的安装面仍可能妨碍有效接触。"
+            },
+            {
+              "en": "Look closer and the surface also has small peaks and valleys. Roughness concerns this smaller-scale texture, not the same feature as overall form. Ra averages absolute heights of the evaluated roughness profile; it is not the maximum peak-to-valley distance. Surface condition can affect friction, wear and sealing.",
+              "zh": "进一步观察，表面还有小峰谷。粗糙度关注这种较小尺度纹理，与整体形状不是同一特征。Ra对所评定粗糙度轮廓的高度绝对值取平均，并非最大峰谷高度差；表面状况可影响摩擦、磨损及密封。"
+            }
+          ],
+          "articleIds": [
+            "geometrical-tolerances-roughness",
+            "friction-wear-lubrication",
+            "assembly-drawings-fasteners"
+          ]
+        },
+        {
+          "title": {
+            "en": "Measure what the drawing actually requires",
+            "zh": "测量图纸真正要求的内容"
+          },
+          "paragraphs": [
+            {
+              "en": "Choose suitable instruments and locations. Caliper jaws compare external or internal sizes; an outside micrometer uses a fine screw between anvil and spindle. A dial indicator compares small displacements with a reference. Complete geometric checks may require several readings or a more suitable measuring system. One contact reading cannot prove the entire surface or assembly.",
+              "zh": "选择合适量具和测点。卡尺量爪比较外部或内部尺寸，外径千分尺在测砧与螺杆之间用精密螺旋测量，百分表相对参考比较小位移。完整几何检查可能需要多次读数或更合适的测量系统。一次接触读数不能证明完整表面或装配合格。"
+            },
+            {
+              "en": "Fine resolution does not guarantee accuracy. Cleanliness, alignment, force, temperature and calibration affect the result. Calibration relates indications to references with uncertainty. Near a limit, apply the agreed uncertainty and decision rule. Inspection should feed useful information back to process planning.",
+              "zh": "细分辨率不能保证准确度。清洁、对准、测力、温度及校准影响结果；校准以不确定度联系示值与参考。接近极限时按约定的不确定度及判定规则处理。检验应向工艺规划反馈有用信息。"
+            }
+          ],
+          "articleIds": [
+            "precision-measuring-instruments",
+            "sensor-performance",
+            "roughing-finishing-inspection"
+          ]
+        },
+        {
+          "title": {
+            "en": "Assemble for the intended function",
+            "zh": "围绕预期功能装配"
+          },
+          "paragraphs": [
+            {
+              "en": "After checking the specified requirements, assemble with the intended references, support and connection method. Confirm seating, access, suitable lubrication and the intended freedom of motion or retention. A shaft that enters a sleeve easily may still be unsuitable if the design requires retention; a tight pair is not automatically correct either.",
+              "zh": "核查规定要求后，按预定基准、支承及连接方法装配，确认贴合、操作空间、适当润滑以及预期的运动自由或保持作用。若设计需要固定，容易插入套筒的轴仍可能不合用；很紧的一组也不自动正确。"
+            },
+            {
+              "en": "This closes the path from drawing to manufacture, inspection and assembly. The same logic connects to the machine’s bearings, fasteners and drive. The next chapter follows other power paths, including hydraulic flow, losses and cooling.",
+              "zh": "这样便闭合了图纸、制造、检验与装配的路径。同样逻辑联系到设备的轴承、紧固件与传动；下一章继续沿其他动力路径，讨论液压流动、损耗和冷却。"
+            }
+          ],
+          "articleIds": [
+            "shafts-bearings",
+            "mechanical-connections",
+            "friction-wear-lubrication"
+          ]
+        }
+      ],
+      "articleIds": [
+        "part-drawings-models",
+        "cnc-process-planning",
+        "interchangeability-dimensional-tolerances",
+        "machining-quality-planning",
+        "clearance-transition-interference-fits",
+        "shafts-bearings",
+        "mechanical-connections",
+        "geometrical-tolerances-roughness",
+        "friction-wear-lubrication",
+        "assembly-drawings-fasteners",
+        "precision-measuring-instruments",
+        "sensor-performance",
+        "roughing-finishing-inspection"
+      ]
+    },
+    {
+      "id": "other-drives",
+      "title": {
+        "en": "What Else Can Drive a Machine?",
+        "zh": "除了齿轮，还有什么驱动方式？"
+      },
+      "status": "complete",
+      "preview": {
+        "en": "Compare mechanical, electrical and hydraulic drives, then connect pressure, flow, real energy losses and cooling in one physical chain.",
+        "zh": "比较机械、电气与液压驱动，再用完整物理链联系压力、流量、实际能量损失与冷却。"
+      },
+      "courseIds": [
+        "mechanical-electrical-and-hydraulic-transmission-and-control",
+        "fluid-mechanics-and-fundamentals-of-thermal-engineering"
+      ],
+      "transition": {
+        "en": "The mechanism can move. How can it sense its state and correct its motion automatically?",
+        "zh": "机构已经能运动。怎样感知状态并自动修正运动？"
+      },
+      "articleIds": [
+        "power-transmission",
+        "transmission-systems",
+        "hydraulic-components",
+        "hydraulic-pumps-valves",
+        "basic-hydraulic-circuits",
+        "fluid-properties-pressure",
+        "fluid-flow-regimes",
+        "continuity-bernoulli",
+        "thermodynamics-energy",
+        "heat-transfer-modes",
+        "heat-engines-cooling"
+      ],
+      "sections": [
+        {
+          "title": {
+            "en": "Begin with the motion and load",
+            "zh": "从运动与负载出发"
+          },
+          "paragraphs": [
+            {
+              "en": "Our machine needs rotation along the conveyor and may need a separate straight lift. Gears, belts and chains transmit motion between shafts; a screw can convert rotation into straight travel. These mechanical choices must match force, speed, spacing and maintenance. They change motion and force relationships but do not create power.",
+              "zh": "这台机器需要输送旋转运动，也可能需要独立直线升降。齿轮、带与链在轴间传递运动，丝杠可将旋转变为直线位移。机械方案须匹配力、速度、间距和维护。它们改变运动与力的关系，但不创造功率。"
+            }
+          ],
+          "articleIds": [
+            "power-transmission"
+          ]
+        },
+        {
+          "title": {
+            "en": "Send power through liquid",
+            "zh": "经液体传递动力"
+          },
+          "paragraphs": [
+            {
+              "en": "A motor can drive a hydraulic pump. The pump supplies flow; pressure rises according to load and resistance within system limits. Valves direct liquid to a cylinder, which turns hydraulic power into linear motion. At steady extension, force depends on both chamber pressures and areas, while inlet flow divided by cap-end area gives ideal speed. Pressure and flow are different quantities.",
+              "zh": "电机可驱动液压泵。泵供流，压力按负载与阻力需求在系统限制内升高。阀把液体导向缸，缸将液压功率转为直线运动。稳定伸出时，力取决于两腔压力与面积；入口流量除以无杆腔面积得到理想速度。压力与流量是不同量。"
+            }
+          ],
+          "articleIds": [
+            "hydraulic-components",
+            "hydraulic-pumps-valves"
+          ]
+        },
+        {
+          "title": {
+            "en": "Read the whole liquid path",
+            "zh": "读完整油路"
+          },
+          "paragraphs": [
+            {
+              "en": "For a double-acting cylinder, extension connects pump P to cap end A and rod end B to tank T. Retraction reverses these connections. Both supply and return are necessary. A parallel relief path limits pressure; the selected neutral state unloads the pump ideally. Leakage means this simple neutral is not a verified safe load-holding method.",
+              "zh": "双作用缸伸出时泵口P接无杆腔A，有杆腔B接油箱T；缩回时反转连接。供油与回油缺一不可。并联溢流支路限压，所选中位在理想情况下使泵卸荷。泄漏意味着该简单中位不是经验证的安全负载保持方法。"
+            }
+          ],
+          "articleIds": [
+            "basic-hydraulic-circuits"
+          ]
+        },
+        {
+          "title": {
+            "en": "Compare the complete drive",
+            "zh": "比较完整驱动"
+          },
+          "paragraphs": [
+            {
+              "en": "Electrical commands, motor power, a hydraulic stage and mechanical guidance can work together. Hydraulics suits large forces and flexible routing, while leaks, contamination and temperature require attention. A drive choice must meet motion, control and maintenance needs. The following physical and thermal checks complete this general introduction, rather than specifying a circuit for a particular application.",
+              "zh": "电气指令、电机功率、液压环节与机械导向可共同工作。液压适合大力与灵活布置，但须注意泄漏、污染与温度。驱动选择须满足运动、控制与维护需求。下列物理和热学检查完成通用入门串讲，而非为具体应用指定回路。"
+            }
+          ],
+          "articleIds": [
+            "transmission-systems"
+          ]
+        },
+        {
+          "title": {
+            "en": "Use pressure and flow as different physical quantities",
+            "zh": "把压力与流量作为不同物理量"
+          },
+          "paragraphs": [
+            {
+              "en": "Pressure is normal force per area; volumetric flow is volume per time. Pascal’s principle relates pressure increments in enclosed static liquid. In a working circuit, pressure differences depend on load, elevation and resistance. Flow through the cylinder determines ideal speed, while both chamber pressures and areas contribute to force.",
+              "zh": "压力是单位面积法向力，体积流量是单位时间体积。帕斯卡原理联系密闭静止液体的压力增量；工作回路的压差取决于负载、高度和阻力。经过缸的流量决定理想速度，两腔压力和面积则共同影响力。"
+            },
+            {
+              "en": "For steady incompressible flow, Q=A v̄ uses section area and average normal speed. If a circular line narrows without a branch or leak, mean speed rises to preserve flow. That relationship alone does not determine pressure. Viscosity resists shear, and flow regime influences losses.",
+              "zh": "稳定不可压缩流动中，Q=A v̄使用截面积和平均法向速度。圆管无分支、无泄漏地缩小时，平均速度升高以保持流量；仅凭该关系不能确定压力。黏度阻碍剪切，流态影响损失。"
+            }
+          ],
+          "articleIds": [
+            "fluid-properties-pressure",
+            "fluid-flow-regimes",
+            "continuity-bernoulli"
+          ]
+        },
+        {
+          "title": {
+            "en": "Follow energy into useful motion and losses",
+            "zh": "追踪能量如何进入有用运动和损失"
+          },
+          "paragraphs": [
+            {
+              "en": "The driven pump transfers shaft energy to the liquid. The actuator delivers useful force and motion; pipes and valves can dissipate mechanical energy. In a horizontal equal-diameter resistance with unchanged mean speed, a pressure loss Δp at flow Q corresponds to loss power ΔpQ. At 10 kPa and 0.001 m³/s, this is 10 W.",
+              "zh": "受驱动的泵把轴能量传给液体，执行元件输出有用力与运动，管路和阀则可耗散机械能。水平等径、平均速度不变的阻力段中，压降Δp和流量Q对应损失功率ΔpQ；10千帕、0.001米³/秒时为10瓦。"
+            },
+            {
+              "en": "Bernoulli’s simple relation describes an ideal steady incompressible streamline without viscous loss or pump/turbine work. It cannot replace a full pump–valve–cylinder energy balance. Dissipation converts mechanical energy into internal energy; it does not destroy energy, and not every static-pressure change is a loss.",
+              "zh": "伯努利简式描述无黏性损失及泵/涡轮功的理想稳定不可压缩流线，不能替代完整泵—阀—缸能量核算。耗散把机械能转为内能，并非能量消失；静压变化也不全是损失。"
+            }
+          ],
+          "articleIds": [
+            "continuity-bernoulli",
+            "thermodynamics-energy",
+            "work-energy-power"
+          ]
+        },
+        {
+          "title": {
+            "en": "Provide a path for rejected energy",
+            "zh": "为排出能量提供路径"
+          },
+          "paragraphs": [
+            {
+              "en": "Losses can warm oil, seals and surrounding parts. Temperature affects viscosity and material behavior, while excessive temperature can harm useful operating conditions. Heat rejection depends on temperature differences, surfaces, fluid motion and environment, not on loss power alone.",
+              "zh": "损耗可使油液、密封与周围零件升温。温度影响黏度和材料行为，温度过高可能破坏合适工作条件。散热取决于温差、表面、流体运动与环境，并非只由损耗功率决定。"
+            },
+            {
+              "en": "A cooler passes energy from oil to a wall and then to air or another coolant. Convection acts at fluid surfaces and conduction through the wall; radiation may also contribute. Clean paths, suitable flow and chemical compatibility support durable operation. With the drive’s motion and thermal paths understood, the next chapter asks how sensing and control coordinate the machine.",
+              "zh": "冷却器把能量从油传至壁，再传给空气或其他冷却介质。流体侧发生对流，穿壁依靠传导，也可能有辐射作用。通道清洁、适当流量与化学相容性有助于耐久运行。理解驱动的运动和热路径后，下一章继续讨论检测和控制如何协调机器。"
+            }
+          ],
+          "articleIds": [
+            "heat-transfer-modes",
+            "heat-engines-cooling",
+            "solutions-ph"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control",
+      "title": {
+        "en": "How Does a Machine Control Itself?",
+        "zh": "机器如何实现自动控制？"
+      },
+      "status": "complete",
+      "preview": {
+        "en": "Follow a teaching pick-and-place device from its motion target through sensors, signal conversion, microcontroller processing and powered actuation to feedback. Sequence logic coordinates actions; separate measured-variable loops correct motion.",
+        "zh": "沿教学搬运设备，从运动目标经过传感器、信号转换、微控制器处理和功率执行到反馈。顺序逻辑协调动作，独立被测量回路修正运动。"
+      },
+      "courseIds": [
+        "fundamentals-of-control-engineering-in-mechanical-engineering",
+        "design-of-mechatronic-mechanical-systems",
+        "sensing-and-intelligent-testing-technology",
+        "microcomputer-control-technology-for-electromechanical-systems",
+        "robotics-technology"
+      ],
+      "transition": {
+        "en": "The whole path connects power, motion, load capacity, material choice, drawings, manufacture, assembly and feedback. Return to the chapter that explains the machine’s limiting requirement, then check how changing it affects the others.",
+        "zh": "整条路径连接动力、运动、承载、选材、图纸、制造、装配与反馈。可回到解释设备限制要求的章节，再检查改变这一环节怎样影响其他环节。"
+      },
+      "articleIds": [
+        "control-feedback",
+        "control-modeling",
+        "control-response",
+        "pid-control",
+        "mechatronic-architecture",
+        "sensors-actuators",
+        "system-integration-design",
+        "robot-structure",
+        "robot-workspace",
+        "robot-kinematics",
+        "robot-positioning",
+        "industrial-sensors",
+        "sensor-performance",
+        "signal-conditioning",
+        "microcontrollers-io",
+        "signals-conversion",
+        "pwm-motor-control"
+      ],
+      "sections": [
+        {
+          "title": {
+            "en": "Set a concrete motion target",
+            "zh": "确定具体运动目标"
+          },
+          "paragraphs": [
+            {
+              "en": "Extend our motor-driven lifting device with a small pick-and-place arm. It should collect a part, raise it and place it in a fixture. This is an invented teaching device, not a personal project. The target must include a reachable position, required tool orientation, load and a time schedule. The tool pose combines position and orientation.",
+              "zh": "把前面的电机提升设备延伸为带小型搬运臂的设备。它要抓取、提升零件并放入夹具。这是自编教学设备，不是个人项目。目标须包括可达位置、所需工具姿态、负载与时间安排；工具位姿合指位置与姿态。"
+            },
+            {
+              "en": "Inverse kinematics finds possible joint states for the target pose. A trajectory assigns joint or tool targets over time. A position that lies inside the reach boundary can still fail because of tool orientation or collision.",
+              "zh": "逆运动学为目标位姿寻找可能的关节状态；轨迹安排随时间变化的关节或工具目标。边界内可达的位置仍可能因工具姿态或碰撞而无法使用。"
+            }
+          ],
+          "articleIds": [
+            "robot-workspace",
+            "robot-kinematics"
+          ]
+        },
+        {
+          "title": {
+            "en": "Measure the actual state",
+            "zh": "测量实际运行状态"
+          },
+          "paragraphs": [
+            {
+              "en": "A presence sensor reports whether the part is ready. Encoders report angular increments relative to a reference; a suitable force sensor can check a gripping load. These are different measurements. A motor encoder before a reducer does not directly measure tool error caused by transmission backlash or flexure.",
+              "zh": "有无传感器报告工件是否就绪，编码器报告相对参考的角度增量，合适力传感器可检查夹持载荷。这些是不同测量。减速器前的电机编码器不能直接测得传动间隙或变形造成的工具误差。"
+            },
+            {
+              "en": "Select the measurement location, range and resolution for the quantity being controlled. Calibration relates indications to references; high resolution alone does not establish accuracy.",
+              "zh": "按被控量选择测点、量程和分辨率。校准联系示值与参考；高分辨率本身不能证明准确度。"
+            }
+          ],
+          "articleIds": [
+            "industrial-sensors",
+            "sensor-performance"
+          ]
+        },
+        {
+          "title": {
+            "en": "Prepare and convert the signal",
+            "zh": "准备并转换信号"
+          },
+          "paragraphs": [
+            {
+              "en": "A weak analog force signal may need excitation, amplification and filtering before an ADC. Sampling chooses times; quantization assigns amplitudes to codes. Encoder pulses may instead enter a digital counter. The interface must match voltage levels and timing, and analog anti-alias filtering must act before sampling.",
+              "zh": "微弱模拟力信号在进入ADC前可能需要激励、放大与滤波。采样选择时刻，量化把幅值分配给编码；编码器脉冲则可进入数字计数器。接口须匹配电平与时间要求，模拟抗混叠滤波须位于采样前。"
+            }
+          ],
+          "articleIds": [
+            "signal-conditioning",
+            "signals-conversion"
+          ]
+        },
+        {
+          "title": {
+            "en": "Process information at the required times",
+            "zh": "在所需时刻处理信息"
+          },
+          "paragraphs": [
+            {
+              "en": "A microcontroller combines a processor, memory and I/O. A timer can schedule regular state acquisition. The program checks signal validity, compares the measured state with a target and computes an output command. An external event may request interrupt service, but response has latency and is not instantaneous.",
+              "zh": "微控制器组合处理器、存储器与输入输出。定时器可安排规则状态采集。程序检查信号有效性，将测量状态与目标比较，计算输出指令。外部事件可请求中断服务，但响应有延迟，并非瞬时。"
+            }
+          ],
+          "articleIds": [
+            "microcontrollers-io"
+          ]
+        },
+        {
+          "title": {
+            "en": "Send a command, deliver power, produce motion",
+            "zh": "发送指令、提供功率、产生运动"
+          },
+          "paragraphs": [
+            {
+              "en": "The controller output carries information to the driver. A separate power path supplies the motor. For a suitable switched DC drive, PWM changes high-state duration and can change average applied voltage. Duty cycle is not an exact motor-speed command. The motor, transmission and connected links then produce tool motion.",
+              "zh": "控制器输出向驱动器传递信息，独立功率路径给电机供能。合适开关式直流驱动中，PWM改变高电平时间，可改变平均施加电压；占空比不等于精确转速指令。电机、传动和相连构件随后产生工具运动。"
+            }
+          ],
+          "articleIds": [
+            "pwm-motor-control",
+            "electric-motors-drives",
+            "power-transmission"
+          ]
+        },
+        {
+          "title": {
+            "en": "Return the measured quantity to the comparison",
+            "zh": "把被测量返回比较点"
+          },
+          "paragraphs": [
+            {
+              "en": "For a joint-position loop, compare desired joint position with measured joint position, then change the drive command. This is feedback for that joint quantity. It does not automatically measure the complete tool pose. Actual response depends on mechanics, load, delay, measurement quality and the chosen control law.",
+              "zh": "关节位置环比较目标与测得关节位置，再改变驱动指令，这构成该关节量的反馈。它不自动测量完整工具位姿。实际响应取决于机构、负载、延迟、测量质量与所选控制规律。"
+            },
+            {
+              "en": "After motion, compare target error and repeated-arrival spread under defined conditions. Consistent arrivals can still miss a target. Positioning checks connect robot mechanics with sensing and control; they do not prove safety or certify production performance.",
+              "zh": "运动后在规定条件下比较目标误差与重复到达离散程度。一致到达仍可能偏离目标。定位检查把机器人机构与检测控制联系起来，不证明安全性或认证生产性能。"
+            }
+          ],
+          "articleIds": [
+            "control-feedback",
+            "robot-positioning"
+          ]
+        },
+        {
+          "title": {
+            "en": "Decide a sequence or correct a variable",
+            "zh": "选择顺序，或修正变量"
+          },
+          "paragraphs": [
+            {
+              "en": "An object detector can trigger the next conveyor step. This is sequence control, not automatically a speed-regulation loop. Closed-loop speed control measures speed, compares it with a target and changes the drive. One machine can use sequence logic above an internal drive-speed loop. Name the controlled quantity before calling a loop open or closed.",
+              "zh": "物体检测器可触发下一输送步骤，这是顺序控制，不自动等于速度调节环。闭环调速测量速度、与目标比较并改变驱动。一台机器可在内部驱动速度环之上使用顺序逻辑。称回路开环或闭环前，先说清被控量。"
+            }
+          ],
+          "articleIds": [
+            "mechatronic-architecture",
+            "control-feedback"
+          ]
+        },
+        {
+          "title": {
+            "en": "A correction takes time",
+            "zh": "修正需要时间"
+          },
+          "paragraphs": [
+            {
+              "en": "A model predicts how input affects output under assumptions. A transfer function represents input–output dynamics for a linear time-invariant model with zero initial conditions. Transient response can overshoot or oscillate. Stable behavior, response speed and steady-state error are separate checks; feedback alone guarantees none of them.",
+              "zh": "模型在假设下预测输入怎样影响输出。传递函数表示线性时不变模型零初始条件下的输入输出动态。暂态响应可能超调或振荡。稳定行为、响应速度与稳态误差要分别检查；仅有反馈不能保证其中任何一项。"
+            }
+          ],
+          "articleIds": [
+            "control-modeling",
+            "control-response"
+          ]
+        },
+        {
+          "title": {
+            "en": "Use error carefully",
+            "zh": "谨慎利用误差"
+          },
+          "paragraphs": [
+            {
+              "en": "PID combines present error, accumulated error and rate of change. Integral action can remove a constant offset in a suitable stable loop; derivative action can help damping but amplifies noise. Actuator limits, delay and filtering change the result. The article uses a specified model rather than claiming one gain change always gives the same curve.",
+              "zh": "PID组合当前误差、累积误差与变化率。积分在合适稳定回路中可消除常值偏差；微分可帮助阻尼，却放大噪声。执行器极限、延迟与滤波会改变结果。文章采用规定模型，不声称改变某个增益总得到同一曲线。"
+            }
+          ],
+          "articleIds": [
+            "pid-control"
+          ]
+        },
+        {
+          "title": {
+            "en": "Make the whole machine work together",
+            "zh": "让整台机器协同"
+          },
+          "paragraphs": [
+            {
+              "en": "A sensor converts a physical state into information. The controller reads and processes it, and the drive powers an actuator. Match mechanical, electrical and information interfaces. Define requirements first, then test subsystems, interfaces and complete motion, including credible faults. A successful normal demonstration does not establish safety or long-term reliability.",
+              "zh": "传感器把物理状态转为信息，控制器读取并处理，再由驱动器为执行器供能。要匹配机械、电气与信息接口。先定义需求，再测试子系统、接口与完整运动，并包含可信故障。一次正常演示成功不能证明安全性或长期可靠性。"
+            }
+          ],
+          "articleIds": [
+            "sensors-actuators",
+            "system-integration-design"
+          ]
+        }
+      ]
+    }
+  ]
+}

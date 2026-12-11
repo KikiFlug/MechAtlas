@@ -1,0 +1,478 @@
+{
+  "courses": [
+    {
+      "id": "mechanical-drawing-and-digital-representation-part-i",
+      "nameZh": "机械制图及数字化表达（上）",
+      "nameEn": "Mechanical Drawing and Digital Representation (Part I)",
+      "credits": 3,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "high",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "engineering-chemistry",
+      "nameZh": "工程化学",
+      "nameEn": "Engineering Chemistry",
+      "credits": 2,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "medium",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "introduction-to-mechanical-design-manufacturing-and-automation",
+      "nameZh": "机械设计制造及其自动化专业导论",
+      "nameEn": "Introduction to Mechanical Design, Manufacturing and Automation",
+      "credits": 1,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "low",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "fundamentals-of-engineering-training-a1",
+      "nameZh": "工程训练基础 A1",
+      "nameEn": "Fundamentals of Engineering Training A1",
+      "credits": 2,
+      "courseType": "practice",
+      "isPractice": true,
+      "contentPriority": "personal-experience",
+      "contentStatus": "pending",
+      "experiencePrompt": {
+        "en": "Based on your own learning experience.",
+        "zh": "以自身学习经历为准。"
+      }
+    },
+    {
+      "id": "mechanical-drawing-and-digital-representation-part-ii",
+      "nameZh": "机械制图及数字化表达（下）",
+      "nameEn": "Mechanical Drawing and Digital Representation (Part II)",
+      "credits": 2.5,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "medium",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "fundamentals-of-engineering-training-a2",
+      "nameZh": "工程训练基础 A2",
+      "nameEn": "Fundamentals of Engineering Training A2",
+      "credits": 2,
+      "courseType": "practice",
+      "isPractice": true,
+      "contentPriority": "personal-experience",
+      "contentStatus": "pending",
+      "experiencePrompt": {
+        "en": "Based on your own learning experience.",
+        "zh": "以自身学习经历为准。"
+      }
+    },
+    {
+      "id": "theoretical-mechanics",
+      "nameZh": "理论力学",
+      "nameEn": "Theoretical Mechanics",
+      "credits": 3.5,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "high",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "research-and-innovation-training-i-school-of-mechanical-and-electrical-engineering",
+      "nameZh": "机电学院科研创新训练Ⅰ",
+      "nameEn": "Research and Innovation Training I, School of Mechanical and Electrical Engineering",
+      "credits": 0.5,
+      "courseType": "practice",
+      "isPractice": true,
+      "contentPriority": "personal-experience",
+      "contentStatus": "pending",
+      "experiencePrompt": {
+        "en": "Based on your own learning experience.",
+        "zh": "以自身学习经历为准。"
+      }
+    },
+    {
+      "id": "course-design-in-theory-of-machines-and-mechanisms",
+      "nameZh": "机械原理课程设计",
+      "nameEn": "Course Design in Theory of Machines and Mechanisms",
+      "credits": 2,
+      "courseType": "practice",
+      "isPractice": true,
+      "contentPriority": "personal-experience",
+      "contentStatus": "pending",
+      "experiencePrompt": {
+        "en": "Based on your own learning experience.",
+        "zh": "以自身学习经历为准。"
+      }
+    },
+    {
+      "id": "theory-of-machines-and-mechanisms",
+      "nameZh": "机械原理",
+      "nameEn": "Theory of Machines and Mechanisms",
+      "credits": 3.5,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "high",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "fundamentals-of-control-engineering-in-mechanical-engineering",
+      "nameZh": "机械工程控制基础",
+      "nameEn": "Fundamentals of Control Engineering in Mechanical Engineering",
+      "credits": 2.5,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "medium",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "mechanics-of-materials",
+      "nameZh": "材料力学",
+      "nameEn": "Mechanics of Materials",
+      "credits": 4.5,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "high",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "engineering-materials-and-forming-technology",
+      "nameZh": "工程材料及成型技术",
+      "nameEn": "Engineering Materials and Forming Technology",
+      "credits": 2.5,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "medium",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "fundamentals-of-manufacturing-technology",
+      "nameZh": "制造技术基础",
+      "nameEn": "Fundamentals of Manufacturing Technology",
+      "credits": 1,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "low",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "innovative-engineering-practice",
+      "nameZh": "创新工程实践",
+      "nameEn": "Innovative Engineering Practice",
+      "credits": 1,
+      "courseType": "practice",
+      "isPractice": true,
+      "contentPriority": "personal-experience",
+      "contentStatus": "pending",
+      "experiencePrompt": {
+        "en": "Based on your own learning experience.",
+        "zh": "以自身学习经历为准。"
+      }
+    },
+    {
+      "id": "introduction-to-materials-science",
+      "nameZh": "材料学概论",
+      "nameEn": "Introduction to Materials Science",
+      "credits": 1,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "low",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "research-and-innovation-training-ii-school-of-mechanical-and-electrical-engineering",
+      "nameZh": "机电学院科研创新训练Ⅱ",
+      "nameEn": "Research and Innovation Training II, School of Mechanical and Electrical Engineering",
+      "credits": 0.5,
+      "courseType": "practice",
+      "isPractice": true,
+      "contentPriority": "personal-experience",
+      "contentStatus": "pending",
+      "experiencePrompt": {
+        "en": "Based on your own learning experience.",
+        "zh": "以自身学习经历为准。"
+      }
+    },
+    {
+      "id": "course-design-in-mechanical-design",
+      "nameZh": "机械设计课程设计",
+      "nameEn": "Course Design in Mechanical Design",
+      "credits": 3,
+      "courseType": "practice",
+      "isPractice": true,
+      "contentPriority": "personal-experience",
+      "contentStatus": "pending",
+      "experiencePrompt": {
+        "en": "Based on your own learning experience.",
+        "zh": "以自身学习经历为准。"
+      }
+    },
+    {
+      "id": "course-design-in-mechanical-manufacturing-technology",
+      "nameZh": "机械制造技术课程设计",
+      "nameEn": "Course Design in Mechanical Manufacturing Technology",
+      "credits": 2,
+      "courseType": "practice",
+      "isPractice": true,
+      "contentPriority": "personal-experience",
+      "contentStatus": "pending",
+      "experiencePrompt": {
+        "en": "Based on your own learning experience.",
+        "zh": "以自身学习经历为准。"
+      }
+    },
+    {
+      "id": "fluid-mechanics-and-fundamentals-of-thermal-engineering",
+      "nameZh": "流体力学及热工基础",
+      "nameEn": "Fluid Mechanics and Fundamentals of Thermal Engineering",
+      "credits": 2,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "medium",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "numerical-methods-and-optimization-design",
+      "nameZh": "计算方法与优化设计",
+      "nameEn": "Numerical Methods and Optimization Design",
+      "credits": 2,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "medium",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "mechanical-design",
+      "nameZh": "机械设计",
+      "nameEn": "Mechanical Design",
+      "credits": 3.5,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "high",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "robotics-technology",
+      "nameZh": "机器人技术",
+      "nameEn": "Robotics Technology",
+      "credits": 2,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "medium",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "fundamentals-of-electrical-engineering",
+      "nameZh": "电工学基础",
+      "nameEn": "Fundamentals of Electrical Engineering",
+      "credits": 4.5,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "high",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "fundamentals-of-mechanical-manufacturing-technology",
+      "nameZh": "机械制造技术基础",
+      "nameEn": "Fundamentals of Mechanical Manufacturing Technology",
+      "credits": 2.5,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "medium",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "sensing-and-intelligent-testing-technology",
+      "nameZh": "传感与智能检测技术",
+      "nameEn": "Sensing and Intelligent Testing Technology",
+      "credits": 2,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "medium",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "interchangeability-and-technical-measurement",
+      "nameZh": "互换性与技术测量",
+      "nameEn": "Interchangeability and Technical Measurement",
+      "credits": 1.5,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "low",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "engineering-ethics",
+      "nameZh": "工程伦理",
+      "nameEn": "Engineering Ethics",
+      "credits": 1,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "low",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "engineering-economics",
+      "nameZh": "工程经济学",
+      "nameEn": "Engineering Economics",
+      "credits": 1,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "low",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "scientific-computing-and-matlab-programming-language",
+      "nameZh": "科学计算与 MATLAB 语言",
+      "nameEn": "Scientific Computing and MATLAB Programming Language",
+      "credits": 1,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "low",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "autocad-drafting-and-3d-modeling",
+      "nameZh": "AutoCAD 绘图与三维建模",
+      "nameEn": "AutoCAD Drafting and 3D Modeling",
+      "credits": 1,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "low",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "comprehensive-training-in-cad-cam",
+      "nameZh": "CAD-CAM 综合训练",
+      "nameEn": "Comprehensive Training in CAD-CAM",
+      "credits": 2,
+      "courseType": "practice",
+      "isPractice": true,
+      "contentPriority": "personal-experience",
+      "contentStatus": "pending",
+      "experiencePrompt": {
+        "en": "Based on your own learning experience.",
+        "zh": "以自身学习经历为准。"
+      }
+    },
+    {
+      "id": "comprehensive-training-in-mechanical-electrical-and-hydraulic-transmission-and-control",
+      "nameZh": "机电液传动控制综合训练",
+      "nameEn": "Comprehensive Training in Mechanical, Electrical and Hydraulic Transmission and Control",
+      "credits": 1,
+      "courseType": "practice",
+      "isPractice": true,
+      "contentPriority": "personal-experience",
+      "contentStatus": "pending",
+      "experiencePrompt": {
+        "en": "Based on your own learning experience.",
+        "zh": "以自身学习经历为准。"
+      }
+    },
+    {
+      "id": "cad-cam-technology",
+      "nameZh": "CAD/CAM 技术",
+      "nameEn": "CAD/CAM Technology",
+      "credits": 2,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "medium",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "mechanical-electrical-and-hydraulic-transmission-and-control",
+      "nameZh": "机电液传动控制",
+      "nameEn": "Mechanical, Electrical and Hydraulic Transmission and Control",
+      "credits": 2.5,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "medium",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "microcomputer-control-technology-for-electromechanical-systems",
+      "nameZh": "机电系统微机控制技术",
+      "nameEn": "Microcomputer Control Technology for Electromechanical Systems",
+      "credits": 2,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "medium",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "numerical-control-technology-and-systems",
+      "nameZh": "数控技术与系统",
+      "nameEn": "Numerical Control Technology and Systems",
+      "credits": 2,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "medium",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "design-of-mechatronic-mechanical-systems",
+      "nameZh": "机电一体化机械系统设计",
+      "nameEn": "Design of Mechatronic Mechanical Systems",
+      "credits": 2.5,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "medium",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "introduction-to-engineering-culture",
+      "nameZh": "工程文化概论",
+      "nameEn": "Introduction to Engineering Culture",
+      "credits": 1,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "low",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "innovative-mechanical-design",
+      "nameZh": "机械创新设计",
+      "nameEn": "Innovative Mechanical Design",
+      "credits": 1,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "low",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "exploring-the-world-of-materials",
+      "nameZh": "走进材料世界",
+      "nameEn": "Exploring the World of Materials",
+      "credits": 1,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "low",
+      "contentStatus": "complete"
+    },
+    {
+      "id": "open-laboratory-in-mechanical-engineering-training",
+      "nameZh": "机械工程训练开放实验",
+      "nameEn": "Open Laboratory in Mechanical Engineering Training",
+      "credits": 1,
+      "courseType": "practice",
+      "isPractice": true,
+      "contentPriority": "personal-experience",
+      "contentStatus": "pending",
+      "experiencePrompt": {
+        "en": "Based on your own learning experience.",
+        "zh": "以自身学习经历为准。"
+      }
+    },
+    {
+      "id": "numerical-control-machining-processes",
+      "nameZh": "数控加工工艺",
+      "nameEn": "Numerical Control Machining Processes",
+      "credits": 1.5,
+      "courseType": "non-practice",
+      "isPractice": false,
+      "contentPriority": "low",
+      "contentStatus": "complete"
+    }
+  ]
+}
