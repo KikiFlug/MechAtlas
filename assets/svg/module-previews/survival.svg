@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 280" role="img" aria-labelledby="title desc">
+<title id="title">Strength, stiffness and stability / 强度、刚度与稳定性</title><desc id="desc">Concept preview, not to scale; read the linked article for the full technical diagram. / 概念预览，不按比例；完整教学图解见链接文章。</desc>
+<defs><style>
+text{font-family:Arial,"PingFang SC","Noto Sans SC",sans-serif;fill:#e7eff4}
+.en{font-size:18px;font-weight:600}.zh{font-size:15px;fill:#b0c2ce}.formula{font-size:21px}
+.accent{fill:#e7aa7b}.cyan{fill:#8ccbdc}
+.solid{fill:#25485d;stroke:#8ccbdc;stroke-width:2.5}.outline{fill:none;stroke:#8ccbdc;stroke-width:2.5}
+.moving{fill:#e7aa7b1f;stroke:#e7aa7b;stroke-width:2.5}.joint{fill:#b0c2ce;stroke:#10253b;stroke-width:2}
+.guide{fill:none;stroke:#819eaf;stroke-width:1.5}.dashed{stroke-dasharray:5 5}
+.axis{fill:none;stroke:#b0c2ce;stroke-width:7}.link{fill:none;stroke:#8ccbdc;stroke-width:8}
+.motion-link{fill:none;stroke:#e7aa7b;stroke-width:7}.load{fill:none;stroke:#e7aa7b;stroke-width:2.5}
+.signal{fill:none;stroke:#8ccbdc;stroke-width:2.5}.return{fill:none;stroke:#b0c2ce;stroke-width:2.5}
+</style>
+<marker id="blue-tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#8ccbdc"/></marker>
+<marker id="copper-tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#e7aa7b"/></marker>
+<marker id="grey-tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#b0c2ce"/></marker>
+</defs><rect width="440" height="280" fill="#10253b"/><text x="79" y="36" text-anchor="middle" class="en text" lang="en">Strength</text><text x="79" y="57" text-anchor="middle" class="zh text" lang="zh-CN">强度</text><text x="220" y="36" text-anchor="middle" class="en text" lang="en">Stiffness</text><text x="220" y="57" text-anchor="middle" class="zh text" lang="zh-CN">刚度</text><text x="361" y="36" text-anchor="middle" class="en text" lang="en">Stability</text><text x="361" y="57" text-anchor="middle" class="zh text" lang="zh-CN">稳定性</text><rect x="46" y="128" width="66" height="66" class="solid"/><path d="M74 128L86 154 73 171 86 194" class="load"/><path d="M168 171H272" class="guide dashed"/><path d="M168 171Q220 215 272 171" class="outline"/><path d="M220 113V160" class="load" marker-end="url(#copper-tip)"/><path d="M361 119V208" class="guide dashed"/><path d="M361 119Q316 163 361 208" class="outline"/><path d="M361 85V108" class="load" marker-end="url(#copper-tip)"/><text x="220" y="242" text-anchor="middle" class="en text" lang="en">Different checks</text><text x="220" y="263" text-anchor="middle" class="zh text" lang="zh-CN">不同校核</text></svg>

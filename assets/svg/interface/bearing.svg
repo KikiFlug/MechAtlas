@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">Ball bearing, exploded view / 球轴承分解示意</title>
+  <desc id="description">Inner ring, balls and outer ring. Cage omitted, not to scale. / 内圈、滚珠和外圈。省略保持架，不按比例绘制。</desc>
+  <defs>
+    <!-- The end planes share one projection. The balls remain circular. -->
+    <linearGradient id="steel" x2="0" y2="1">
+      <stop stop-color="#789fb8"/><stop offset=".04" stop-color="#d4f5ff"/>
+      <stop offset=".13" stop-color="#6f9cb6"/><stop offset=".25" stop-color="#2d5772"/>
+      <stop offset=".47" stop-color="#19344e"/><stop offset=".56" stop-color="#234966"/>
+      <stop offset=".75" stop-color="#6088a1"/><stop offset=".82" stop-color="#30556f"/>
+      <stop offset=".97" stop-color="#11283e"/><stop offset="1" stop-color="#83a7bd"/>
+    </linearGradient>
+    <linearGradient id="face" x1=".2" x2=".7" y2="1">
+      <stop stop-color="#345a75"/><stop offset=".21" stop-color="#9bbfd2"/>
+      <stop offset=".35" stop-color="#476f87"/><stop offset=".53" stop-color="#1a3952"/>
+      <stop offset=".75" stop-color="#416885"/><stop offset=".94" stop-color="#98becd"/>
+      <stop offset="1" stop-color="#42627a"/>
+    </linearGradient>
+    <linearGradient id="bore" x2="0" y2="1">
+      <stop stop-color="#081729"/><stop offset=".33" stop-color="#19364d"/>
+      <stop offset=".63" stop-color="#578099"/><stop offset=".77" stop-color="#9fc6d3"/>
+      <stop offset=".9" stop-color="#406682"/><stop offset="1" stop-color="#10253b"/>
+    </linearGradient>
+    <radialGradient id="ball" cx=".38" cy=".34" r=".68">
+      <stop stop-color="#fff6e5"/><stop offset=".15" stop-color="#ffe1b5"/>
+      <stop offset=".38" stop-color="#e3995f"/><stop offset=".58" stop-color="#ab603c"/>
+      <stop offset=".8" stop-color="#542e27"/><stop offset=".94" stop-color="#be764b"/>
+      <stop offset="1" stop-color="#ffd1a0"/>
+    </radialGradient>
+    <g id="rolling-element">
+      <circle r="20" fill="url(#ball)" stroke="#f9c28f"/>
+      <path d="M-15 7Q-5 22 12 10" stroke="#ffcf99" stroke-width=".8" opacity=".65"/>
+    </g>
+    <path id="outer-arc" d="M0-142a85.2 142 0 0 1 0 284"/>
+    <path id="inner-arc" d="M0-90a54 90 0 0 1 0 180"/>
+    <path id="race" d="M0-120a72 120 0 0 0 0 240"/>
+    <clipPath id="inside"><ellipse rx="72" ry="120"/></clipPath>
+    <clipPath id="hole"><ellipse rx="35.4" ry="59"/></clipPath>
+    <g id="cross" stroke="#98cbdc"><path d="M-6 0H6M0-6V6"/></g>
+  </defs>
+  <g stroke="#7099b0" stroke-width=".8" opacity=".68">
+    <path d="M68 164H196L228 196M380 294l-56 56H157M589 76v207l-28 28H448" stroke-dasharray="3 5"/>
+    <use href="#cross" x="68" y="164"/><use href="#cross" x="157" y="350"/>
+    <use href="#cross" x="589" y="76"/><use href="#cross" x="448" y="311"/>
+  </g>
+  <g transform="translate(320 210) rotate(-16)">
+    <!-- Axial construction lines and projected pitch circle. -->
+    <g stroke="#7dc2d7" stroke-width="1">
+      <path d="M-260-105H215M-260 105H215M-202-90H188M-202 90H188" stroke-dasharray="6 6" opacity=".58"/>
+      <path d="M-327 0H326M-24-161V161" stroke-dasharray="21 5 2 5"/>
+      <ellipse cx="-24" rx="63" ry="105" stroke-dasharray="3 5"/>
+      <ellipse cx="-24" rx="85.2" ry="142" stroke-dasharray="3 6" opacity=".66"/>
+      <path d="M-39-142h30M-39 142h30M-260-112v14m0 196v14M-257-105h-14m14 210h-14"/>
+    </g>
+    <!-- Outer ring. The far edge of the bore is clipped by the near end face. -->
+    <g transform="translate(133)" stroke="#a6d9e8">
+      <path d="M0-142H54a85.2 142 0 0 1 0 284H0a85.2 142 0 0 0 0-284" fill="url(#steel)"/>
+      <use href="#outer-arc" x="50" stroke="#142f49" stroke-width="2"/>
+      <use href="#outer-arc" x="49"/><use href="#outer-arc" x="6"/>
+      <g clip-path="url(#inside)">
+        <path d="M0-120H54a72 120 0 0 0 0 240H0a72 120 0 0 1 0-240" fill="url(#bore)"/>
+        <use href="#race" x="27" stroke="#081c2d" stroke-opacity=".5" stroke-width="32"/>
+        <use href="#race" x="12" stroke="#82b7cf"/><use href="#race" x="42" stroke="#82b7cf"/>
+        <use href="#race" x="49"/>
+      </g>
+      <path d="M0-142a85.2 142 0 1 0 0 284a85.2 142 0 1 0 0-284M0-120a72 120 0 1 1 0 240a72 120 0 1 1 0-240" fill="url(#face)" fill-rule="evenodd" stroke="#d3f3ff" stroke-width="1.5"/>
+      <ellipse rx="82.8" ry="138" stroke="#17334c"/><ellipse rx="74.4" ry="124" stroke="#284e6a"/>
+      <ellipse rx="78.6" ry="131" stroke-width=".6"/>
+    </g>
+    <g transform="translate(-24)">
+      <use href="#rolling-element" y="-105"/><use href="#rolling-element" y="105"/>
+      <use href="#rolling-element" x="-37.03" y="-84.95"/><use href="#rolling-element" x="37.03" y="-84.95"/>
+      <use href="#rolling-element" x="-37.03" y="84.95"/><use href="#rolling-element" x="37.03" y="84.95"/>
+      <use href="#rolling-element" x="-59.92" y="-32.45"/><use href="#rolling-element" x="59.92" y="-32.45"/>
+      <use href="#rolling-element" x="-59.92" y="32.45"/><use href="#rolling-element" x="59.92" y="32.45"/>
+    </g>
+    <!-- Inner ring with a recessed raceway between the shoulders. -->
+    <g transform="translate(-229)" stroke="#b7e2ee">
+      <path d="M0-90H11Q27-80 43-90H54a54 90 0 0 1 0 180H43Q27 80 11 90H0a54 90 0 0 0 0-180" fill="url(#steel)"/>
+      <path d="M11-90Q27-80 43-90a54 90 0 0 1 0 180Q27 80 11 90a54 90 0 0 0 0-180" fill="url(#bore)"/>
+      <use href="#inner-arc" x="4"/><use href="#inner-arc" x="49"/>
+      <use href="#inner-arc" x="51" stroke="#16384d"/>
+      <g clip-path="url(#hole)"><path d="M0-59H54a35.4 59 0 0 0 0 118H0a35.4 59 0 0 1 0-118" fill="url(#bore)"/></g>
+      <path d="M0-90a54 90 0 1 0 0 180a54 90 0 1 0 0-180M0-59a35.4 59 0 1 1 0 118a35.4 59 0 1 1 0-118" fill-rule="evenodd" fill="url(#face)" stroke="#d3f3ff" stroke-width="1.5"/>
+      <ellipse rx="51.6" ry="86" stroke="#254661"/><ellipse rx="37.8" ry="63" stroke="#254661"/>
+      <ellipse rx="44.4" ry="74" stroke-width=".7"/>
+    </g>
+    <path d="M-324 0H-141M-102 0H54M71 0H216" stroke="#bfe6f6" stroke-dasharray="21 5 2 5"/>
+  </g>
+</svg>

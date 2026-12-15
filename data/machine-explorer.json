@@ -1,0 +1,1057 @@
+{
+  "topics": [
+    {
+      "id": "power-source",
+      "en": "Power",
+      "zh": "动力来源",
+      "articleId": "electric-motors-drives",
+      "part": "motor",
+      "note": {
+        "en": "The motor turns electrical energy into mechanical energy.",
+        "zh": "电动机把电能转换为机械能。"
+      },
+      "intro": {
+        "en": "Start with a box that needs to move. Follow the energy from the electrical supply to the motor shaft.",
+        "zh": "从一个需要移动的箱子出发，沿电源、电动机到输出轴，理解机器的动力从哪里来。"
+      },
+      "posterArticleId": "electric-motors-drives",
+      "groups": [
+        {
+          "title": {
+            "en": "What does the task need?",
+            "zh": "先看任务需要什么"
+          },
+          "text": {
+            "en": "Moving a load takes energy. Power describes how quickly work is done; it helps connect the task to the drive.",
+            "zh": "移动负载需要能量。功率说明做功的快慢，帮助把工作任务与驱动装置联系起来。"
+          },
+          "articleIds": [
+            "work-energy-power"
+          ]
+        },
+        {
+          "title": {
+            "en": "How does electricity reach the motor?",
+            "zh": "电能怎样送到电动机"
+          },
+          "text": {
+            "en": "A motor belongs to a circuit. First connect voltage, current and resistance, then distinguish AC from DC.",
+            "zh": "电动机是电路的一部分。先联系电压、电流与电阻，再区分交流电和直流电。"
+          },
+          "articleIds": [
+            "voltage-current-resistance",
+            "basic-electrical-circuits",
+            "ac-dc"
+          ]
+        },
+        {
+          "title": {
+            "en": "How does electrical input become rotation?",
+            "zh": "电输入怎样变成旋转"
+          },
+          "text": {
+            "en": "Magnetic effects help explain transformers and motors. Follow their different roles before tracing the mechanical output.",
+            "zh": "借助磁效应理解变压器与电动机的不同作用，再沿电动机的机械输出继续观察。"
+          },
+          "articleIds": [
+            "induction-transformers",
+            "electric-motors-drives"
+          ]
+        }
+      ],
+      "next": {
+        "en": "A turning shaft is only the beginning. Next, follow how power reaches the load.",
+        "zh": "轴开始转动只是起点，接下来沿传动路线看动力怎样到达负载。"
+      },
+      "preview": {
+        "figure": "assets/svg/module-previews/power-source.svg",
+        "alt": {
+          "en": "Locate the stator, rotor and output shaft.",
+          "zh": "辨认定子、转子与输出轴。"
+        },
+        "caption": {
+          "en": "Locate the stator, rotor and output shaft.",
+          "zh": "辨认定子、转子与输出轴。"
+        }
+      },
+      "scene": {
+        "summary": {
+          "en": "Trace energy from the supply to the motor shaft.",
+          "zh": "沿电源、电动机到输出轴，理解动力从哪里来。"
+        },
+        "keywords": [
+          {
+            "en": "Energy",
+            "zh": "能量"
+          },
+          {
+            "en": "Circuit",
+            "zh": "电路"
+          },
+          {
+            "en": "Motor",
+            "zh": "电动机"
+          }
+        ]
+      }
+    },
+    {
+      "id": "power-path",
+      "en": "Transmission",
+      "zh": "动力传递",
+      "articleId": "gear-transmission",
+      "part": "gears",
+      "note": {
+        "en": "The larger gear turns more slowly, in the opposite direction.",
+        "zh": "大齿轮转得更慢，方向与小齿轮相反。"
+      },
+      "intro": {
+        "en": "The motor may turn too fast for the task. Trace the path through a transmission and ask what changes along the way.",
+        "zh": "电动机的转速未必适合任务。沿传动路线观察，分清转速、转矩和损失如何影响输出。"
+      },
+      "posterArticleId": "gear-transmission",
+      "groups": [
+        {
+          "title": {
+            "en": "Trace the power path",
+            "zh": "先找清动力路线"
+          },
+          "text": {
+            "en": "Identify the input, the transmitting parts and the output. A transmission carries power between them.",
+            "zh": "先辨认输入端、传动部件与输出端，再理解传动装置如何把动力送到工作部件。"
+          },
+          "articleIds": [
+            "power-transmission"
+          ]
+        },
+        {
+          "title": {
+            "en": "Why use a larger driven gear?",
+            "zh": "为什么让大齿轮作为从动轮"
+          },
+          "text": {
+            "en": "A gear pair relates shaft speeds through tooth counts. Use the diagram to connect direction, speed ratio and torque.",
+            "zh": "齿轮副通过齿数联系两轴转速，借助图解理解转向、转速比与转矩的关系。"
+          },
+          "articleIds": [
+            "gear-transmission"
+          ]
+        },
+        {
+          "title": {
+            "en": "What keeps the contact working?",
+            "zh": "接触部位怎样持续工作"
+          },
+          "text": {
+            "en": "Real contacts have friction and wear. Lubrication belongs in the power path because losses and surface damage affect service.",
+            "zh": "实际接触存在摩擦和磨损。润滑也是传动路线需要考虑的部分，损失与表面损伤会影响使用。"
+          },
+          "articleIds": [
+            "friction-wear-lubrication"
+          ]
+        }
+      ],
+      "next": {
+        "en": "Power has reached the working part. Now ask what motion the task actually needs.",
+        "zh": "动力已传到工作部件，再看任务究竟需要怎样的运动。"
+      },
+      "preview": {
+        "figure": "assets/svg/module-previews/power-path.svg",
+        "alt": {
+          "en": "Follow power from the input shaft through the gear pair to the output.",
+          "zh": "沿输入轴、齿轮副到输出轴追踪动力。"
+        },
+        "caption": {
+          "en": "Follow power from the input shaft through the gear pair to the output.",
+          "zh": "沿输入轴、齿轮副到输出轴追踪动力。"
+        }
+      },
+      "scene": {
+        "summary": {
+          "en": "Follow the power path through a pair of gears.",
+          "zh": "沿动力路线，理解齿轮如何连接输入与输出。"
+        },
+        "keywords": [
+          {
+            "en": "Input",
+            "zh": "输入"
+          },
+          {
+            "en": "Gears",
+            "zh": "齿轮"
+          },
+          {
+            "en": "Output",
+            "zh": "输出"
+          }
+        ]
+      }
+    },
+    {
+      "id": "motion",
+      "en": "Motion",
+      "zh": "机构运动",
+      "articleId": "power-transmission",
+      "part": "belt",
+      "note": {
+        "en": "The drive pulley moves the belt; the belt carries the load.",
+        "zh": "驱动带轮带动输送带，输送带运送载荷。"
+      },
+      "intro": {
+        "en": "A conveyor moves a box along a path. Other tasks need a swing, a repeated stroke or a robot tool moving to a position.",
+        "zh": "输送带沿路线运送箱子；其他任务可能需要摆动、往复行程，或让机器人末端到达指定位置。"
+      },
+      "posterArticleId": "slider-crank",
+      "groups": [
+        {
+          "title": {
+            "en": "What can move, and what constrains it?",
+            "zh": "哪些构件能动，哪些连接形成约束"
+          },
+          "text": {
+            "en": "Begin with links and joints. Degrees of freedom describe the independent motion coordinates under the stated constraints.",
+            "zh": "从构件与连接开始。自由度描述给定约束下独立的运动坐标。"
+          },
+          "articleIds": [
+            "mechanisms-pairs",
+            "mechanism-mobility"
+          ]
+        },
+        {
+          "title": {
+            "en": "How can rotation become a different motion?",
+            "zh": "旋转怎样变成其他运动"
+          },
+          "text": {
+            "en": "Compare linkages, a slider-crank and a cam. A gear train offers another way to relate rotational motions.",
+            "zh": "比较连杆机构、曲柄滑块与凸轮，再用轮系理解不同旋转运动之间的联系。"
+          },
+          "articleIds": [
+            "four-bar-linkages",
+            "slider-crank",
+            "cam-mechanisms",
+            "gear-trains"
+          ]
+        },
+        {
+          "title": {
+            "en": "How does this extend to a robot?",
+            "zh": "怎样进一步理解机器人"
+          },
+          "text": {
+            "en": "Connected joints move a tool. Structure and workspace set the geometry; kinematics relates joint coordinates to tool position and pose.",
+            "zh": "相连的关节带动末端工具。结构与工作空间限定几何范围，运动学联系关节坐标与末端位置、位姿。"
+          },
+          "articleIds": [
+            "robot-structure",
+            "robot-workspace",
+            "robot-kinematics"
+          ]
+        }
+      ],
+      "next": {
+        "en": "A motion can be possible but still overload a part. Continue with forces and the limits of the structure.",
+        "zh": "运动能够实现，并不代表零件承受得住，接着检查受力与结构限制。"
+      },
+      "preview": {
+        "figure": "assets/svg/module-previews/motion.svg",
+        "alt": {
+          "en": "A rotating crank drives a slider along a straight guide.",
+          "zh": "曲柄旋转，带动滑块沿直导轨运动。"
+        },
+        "caption": {
+          "en": "A rotating crank drives a slider along a straight guide.",
+          "zh": "曲柄旋转，带动滑块沿直导轨运动。"
+        }
+      },
+      "scene": {
+        "summary": {
+          "en": "Turn rotation into a guided straight stroke.",
+          "zh": "从旋转到往复行程，观察机构怎样约束运动。"
+        },
+        "keywords": [
+          {
+            "en": "Crank",
+            "zh": "曲柄"
+          },
+          {
+            "en": "Rod",
+            "zh": "连杆"
+          },
+          {
+            "en": "Slider",
+            "zh": "滑块"
+          }
+        ]
+      }
+    },
+    {
+      "id": "survival",
+      "en": "Loads",
+      "zh": "承载与强度",
+      "articleId": "strength-stiffness-stability",
+      "part": "frame",
+      "note": {
+        "en": "The frame supports the load. Arrows show forces, not deformation.",
+        "zh": "机架支承载荷；箭头表示力，不表示变形。"
+      },
+      "intro": {
+        "en": "The frame supports the load while shafts and gears carry forces. Read the external forces first, then follow their effects inside the parts.",
+        "zh": "机架支承负载，轴与齿轮也在承受作用力。先读清外力，再沿零件内部响应理解是否满足要求。"
+      },
+      "posterArticleId": "strength-stiffness-stability",
+      "groups": [
+        {
+          "title": {
+            "en": "Read the forces before the deformation",
+            "zh": "先看受力，再看变形"
+          },
+          "text": {
+            "en": "Use a force diagram to separate forces and moments. Equilibrium and Newton’s laws answer different questions about the motion state.",
+            "zh": "用受力图分清力与力矩；静力平衡和牛顿定律分别帮助判断相应的运动状态。"
+          },
+          "articleIds": [
+            "force-moment",
+            "static-equilibrium",
+            "motion-newtons-laws"
+          ]
+        },
+        {
+          "title": {
+            "en": "What happens inside the part?",
+            "zh": "零件内部发生什么"
+          },
+          "text": {
+            "en": "A load can stretch, bend or twist a part. Stress and strain describe different aspects of that response.",
+            "zh": "载荷可能使零件拉伸、弯曲或扭转；应力与应变描述响应的不同方面。"
+          },
+          "articleIds": [
+            "load-deformation",
+            "stress-strain",
+            "bending-torsion"
+          ]
+        },
+        {
+          "title": {
+            "en": "Which limit matters?",
+            "zh": "需要检查哪一种限制"
+          },
+          "text": {
+            "en": "Strength, stiffness and stability are different checks. A stress–strain curve and fatigue concepts help explain why one check is not enough.",
+            "zh": "强度、刚度与稳定性是不同的检查；应力应变曲线和疲劳概念帮助说明为什么不能只看一个指标。"
+          },
+          "articleIds": [
+            "strength-stiffness-stability",
+            "stress-strain-curve",
+            "fatigue-failure"
+          ]
+        },
+        {
+          "title": {
+            "en": "Use calculations to compare designs",
+            "zh": "用计算比较设计选择"
+          },
+          "text": {
+            "en": "Once the physical model is clear, numerical methods can support a design decision. Check error, convergence and constraints before trusting a result.",
+            "zh": "物理模型明确后，可用数值方法支持设计选择；使用结果前要检查误差、收敛和约束条件。"
+          },
+          "articleIds": [
+            "numerical-methods-errors",
+            "iteration-convergence",
+            "interpolation-curve-fitting",
+            "engineering-optimization"
+          ]
+        }
+      ],
+      "next": {
+        "en": "The required properties are now clearer. Use them to compare materials and material states.",
+        "zh": "明确所需性能后，就可以据此比较材料及其状态。"
+      },
+      "preview": {
+        "figure": "assets/svg/module-previews/survival.svg",
+        "alt": {
+          "en": "Check failure, deformation and buckling as different limits.",
+          "zh": "分别检查失效、变形与屈曲等不同限制。"
+        },
+        "caption": {
+          "en": "Check failure, deformation and buckling as different limits.",
+          "zh": "分别检查失效、变形与屈曲等不同限制。"
+        }
+      },
+      "scene": {
+        "summary": {
+          "en": "Check failure, deformation and buckling separately.",
+          "zh": "运动能够实现，还要分别检查承载与结构限制。"
+        },
+        "keywords": [
+          {
+            "en": "Strength",
+            "zh": "强度"
+          },
+          {
+            "en": "Stiffness",
+            "zh": "刚度"
+          },
+          {
+            "en": "Stability",
+            "zh": "稳定性"
+          }
+        ]
+      }
+    },
+    {
+      "id": "materials",
+      "en": "Materials",
+      "zh": "材料选择",
+      "articleId": "engineering-materials",
+      "part": "materials",
+      "note": {
+        "en": "Different parts need different material properties.",
+        "zh": "不同零件需要不同的材料性能。"
+      },
+      "intro": {
+        "en": "A shaft, a housing and a cover do different jobs. Choose materials by the required properties, processing route and working environment.",
+        "zh": "轴、箱体和外罩承担不同任务。材料选择要联系所需性能、加工路线与使用环境。"
+      },
+      "posterArticleId": "engineering-materials",
+      "groups": [
+        {
+          "title": {
+            "en": "Start with properties, not a material name",
+            "zh": "从性能要求出发，而不只看材料名称"
+          },
+          "text": {
+            "en": "Compare material families through their properties. Atomic structure and chemical bonds help explain why their behaviour differs.",
+            "zh": "通过性能比较材料类别，再借助原子结构与化学键理解它们为何表现不同。"
+          },
+          "articleIds": [
+            "engineering-materials",
+            "atoms-bonds-materials"
+          ]
+        },
+        {
+          "title": {
+            "en": "The material state also matters",
+            "zh": "还要考虑材料处于什么状态"
+          },
+          "text": {
+            "en": "The same material family can behave differently after processing. Microstructure and heat treatment connect the route to the resulting properties.",
+            "zh": "同类材料经不同加工处理后，表现可能不同。组织与热处理把工艺过程和最终性能联系起来。"
+          },
+          "articleIds": [
+            "microstructure-heat-treatment"
+          ]
+        },
+        {
+          "title": {
+            "en": "Will the environment change the choice?",
+            "zh": "环境会怎样影响材料选择"
+          },
+          "text": {
+            "en": "Reactions, solutions and electrochemical paths help explain corrosion and protection. Keep the actual material and environment in view.",
+            "zh": "从反应、溶液与电化学通道理解腐蚀和防护，始终结合具体材料与环境条件。"
+          },
+          "articleIds": [
+            "chemical-reactions-rates",
+            "solutions-ph",
+            "redox-electrochemistry",
+            "metal-corrosion-protection"
+          ]
+        }
+      ],
+      "next": {
+        "en": "A material choice must become a clear part definition. Continue with drawings and digital models.",
+        "zh": "材料选择需要落实到清楚的零件要求，接着用图纸与数字模型表达设计。"
+      },
+      "preview": {
+        "figure": "assets/svg/module-previews/materials.svg",
+        "alt": {
+          "en": "Compare the properties required by the task. These sketches are qualitative.",
+          "zh": "比较任务需要的材料性能；图形仅作定性示意。"
+        },
+        "caption": {
+          "en": "Compare the properties required by the task. These sketches are qualitative.",
+          "zh": "比较任务需要的材料性能；图形仅作定性示意。"
+        }
+      },
+      "scene": {
+        "summary": {
+          "en": "Choose materials through the properties the task needs.",
+          "zh": "把工作任务、性能要求与材料选择联系起来。"
+        },
+        "keywords": [
+          {
+            "en": "Properties",
+            "zh": "性能"
+          },
+          {
+            "en": "Processing",
+            "zh": "工艺"
+          },
+          {
+            "en": "Environment",
+            "zh": "环境"
+          }
+        ]
+      }
+    },
+    {
+      "id": "drawing",
+      "en": "Drawings",
+      "zh": "图纸与模型",
+      "articleId": "drawing-lines-dimensions",
+      "part": "drawing",
+      "note": {
+        "en": "L is the pulley centre distance. D is the pulley diameter. This view is not to scale.",
+        "zh": "L 表示带轮中心距，D 表示带轮直径；本图不按实际比例绘制。"
+      },
+      "intro": {
+        "en": "A useful design must be understood by another person. Use views, dimensions and models to communicate the shape and requirements of a part.",
+        "zh": "设计需要让他人准确理解。借助视图、尺寸和模型，表达零件形状及相应要求。"
+      },
+      "posterArticleId": "three-views",
+      "groups": [
+        {
+          "title": {
+            "en": "Recognise the same shape in different views",
+            "zh": "从不同视图认出同一形状"
+          },
+          "text": {
+            "en": "Projection gives different views of one object. Compare them with an axonometric view to build a clear sense of the shape.",
+            "zh": "投影把同一物体表达为不同视图，再结合轴测图建立对形状的直觉。"
+          },
+          "articleIds": [
+            "engineering-drawings",
+            "three-views",
+            "solids-axonometric"
+          ]
+        },
+        {
+          "title": {
+            "en": "Reveal features that an outside view hides",
+            "zh": "把外形看不到的结构表达出来"
+          },
+          "text": {
+            "en": "Sections reveal internal features. Part drawings and models then describe a specific component.",
+            "zh": "剖切表达揭示内部结构，再用零件图与模型说明具体零件。"
+          },
+          "articleIds": [
+            "sectional-views",
+            "part-drawings-models"
+          ]
+        },
+        {
+          "title": {
+            "en": "Turn the shape into stated requirements",
+            "zh": "把形状转为明确的要求"
+          },
+          "text": {
+            "en": "Lines and dimensions communicate different information. Read the drawing before deciding how to make or inspect the part.",
+            "zh": "图线与尺寸传递不同信息，先读懂图纸，再决定怎样加工和检验。"
+          },
+          "articleIds": [
+            "drawing-lines-dimensions"
+          ]
+        },
+        {
+          "title": {
+            "en": "Connect the drawing to a digital workflow",
+            "zh": "把图纸接入数字化流程"
+          },
+          "text": {
+            "en": "A digital model can support design, analysis and manufacturing. Follow how geometry is represented and passed between these activities.",
+            "zh": "数字模型可支持设计、分析与制造，沿流程理解几何如何建立并在各环节间传递。"
+          },
+          "articleIds": [
+            "cad-cam-cae",
+            "parametric-solid-modeling",
+            "digital-manufacturing-workflow"
+          ]
+        }
+      ],
+      "next": {
+        "en": "The requirements are stated. Next, plan how material will become the required part.",
+        "zh": "要求已经表达清楚，接着规划怎样把材料变成所需零件。"
+      },
+      "preview": {
+        "figure": "assets/svg/module-previews/drawing.svg",
+        "alt": {
+          "en": "Read three views of the same stepped block in third-angle layout.",
+          "zh": "在第三角法布局中读懂同一台阶块的三个视图。"
+        },
+        "caption": {
+          "en": "Read three views of the same stepped block in third-angle layout.",
+          "zh": "在第三角法布局中读懂同一台阶块的三个视图。"
+        }
+      },
+      "scene": {
+        "summary": {
+          "en": "Read different views of the same stepped block.",
+          "zh": "从不同视图认出同一形状，清楚表达设计。"
+        },
+        "keywords": [
+          {
+            "en": "Views",
+            "zh": "视图"
+          },
+          {
+            "en": "Dimensions",
+            "zh": "尺寸"
+          },
+          {
+            "en": "Models",
+            "zh": "模型"
+          }
+        ]
+      }
+    },
+    {
+      "id": "manufacture",
+      "en": "Manufacturing",
+      "zh": "加工制造",
+      "articleId": "turning-milling",
+      "part": "manufacture",
+      "note": {
+        "en": "A rotating milling cutter removes material as the workpiece feeds past it.",
+        "zh": "铣刀旋转，工件进给，切除材料。"
+      },
+      "intro": {
+        "en": "A finished shape needs a practical route from stock to part. Connect process choice, holding, cutting, machine motion and inspection.",
+        "zh": "从毛坯到成品需要合理的工艺路线，把工艺选择、装夹、切削、机床运动与检验联系起来。"
+      },
+      "posterArticleId": "turning-milling",
+      "groups": [
+        {
+          "title": {
+            "en": "Choose a route from stock to part",
+            "zh": "先选择毛坯与工艺路线"
+          },
+          "text": {
+            "en": "Casting, forming and joining offer different starting routes. Process planning arranges the steps around the part requirements.",
+            "zh": "铸造、塑性成形与连接提供不同的起始路线，工艺规划围绕零件要求安排各步骤。"
+          },
+          "articleIds": [
+            "forming-joining",
+            "cnc-process-planning"
+          ]
+        },
+        {
+          "title": {
+            "en": "Hold the work and create the surfaces",
+            "zh": "装好工件，再形成所需表面"
+          },
+          "text": {
+            "en": "Locating and clamping keep the work in a suitable position. Compare cutting processes by the surfaces and motions they use.",
+            "zh": "定位与夹紧使工件保持合适的位置，再按所加工表面与运动方式比较切削方法。"
+          },
+          "articleIds": [
+            "workpiece-locating-clamping",
+            "machining-cutting",
+            "turning-milling",
+            "drilling-grinding"
+          ]
+        },
+        {
+          "title": {
+            "en": "Turn geometry into machine motion",
+            "zh": "从几何走向机床运动"
+          },
+          "text": {
+            "en": "CAM prepares toolpaths; the machine system executes motion commands. Coordinates, interpolation and servo control describe different parts of that chain.",
+            "zh": "CAM准备刀具路径，机床系统执行运动指令；坐标、插补与伺服控制分别描述这条链上的不同环节。"
+          },
+          "articleIds": [
+            "cam-toolpaths-post",
+            "cnc-machines-systems",
+            "cnc-coordinates-programs",
+            "cnc-interpolation",
+            "cnc-servo-control"
+          ]
+        },
+        {
+          "title": {
+            "en": "Check what the process produced",
+            "zh": "检查工艺真正做出了什么"
+          },
+          "text": {
+            "en": "Roughing, finishing and inspection have different roles. Trace accuracy and surface quality back to the process rather than assuming a completed program guarantees them.",
+            "zh": "粗加工、精加工与检验承担不同任务，应把精度与表面质量追溯到工艺，而不是认为程序完成就保证质量。"
+          },
+          "articleIds": [
+            "roughing-finishing-inspection",
+            "machining-quality-planning"
+          ]
+        }
+      ],
+      "next": {
+        "en": "Separate parts must now work together. Continue with fits, connections and measurement.",
+        "zh": "单独制造的零件还要共同工作，接着检查配合、连接与测量。"
+      },
+      "preview": {
+        "figure": "assets/svg/module-previews/manufacture.svg",
+        "alt": {
+          "en": "Distinguish workpiece rotation from tool feed in turning.",
+          "zh": "区分车削中工件旋转与刀具进给。"
+        },
+        "caption": {
+          "en": "Distinguish workpiece rotation from tool feed in turning.",
+          "zh": "区分车削中工件旋转与刀具进给。"
+        }
+      },
+      "scene": {
+        "summary": {
+          "en": "Distinguish workpiece rotation from tool feed.",
+          "zh": "从毛坯到零件，联系工艺、运动与加工要求。"
+        },
+        "keywords": [
+          {
+            "en": "Stock",
+            "zh": "毛坯"
+          },
+          {
+            "en": "Cutting",
+            "zh": "切削"
+          },
+          {
+            "en": "Inspection",
+            "zh": "检验"
+          }
+        ]
+      }
+    },
+    {
+      "id": "assembly",
+      "en": "Assembly",
+      "zh": "精度与装配",
+      "articleId": "shafts-bearings",
+      "part": "assembly",
+      "note": {
+        "en": "Bearings support the rotating shaft and allow it to turn.",
+        "zh": "轴承支承旋转的轴，并允许轴转动。"
+      },
+      "intro": {
+        "en": "A shaft must fit its bearing, and connected parts must keep their intended relationship. Start with the assembly function, then read the allowed variation.",
+        "zh": "轴要与轴承配合，相连零件也要保持预期关系。先理解装配功能，再读清允许的偏差。"
+      },
+      "posterArticleId": "clearance-transition-interference-fits",
+      "groups": [
+        {
+          "title": {
+            "en": "See how the parts meet",
+            "zh": "先看零件怎样连接在一起"
+          },
+          "text": {
+            "en": "An assembly drawing shows relationships between parts. Shafts, bearings and connections then explain how support and load paths are arranged.",
+            "zh": "装配图说明零件之间的关系，再借助轴、轴承与机械连接理解支承和载荷路径。"
+          },
+          "articleIds": [
+            "assembly-drawings-fasteners",
+            "shafts-bearings",
+            "mechanical-connections"
+          ]
+        },
+        {
+          "title": {
+            "en": "Allow variation without losing the function",
+            "zh": "允许制造差异，同时满足功能"
+          },
+          "text": {
+            "en": "Real parts vary. Tolerances state allowed size ranges, while fits describe the size relationship between mating parts.",
+            "zh": "实际零件存在差异。公差规定允许的尺寸范围，配合则说明相配零件之间的尺寸关系。"
+          },
+          "articleIds": [
+            "interchangeability-dimensional-tolerances",
+            "clearance-transition-interference-fits"
+          ]
+        },
+        {
+          "title": {
+            "en": "Measure the requirement that matters",
+            "zh": "测量图纸真正要求的内容"
+          },
+          "text": {
+            "en": "Size is only part of the requirement. Geometry, surface texture and the measuring method also affect how a result should be read.",
+            "zh": "尺寸只是要求的一部分，几何、表面状态与测量方法也影响对结果的理解。"
+          },
+          "articleIds": [
+            "geometrical-tolerances-roughness",
+            "precision-measuring-instruments"
+          ]
+        }
+      ],
+      "next": {
+        "en": "Gears are not the only drive choice. Compare fluid power and follow the associated heat flow.",
+        "zh": "驱动并不只有齿轮一种方式，接着比较流体动力，并追踪相关热量传递。"
+      },
+      "preview": {
+        "figure": "assets/svg/module-previews/assembly.svg",
+        "alt": {
+          "en": "Compare free diameters before assembly. Differences are exaggerated.",
+          "zh": "比较装配前的自由直径；差异已夸张。"
+        },
+        "caption": {
+          "en": "Compare free diameters before assembly. Differences are exaggerated.",
+          "zh": "比较装配前的自由直径；差异已夸张。"
+        }
+      },
+      "scene": {
+        "summary": {
+          "en": "Compare the free diameters before assembly.",
+          "zh": "先比较自由状态尺寸，再理解配合与装配。"
+        },
+        "keywords": [
+          {
+            "en": "Tolerances",
+            "zh": "公差"
+          },
+          {
+            "en": "Fits",
+            "zh": "配合"
+          },
+          {
+            "en": "Measurement",
+            "zh": "测量"
+          }
+        ]
+      }
+    },
+    {
+      "id": "other-drives",
+      "en": "Fluid & heat",
+      "zh": "流体与热",
+      "articleId": "hydraulic-pumps-valves",
+      "part": "hydraulics",
+      "note": {
+        "en": "Pressure acts on the piston to produce force. This separate cylinder view omits the valve circuit.",
+        "zh": "压力作用于活塞产生力；此处单独展示液压缸运动，省略换向回路。"
+      },
+      "intro": {
+        "en": "Some tasks use fluid pressure to move a load. Follow the complete circuit, distinguish pressure from flow, and account for energy and heat.",
+        "zh": "有些任务利用流体压力带动负载。沿完整回路观察，分清压力与流量，再考虑能量与热量。"
+      },
+      "posterArticleId": "basic-hydraulic-circuits",
+      "groups": [
+        {
+          "title": {
+            "en": "Compare complete drive systems",
+            "zh": "比较完整的驱动系统"
+          },
+          "text": {
+            "en": "Choose a drive by the task and load. Mechanical, electrical and hydraulic routes have different components and control needs.",
+            "zh": "依据任务和负载比较驱动方式，机械、电气与液压路线具有不同的部件与控制要求。"
+          },
+          "articleIds": [
+            "transmission-systems"
+          ]
+        },
+        {
+          "title": {
+            "en": "Follow the liquid through the circuit",
+            "zh": "沿回路追踪液体"
+          },
+          "text": {
+            "en": "A pump supplies flow, valves route or regulate it, and actuators move the load. Read the connections before interpreting the motion.",
+            "zh": "泵供给流量，阀引导或调节油流，执行元件带动负载；先看连接，再判断运动。"
+          },
+          "articleIds": [
+            "hydraulic-components",
+            "hydraulic-pumps-valves",
+            "basic-hydraulic-circuits"
+          ]
+        },
+        {
+          "title": {
+            "en": "Separate pressure, flow and losses",
+            "zh": "分清压力、流量与损失"
+          },
+          "text": {
+            "en": "Fluid properties and the flow regime affect the model. Continuity and energy relations need their stated conditions and real losses.",
+            "zh": "流体性质与流态影响模型，使用连续性和能量关系时要注意其条件及实际损失。"
+          },
+          "articleIds": [
+            "fluid-properties-pressure",
+            "fluid-flow-regimes",
+            "continuity-bernoulli"
+          ]
+        },
+        {
+          "title": {
+            "en": "Follow the energy and the heat",
+            "zh": "追踪能量与热量去向"
+          },
+          "text": {
+            "en": "Useful work and heat transfer are different energy paths. Use thermodynamics and heat-transfer modes to understand conversion limits and cooling.",
+            "zh": "有用功与传热是不同的能量路径，借助热力学与传热方式理解转换限制和冷却。"
+          },
+          "articleIds": [
+            "thermodynamics-energy",
+            "heat-transfer-modes",
+            "heat-engines-cooling"
+          ]
+        }
+      ],
+      "next": {
+        "en": "Whatever drive is chosen, the machine still needs a way to detect its state and respond.",
+        "zh": "无论选择哪种驱动，机器仍需要检测自身状态并作出响应。"
+      },
+      "preview": {
+        "figure": "assets/svg/module-previews/other-drives.svg",
+        "alt": {
+          "en": "During this extension state, A receives supply flow and B returns flow.",
+          "zh": "本图为伸出状态：A口进油，B口回油。"
+        },
+        "caption": {
+          "en": "During this extension state, A receives supply flow and B returns flow.",
+          "zh": "本图为伸出状态：A口进油，B口回油。"
+        }
+      },
+      "scene": {
+        "summary": {
+          "en": "Follow supply and return flow through the cylinder.",
+          "zh": "沿液压缸行程，区分进油、回油与运动。"
+        },
+        "keywords": [
+          {
+            "en": "Pressure",
+            "zh": "压力"
+          },
+          {
+            "en": "Flow",
+            "zh": "流量"
+          },
+          {
+            "en": "Heat",
+            "zh": "热量"
+          }
+        ]
+      }
+    },
+    {
+      "id": "control",
+      "en": "Control",
+      "zh": "检测与控制",
+      "articleId": "control-feedback",
+      "part": "control",
+      "note": {
+        "en": "The sensor sends a signal to the controller; the controller commands the drive.",
+        "zh": "传感器向控制器发送信号，控制器向驱动装置发出指令。"
+      },
+      "intro": {
+        "en": "The box should reach the right place at the right time. Connect the goal, measured state, controller and actuator before studying the response.",
+        "zh": "箱子需要在合适时间到达合适位置。先联系目标、被测状态、控制器与执行器，再研究响应过程。"
+      },
+      "posterArticleId": "control-feedback",
+      "groups": [
+        {
+          "title": {
+            "en": "Define the goal and the feedback path",
+            "zh": "先明确目标与反馈路径"
+          },
+          "text": {
+            "en": "A system needs a clear task and signal path. Distinguish a sequence of actions from feedback that compares a measured variable with a target.",
+            "zh": "系统需要明确的任务与信号路径，区分动作顺序与把被测变量同目标比较的反馈。"
+          },
+          "articleIds": [
+            "mechatronic-architecture",
+            "control-feedback"
+          ]
+        },
+        {
+          "title": {
+            "en": "Measure and prepare the signal",
+            "zh": "检测状态并准备信号"
+          },
+          "text": {
+            "en": "A sensor produces information about the process. Its characteristics, signal conditioning and conversion affect what the controller receives.",
+            "zh": "传感器提供过程信息，其性能、信号调理与转换影响控制器接收到的内容。"
+          },
+          "articleIds": [
+            "industrial-sensors",
+            "sensor-performance",
+            "signal-conditioning",
+            "signals-conversion"
+          ]
+        },
+        {
+          "title": {
+            "en": "Send commands at the required time",
+            "zh": "在所需时刻发出指令"
+          },
+          "text": {
+            "en": "The controller handles information and timing. A drive and actuator supply the power and motion; PWM is one way to send a drive command.",
+            "zh": "控制器处理信息与时序，驱动器和执行器提供功率与运动；PWM是发送驱动指令的一种方式。"
+          },
+          "articleIds": [
+            "microcontrollers-io",
+            "pwm-motor-control",
+            "sensors-actuators"
+          ]
+        },
+        {
+          "title": {
+            "en": "Understand the response, then verify it",
+            "zh": "理解响应，再验证整机"
+          },
+          "text": {
+            "en": "Models help explain response and stability; PID uses error in different ways. Check the resulting motion and integration against the task.",
+            "zh": "模型帮助解释响应与稳定性，PID以不同方式使用误差；还要对照任务检查运动表现和系统集成。"
+          },
+          "articleIds": [
+            "control-modeling",
+            "control-response",
+            "pid-control",
+            "robot-positioning",
+            "system-integration-design"
+          ]
+        }
+      ],
+      "next": {
+        "en": "Return to the whole machine: power, motion, structure and control must serve the same task.",
+        "zh": "回看整台机器：动力、运动、结构与控制应共同服务于同一个任务。"
+      },
+      "preview": {
+        "figure": "assets/svg/module-previews/control.svg",
+        "alt": {
+          "en": "Return the measured output to the negative comparison input.",
+          "zh": "将测量输出送回比较点的负输入端。"
+        },
+        "caption": {
+          "en": "Return the measured output to the negative comparison input.",
+          "zh": "将测量输出送回比较点的负输入端。"
+        }
+      },
+      "scene": {
+        "summary": {
+          "en": "Measure, compare and act through a feedback loop.",
+          "zh": "把检测、比较、控制与执行连接成反馈路径。"
+        },
+        "keywords": [
+          {
+            "en": "Sensing",
+            "zh": "检测"
+          },
+          {
+            "en": "Feedback",
+            "zh": "反馈"
+          },
+          {
+            "en": "Action",
+            "zh": "执行"
+          }
+        ]
+      }
+    }
+  ],
+  "themeEntryModules": {
+    "force-motion-energy": "survival",
+    "loads-materials": "survival",
+    "mechanisms": "motion",
+    "components-power": "power-path",
+    "drawing-accuracy": "drawing",
+    "materials-manufacturing": "materials",
+    "circuits-drives": "power-source",
+    "control-sensing": "control",
+    "fluids-heat-hydraulics": "other-drives",
+    "computation-digital": "drawing"
+  }
+}

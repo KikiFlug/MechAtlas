@@ -286,8 +286,8 @@
           "zh": "单位面积内力与相对变化",
           "paragraphs": [
             {
-              "en": "Pull two straight bars with the same centered force. If one has a smaller cross-section, its average internal force per area is larger. This quantity is **normal stress** (正应力). **Strain** (应变) tells us how much the length changes relative to its original length. For a uniform straight bar under centered axial load, σ = F/A gives average normal stress away from local disturbances. F is axial force and A is the original cross-sectional area. Stress is measured in pascals.",
-              "zh": "用相同的中心轴力拉两根直杆。截面积较小的杆，单位面积承担的平均内力较大，这个量是**正应力**（normal stress）。**应变**（strain）说明长度变化相对于原长有多大。对中心轴向受载的均匀直杆，远离局部扰动处的平均正应力为 σ = F/A。F 是轴力，A 是原始截面积。应力的单位是帕斯卡。"
+              "en": "Pull two straight bars with the same axial force. The thinner bar carries more force per unit area. Its average **normal stress** (正应力) is higher. For engineering stress, σ = F/A uses the axial force F and the original cross-sectional area A. The unit is the pascal. Near a hole or a load point, local stress can differ from this average. Axial **strain** (应变) compares the change in length with the original length.",
+              "zh": "用相同的轴力拉两根直杆。较细的杆单位面积受力更大，平均**正应力**更高。计算工程应力时，σ = F/A 中的 F 是轴力，A 是原始截面积，单位面积受力以帕斯卡计。孔或载荷作用点附近的局部应力可能与平均值不同。轴向**应变**比较长度变化量和原长。"
             },
             {
               "en": "Engineering axial strain is ε = ΔL/L₀, where ΔL is length change and L₀ original length. It has no unit. The figure shows a simple axial case; it does not describe the full stress state near a hole, support, or complex load.",
@@ -509,8 +509,8 @@
               "zh": "**扭矩**（torque）是绕轴线的力矩，使轴扭转并产生**剪应力**（shear stress）。圆轴在线弹性纯扭转时，剪应力通常由中心向表面增大。材料与几何决定扭转角。"
             },
             {
-              "en": "A gear or pulley can also apply a sideways force to its shaft, so the shaft may carry bending and torsion together. Design then checks the combined loading and deformation rather than treating either effect alone.",
-              "zh": "齿轮或带轮还可对轴施加横向力，因此轴可能同时承受弯曲与扭转。设计须检查组合载荷和变形，而非只看单一作用。"
+              "en": "Follow the force at a gear tooth. Its tangential component acts at a distance from the shaft axis and produces torque. The gear also pushes sideways on the shaft. Together with the bearing reactions, this force bends the shaft. Check the combined stress and the deformation. A torque value alone does not tell us the bending moment.",
+              "zh": "沿齿面受力向下分析。切向分力与轴线有一定距离，因此产生转矩。齿轮还给轴施加横向力，它与轴承反力一起使轴弯曲。需要同时检查组合应力与变形。只知道转矩，无法确定轴上的弯矩。"
             }
           ]
         }
@@ -701,12 +701,20 @@
           "zh": "静载与重复载荷",
           "paragraphs": [
             {
-              "en": "Bend a thin wire back and forth many times. It can break even though one bend did not break it. In a machine, repeated stress may start a tiny crack, grow it, and finally cause **fatigue failure** (疲劳失效). This can happen even when each cycle is below a static yield or fracture strength limit. A one-time static check therefore cannot replace a fatigue check.",
-              "zh": "把细金属丝反复弯折，单次弯折未断，它却可能最终断裂。在机器中，重复应力可能使微小裂纹萌生并扩展，最终发生**疲劳失效**（fatigue failure）。即使每次循环载荷都低于静态屈服或断裂强度极限，也可能发生这种失效。因此一次性的静载校核不能代替疲劳校核。"
+              "en": "Bend a thin wire back and forth many times. It can break even though one bend did not break it. In a machine, repeated stress may start a tiny crack. Further cycles can cause **crack growth** (裂纹扩展) and eventually **fatigue failure** (疲劳失效). This can happen even when each cycle is below a static yield or fracture strength limit. A one-time static check therefore cannot replace a fatigue check.",
+              "zh": "把细金属丝反复弯折，单次弯折未断，它却可能最终断裂。在机器中，重复应力可能使微小裂纹萌生。后续循环可能引起**裂纹扩展**，最终发生**疲劳失效**（fatigue failure）。即使每次循环载荷都低于静态屈服或断裂强度极限，也可能发生这种失效。因此一次性的静载校核不能代替疲劳校核。"
             },
             {
-              "en": "Fatigue life depends on **stress range** (应力范围, maximum minus minimum cyclic stress), **mean stress** (平均应力, their average), material, surface condition, size, and environment. It is not a fixed property inferred from tensile strength alone.",
-              "zh": "疲劳寿命受**应力范围**（stress range，循环最大与最小应力之差）和**平均应力**（mean stress，两者平均值）、材料、表面状态、尺寸和环境影响，不能仅从抗拉强度推定为固定值。"
+              "en": "Mark one point on a round shaft. If the bending moment stays fixed in space as the shaft turns, that point can pass from tension to compression and back in one turn. Even a steady load can cause repeated bending stress. Under steady torque, the shear stress from torsion at that point can stay constant.",
+              "zh": "在圆轴表面标一个点。若弯矩的大小和方向在空间中保持不变，轴转一圈，这个点就可能从受拉转为受压，再回到受拉。外载荷稳定，弯曲应力仍会反复变化。若传递的转矩恒定，该点由扭转产生的剪应力可以保持不变。"
+            },
+            {
+              "en": "Read the highest and lowest stresses in one cycle. The **stress range** (应力范围) is the maximum minus the minimum. The **stress amplitude** (应力幅) is half that range. The **mean stress** (平均应力) is the average of the two extremes.",
+              "zh": "读出同一循环的最大和最小应力。两者之差是**应力范围**（stress range），范围的一半是**应力幅**（stress amplitude）。两个极值的算术平均值是**平均应力**（mean stress）。"
+            },
+            {
+              "en": "For example, take tension as positive. If the stress varies from −20 to +60 megapascals (MPa), the range is 80 MPa, the amplitude is 40 MPa and the mean is 20 MPa. Fatigue life also depends on the material, surface, size and environment. Tensile strength alone cannot tell us how many cycles the shaft will last.",
+              "zh": "例如，规定拉应力为正。若应力在 −20 到 +60 兆帕（MPa）之间变化，应力范围为 80 MPa，应力幅为 40 MPa，平均应力为 20 MPa。疲劳寿命还受材料、表面状态、尺寸和环境影响。仅凭抗拉强度无法确定轴能承受多少次循环。"
             }
           ]
         },
@@ -732,11 +740,19 @@
         },
         {
           "en": "stress range",
-          "zh": "应力幅"
+          "zh": "应力范围"
         },
         {
           "en": "crack growth",
           "zh": "裂纹扩展"
+        },
+        {
+          "en": "stress amplitude",
+          "zh": "应力幅"
+        },
+        {
+          "en": "mean stress",
+          "zh": "平均应力"
         }
       ],
       "courseIds": [
@@ -807,8 +823,8 @@
           "zh": "轴毂连接与弹簧",
           "paragraphs": [
             {
-              "en": "A **key** (键) fits between a shaft and hub so they rotate together and transmit torque through contact. The keyway weakens the shaft locally and may cause stress concentration. Other shaft–hub methods may be chosen when fit, service, or assembly demands differ.",
-              "zh": "**键**（key）位于轴与轮毂之间，使两者同步旋转并经接触传递转矩。键槽会局部削弱轴并可能造成应力集中。配合、工况或装配要求不同时可选其他轴毂连接方式。"
+              "en": "In a **keyed joint** (键连接), a **key** (键) fits between a shaft and hub so they rotate together and transmit torque through contact. The keyway weakens the shaft locally and may cause stress concentration. Other shaft–hub methods may be chosen when fit, service, or assembly demands differ.",
+              "zh": "在**键连接**中，**键**（key）位于轴与轮毂之间，使两者同步旋转并经接触传递转矩。键槽会局部削弱轴并可能造成应力集中。配合、工况或装配要求不同时可选其他轴毂连接方式。"
             },
             {
               "en": "A **spring** (弹簧) stores elastic energy, gives a restoring force, or absorbs shock. Compression, extension, torsion, and leaf springs serve different motions. Force–deflection relation, travel, stress, and fatigue guide selection.",
@@ -901,8 +917,8 @@
           "zh": "润滑为何有效",
           "paragraphs": [
             {
-              "en": "**Lubrication** (润滑) puts oil, grease, or another medium at the interface. A suitable film can separate surfaces and lower direct contact; at low speed or high load, separation may be incomplete. Viscosity, speed, load, temperature, and supply affect the result.",
-              "zh": "**润滑**（lubrication）在界面加入油、脂等介质。适当的润滑膜可隔开表面，减少直接接触；在低速或高载下，分隔可能不完全。黏度、速度、载荷、温度和供给都会影响效果。"
+              "en": "**Lubrication** (润滑) puts oil, grease, or another medium at the interface. A suitable **lubricant film** (润滑膜) can separate surfaces and lower direct contact; at low speed or high load, separation may be incomplete. Viscosity, speed, load, temperature, and supply affect the result.",
+              "zh": "**润滑**（lubrication）在界面加入油、脂等介质。适当的**润滑膜**可隔开表面，减少直接接触；在低速或高载下，分隔可能不完全。黏度、速度、载荷、温度和供给都会影响效果。"
             },
             {
               "en": "Bearings and gear teeth need lubrication suited to their contact conditions. Too little lubricant, contamination, or overheating may cause damage even if the component has adequate static strength.",
@@ -1013,8 +1029,8 @@
           "zh": "选型与失效",
           "paragraphs": [
             {
-              "en": "Gears give a defined speed relationship and compact power transmission, but require accurate manufacture, alignment, and lubrication. Common failure modes include **tooth root bending fatigue** (齿根弯曲疲劳), **surface pitting** (齿面点蚀, small fatigue pits), wear, and **scuffing** (胶合, severe surface damage from sliding contact). Load, speed, shaft layout, noise, and maintenance influence gear choice.",
-              "zh": "齿轮传动比明确、结构紧凑，但要求制造精度、对中和润滑。常见失效包括**齿根弯曲疲劳**（tooth root bending fatigue）、**齿面点蚀**（surface pitting，表面疲劳小坑）、磨损和**胶合**（scuffing，滑动接触造成的严重表面损伤）。载荷、转速、轴线布置、噪声及维护影响选型。"
+              "en": "Gears give a defined speed relationship and compact power transmission, but require accurate manufacture, alignment, and lubrication. Common failure modes include **tooth root fatigue** (齿根疲劳) from repeated bending, **surface pitting** (齿面点蚀, small fatigue pits), wear, and **scuffing** (胶合, severe surface damage from sliding contact). Load, speed, shaft layout, noise, and maintenance influence gear choice.",
+              "zh": "齿轮传动比明确、结构紧凑，但要求制造精度、对中和润滑。常见失效包括反复弯曲引起的**齿根疲劳**（也称齿根弯曲疲劳）、**齿面点蚀**（surface pitting，表面疲劳小坑）、磨损和**胶合**（scuffing，滑动接触造成的严重表面损伤）。载荷、转速、轴线布置、噪声及维护影响选型。"
             }
           ]
         }
@@ -1131,8 +1147,12 @@
               "zh": "齿轮不能悬在空中。**轴**（shaft）安装齿轮并传递转矩；**轴承**（bearings）支承并定位轴，让它能够转动。轴还需要轴肩与配合轴颈来定位零件。齿轮的横向力可使轴弯曲，传递的转矩使轴扭转，因此设计时两种载荷都要考虑。"
             },
             {
-              "en": "Design checks strength and deflection, plus fit, alignment, stress concentration at shoulders and keyways, and assembly. Support span affects bending; the shaft and bearings should be considered as one arrangement.",
-              "zh": "设计要校核强度与挠度，并考虑配合、对中、轴肩与键槽处应力集中以及装配。支承跨距影响弯曲；应把轴和轴承作为整体布置考虑。"
+              "en": "Imagine a gear halfway between two bearings. In one plane, take just one sideways force at the gear. Ignore shaft weight and treat the bearings as simple supports. The two supports then share this force equally. Move the gear closer to one bearing and that bearing takes more of the load. The support positions affect how far the shaft bends.",
+              "zh": "设齿轮位于两个轴承正中。在一个平面内只考察齿轮上的一个横向力，忽略轴重，将两处支承简化为简支。此时两个支承各承担该力的一半。将齿轮移向一侧，该侧轴承承担的载荷就增大。支承位置也影响轴的挠度。"
+            },
+            {
+              "en": "A shaft may be strong enough yet bend so far that the gears no longer line up. Check deflection as well as strength. A sharp shoulder or a keyway can raise local stress. The fit, alignment and assembly order also affect the design.",
+              "zh": "轴即使强度足够，也可能因挠度过大使齿轮失去对中。因此还要校核挠度。尖锐轴肩或键槽可能提高局部应力，配合、对中和装配顺序也会影响设计。"
             }
           ]
         },
@@ -1344,12 +1364,16 @@
           "zh": "为什么扳手能拧动螺栓",
           "paragraphs": [
             {
-              "en": "Push a wrench sideways near its end and the bolt turns. Push the same way close to the bolt and turning is harder. A **force** (力) has magnitude, direction, and a line of action. Its turning effect about the bolt is a **moment** (力矩).",
-              "zh": "在扳手末端横向施力，螺栓就会转动。靠近螺栓施加同样的力，转动就较困难。**力**（force）有大小、方向及作用线；它对螺栓的转动效应称为**力矩**（moment）。"
+              "en": "Push a wrench sideways near its end and the bolt can turn if the moment overcomes resistance. Push the same way close to the bolt and turning is harder. A **force** (力) has magnitude, direction, and a line of action. Its turning effect about the bolt is a **moment** (力矩).",
+              "zh": "在扳手末端横向施力，产生的力矩克服阻力矩时，螺栓才能转动。靠近螺栓施加同样的力，转动就较困难。**力**（force）有大小、方向及作用线；它对螺栓的转动效应称为**力矩**（moment）。"
             },
             {
-              "en": "The **lever arm** (力臂) is the shortest distance from the pivot to the force line of action. For a force perpendicular to the wrench, moment magnitude is M = Fd. Here M is moment, F force, and d lever arm. A force along the wrench has almost no lever arm about the bolt.",
-              "zh": "**力臂**（lever arm）是支点到力作用线的最短距离。力垂直于扳手时，力矩大小 M = Fd，其中 M 为力矩、F 为力、d 为力臂。沿扳手方向的力对螺栓几乎没有力臂。"
+              "en": "The **lever arm** (力臂) is the perpendicular distance from the pivot to the line of action. The moment magnitude about the pivot is M = Fd. Here F is the force magnitude and d is the lever arm. For a fixed point of application on the wrench, a perpendicular push gives the largest lever arm. A push aimed through the pivot gives zero moment.",
+              "zh": "**力臂**是支点到力作用线的垂直距离。力对支点的力矩大小 M = Fd，其中 F 是力的大小，d 是力臂。扳手上的施力点固定时，沿垂直于支点与施力点连线的方向施力，力臂最大。若力的作用线穿过支点，力矩为零。"
+            },
+            {
+              "en": "For the path of the wrench as a whole, we might track just one point. To explain why it turns, we need a **rigid body** (刚体) model that keeps distances between points fixed. A particle model treats the mass as a point and leaves out the size and orientation of the wrench.",
+              "zh": "若只关注扳手上某点的运动，可跟踪这一个点。要说明扳手如何转动，可采用各点间距离保持不变的**刚体**模型。质点模型把质量集中在一个点，忽略了扳手的大小和姿态。"
             }
           ]
         },
@@ -1465,8 +1489,12 @@
               "zh": "对静止刚体，**静力平衡**（static equilibrium）要求外力合力及合力矩都为零。平面问题中写作 ΣFₓ = 0、ΣFᵧ = 0 和 ΣM = 0。梁可同时受向上支反力与向下重力，但所有力必须共同平衡。其中 Σ 表示求和，Fₓ 和 Fᵧ 是力的分量，M 是关于所选点的力矩。"
             },
             {
-              "en": "At a contact surface, **friction** (摩擦) acts tangentially against relative motion or its tendency. Static friction is whatever value balance needs up to its limit; it is not always equal to μₛN. Equilibrium says nothing by itself about stress or safe strength, which require later checks.",
-              "zh": "在接触面上，**摩擦**（friction）沿切向阻碍相对运动或其趋势。静摩擦力在极限内按平衡需要取值，并非始终等于 μₛN。平衡本身不能说明应力或强度是否安全，还需后续校核。"
+              "en": "Push a block gently on a dry, level surface. While the block stays at rest, **static friction** (静摩擦力) acts along the surface against the tendency to slide. In a simple dry friction model, |Fₛ| ≤ μₛN. Here Fₛ is the tangential friction force, μₛ is the dimensionless coefficient of static friction and N is the normal contact force. Equality means sliding is just about to start.",
+              "zh": "轻推干燥水平面上的物块。物块静止时，**静摩擦力**（static friction）沿接触面阻碍相对滑动趋势。在简单干摩擦模型中，|Fₛ| ≤ μₛN。Fₛ 是切向静摩擦力，μₛ 是无量纲的静摩擦因数，N 是法向接触力。等号表示物块处于即将滑动的临界状态。"
+            },
+            {
+              "en": "Suppose the limit is 30 newtons and the only other horizontal force is a push of 10 newtons. Balance needs just 10 newtons of friction in the opposite direction. If the push exceeds 30 newtons, static friction alone cannot hold the block. Force balance also leaves a separate question about the strength of the part.",
+              "zh": "若静摩擦力上限为 30 牛顿，水平方向除摩擦力外只有 10 牛顿的推力，平衡时只需反向的 10 牛顿摩擦力。若推力超过 30 牛顿，单靠静摩擦力就无法保持静止。满足受力平衡后，还需另行校核零件强度。"
             }
           ]
         }
@@ -1556,6 +1584,10 @@
             {
               "en": "**Velocity** (速度) is the rate of position change, including direction. **Acceleration** (加速度) is the rate of velocity change. A machine part can accelerate even at constant speed if its direction changes, as a rotating point does. These descriptions are kinematics; they do not yet explain the cause.",
               "zh": "**速度**（velocity）是含方向的位置变化率；**加速度**（acceleration）是速度变化率。即使速率不变，若方向改变，机器零件仍在加速，旋转点就是例子。这些属于运动学描述，尚未解释原因。"
+            },
+            {
+              "en": "Imagine a ball thrown straight up. At the top its velocity is zero for an instant. Gravity still gives it a downward acceleration, so it starts moving down.",
+              "zh": "设想把球竖直向上抛。在最高点，速度瞬间为零。重力仍使球有向下的加速度，随后球开始下落。"
             }
           ]
         },
@@ -1675,8 +1707,8 @@
           "zh": "机器做功有多快？",
           "paragraphs": [
             {
-              "en": "**Power** (功率) is energy transfer per time. Average power is P = W/t over an interval; P is watts, W joules, and t seconds. Doing the same work in half the time needs twice the average power. Power does not mean the total energy used.",
-              "zh": "**功率**（power）是单位时间的能量传递。某时间段的平均功率 P = W/t；P 的单位为瓦特，W 为焦耳，t 为秒。相同的功若用一半时间完成，平均功率要加倍。功率不等于使用的总能量。"
+              "en": "**Power** (功率) describes how fast energy is transferred. For a process that transfers energy by doing work, average power is P = W/t. Here W is the work in joules, t is the elapsed time in seconds and P is the average power in watts. Doing the same work in half the time takes twice the average power.",
+              "zh": "**功率**描述能量传递的快慢。通过做功传递能量时，平均功率 P = W/t。这里 W 表示功，单位为焦耳，t 表示所用时间，单位为秒，P 表示平均功率，单位为瓦特。完成相同的功，若所用时间减半，平均功率就要加倍。"
             },
             {
               "en": "At a rotating shaft, P = Tω when torque T and angular speed ω refer to that same shaft. A reducer lowers speed and can increase output torque, but losses make output power lower than input power. This connects theoretical mechanics to electrical drives and machine design.",
@@ -1845,8 +1877,8 @@
           "zh": "一条路径还是多条支路？",
           "paragraphs": [
             {
-              "en": "Imagine two lamps connected to a source. In **series** (串联), they share one path and the same current. Their voltage drops add to the source voltage. Opening either lamp breaks that path. In **parallel** (并联), each lamp is connected across the same two nodes and has the same voltage.",
-              "zh": "设想两只灯接在电源上。**串联**（series）时，它们共用一条路径，电流相同；各自电压降之和等于电源电压。任意一灯断开都会切断这条路径。**并联**（parallel）时，每盏灯都跨接在同两个节点之间，电压相同。"
+              "en": "Imagine two lamps connected to a source. In a **series circuit** (串联电路), they share one path and the same current. Their voltage drops add to the source voltage. Opening either lamp breaks that path. In a **parallel circuit** (并联电路), each lamp is connected across the same two nodes and has the same voltage.",
+              "zh": "设想两只灯接在电源上。在**串联电路**中，它们共用一条路径，电流相同；各自电压降之和等于电源电压。任意一灯断开都会切断这条路径。在**并联电路**中，每盏灯都跨接在同两个节点之间，电压相同。"
             },
             {
               "en": "At a **junction** (节点), incoming current equals outgoing current: Kirchhoff’s current law expresses charge conservation. Around a closed loop, the signed voltage changes sum to zero in the lumped-circuit model: Kirchhoff’s voltage law expresses energy accounting. Choose reference directions before assigning signs.",
@@ -2178,6 +2210,10 @@
             {
               "en": "A **relay** (继电器) can let a control circuit switch contacts in another circuit. It is one basic way to start or stop a control path, not a complete motor protection system. Correct ratings, overload protection, and safe wiring still matter in real equipment.",
               "zh": "**继电器**（relay）可使控制电路切换另一电路中的触点，是启停控制路径的一种基本方法，并非完整的电机保护系统。真实设备仍须考虑合适的额定值、过载保护和安全接线。"
+            },
+            {
+              "en": "Why is less power available at the shaft? At steady speed, some input power heats the windings and some is lost to friction. Divide useful shaft power by electrical input power to get the motor efficiency. Compare both powers at the same operating point.",
+              "zh": "为什么轴端能得到的功率较小？稳态运行时，一部分输入功率使绕组发热，另有一部分损耗于摩擦。用有效轴功率除以电输入功率，就得到电机效率。比较两者时应取同一个工况。"
             }
           ]
         }
@@ -2558,8 +2594,8 @@
           "zh": "极限位置与死点",
           "paragraphs": [
             {
-              "en": "For an **in-line slider-crank** (对心曲柄滑块机构), the guide passes through the crank pivot. With crank radius r and a longer rod, the distance between extreme slider positions is 2r. At either extreme, crank and rod are collinear. For a slider-driven crank, an ideal slider force then has zero moment about the pivot: this is a **dead-center position** (死点位置).",
-              "zh": "**对心曲柄滑块机构**（in-line slider-crank）的导轨通过曲柄转轴。若曲柄半径为 r 且连杆较长，滑块两极限位置距离为 2r。在极限位置，曲柄与连杆共线。由滑块驱动曲柄时，理想滑块力对转轴的力矩为零，这就是**死点位置**（dead-center position）。"
+              "en": "For an **in-line slider-crank** (对心曲柄滑块机构), the guide passes through the crank pivot. With crank radius r and a longer rod, the distance between extreme slider positions is 2r. At either extreme, crank and rod are collinear. For a slider-driven crank, an ideal slider force then has zero moment about the pivot: the mechanism is at **dead center** (死点).",
+              "zh": "**对心曲柄滑块机构**（in-line slider-crank）的导轨通过曲柄转轴。若曲柄半径为 r 且连杆较长，滑块两极限位置距离为 2r。在极限位置，曲柄与连杆共线。由滑块驱动曲柄时，理想滑块力对转轴的力矩为零，这就是**死点**位置。"
             }
           ]
         }
@@ -2832,8 +2868,8 @@
           "zh": "把三维物体投到二维平面",
           "paragraphs": [
             {
-              "en": "In **orthographic projection** (正投影), parallel sight lines meet a plane at right angles. Looking from the front maps width and height; from above maps width and depth. A point projects to a point, a line to its projected trace, and a face may appear in true shape or foreshortened depending on its orientation.",
-              "zh": "**正投影**（orthographic projection）中，平行视线垂直于投影面。正面观察映出宽和高，上方观察映出宽和深。点投成点，线投成线的影像，面按方向可能显真实形状或缩短。"
+              "en": "In **orthographic projection** (正投影), parallel sight lines meet the **projection plane** (投影面) at right angles. Looking from the front maps width and height; from above maps width and depth. A point projects to a point, a line to its projected trace, and a face may appear in true shape or foreshortened depending on its orientation.",
+              "zh": "**正投影**（orthographic projection）中，平行视线垂直于**投影面**。正面观察映出宽和高，上方观察映出宽和深。点投成点，线投成线的影像，面按方向可能显真实形状或缩短。"
             }
           ]
         }
@@ -2999,8 +3035,8 @@
           "zh": "从基本几何体理解形状",
           "paragraphs": [
             {
-              "en": "A prism has a constant cross section along its length; a cylinder has circular cross sections. The stepped block can be read as a wide rectangular prism plus a smaller prism on its left. This decomposition helps us predict the front step and the top dividing edge.",
-              "zh": "棱柱沿长度方向截面不变，圆柱具有圆形截面。台阶块可看成宽矩形棱柱加上左侧较小棱柱。这样分解能预判主视图台阶和俯视图分界边。"
+              "en": "A prism has a constant cross section along its length; a cylinder has circular cross sections. The stepped block is a **composite solid** (组合体). We can view it as a wide rectangular prism plus a smaller prism on its left. This decomposition helps us predict the front step and the top dividing edge.",
+              "zh": "棱柱沿长度方向截面不变，圆柱具有圆形截面。台阶块是一个**组合体**，可看成宽矩形棱柱加上左侧较小棱柱。这样分解能预判主视图台阶和俯视图分界边。"
             }
           ]
         },
@@ -3435,8 +3471,8 @@
           "zh": "把螺纹读作连接特征",
           "paragraphs": [
             {
-              "en": "A **thread** (螺纹) is a helical ridge on a cylinder or in a hole. A bolt has an external thread and a nut has an internal thread. Their forms and sizes must match. In a typical through-bolt joint, the bolt passes through clearance holes, then engages the nut. Tightening develops a clamping action. Load design and preload are explained in the existing Mechanical Connections article.",
-              "zh": "**螺纹**（thread）是圆柱外表面或孔内的螺旋凸起。螺栓有外螺纹，螺母有内螺纹，形状与尺寸必须匹配。典型穿透式螺栓连接中，螺栓穿过留有空隙的通孔，再旋入螺母，拧紧后形成夹紧作用。载荷设计和预紧力复用已有《机械连接》文章。"
+              "en": "A **thread** (螺纹) is a helical ridge on a cylinder or in a hole. A bolt has an external thread and a nut has an internal thread. Their forms and sizes must match. In this joint, a **clearance hole** (螺栓通孔) leaves room around the bolt. The bolt passes through the parts and engages the nut. A through hole goes all the way through a part. The word “clearance” describes the space for the fastener. Tightening develops a clamping action. Load design and preload are explained in the existing Mechanical Connections article.",
+              "zh": "**螺纹**（thread）是圆柱外表面或孔内的螺旋凸起。螺栓有外螺纹，螺母有内螺纹，形状与尺寸必须匹配。图中螺栓用的**通孔／间隙孔**给螺栓留出间隙。螺栓穿过被连接件，再旋入螺母。通孔描述孔贯穿零件，间隙则说明孔为紧固件预留的空间。拧紧后形成夹紧作用。载荷设计和预紧力复用已有《机械连接》文章。"
             },
             {
               "en": "Simplified thread drawings do not trace every helix. In external threads, the major diameter has thick outlines and the minor diameter thin lines; internal threads reverse these thick and thin roles. In an end view, the thin diameter circle is conventionally incomplete. A thread callout identifies the thread system and size. Exact line endings, designation and standard must be checked for production.",
@@ -4553,8 +4589,8 @@
           "zh": "追踪被控量",
           "paragraphs": [
             {
-              "en": "An **open loop** (开环) does not return the controlled output to correct the command. A heater on a timer cannot directly correct an unexpected temperature loss. A **closed loop** (闭环) compares temperature with its target and changes heating. This can improve disturbance rejection within available power and stable operation. It adds sensing and design demands.",
-              "zh": "**开环**（open loop）不返回被控输出来修正指令。按定时器运行的加热器不能直接修正意外温降。**闭环**（closed loop）把温度与目标比较并改变加热，可在功率及稳定工作范围内改善抗扰能力，同时增加测量与设计要求。"
+              "en": "**Open-loop control** (开环控制) does not return the controlled output to correct the command. A heater on a timer cannot directly correct an unexpected temperature loss. **Closed-loop control** (闭环控制) compares measured temperature with its target and changes heating. This can improve disturbance rejection within available power and stable operation. It adds sensing and design demands.",
+              "zh": "**开环控制**不返回被控输出来修正指令。按定时器运行的加热器不能直接修正意外温降。**闭环控制**把测得的温度与目标比较并改变加热，可在功率及稳定工作范围内改善抗扰能力，同时增加测量与设计要求。"
             },
             {
               "en": "An object detector can start a conveyor step without regulating speed. Ask which quantity is measured and how that value changes the command. A counting sensor is not a speed-feedback sensor. One machine can contain sequence logic and a separate closed-loop speed drive. See the shared system-architecture article through the mechatronics course.",
@@ -4843,8 +4879,8 @@
           "zh": "区分三个性能问题",
           "paragraphs": [
             {
-              "en": "**Overshoot** (超调) is the amount by which a step response exceeds the target; not every system overshoots. **Steady-state error** (稳态误差) is the limiting target-minus-output difference, if a limit exists. A stable system can be slow or inaccurate. Stored energy and delay help explain why an aggressive correction may carry an output past the target.",
-              "zh": "**超调**（overshoot）是阶跃响应超过目标的部分，并非每个系统都有超调。**稳态误差**（steady-state error）是目标减输出的极限，前提是极限存在。稳定系统仍可能很慢或不准确。储能与延迟可解释为什么强烈修正会使输出越过目标。"
+              "en": "For a rising step response that settles, compare the peak with the final output. The excess is the absolute **overshoot** (超调). For a constant target, the **steady-state error** (稳态误差) is the target minus the final output. In the plot both the target and the final value are 1. Now imagine a rise from zero to 0.9 with a peak of 0.95 and a target of 1. The absolute overshoot is 0.05. Divide it by the total rise of 0.9 to get about 5.56% overshoot. The steady-state error is 0.1. Stored energy and delay can carry the output past its final value.",
+              "zh": "对于最终稳定的上升阶跃响应，把峰值与最终输出相比，高出的部分就是绝对**超调**量。目标恒定时，**稳态误差**为目标值减去最终输出。图中目标与最终值均为 1。另举一例，输出从零开始，最终稳定在 0.9，峰值为 0.95，目标为 1。绝对超调量为 0.05。用它除以从初值到最终值的变化量 0.9，得到百分比超调量约 5.56%。稳态误差为 0.1。储能和延迟可能使输出越过最终值。"
             },
             {
               "en": "Judge stability first, then speed and error using the same input and operating conditions. The plotted curves are normalized examples, not measured motor data. The first-order plot has τ = 1. The overshoot plot is the unit-step response of G(s) = 2.1625/(s²+0.9s+2.1625), with zero initial conditions; the free-response sketches are qualitative. For an oral explanation: “Stable, fast and accurate describe different requirements.”",
@@ -5078,6 +5114,10 @@
             {
               "en": "Gears suit compact ratios; belts can span wider shaft spacing; chains provide engagement; screws suit linear axes. Choice also considers slip, clearance, lubrication, noise and maintenance. The existing Power Transmission and Gear Transmission articles explain these mechanisms in more detail; the related course links to them without duplicating their construction lessons.",
               "zh": "齿轮适合紧凑速比传递，带可跨较大轴距，链提供啮合传动，丝杠适用于直线轴。选择还要考虑打滑、间隙、润滑、噪声与维护。已有《机械动力传递》《齿轮传动》详细讲解这些机构；关联课程直接链接它们，不重复结构教学。"
+            },
+            {
+              "en": "A screw turns rotation into straight travel. Its lead is the travel per turn. A small lead gives a small travel for a given angle. Backlash, or lost motion after reversal, still limits positioning accuracy.",
+              "zh": "丝杠把旋转转换为直线移动。导程是每转对应的移动距离。转角相同时，小导程对应较小位移。换向时的失动，也就是回程间隙，仍会限制定位准确度。"
             }
           ]
         },
@@ -5092,6 +5132,10 @@
             {
               "en": "A **motor drive** (电机驱动器) controls the supply to a motor according to a command. Switching, speed control and protection are different functions. A relay or contactor does not replace suitable overload protection, and a controller signal must not directly carry motor power. The diagram shows functions only; it is not a wiring plan or a safety circuit.",
               "zh": "**电机驱动器**（motor drive）按指令控制供给电机的电源。通断、调速和保护是不同功能。继电器或接触器不能替代合适过载保护，控制器信号也不能直接承担电机功率。图仅说明功能，不是接线方案或安全回路。"
+            },
+            {
+              "en": "A frequency command tells the drive what to supply. The motor and load determine the actual speed. To check the result, measure the speed at the shaft or output of interest.",
+              "zh": "频率指令告诉驱动器要提供何种供电频率。实际转速还取决于电机和负载。要检查结果，应在关注的轴或输出端测量转速。"
             }
           ]
         },
@@ -5231,8 +5275,8 @@
           "zh": "区分力与速度",
           "paragraphs": [
             {
-              "en": "For steady extension of a double-acting cylinder, F = pA AA − pB AB − Ff. F is available extension force, pA and pB are cap-end and rod-end gauge pressures, measured relative to the surrounding atmosphere, AA is full piston area, AB the annular area left around the rod, and Ff resisting friction. Acceleration would require an additional inertia term. The simple F = pA approximation needs negligible back pressure and friction.",
-              "zh": "双作用缸稳定伸出时，F = pA AA − pB AB − Ff。F为可用伸出力，pA、pB为相对周围大气压测得的无杆腔与有杆腔表压力，AA为完整活塞面积，AB为活塞杆周围环形面积，Ff为阻碍运动的摩擦力。加速时还需加入惯性项。简式F = pA要求背压与摩擦可忽略。"
+              "en": "For steady extension of a double-acting cylinder, F = pA AA − pB AB − Ff. F is the available extension force. pA is gauge pressure at the **cap end** (无杆腔) and pB at the **rod end** (有杆腔). Both use atmospheric pressure as the reference. AA is full piston area, AB the annular area left around the rod, and Ff resisting friction. Acceleration would require an additional inertia term. The simple F = pA approximation needs negligible back pressure and friction.",
+              "zh": "双作用缸稳定伸出时，F = pA AA − pB AB − Ff。F为可用伸出力，pA、pB为相对周围大气压测得的**无杆腔**与**有杆腔**表压力，AA为完整活塞面积，AB为活塞杆周围环形面积，Ff为阻碍运动的摩擦力。加速时还需加入惯性项。简式F = pA要求背压与摩擦可忽略。"
             },
             {
               "en": "For incompressible steady flow without leakage, extension speed v = QA/AA and rod-end return flow QB = ABv. With the same inlet flow, retraction is faster because AB is smaller. A stalled cylinder may carry pressure without useful movement. For an oral explanation: “Pressure acting on area produces force; flow fills the changing chamber volume.”",
@@ -5465,8 +5509,8 @@
           "zh": "为两腔都提供通路",
           "paragraphs": [
             {
-              "en": "A double-acting cylinder can stop if oil cannot leave the opposite chamber. In this teaching circuit, A is the cap-end port, B the rod-end port, P the pump port and T the tank port. Extension connects P→A and B→T. Pressure acts over the cap-end area and liquid leaves the smaller rod-side chamber. A parallel relief branch connects the pressure line to tank when its pressure setting is reached.",
-              "zh": "双作用缸中，若另一腔油液不能离开，活塞可能无法移动。本教学回路的A为无杆腔口、B为有杆腔口、P为泵口、T为油箱口。伸出接通P→A、B→T。压力作用于无杆腔面积，油液从较小的有杆腔离开。并联溢流支路在达到压力设定条件时连通压力油路与油箱。"
+              "en": "A **double-acting cylinder** (双作用液压缸) can stop if oil cannot leave the opposite chamber. In this teaching circuit, A is the cap-end port, B the rod-end port, P the pump port and T the tank port. Extension connects P→A and B→T. Pressure acts over the cap-end area and liquid leaves the smaller rod-side chamber. For **pressure relief** (溢流限压), a parallel valve starts to open a path to the tank at its pressure setting.",
+              "zh": "**双作用液压缸**中，若另一腔油液不能离开，活塞可能无法移动。本教学回路的A为无杆腔口、B为有杆腔口、P为泵口、T为油箱口。伸出接通P→A、B→T。压力作用于无杆腔面积，油液从较小的有杆腔离开。达到设定压力时，并联的溢流阀开始打开通向油箱的通路，实现**溢流限压**。"
             },
             {
               "en": "Blue shows active supply, gray return, and orange the relief branch or motion arrow. The valve rectangle displays the selected port connections only. It is not a drawing of spool geometry or a claim of standardized ISO symbols. The pump has a tank inlet and a separate outlet. Auxiliary filters and detailed actuation are omitted for clarity.",
@@ -5619,8 +5663,8 @@
           "zh": "调节需要测量被控变量",
           "paragraphs": [
             {
-              "en": "A **closed-loop speed controller** (闭环速度控制器) compares measured speed with a setpoint and adjusts the drive. An encoder on a motor shaft can estimate motor speed. It may not show actual belt motion if there is belt slip or a transmission fault. The sensing location must match the requirement. A position requirement is different again: it concerns where the object stops.",
-              "zh": "**闭环速度控制器**（closed-loop speed controller）将测量速度与设定值比较并调整驱动。电机轴编码器可估计电机转速；若带打滑或传动故障，未必反映实际带运动。测量位置须符合需求。位置要求又不同，它关注物体停在哪里。"
+              "en": "For **speed regulation** (速度调节), a **closed-loop speed controller** (闭环速度控制器) compares measured speed with a setpoint and adjusts the drive. An encoder on a motor shaft can estimate motor speed. It may not show actual belt motion if there is belt slip or a transmission fault. The sensing location must match the requirement. A position requirement is different again: it concerns where the object stops.",
+              "zh": "进行**速度调节**时，**闭环速度控制器**（closed-loop speed controller）将测量速度与设定值比较并调整驱动。电机轴编码器可估计电机转速；若带打滑或传动故障，未必反映实际带运动。测量位置须符合需求。位置要求又不同，它关注物体停在哪里。"
             },
             {
               "en": "System design decides how these functions work together: sequence logic can ask for a speed, the drive can regulate it, and an arrival detector can trigger stopping. Stopping distance still depends on mechanics, delay and load. For an oral explanation: “I define subsystem duties, then match their power, signals and timing.”",
@@ -6281,8 +6325,8 @@
           "zh": "加入时间安排",
           "paragraphs": [
             {
-              "en": "A **path** (路径) is a geometric route. A **trajectory** (轨迹，含时间规律) specifies motion along a route over time. Position tells where the tool is; velocity tells how fast and in which direction its position changes. Taking the same path in less time generally requires greater speeds, with suitable acceleration at the ends.",
-              "zh": "**路径**（path）是几何路线；**轨迹**（trajectory，此处含时间规律）规定沿路线随时间如何运动。位置说明工具在哪里，速度说明位置变化的快慢与方向。用更短时间走相同路径通常需要更大速度，并在两端合理加减速。"
+              "en": "A **path** (路径) is a geometric route. A **trajectory** (轨迹) specifies motion along a route over time. Position tells where the tool is; velocity tells how fast and in which direction its position changes. Taking the same path in less time generally requires greater speeds, with suitable acceleration at the ends.",
+              "zh": "**路径**（path）是几何路线；**轨迹（含时间规律）**规定沿路线随时间如何运动。位置说明工具在哪里，速度说明位置变化的快慢与方向。用更短时间走相同路径通常需要更大速度，并在两端合理加减速。"
             },
             {
               "en": "Joint coordinates must be coordinated to follow a tool route. Simply interpolating joint angles does not generally make the tip move in a straight line. A motion controller compares measured joint states with time-varying targets and sends commands to drives. Feedback foundations are explained in the existing control articles.",
@@ -6662,8 +6706,8 @@
               "zh": "**分辨率**（resolution）是测量系统在规定条件下可分辨的最小输入变化。显示增量只是限制之一；噪声可能使实际系统无法分辨与末位数字一样小的变化。转换器位数更多不能消除传感器误差。"
             },
             {
-              "en": "**Accuracy** (准确度) concerns closeness to the reference value; **repeatability** (重复性) concerns agreement under repeated conditions. A force display can change by 0.01 N yet read 52.01 N for a 50.00 N reference. Its fine display does not establish accuracy. A repeatable offset can persist in every reading.",
-              "zh": "**准确度**（accuracy）关注接近参考值；**重复性**（repeatability）关注相同条件下重复结果的一致程度。力显示可按0.01牛顿变化，却对50.00牛顿参考显示52.01牛顿。精细显示不能证明准确度，每次读数都可能有可重复偏差。"
+              "en": "**Accuracy** (准确度) concerns how close a reading is to the true value. In practice, we compare it with a suitable reference. **Repeatability** (重复性) concerns agreement between readings under the same conditions. A display may change in steps of 0.01 N and repeatedly show 52.01 N for a 50.00 N reference. These readings agree with each other, yet each is 2.01 N high. One reading alone cannot show repeatability.",
+              "zh": "**准确度**关注读数与真值的接近程度。实际判断时会与合适的参考值比较。**重复性**关注相同条件下多次读数的一致程度。显示值可以按 0.01 N 的步长变化，对 50.00 N 的参考力却反复显示 52.01 N。这些读数彼此一致，但每次都偏高 2.01 N。仅凭一次读数无法判断重复性。"
             }
           ]
         },
@@ -8536,8 +8580,8 @@
               "zh": "假设正方形截面面积需为参考面积的两倍，则边长比x满足x²=2。这个简单例子的精确形式为√2；使用它只是为了展示数值步骤，并不声称方程无解析解。x无量纲。**迭代**（iteration）按明确规则反复更新估计值。"
             },
             {
-              "en": "The **bisection method** (二分法) starts with a **bracket** (包围区间) [a,b]. For a continuous function, opposite endpoint signs f(a)f(b) < 0 guarantee at least one root inside. Evaluate the midpoint m = (a+b)/2, then keep the half with opposite endpoint signs. If f(m) = 0 exactly, the root is found. Here f(x) = x² − 2 and the starting bracket is [1,2].",
-              "zh": "**二分法**（bisection method）从**包围区间**（bracket）[a,b]开始。函数连续且端点异号f(a)f(b)<0时，可保证内部至少有一个根。计算中点m=(a+b)/2，再保留端点异号的一半；若f(m)恰为0，则找到根。本例f(x)=x²−2，起始区间[1,2]。"
+              "en": "For the **bisection method** (二分法), choose a **bracket** (包围区间) [a,b]. If f is continuous on it and f(a)f(b) < 0, at least one root lies inside. At the midpoint m = (a+b)/2, first check whether f(m) = 0. If so, m is a root. Otherwise keep the half with opposite signs of the function values at its ends. Here f(x) = x² − 2 and the starting interval is [1,2].",
+              "zh": "使用**二分法**时，先选定**包围区间** [a,b]。若函数 f 在其上连续，且 f(a)f(b) < 0，则内部至少有一个根。在中点 m = (a+b)/2 处，先检查 f(m) = 0 是否成立。若成立，m 就是根。否则保留两端函数值异号的那一半。本例 f(x) = x² − 2，起始区间为 [1,2]。"
             }
           ]
         },
@@ -8550,8 +8594,8 @@
               "zh": "第一个中点1.5，f=0.25，保留[1,1.5]；第二个中点1.25，f=−0.4375，保留[1.25,1.5]；接下来两个中点为1.375和1.4375。估计点可向左或向右移动，不必单调逼近根。"
             },
             {
-              "en": "Before midpoint step n, the bracket width is 1/2ⁿ⁻¹. Its midpoint error is at most half that width, or 1/2ⁿ. At step 8, the midpoint is 1.41796875 and the bound is 0.00390625. The actual error is about 0.00375519. The bound, rather than a visually smooth motion, gives a stopping criterion.",
-              "zh": "第n次中点计算前，区间宽为1/2ⁿ⁻¹；中点误差不超过宽度一半，即1/2ⁿ。第8次中点为1.41796875，误差界为0.00390625，实际误差约0.00375519。停止准则来自误差界，而不是视觉上的平滑移动。"
+              "en": "For the starting interval [1,2], the width before midpoint step n is 1/2⁽ⁿ⁻¹⁾. Counting from n = 1, the midpoint **error bound** (误差界) is half this width, or 1/2ⁿ. At step 8, the midpoint is 1.41796875 and the bound is 0.00390625. The actual error is about 0.00375519. The bound, rather than a visually smooth motion, gives a stopping criterion.",
+              "zh": "本例初始区间为 [1,2]。从 n = 1 开始，第 n 次计算中点前，区间宽度为 1/2⁽ⁿ⁻¹⁾。中点的**误差界**是宽度的一半，即 1/2ⁿ。第8次中点为1.41796875，误差界为0.00390625，实际误差约0.00375519。停止准则来自误差界，而不是视觉上的平滑移动。"
             }
           ]
         },
@@ -8822,6 +8866,10 @@
             {
               "en": "The strength limit gives d ≥ 20.399 mm; the twist limit gives d ≥ 24.575 mm. The **feasible region** (可行区域) contains designs satisfying both, so d ≥ about 24.575 mm here. Since mass increases with diameter, the continuous-model minimum is at the twist boundary, with mass about 1.862 kg. A practical size rounded upward to 24.58 mm passes both stated limits.",
               "zh": "强度限值给出d≥20.399毫米，扭转角限值给出d≥24.575毫米。**可行区域**（feasible region）包含同时满足两项的方案，因此本例d至少约24.575毫米。质量随直径增加，连续模型的最小值位于扭转角边界，质量约1.862千克。实际数值向上取24.58毫米可通过这两项指定限值。"
+            },
+            {
+              "en": "Try a diameter of 22 mm. The shear stress is about 47.8 MPa, below the 60 MPa limit. The twist is about 1.56°, above the 1° limit. This shaft passes only one check. The example leaves out the sideways force of a gear, so it cannot give the final size for a geared shaft.",
+              "zh": "试取直径 22 毫米。剪应力约为 47.8 兆帕，低于 60 兆帕的限值。扭转角约为 1.56°，超过 1° 的限值。因此这根轴只通过了一项检查。算例省略了齿轮横向力，不能据此确定带齿轮的轴的最终尺寸。"
             }
           ]
         },
@@ -8953,8 +9001,8 @@
           "zh": "压力为什么随深度增加",
           "paragraphs": [
             {
-              "en": "**Pressure** (压力) is normal force per area. In a static liquid of constant density, p = p₀ + ρgh. p is pressure at depth h below the free surface, p₀ is surface pressure, ρ is density and g is gravitational acceleration. With metres, kg/m³ and m/s², pressure is in pascals, Pa = N/m². The liquid above a point must be supported.",
-              "zh": "**压力**（pressure）是单位面积上的法向力。等密度静止液体中，p=p₀+ρgh。p为自由液面下深度h处压力，p₀为液面压力，ρ为密度，g为重力加速度。h用米、ρ用千克/米³、g用米/秒²时，压力单位为帕，Pa=N/m²。某点上方的液体需要得到支承。"
+              "en": "**Pressure** (压力) is normal force per area. In a still liquid of constant density, **hydrostatic pressure** (静水压力) follows p = p₀ + ρgh. p is pressure at depth h below the free surface, p₀ is surface pressure, ρ is density and g is gravitational acceleration. With metres, kg/m³ and m/s², pressure is in pascals, Pa = N/m². The liquid above a point must be supported.",
+              "zh": "**压力**（pressure）是单位面积上的法向力。等密度静止液体中的**静水压力**满足 p = p₀ + ρgh。p为自由液面下深度h处压力，p₀为液面压力，ρ为密度，g为重力加速度。h用米、ρ用千克/米³、g用米/秒²时，压力单位为帕，Pa=N/m²。某点上方的液体需要得到支承。"
             },
             {
               "en": "At the same depth in the same connected static liquid, pressure is the same. Gauge pressure is measured relative to local atmospheric pressure; absolute pressure includes that reference. Pascal’s principle says an applied pressure change is transmitted through an enclosed static liquid. The existing hydraulic article explains the piston force/area relation; it does not imply equal pressure everywhere in a flowing circuit.",
@@ -9071,8 +9119,8 @@
           "zh": "流得快不一定流量大",
           "paragraphs": [
             {
-              "en": "A narrow hose can have a fast jet but carry less water than a wide slow pipe. **Flow velocity** (流速) describes local speed and direction. **Volumetric flow rate** (体积流量) Q is volume crossing a section per unit time. Q = A v̄ uses section area A and average normal velocity v̄. Q is in m³/s, A in m² and v̄ in m/s.",
-              "zh": "细软管可喷出快速水流，却比粗而慢的管道输水更少。**流速**（flow velocity）描述局部速度大小与方向；**体积流量**（volumetric flow rate）Q为单位时间穿过截面的体积。Q=A v̄使用截面积A与平均法向流速v̄；Q单位米³/秒，A为米²，v̄为米/秒。"
+              "en": "A narrow hose can have a fast jet but carry less water than a wide slow pipe. **Flow velocity** (流速) describes local speed and direction. **Volumetric flow rate** (体积流量) Q is volume crossing a section per unit time. In Q = A v̄, A is the section area. Here the **mean velocity** (平均流速) v̄ is the area average of the velocity component normal to the section. Q is in m³/s, A in m² and v̄ in m/s.",
+              "zh": "细软管可喷出快速水流，却比粗而慢的管道输水更少。**流速**（flow velocity）描述局部速度大小与方向；**体积流量**（volumetric flow rate）Q为单位时间穿过截面的体积。在 Q = A v̄ 中，A 是截面积。这里的**平均流速** v̄ 是速度法向分量在截面上的面积平均值；Q单位米³/秒，A为米²，v̄为米/秒。"
             },
             {
               "en": "The average is important because actual velocity can vary across a pipe. For a fixed flow rate, smaller area requires a larger average speed. This relation alone does not tell us pressure, flow regime or the pump power needed. Those require more information.",
@@ -9625,8 +9673,8 @@
           "zh": "循环吸热只有一部分变成功",
           "paragraphs": [
             {
-              "en": "A **heat engine** (热机) operates in a cycle, receives heat from a hot source and delivers net work while rejecting heat to a cooler sink. For a complete cycle, the working substance returns to its initial state, so its internal-energy change is zero. If input heat magnitude is Qh and rejected heat magnitude is Qc, net work is W = Qh − Qc.",
-              "zh": "**热机**（heat engine）循环运行，从高温热源吸热，输出净功并向低温热汇排热。一个完整循环后工质回到初态，内能变化为零。若吸热量的正值大小为Qh、排热量正值大小为Qc，则净功W=Qh−Qc。"
+              "en": "A **heat engine** (热机) operates in a cycle, receives heat from a hot source and delivers net work. It transfers some heat to a cooler sink. This transfer is called **heat rejection** (排热). For a complete cycle, the working substance returns to its initial state, so its internal-energy change is zero. If input heat magnitude is Qh and rejected heat magnitude is Qc, net work is W = Qh − Qc.",
+              "zh": "**热机**（heat engine）循环运行，从高温热源吸热，输出净功并向低温热汇传递一部分热量，这个过程称为**排热**。一个完整循环后工质回到初态，内能变化为零。若吸热量的正值大小为Qh、排热量正值大小为Qc，则净功W=Qh−Qc。"
             },
             {
               "en": "**Thermal efficiency** (热效率) is η = W/Qh. For a teaching cycle with Qh = 1000 J and Qc = 600 J, W = 400 J and η = 40%. Qh, Qc and W are energies per cycle, not power. This is an energy-flow example, not a prediction for a particular engine.",
@@ -10801,8 +10849,8 @@
           "zh": "进一步观察表面",
           "paragraphs": [
             {
-              "en": "**Surface roughness** (表面粗糙度) describes small-scale surface peaks and valleys after the specified separation from larger-scale shape. It differs from form and orientation. **Ra** is the arithmetic mean of absolute heights z of the evaluated roughness profile about its mean line. Negative heights contribute positively through |z|. Ra is not the maximum peak-to-valley distance.",
-              "zh": "**表面粗糙度**（surface roughness）描述按规定与较大尺度形状分离后的表面小尺度峰谷，与形状及方向不同。**Ra**是所评定粗糙度轮廓相对中线高度z的绝对值的算术平均；负高度经|z|后也作正贡献。Ra不是最大峰谷高度差。"
+              "en": "**Surface roughness** (表面粗糙度) describes small-scale surface peaks and valleys after the specified separation from larger-scale shape. It differs from form and orientation. **Ra** (轮廓算术平均高度) is the arithmetic mean of absolute heights z of the evaluated roughness profile about its mean line. Negative heights contribute positively through |z|. Ra is not the maximum peak-to-valley distance.",
+              "zh": "**表面粗糙度**（surface roughness）描述按规定与较大尺度形状分离后的表面小尺度峰谷，与形状及方向不同。**轮廓算术平均高度** Ra 是所评定粗糙度轮廓相对中线高度z的绝对值的算术平均；负高度经|z|后也作正贡献。Ra不是最大峰谷高度差。"
             },
             {
               "en": "Surface texture can affect friction, sealing and fatigue. Ra alone does not describe every functional surface feature. Measurement direction, filtering, evaluation length and acceptance rules depend on the applicable standard. Say: “Size, geometry and roughness describe different aspects of a part.”",

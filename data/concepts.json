@@ -1,0 +1,7394 @@
+{
+  "courses": {
+    "mechanical-drawing-and-digital-representation-part-i": {
+      "questions": [
+        [
+          "ask-why-do-engineers-need-an-engineering-drawing",
+          "ask-can-one-picture-always-define-a-part-completely"
+        ],
+        [
+          "ask-how-does-orthographic-projection-make-a-view",
+          "ask-how-do-the-three-views-match"
+        ],
+        [
+          "ask-what-is-different-about-first-angle-and-third-angle-projection",
+          "ask-does-the-object-change-between-these-methods"
+        ],
+        [
+          "ask-how-do-line-types-and-dimensions-help-us-read-a-drawing",
+          "ask-why-should-we-not-measure-the-printed-line-as-the-required-size"
+        ]
+      ],
+      "cores": [
+        "learn-projection-of-points-lines-and-planes",
+        "learn-three-principal-views",
+        "learn-first-angle-and-third-angle-layouts",
+        "learn-simple-solids-and-composite-parts",
+        "learn-axonometric-view",
+        "learn-visible-hidden-and-center-lines",
+        "learn-size-and-location-dimensions",
+        "learn-drawings-and-digital-tools"
+      ]
+    },
+    "engineering-chemistry": {
+      "questions": [
+        [
+          "ask-how-can-chemical-structure-affect-material-behavior",
+          "ask-how-are-atoms-ions-and-molecules-different",
+          "ask-do-electrons-make-the-entire-metal-move-when-it-conducts"
+        ],
+        [
+          "ask-how-are-oxidation-and-reduction-linked",
+          "ask-is-the-anode-always-positive",
+          "ask-do-electrons-travel-freely-through-the-electrolyte-like-a-metal-wire"
+        ],
+        [
+          "ask-why-can-iron-rust-and-how-can-protection-help",
+          "ask-is-every-metal-corrosion-product-rust",
+          "ask-can-a-damaged-zinc-coating-still-protect-iron"
+        ]
+      ],
+      "cores": [
+        "learn-atomic-structure-and-chemical-bonds",
+        "learn-chemical-reactions-and-reaction-rates",
+        "learn-solutions-acids-bases-and-ph",
+        "learn-redox-and-electrochemistry",
+        "learn-metal-corrosion-and-protection",
+        "learn-polymer-chemistry-and-durability"
+      ]
+    },
+    "mechanical-drawing-and-digital-representation-part-ii": {
+      "questions": [
+        [
+          "ask-why-is-a-sectional-view-useful",
+          "ask-is-a-section-view-the-same-as-a-sectional-view",
+          "ask-does-the-cut-mean-the-real-part-is-broken"
+        ],
+        [
+          "ask-what-information-belongs-on-a-part-drawing",
+          "ask-why-is-nominal-size-alone-not-enough"
+        ],
+        [
+          "ask-how-is-an-assembly-drawing-different",
+          "ask-how-can-a-bolted-connection-be-read-in-an-assembly"
+        ],
+        [
+          "ask-how-can-a-3d-model-produce-an-engineering-drawing",
+          "ask-does-a-correct-model-guarantee-a-complete-drawing"
+        ],
+        [
+          "ask-why-are-technical-requirements-needed",
+          "ask-should-every-surface-have-the-tightest-requirement"
+        ]
+      ],
+      "cores": [
+        "learn-full-and-half-sectional-views",
+        "learn-section-views-and-ribs",
+        "learn-partial-detail-and-auxiliary-views",
+        "learn-threads-and-fastener-representation",
+        "learn-a-part-drawing-for-a-flanged-sleeve",
+        "learn-assembly-structure-and-connections",
+        "learn-technical-requirements-and-reading-order",
+        "learn-from-solid-features-to-checked-drawings"
+      ]
+    },
+    "theoretical-mechanics": {
+      "questions": [
+        [
+          "ask-how-do-force-and-moment-differ",
+          "ask-why-is-a-longer-wrench-often-easier-to-use"
+        ],
+        [
+          "ask-what-does-equilibrium-mean-in-statics",
+          "ask-why-must-we-draw-support-reactions"
+        ],
+        [
+          "ask-how-does-kinematics-describe-machine-motion",
+          "ask-can-a-body-have-zero-speed-but-nonzero-acceleration"
+        ],
+        [
+          "ask-how-does-dynamics-connect-force-with-motion",
+          "ask-how-is-work-different-from-power"
+        ]
+      ],
+      "cores": [
+        "learn-statics-kinematics-and-dynamics",
+        "learn-particles-and-rigid-bodies",
+        "learn-force-moment-and-lever-arm",
+        "learn-couples",
+        "learn-constraints-and-reactions",
+        "learn-free-body-diagrams",
+        "learn-static-equilibrium",
+        "learn-friction",
+        "learn-translation-and-rotation",
+        "learn-displacement-velocity-and-acceleration",
+        "learn-newton-s-laws-and-momentum",
+        "learn-work-energy-and-power"
+      ]
+    },
+    "theory-of-machines-and-mechanisms": {
+      "questions": [
+        [
+          "ask-what-is-a-mechanism-and-how-is-it-different-from-a-machine",
+          "ask-what-is-the-difference-between-a-part-and-a-link"
+        ],
+        [
+          "ask-how-are-the-links-connected-and-why-can-they-move",
+          "ask-how-do-lower-and-higher-pairs-differ"
+        ],
+        [
+          "ask-what-does-a-mechanism-s-degree-of-freedom-tell-us",
+          "ask-does-one-degree-of-freedom-mean-constant-output-speed"
+        ],
+        [
+          "ask-how-can-rotation-become-oscillation-or-straight-line-motion",
+          "ask-why-does-the-slider-reverse-direction"
+        ],
+        [
+          "ask-how-can-we-prescribe-another-output-motion",
+          "ask-what-keeps-a-follower-against-a-cam"
+        ]
+      ],
+      "cores": [
+        "learn-parts-links-and-frames",
+        "learn-kinematic-pairs",
+        "learn-mobility-and-constraints",
+        "learn-four-bar-types",
+        "learn-dead-center-position",
+        "learn-crank-slider-stroke",
+        "learn-cam-motion-program",
+        "learn-gear-meshing-and-involutes",
+        "learn-fixed-axis-and-planetary-trains",
+        "learn-mechanism-versus-component-design"
+      ]
+    },
+    "fundamentals-of-control-engineering-in-mechanical-engineering": {
+      "questions": [
+        [
+          "ask-how-does-feedback-help-a-motor-keep-its-speed",
+          "ask-why-use-measured-speed-rather-than-the-command-alone",
+          "ask-can-feedback-remove-every-error"
+        ],
+        [
+          "ask-what-is-the-difference-between-open-loop-and-closed-loop-control",
+          "ask-is-every-system-with-a-sensor-a-closed-loop-regulator"
+        ],
+        [
+          "ask-why-can-an-output-overshoot-or-oscillate",
+          "ask-does-a-fast-response-always-have-high-accuracy",
+          "ask-does-every-oscillation-mean-instability"
+        ],
+        [
+          "ask-how-can-we-judge-whether-a-control-system-is-stable",
+          "ask-can-a-stable-system-still-perform-poorly"
+        ]
+      ],
+      "cores": [
+        "learn-control-targets-and-negative-feedback",
+        "learn-open-loop-and-closed-loop-control",
+        "learn-physical-system-modeling",
+        "learn-transfer-functions",
+        "learn-transient-and-steady-state-response",
+        "learn-stability-and-steady-state-error",
+        "learn-proportional-integral-and-derivative-control",
+        "learn-frequency-response-and-applications"
+      ]
+    },
+    "mechanics-of-materials": {
+      "questions": [
+        [
+          "ask-what-are-a-load-and-an-internal-force",
+          "ask-how-can-we-identify-internal-force-at-a-section"
+        ],
+        [
+          "ask-how-are-stress-and-strain-different",
+          "ask-when-can-we-use-f-a"
+        ],
+        [
+          "ask-what-is-the-difference-between-elastic-and-plastic-deformation",
+          "ask-what-does-young-s-modulus-tell-us"
+        ],
+        [
+          "ask-what-are-bending-and-torsion",
+          "ask-why-can-a-shaft-have-both-bending-and-torsion"
+        ],
+        [
+          "ask-how-do-strength-stiffness-and-stability-differ",
+          "ask-why-is-yield-strength-alone-not-enough-for-a-slender-column"
+        ]
+      ],
+      "cores": [
+        "learn-loads-and-internal-forces",
+        "learn-stress-and-strain",
+        "learn-normal-and-shear-stress",
+        "learn-tension-and-compression",
+        "learn-elasticity-plasticity-and-hooke-s-law",
+        "learn-stress-strain-curve-and-strengths",
+        "learn-shear-and-torsion",
+        "learn-bending-and-bending-moment",
+        "learn-strength-stiffness-and-stability",
+        "learn-stress-concentration",
+        "learn-column-buckling"
+      ]
+    },
+    "engineering-materials-and-forming-technology": {
+      "questions": [
+        [
+          "ask-how-do-we-choose-an-engineering-material",
+          "ask-are-hardness-and-toughness-the-same",
+          "ask-why-can-a-shaft-and-a-machine-base-use-different-materials"
+        ],
+        [
+          "ask-how-does-microstructure-affect-properties",
+          "ask-do-two-pieces-of-the-same-steel-always-have-the-same-properties"
+        ],
+        [
+          "ask-why-can-heat-treatment-change-steel-properties",
+          "ask-why-is-quenching-alone-often-not-the-final-step"
+        ],
+        [
+          "ask-how-does-casting-make-a-part",
+          "ask-why-can-a-casting-still-need-machining"
+        ],
+        [
+          "ask-how-is-forging-different-from-casting",
+          "ask-must-forging-always-be-hot"
+        ]
+      ],
+      "cores": [
+        "learn-material-families-and-non-ferrous-metals",
+        "learn-steel-and-cast-iron",
+        "learn-properties-and-material-selection",
+        "learn-microstructure-and-heat-treatment",
+        "learn-casting-and-forging",
+        "learn-rolling-and-extrusion",
+        "learn-stamping-and-powder-metallurgy",
+        "learn-welding-and-route-selection"
+      ]
+    },
+    "fluid-mechanics-and-fundamentals-of-thermal-engineering": {
+      "questions": [
+        [
+          "ask-how-are-pressure-flow-rate-and-velocity-different",
+          "ask-why-does-a-smaller-pipe-section-need-higher-mean-velocity-at-fixed-flow",
+          "ask-why-is-pressure-greater-deeper-in-a-static-liquid"
+        ],
+        [
+          "ask-how-do-heat-work-and-internal-energy-differ",
+          "ask-what-sign-convention-does-u-q-w-use-here",
+          "ask-does-gas-expansion-always-keep-temperature-constant"
+        ],
+        [
+          "ask-how-can-a-warm-motor-lose-energy-to-its-surroundings",
+          "ask-does-conduction-require-the-solid-to-move",
+          "ask-does-radiation-need-air-between-the-surfaces"
+        ]
+      ],
+      "cores": [
+        "learn-fluid-properties-and-pressure",
+        "learn-flow-rate-and-flow-regimes",
+        "learn-continuity-bernoulli-and-losses",
+        "learn-thermodynamics-and-the-first-law",
+        "learn-conduction-convection-and-radiation",
+        "learn-heat-engines-and-cooling"
+      ]
+    },
+    "numerical-methods-and-optimization-design": {
+      "questions": [
+        [
+          "ask-why-are-approximate-numerical-solutions-useful",
+          "ask-do-more-printed-digits-guarantee-a-reliable-result",
+          "ask-can-smaller-steps-always-improve-accuracy"
+        ],
+        [
+          "ask-how-can-an-iteration-approach-a-solution",
+          "ask-how-do-we-decide-when-to-stop-bisection",
+          "ask-does-every-iterative-rule-converge"
+        ],
+        [
+          "ask-what-does-optimization-mean-in-shaft-design",
+          "ask-what-is-a-feasible-region",
+          "ask-how-does-a-local-optimum-differ-from-a-global-optimum"
+        ]
+      ],
+      "cores": [
+        "learn-numerical-computation-and-approximate-solutions",
+        "learn-error-and-convergence-checks",
+        "learn-iterative-methods",
+        "learn-interpolation-and-least-squares-fitting",
+        "learn-design-variables-and-objective-functions",
+        "learn-constraints-feasibility-and-optimality"
+      ]
+    },
+    "mechanical-design": {
+      "questions": [
+        [
+          "ask-what-does-mechanical-design-require",
+          "ask-why-is-a-strong-part-not-always-a-good-design"
+        ],
+        [
+          "ask-what-is-a-shaft-and-what-is-its-function",
+          "ask-what-is-torque",
+          "ask-why-does-a-shaft-experience-bending-as-well-as-torsion"
+        ],
+        [
+          "ask-what-does-a-bearing-do",
+          "ask-how-do-radial-and-axial-loads-differ"
+        ],
+        [
+          "ask-how-do-gears-transmit-motion-and-torque",
+          "ask-what-is-gear-ratio"
+        ],
+        [
+          "ask-why-are-fatigue-and-lubrication-important",
+          "ask-where-can-fatigue-start",
+          "ask-what-can-lubrication-not-replace"
+        ]
+      ],
+      "cores": [
+        "learn-design-requirements-and-factor-of-safety",
+        "learn-strength-and-fatigue-failure",
+        "learn-friction-wear-and-lubrication",
+        "learn-threaded-and-keyed-connections",
+        "learn-shaft-structure-and-design",
+        "learn-rolling-and-sliding-bearings",
+        "learn-radial-and-axial-loads",
+        "learn-gear-transmission",
+        "learn-worm-gear-transmission",
+        "learn-belt-and-chain-drives",
+        "learn-couplings-and-clutches",
+        "learn-springs"
+      ]
+    },
+    "robotics-technology": {
+      "questions": [
+        [
+          "ask-how-do-the-links-and-joints-move-a-tool",
+          "ask-what-does-a-degree-of-freedom-mean",
+          "ask-how-do-we-choose-an-end-effector"
+        ],
+        [
+          "ask-how-does-kinematics-relate-joints-to-the-tool",
+          "ask-can-inverse-kinematics-have-more-than-one-solution",
+          "ask-can-two-planar-joints-freely-set-the-full-tool-pose"
+        ],
+        [
+          "ask-how-does-a-robot-follow-motion-and-reach-a-target-consistently",
+          "ask-how-is-a-trajectory-different-from-a-path",
+          "ask-can-a-robot-repeat-well-but-miss-the-target"
+        ]
+      ],
+      "cores": [
+        "learn-robot-structure-and-classification",
+        "learn-links-joints-and-degrees-of-freedom",
+        "learn-end-effectors-and-workspace",
+        "learn-forward-and-inverse-kinematics",
+        "learn-trajectory-and-motion-control",
+        "learn-accuracy-and-repeatability"
+      ]
+    },
+    "fundamentals-of-electrical-engineering": {
+      "questions": [
+        [
+          "ask-how-do-voltage-current-and-resistance-relate",
+          "ask-does-ohm-s-law-describe-every-component"
+        ],
+        [
+          "ask-how-are-series-and-parallel-circuits-different",
+          "ask-why-can-one-open-series-component-stop-the-whole-path"
+        ],
+        [
+          "ask-what-is-the-difference-between-ac-and-dc",
+          "ask-does-an-ac-waveform-always-have-to-be-sinusoidal"
+        ],
+        [
+          "ask-what-does-electrical-power-tell-us",
+          "ask-why-is-a-motor-s-shaft-power-lower-than-its-electrical-input-power"
+        ],
+        [
+          "ask-how-does-a-transformer-change-voltage",
+          "ask-why-does-steady-dc-not-sustain-transformer-action"
+        ],
+        [
+          "ask-how-does-an-electric-motor-drive-a-machine",
+          "ask-why-is-motor-speed-alone-insufficient-for-a-lifting-machine"
+        ]
+      ],
+      "cores": [
+        "learn-voltage-current-and-resistance",
+        "learn-ohm-s-law-and-its-limits",
+        "learn-series-and-parallel-connections",
+        "learn-kirchhoff-s-laws",
+        "learn-capacitors-and-inductors",
+        "learn-dc-and-ac",
+        "learn-electrical-power-and-energy",
+        "learn-electromagnetic-induction",
+        "learn-transformers",
+        "learn-three-phase-ac",
+        "learn-electric-motors-and-drives",
+        "learn-relays-and-basic-control"
+      ]
+    },
+    "fundamentals-of-mechanical-manufacturing-technology": {
+      "questions": [
+        [
+          "ask-how-does-machining-remove-material",
+          "ask-is-a-chip-simply-scraped-off-dust"
+        ],
+        [
+          "ask-how-does-turning-make-a-cylindrical-surface",
+          "ask-what-do-cutting-speed-feed-and-depth-of-cut-mean-in-turning",
+          "ask-why-is-diameter-change-twice-the-radial-depth-of-cut"
+        ],
+        [
+          "ask-how-does-milling-differ-from-turning",
+          "ask-does-every-milling-tooth-cut-continuously"
+        ],
+        [
+          "ask-how-are-size-and-surface-requirements-checked",
+          "ask-why-can-the-machine-setting-differ-from-the-finished-size"
+        ],
+        [
+          "ask-what-is-a-process-plan",
+          "ask-why-not-finish-every-surface-immediately"
+        ]
+      ],
+      "cores": [
+        "learn-manufacturing-route-and-machine-tools",
+        "learn-cutting-tools-and-chip-formation",
+        "learn-cutting-speed-feed-and-depth",
+        "learn-turning-and-milling",
+        "learn-drilling-and-hole-making",
+        "learn-grinding-and-abrasive-action",
+        "learn-accuracy-and-surface-quality",
+        "learn-process-planning-and-reference-surfaces"
+      ]
+    },
+    "sensing-and-intelligent-testing-technology": {
+      "questions": [
+        [
+          "ask-how-does-a-sensor-obtain-physical-information",
+          "ask-can-a-single-encoder-channel-tell-rotation-direction",
+          "ask-why-does-a-strain-gauge-need-a-measuring-circuit"
+        ],
+        [
+          "ask-which-sensor-characteristics-and-errors-matter",
+          "ask-how-do-systematic-and-random-errors-differ",
+          "ask-what-does-calibration-do"
+        ],
+        [
+          "ask-how-are-signals-prepared-acquired-and-processed",
+          "ask-is-sampling-the-same-as-quantization",
+          "ask-does-a-threshold-alarm-prove-a-particular-fault"
+        ]
+      ],
+      "cores": [
+        "learn-sensors-and-measurement-systems",
+        "learn-common-sensors-and-working-principles",
+        "learn-sensitivity-range-and-resolution",
+        "learn-measurement-errors-and-calibration",
+        "learn-signal-conditioning-and-acquisition",
+        "learn-intelligent-measurement-and-monitoring"
+      ]
+    },
+    "interchangeability-and-technical-measurement": {
+      "questions": [
+        [
+          "ask-how-do-tolerances-support-interchangeability",
+          "ask-is-tolerance-the-error-of-one-manufactured-shaft",
+          "ask-why-can-an-acceptable-size-reading-still-be-insufficient"
+        ],
+        [
+          "ask-how-are-hole-and-shaft-fits-checked",
+          "ask-can-one-pair-with-clearance-belong-to-a-transition-design",
+          "ask-why-is-a-fine-scale-not-enough-for-a-reliable-result"
+        ]
+      ],
+      "cores": [
+        "learn-dimensions-tolerances-and-interchangeability",
+        "learn-hole-and-shaft-fits",
+        "learn-geometrical-tolerances-and-roughness",
+        "learn-technical-measurement-and-instruments"
+      ]
+    },
+    "cad-cam-technology": {
+      "questions": [
+        [
+          "ask-what-can-cad-do-for-a-mechanical-part",
+          "ask-how-does-changing-a-parameter-update-a-model",
+          "ask-does-a-3d-model-replace-every-drawing-requirement"
+        ],
+        [
+          "ask-what-information-does-cam-need",
+          "ask-is-the-tool-center-always-on-the-finished-boundary",
+          "ask-does-a-simulated-toolpath-prove-machining-quality"
+        ],
+        [
+          "ask-why-is-post-processing-needed",
+          "ask-can-the-same-post-processor-be-used-for-any-machine",
+          "ask-what-must-be-rechecked-after-a-design-change"
+        ]
+      ],
+      "cores": [
+        "learn-cad-cam-and-cae",
+        "learn-2d-drawings-and-modeling-features",
+        "learn-parametric-modeling",
+        "learn-solid-and-surface-models",
+        "learn-toolpaths-strategy-and-post-processing",
+        "learn-integrated-cad-cam-workflow"
+      ]
+    },
+    "mechanical-electrical-and-hydraulic-transmission-and-control": {
+      "questions": [
+        [
+          "ask-how-do-we-choose-a-mechanical-transmission-for-a-task",
+          "ask-why-might-a-screw-be-useful-in-a-positioning-axis"
+        ],
+        [
+          "ask-what-does-an-electrical-drive-do",
+          "ask-how-is-a-relay-different-from-a-contactor",
+          "ask-does-a-frequency-command-guarantee-exact-motor-speed"
+        ],
+        [
+          "ask-how-do-pressure-and-flow-affect-a-hydraulic-cylinder",
+          "ask-why-can-extension-and-retraction-speeds-differ",
+          "ask-what-does-pascal-s-principle-tell-us"
+        ],
+        [
+          "ask-what-do-the-pump-valves-and-actuator-each-do",
+          "ask-how-does-a-directional-valve-reverse-a-cylinder"
+        ]
+      ],
+      "cores": [
+        "learn-mechanical-transmission-in-systems",
+        "learn-motors-relays-and-contactors",
+        "learn-variable-frequency-motor-drives",
+        "learn-hydraulic-pressure-flow-and-pascal-s-principle",
+        "learn-hydraulic-system-layout",
+        "learn-pumps-cylinders-and-hydraulic-motors",
+        "learn-direction-pressure-and-flow-valves",
+        "learn-basic-hydraulic-circuits-and-limits"
+      ]
+    },
+    "microcomputer-control-technology-for-electromechanical-systems": {
+      "questions": [
+        [
+          "ask-what-does-the-computer-in-a-machine-contain",
+          "ask-is-a-microcontroller-the-same-as-a-complete-desktop-computer",
+          "ask-why-do-input-and-output-interfaces-need-matching"
+        ],
+        [
+          "ask-how-does-the-controller-read-sensor-signals-at-suitable-times",
+          "ask-how-are-sampling-and-quantization-different",
+          "ask-does-an-interrupt-make-the-response-instantaneous"
+        ],
+        [
+          "ask-how-does-an-output-command-produce-motor-motion",
+          "ask-can-a-microcontroller-pin-directly-power-a-large-motor",
+          "ask-does-50-duty-mean-exactly-half-motor-speed"
+        ]
+      ],
+      "cores": [
+        "learn-microcomputers-and-microcontrollers",
+        "learn-input-and-output-interfaces",
+        "learn-analog-and-digital-signals",
+        "learn-sampling-adc-and-dac",
+        "learn-timers-and-interrupts",
+        "learn-pwm-and-actuator-control"
+      ]
+    },
+    "numerical-control-technology-and-systems": {
+      "questions": [
+        [
+          "ask-how-does-a-cnc-system-use-a-machining-program",
+          "ask-how-do-machine-and-workpiece-coordinates-differ",
+          "ask-what-do-g00-g01-g02-and-g03-describe"
+        ],
+        [
+          "ask-how-does-interpolation-coordinate-two-axes",
+          "ask-do-the-shown-reference-points-mean-the-machine-stops-at-each-one",
+          "ask-how-does-circular-interpolation-differ-from-a-straight-line"
+        ],
+        [
+          "ask-how-does-position-feedback-help-axis-motion",
+          "ask-what-is-following-error",
+          "ask-does-every-cnc-machine-use-the-same-position-sensor-arrangement"
+        ]
+      ],
+      "cores": [
+        "learn-cnc-technology-and-machine-tools",
+        "learn-cnc-system-architecture",
+        "learn-machine-and-workpiece-coordinates",
+        "learn-programs-and-g-code",
+        "learn-linear-and-circular-interpolation",
+        "learn-servo-drives-and-position-feedback"
+      ]
+    },
+    "design-of-mechatronic-mechanical-systems": {
+      "questions": [
+        [
+          "ask-what-does-each-part-of-the-conveyor-system-do",
+          "ask-is-the-drive-the-same-as-the-motor"
+        ],
+        [
+          "ask-how-does-the-controller-receive-a-useful-sensor-signal",
+          "ask-why-does-sampling-time-matter",
+          "ask-why-check-units-and-signal-range-at-the-input"
+        ],
+        [
+          "ask-is-object-detection-the-same-as-closed-loop-speed-control",
+          "ask-can-a-motor-encoder-always-show-actual-belt-speed"
+        ],
+        [
+          "ask-how-do-requirements-lead-to-integration-and-testing",
+          "ask-what-should-happen-if-an-object-jams-or-a-signal-is-lost",
+          "ask-why-test-interfaces-before-complete-motion"
+        ]
+      ],
+      "cores": [
+        "learn-requirements-and-system-architecture",
+        "learn-mechanical-and-drive-matching",
+        "learn-sensors-and-actuators",
+        "learn-signal-acquisition-and-processing",
+        "learn-sequence-logic-and-feedback-regulation",
+        "learn-mechanical-electrical-and-information-interfaces",
+        "learn-system-integration-and-test-verification",
+        "learn-reliability-safety-and-maintainability"
+      ]
+    },
+    "numerical-control-machining-processes": {
+      "questions": [
+        [
+          "ask-how-would-you-plan-machining-for-a-simple-stepped-shaft",
+          "ask-why-can-roughing-leave-material-for-finishing",
+          "ask-why-inspect-after-the-final-programmed-cut"
+        ],
+        [
+          "ask-how-do-locating-and-clamping-differ",
+          "ask-should-a-clamp-press-on-an-unsupported-thin-region",
+          "ask-why-check-the-reference-after-regripping"
+        ]
+      ],
+      "cores": [
+        "learn-cnc-process-planning",
+        "learn-locating-datums-and-clamping",
+        "learn-cutting-tools-and-parameters",
+        "learn-roughing-finishing-and-quality-control"
+      ]
+    }
+  },
+  "articles": {
+    "load-deformation": [
+      "read-external-loads-and-internal-response",
+      "read-from-loading-to-deformation"
+    ],
+    "stress-strain": [
+      "read-force-per-area-and-relative-change",
+      "read-direction-and-material-response"
+    ],
+    "stress-strain-curve": [
+      "read-reading-the-curve",
+      "read-yield-and-tensile-strengths"
+    ],
+    "bending-torsion": [
+      "read-beam-bending",
+      "read-shaft-torsion-and-combined-loading"
+    ],
+    "strength-stiffness-stability": [
+      "read-three-design-questions",
+      "read-buckling-under-compression"
+    ],
+    "fatigue-failure": [
+      "read-static-and-repeated-loading",
+      "read-concentrations-and-prevention"
+    ],
+    "mechanical-connections": [
+      "read-threaded-joints",
+      "read-shaft-hub-connections-and-springs"
+    ],
+    "friction-wear-lubrication": [
+      "read-contact-and-material-loss",
+      "read-why-lubrication-works"
+    ],
+    "gear-transmission": [
+      "read-teeth-meshing-and-torque",
+      "read-ratio-speed-and-power",
+      "read-selection-and-failure"
+    ],
+    "shafts-bearings": [
+      "read-shaft-function-and-loading",
+      "read-bearing-structure-and-load-direction"
+    ],
+    "power-transmission": [
+      "read-choosing-a-power-path",
+      "read-worms-couplings-and-clutches"
+    ],
+    "force-moment": [
+      "read-why-a-wrench-turns-a-bolt",
+      "read-a-couple-can-turn-without-pushing-sideways"
+    ],
+    "static-equilibrium": [
+      "read-isolate-the-supported-beam",
+      "read-check-both-force-and-moment-balance"
+    ],
+    "motion-newtons-laws": [
+      "read-describe-the-motion-first",
+      "read-ask-what-changes-the-motion"
+    ],
+    "work-energy-power": [
+      "read-why-a-lifting-drum-needs-energy",
+      "read-how-fast-does-the-machine-do-the-work"
+    ],
+    "voltage-current-resistance": [
+      "read-a-lamp-needs-a-complete-path",
+      "read-read-ohm-s-law-with-its-condition"
+    ],
+    "basic-electrical-circuits": [
+      "read-one-path-or-several-branches",
+      "read-components-that-store-energy"
+    ],
+    "ac-dc": [
+      "read-compare-current-over-time",
+      "read-why-three-phases-help-motors"
+    ],
+    "induction-transformers": [
+      "read-move-a-magnet-near-a-coil",
+      "read-how-a-transformer-uses-the-same-principle"
+    ],
+    "electric-motors-drives": [
+      "read-from-electrical-input-to-a-turning-shaft",
+      "read-match-the-motor-to-the-load"
+    ],
+    "mechanisms-pairs": [
+      "read-look-inside-a-moving-machine",
+      "read-joints-determine-possible-motion"
+    ],
+    "mechanism-mobility": [
+      "read-why-one-input-can-set-a-machine-s-position",
+      "read-use-the-idea-not-a-counting-shortcut"
+    ],
+    "four-bar-linkages": [
+      "read-turn-a-rotating-input-into-a-swing",
+      "read-length-and-fixed-link-matter"
+    ],
+    "slider-crank": [
+      "read-rotation-becomes-a-straight-reciprocating-path",
+      "read-extremes-and-dead-center"
+    ],
+    "cam-mechanisms": [
+      "read-make-a-follower-pause-on-purpose",
+      "read-rise-dwell-and-return"
+    ],
+    "gear-trains": [
+      "read-follow-the-moving-axes",
+      "read-an-axis-can-travel-too"
+    ],
+    "engineering-drawings": [
+      "read-send-a-part-to-a-maker",
+      "read-project-a-three-dimensional-object"
+    ],
+    "three-views": [
+      "read-one-block-three-directions",
+      "read-unfolding-changes-placement"
+    ],
+    "solids-axonometric": [
+      "read-build-the-shape-from-simple-solids",
+      "read-see-several-faces-at-once"
+    ],
+    "drawing-lines-dimensions": [
+      "read-which-edges-can-we-really-see",
+      "read-give-a-size-and-a-position"
+    ],
+    "sectional-views": [
+      "read-a-bore-cannot-be-seen-from-outside",
+      "read-separate-the-cut-shape-from-the-view-behind-it",
+      "read-choose-a-view-for-the-actual-difficulty"
+    ],
+    "part-drawings-models": [
+      "read-one-sleeve-must-be-made-and-checked",
+      "read-geometry-needs-technical-requirements",
+      "read-generate-views-then-verify-them"
+    ],
+    "assembly-drawings-fasteners": [
+      "read-many-parts-must-share-one-arrangement",
+      "read-read-a-thread-as-a-connection-feature",
+      "read-distinguish-adjacent-parts-and-assembly-access"
+    ],
+    "engineering-materials": [
+      "read-a-shaft-and-a-base-do-different-jobs",
+      "read-choose-among-material-families",
+      "read-steel-is-not-the-same-as-cast-iron"
+    ],
+    "microstructure-heat-treatment": [
+      "read-the-same-steel-can-have-different-properties",
+      "read-a-steel-hardening-route",
+      "read-other-treatments-serve-other-goals"
+    ],
+    "forming-joining": [
+      "read-get-a-starting-shape-before-finishing-it",
+      "read-deform-solid-metal-instead-of-melting-it",
+      "read-sheet-and-powder-need-different-routes",
+      "read-join-parts-then-inspect-the-joint"
+    ],
+    "machining-cutting": [
+      "read-a-blank-still-has-extra-material",
+      "read-a-chip-is-formed-by-deformation",
+      "read-a-tool-must-keep-its-edge-under-load"
+    ],
+    "turning-milling": [
+      "read-which-body-supplies-the-main-rotation",
+      "read-keep-the-three-cutting-quantities-separate",
+      "read-match-the-operation-to-the-feature"
+    ],
+    "drilling-grinding": [
+      "read-make-a-hole-along-an-axis",
+      "read-many-small-edges-can-finish-a-surface",
+      "read-plan-for-the-final-requirement"
+    ],
+    "machining-quality-planning": [
+      "read-a-shiny-sleeve-can-still-be-wrong",
+      "read-why-the-result-can-differ-from-a-machine-setting",
+      "read-make-a-workable-route"
+    ],
+    "control-feedback": [
+      "read-a-conveyor-slows-when-a-heavy-object-arrives",
+      "read-trace-the-controlled-quantity",
+      "read-correction-has-practical-limits"
+    ],
+    "control-modeling": [
+      "read-why-does-a-motor-take-time-to-speed-up",
+      "read-describe-dynamics-with-an-input-output-block",
+      "read-try-slowly-and-rapidly-changing-commands"
+    ],
+    "control-response": [
+      "read-a-target-changes-the-machine-follows-over-time",
+      "read-watch-what-a-disturbance-leaves-behind",
+      "read-separate-three-performance-questions"
+    ],
+    "pid-control": [
+      "read-correct-what-is-wrong-now-and-what-remains",
+      "read-compare-controllers-on-a-stated-model",
+      "read-real-hardware-changes-the-problem"
+    ],
+    "transmission-systems": [
+      "read-one-machine-can-use-three-transmission-methods",
+      "read-a-command-path-is-different-from-a-power-path",
+      "read-choose-for-the-load-and-the-whole-system"
+    ],
+    "hydraulic-components": [
+      "read-a-compact-cylinder-lifts-a-heavy-load",
+      "read-why-does-piston-area-change-the-force",
+      "read-separate-force-from-speed"
+    ],
+    "hydraulic-pumps-valves": [
+      "read-the-pump-is-not-the-part-pushing-the-load",
+      "read-route-limit-and-meter-the-liquid",
+      "read-choose-linear-or-rotary-output"
+    ],
+    "basic-hydraulic-circuits": [
+      "read-give-both-chambers-a-path",
+      "read-reverse-the-connections-not-just-an-arrow",
+      "read-read-the-neutral-state-explicitly"
+    ],
+    "mechatronic-architecture": [
+      "read-make-one-useful-machine-from-several-subsystems",
+      "read-an-event-can-choose-the-next-action",
+      "read-regulation-needs-a-measured-controlled-variable"
+    ],
+    "sensors-actuators": [
+      "read-how-does-a-controller-know-an-object-is-there",
+      "read-turn-a-signal-into-usable-information",
+      "read-choose-measurement-and-action-together"
+    ],
+    "system-integration-design": [
+      "read-parts-can-work-alone-and-fail-together",
+      "read-write-requirements-before-choosing-components",
+      "read-verify-normal-operation-and-fault-behavior"
+    ],
+    "robot-structure": [
+      "read-a-tool-that-can-change-its-task",
+      "read-describe-motion-at-each-joint",
+      "read-choose-a-useful-arrangement"
+    ],
+    "robot-workspace": [
+      "read-can-the-tool-reach-the-part",
+      "read-the-tool-completes-the-job",
+      "read-position-is-different-from-orientation"
+    ],
+    "robot-kinematics": [
+      "read-from-joint-angles-to-the-tool",
+      "read-from-a-desired-point-back-to-joints",
+      "read-add-a-time-schedule"
+    ],
+    "robot-positioning": [
+      "read-a-tight-group-may-miss-the-target",
+      "read-a-mean-can-hide-a-wide-spread",
+      "read-trace-the-physical-causes"
+    ],
+    "industrial-sensors": [
+      "read-detect-presence-or-measure-a-distance",
+      "read-turn-shaft-motion-into-pulses",
+      "read-measure-deformation-force-pressure-and-temperature"
+    ],
+    "sensor-performance": [
+      "read-a-larger-signal-change-is-not-always-a-better-measurement",
+      "read-separate-resolution-accuracy-and-repeatability",
+      "read-compare-with-a-reference-then-interpret-the-error"
+    ],
+    "signal-conditioning": [
+      "read-make-a-weak-signal-usable",
+      "read-choose-times-then-represent-values",
+      "read-turn-readings-into-useful-monitoring"
+    ],
+    "microcontrollers-io": [
+      "read-give-a-mechanical-device-a-small-computer",
+      "read-separate-information-from-motor-power",
+      "read-act-at-useful-times"
+    ],
+    "signals-conversion": [
+      "read-represent-a-physical-signal",
+      "read-sample-first-then-assign-a-finite-code",
+      "read-convert-codes-back-to-an-analog-output"
+    ],
+    "pwm-motor-control": [
+      "read-change-on-time-without-changing-the-period",
+      "read-state-what-the-driver-applies-to-the-load",
+      "read-use-feedback-when-speed-must-be-regulated"
+    ],
+    "cad-cam-cae": [
+      "read-from-an-idea-to-a-manufacturable-part",
+      "read-two-ways-to-communicate-one-design",
+      "read-analysis-needs-more-than-a-shape"
+    ],
+    "parametric-solid-modeling": [
+      "read-build-a-plate-in-consistent-steps",
+      "read-keep-design-intent-when-a-dimension-changes",
+      "read-a-volume-and-a-skin-describe-different-things"
+    ],
+    "cam-toolpaths-post": [
+      "read-choose-how-the-tool-can-reach-the-part",
+      "read-the-tool-center-is-not-always-on-the-part-edge",
+      "read-translate-the-planned-motion-for-a-controller"
+    ],
+    "digital-manufacturing-workflow": [
+      "read-define-the-plate-before-planning-the-cut",
+      "read-convert-a-plan-into-controlled-motion",
+      "read-close-the-loop-with-inspection"
+    ],
+    "cnc-machines-systems": [
+      "read-repeat-a-planned-machining-motion",
+      "read-follow-the-program-through-the-system",
+      "read-separate-geometry-commands-and-physical-response"
+    ],
+    "cnc-coordinates-programs": [
+      "read-locate-the-part-inside-the-machine",
+      "read-read-positions-in-a-stated-mode",
+      "read-state-the-viewing-direction-for-arcs"
+    ],
+    "cnc-interpolation": [
+      "read-make-two-axes-describe-one-straight-line",
+      "read-follow-a-circle-with-changing-axis-contributions",
+      "read-references-are-not-measured-tool-positions"
+    ],
+    "cnc-servo-control": [
+      "read-compare-the-command-with-a-measurement",
+      "read-ask-where-position-is-measured",
+      "read-correction-has-a-sign-and-a-limit"
+    ],
+    "numerical-methods-errors": [
+      "read-why-engineers-calculate-an-approximation",
+      "read-separate-sources-of-numerical-error",
+      "read-check-what-a-stopping-rule-actually-proves"
+    ],
+    "iteration-convergence": [
+      "read-narrow-a-range-that-contains-an-answer",
+      "read-update-by-signs-not-by-decorative-motion",
+      "read-convergence-needs-conditions"
+    ],
+    "interpolation-curve-fitting": [
+      "read-estimate-between-measured-values",
+      "read-describe-a-trend-in-noisy-data",
+      "read-keep-the-two-interpolation-contexts-separate"
+    ],
+    "engineering-optimization": [
+      "read-make-a-shaft-lighter-without-losing-its-function",
+      "read-find-the-allowed-side-of-each-limit",
+      "read-a-best-answer-is-only-as-broad-as-the-model"
+    ],
+    "fluid-properties-pressure": [
+      "read-oil-and-air-can-both-flow",
+      "read-why-pressure-increases-with-depth",
+      "read-why-oil-resists-sliding-between-layers"
+    ],
+    "fluid-flow-regimes": [
+      "read-a-fast-stream-is-not-necessarily-a-large-flow-rate",
+      "read-orderly-layers-or-irregular-fluctuations",
+      "read-compare-inertia-and-viscosity"
+    ],
+    "continuity-bernoulli": [
+      "read-keep-track-of-the-same-mass-flow",
+      "read-state-the-conditions-before-comparing-pressure",
+      "read-a-real-pipe-converts-mechanical-energy"
+    ],
+    "thermodynamics-energy": [
+      "read-choose-what-belongs-to-the-system",
+      "read-account-for-energy-crossing-the-boundary",
+      "read-expansion-does-not-specify-a-unique-thermal-process"
+    ],
+    "heat-transfer-modes": [
+      "read-a-hot-bearing-warms-its-housing",
+      "read-moving-air-carries-energy-away",
+      "read-surfaces-exchange-energy-even-across-a-vacuum"
+    ],
+    "heat-engines-cooling": [
+      "read-only-part-of-cyclic-heat-input-becomes-work",
+      "read-energy-conservation-is-not-the-only-rule",
+      "read-a-hydraulic-lift-also-needs-a-thermal-path"
+    ],
+    "atoms-bonds-materials": [
+      "read-why-a-metal-wire-and-a-plastic-cover-behave-differently",
+      "read-three-useful-bonding-models",
+      "read-let-electrons-move-without-moving-the-whole-wire",
+      "read-a-chain-can-change-in-its-service-environment"
+    ],
+    "chemical-reactions-rates": [
+      "read-new-substances-require-a-rearrangement",
+      "read-favorable-chemistry-can-still-be-slow",
+      "read-rate-and-final-equilibrium-are-different-questions"
+    ],
+    "solutions-ph": [
+      "read-a-coolant-is-more-than-a-liquid-label",
+      "read-state-how-much-solute-is-present",
+      "read-acidity-needs-a-chemical-and-temperature-context"
+    ],
+    "redox-electrochemistry": [
+      "read-one-species-loses-electrons-and-another-gains-them",
+      "read-trace-the-metallic-and-liquid-paths-separately",
+      "read-define-electrodes-by-reaction-not-a-fixed-sign"
+    ],
+    "metal-corrosion-protection": [
+      "read-a-wet-steel-surface-can-form-a-small-cell",
+      "read-water-and-oxygen-have-different-roles",
+      "read-different-contacting-metals-can-change-the-cell",
+      "read-protect-the-surface-and-choose-a-compatible-material"
+    ],
+    "interchangeability-dimensional-tolerances": [
+      "read-why-are-replacement-parts-possible",
+      "read-separate-the-allowed-range-from-a-deviation",
+      "read-connect-size-control-with-function"
+    ],
+    "clearance-transition-interference-fits": [
+      "read-will-the-shaft-slide-into-the-sleeve",
+      "read-classify-the-whole-bands-not-one-measured-pair",
+      "read-keep-one-reference-band"
+    ],
+    "geometrical-tolerances-roughness": [
+      "read-can-a-part-have-the-right-size-but-the-wrong-shape",
+      "read-control-orientation-relative-to-a-reference",
+      "read-look-closer-at-the-surface"
+    ],
+    "precision-measuring-instruments": [
+      "read-choose-the-instrument-for-the-feature",
+      "read-a-screw-converts-rotation-into-a-small-distance",
+      "read-compare-surfaces-and-assess-the-result"
+    ],
+    "cnc-process-planning": [
+      "read-start-with-the-drawing-not-the-program",
+      "read-order-operations-around-useful-references",
+      "read-select-tools-and-parameters-for-the-conditions"
+    ],
+    "workpiece-locating-clamping": [
+      "read-where-is-the-required-feature-measured-from",
+      "read-locate-first-hold-the-contacts-during-cutting",
+      "read-return-to-the-stepped-shaft"
+    ],
+    "roughing-finishing-inspection": [
+      "read-remove-bulk-material-then-approach-the-requirement",
+      "read-name-the-allowance-direction",
+      "read-inspect-the-result-then-decide"
+    ]
+  },
+  "chapters": {
+    "power-source": [
+      "chapter-a-load-does-not-rise-by-itself",
+      "chapter-bring-electrical-energy-into-the-machine",
+      "chapter-rotation-must-fit-the-job",
+      "chapter-follow-the-power-into-the-next-chapter"
+    ],
+    "power-path": [
+      "chapter-trace-one-path",
+      "chapter-why-a-reducer-changes-speed-and-torque",
+      "chapter-keep-the-path-working"
+    ],
+    "motion": [
+      "chapter-from-drive-rotation-to-useful-motion",
+      "chapter-a-crank-can-drive-a-swing-or-a-stroke",
+      "chapter-a-cam-can-prescribe-a-pause",
+      "chapter-a-mechanism-becomes-a-robot-arm"
+    ],
+    "survival": [
+      "chapter-from-outside-load-to-inside-response",
+      "chapter-three-different-checks",
+      "chapter-use-material-behavior-carefully",
+      "chapter-choose-a-feasible-lighter-shaft",
+      "chapter-consider-temperature-and-chemical-damage"
+    ],
+    "materials": [
+      "chapter-different-parts-ask-different-questions",
+      "chapter-ask-which-property-limits-the-part",
+      "chapter-compare-families-without-assuming-identical-grades",
+      "chapter-choose-the-material-condition-as-well-as-the-name",
+      "chapter-choose-material-and-manufacturing-route-together",
+      "chapter-add-chemical-durability-to-the-requirement-list",
+      "chapter-protect-a-material-in-its-actual-environment",
+      "chapter-return-to-the-shaft-and-compare-feasible-choices"
+    ],
+    "drawing": [
+      "chapter-communicate-a-designed-part",
+      "chapter-read-the-same-part-from-three-directions",
+      "chapter-add-lines-and-dimensions",
+      "chapter-reveal-internal-shape-and-assembly-relationships",
+      "chapter-build-and-update-the-digital-shape"
+    ],
+    "manufacture": [
+      "chapter-start-with-a-suitable-blank",
+      "chapter-plan-surfaces-tools-and-checks",
+      "chapter-carry-digital-geometry-into-machining-information",
+      "chapter-coordinate-axes-and-control-actual-motion",
+      "chapter-inspect-the-result-and-review-its-cause",
+      "chapter-make-the-route-capable-of-meeting-the-drawing"
+    ],
+    "assembly": [
+      "chapter-why-do-two-parts-from-one-drawing-differ",
+      "chapter-give-manufacturing-an-allowed-range",
+      "chapter-choose-the-relationship-between-hole-and-shaft",
+      "chapter-size-is-only-part-of-assembly-quality",
+      "chapter-measure-what-the-drawing-actually-requires",
+      "chapter-assemble-for-the-intended-function"
+    ],
+    "other-drives": [
+      "chapter-begin-with-the-motion-and-load",
+      "chapter-send-power-through-liquid",
+      "chapter-read-the-whole-liquid-path",
+      "chapter-compare-the-complete-drive",
+      "chapter-use-pressure-and-flow-as-different-physical-quantities",
+      "chapter-follow-energy-into-useful-motion-and-losses",
+      "chapter-provide-a-path-for-rejected-energy"
+    ],
+    "control": [
+      "chapter-set-a-concrete-motion-target",
+      "chapter-measure-the-actual-state",
+      "chapter-prepare-and-convert-the-signal",
+      "chapter-process-information-at-the-required-times",
+      "chapter-send-a-command-deliver-power-produce-motion",
+      "chapter-return-the-measured-quantity-to-the-comparison",
+      "chapter-decide-a-sequence-or-correct-a-variable",
+      "chapter-a-correction-takes-time",
+      "chapter-use-error-carefully",
+      "chapter-make-the-whole-machine-work-together"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "load-556c4c6",
+      "en": "load",
+      "zh": "载荷",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "load-deformation",
+          "section": "read-external-loads-and-internal-response"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "internal-force-38b0907",
+      "en": "internal force",
+      "zh": "内力",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "load-deformation",
+          "section": "read-external-loads-and-internal-response"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "deformation-5b780fe",
+      "en": "deformation",
+      "zh": "变形",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "load-deformation",
+          "section": "read-from-loading-to-deformation"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "bending-moment-23f8705",
+      "en": "bending moment",
+      "zh": "弯矩",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "load-deformation",
+          "section": "read-external-loads-and-internal-response"
+        },
+        {
+          "article": "bending-torsion",
+          "section": "read-beam-bending"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "stress-1ea1bbc",
+      "en": "stress",
+      "zh": "应力",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "stress-strain",
+          "section": "read-force-per-area-and-relative-change"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "strain-94616fd",
+      "en": "strain",
+      "zh": "应变",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "stress-strain",
+          "section": "read-force-per-area-and-relative-change"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "normal-stress-d458fd5",
+      "en": "normal stress",
+      "zh": "正应力",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "stress-strain",
+          "section": "read-force-per-area-and-relative-change"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "shear-stress-0c5bac0",
+      "en": "shear stress",
+      "zh": "剪应力",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "stress-strain",
+          "section": "read-direction-and-material-response"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "young-s-modulus-7a9ee98",
+      "en": "Young’s modulus",
+      "zh": "杨氏模量",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "stress-strain-curve",
+          "section": "read-reading-the-curve"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "yield-strength-0e06456",
+      "en": "yield strength",
+      "zh": "屈服强度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "stress-strain-curve",
+          "section": "read-yield-and-tensile-strengths"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ultimate-tensile-strength-0b66756",
+      "en": "ultimate tensile strength",
+      "zh": "抗拉强度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "stress-strain-curve",
+          "section": "read-yield-and-tensile-strengths"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "plastic-strain-22769c3",
+      "en": "plastic strain",
+      "zh": "塑性应变",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "stress-strain-curve",
+          "section": "read-reading-the-curve"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "torque-e9da3b0",
+      "en": "torque",
+      "zh": "扭矩",
+      "aliases": [
+        "扭矩",
+        "转矩"
+      ],
+      "locations": [
+        {
+          "article": "bending-torsion",
+          "section": "read-shaft-torsion-and-combined-loading"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "shear-force-e55bf1a",
+      "en": "shear force",
+      "zh": "剪力",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "bending-torsion",
+          "section": "read-beam-bending"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "torsion-7440478",
+      "en": "torsion",
+      "zh": "扭转",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "bending-torsion",
+          "section": "read-beam-bending"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "strength-9aadad5",
+      "en": "strength",
+      "zh": "强度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "strength-stiffness-stability",
+          "section": "read-three-design-questions"
+        },
+        {
+          "article": "engineering-materials",
+          "section": "read-a-shaft-and-a-base-do-different-jobs"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "stiffness-9321659",
+      "en": "stiffness",
+      "zh": "刚度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "strength-stiffness-stability",
+          "section": "read-three-design-questions"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "stability-de702cc",
+      "en": "stability",
+      "zh": "稳定性",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "strength-stiffness-stability",
+          "section": "read-three-design-questions"
+        },
+        {
+          "article": "control-response",
+          "section": "read-watch-what-a-disturbance-leaves-behind"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "buckling-4511efb",
+      "en": "buckling",
+      "zh": "屈曲",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "strength-stiffness-stability",
+          "section": "read-buckling-under-compression"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "factor-of-safety-8f0abd2",
+      "en": "factor of safety",
+      "zh": "安全系数",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "strength-stiffness-stability",
+          "section": "read-three-design-questions"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "fatigue-failure-09855e8",
+      "en": "fatigue failure",
+      "zh": "疲劳失效",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "fatigue-failure",
+          "section": "read-static-and-repeated-loading"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "stress-concentration-b2efb93",
+      "en": "stress concentration",
+      "zh": "应力集中",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "fatigue-failure",
+          "section": "read-concentrations-and-prevention"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "stress-range-948bdf3",
+      "en": "stress range",
+      "zh": "应力范围",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "fatigue-failure",
+          "section": "read-static-and-repeated-loading"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "crack-growth-8ff9a1d",
+      "en": "crack growth",
+      "zh": "裂纹扩展",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "fatigue-failure",
+          "section": "read-static-and-repeated-loading"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "threaded-joint-a9448a7",
+      "en": "threaded joint",
+      "zh": "螺纹连接",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "mechanical-connections",
+          "section": "read-threaded-joints"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "preload-8170830",
+      "en": "preload",
+      "zh": "预紧力",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "mechanical-connections",
+          "section": "read-threaded-joints"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "keyed-joint-5bb381d",
+      "en": "keyed joint",
+      "zh": "键连接",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "mechanical-connections",
+          "section": "read-shaft-hub-connections-and-springs"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "spring-0f11f6c",
+      "en": "spring",
+      "zh": "弹簧",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "mechanical-connections",
+          "section": "read-shaft-hub-connections-and-springs"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "friction-1fdf4b6",
+      "en": "friction",
+      "zh": "摩擦",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "friction-wear-lubrication",
+          "section": "read-contact-and-material-loss"
+        },
+        {
+          "article": "static-equilibrium",
+          "section": "read-check-both-force-and-moment-balance"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "wear-ccb4252",
+      "en": "wear",
+      "zh": "磨损",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "friction-wear-lubrication",
+          "section": "read-contact-and-material-loss"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "lubrication-448d5a5",
+      "en": "lubrication",
+      "zh": "润滑",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "friction-wear-lubrication",
+          "section": "read-why-lubrication-works"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "lubricant-film-ed6983c",
+      "en": "lubricant film",
+      "zh": "润滑膜",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "friction-wear-lubrication",
+          "section": "read-why-lubrication-works"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "gear-760ab1c",
+      "en": "gear",
+      "zh": "齿轮",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "gear-transmission",
+          "section": "read-teeth-meshing-and-torque"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "meshing-2af05cf",
+      "en": "meshing",
+      "zh": "啮合",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "gear-transmission",
+          "section": "read-teeth-meshing-and-torque"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "gear-ratio-8e23aa9",
+      "en": "gear ratio",
+      "zh": "传动比",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "gear-transmission",
+          "section": "read-ratio-speed-and-power"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "torque-c7367f4",
+      "en": "torque",
+      "zh": "转矩",
+      "aliases": [
+        "扭矩",
+        "转矩"
+      ],
+      "locations": [
+        {
+          "article": "gear-transmission",
+          "section": "read-teeth-meshing-and-torque"
+        },
+        {
+          "article": "work-energy-power",
+          "section": "read-how-fast-does-the-machine-do-the-work"
+        },
+        {
+          "article": "electric-motors-drives",
+          "section": "read-from-electrical-input-to-a-turning-shaft"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "tooth-root-fatigue-08f6d8f",
+      "en": "tooth root fatigue",
+      "zh": "齿根疲劳",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "gear-transmission",
+          "section": "read-selection-and-failure"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "involute-tooth-profile-f9b83c8",
+      "en": "involute tooth profile",
+      "zh": "渐开线齿形",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "gear-transmission",
+          "section": "read-teeth-meshing-and-torque"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "shaft-c81e45c",
+      "en": "shaft",
+      "zh": "轴",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "shafts-bearings",
+          "section": "read-shaft-function-and-loading"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "bearing-003606b",
+      "en": "bearing",
+      "zh": "轴承",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "shafts-bearings",
+          "section": "read-shaft-function-and-loading"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "radial-load-b43f9d4",
+      "en": "radial load",
+      "zh": "径向载荷",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "shafts-bearings",
+          "section": "read-bearing-structure-and-load-direction"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "axial-load-bc2ef4b",
+      "en": "axial load",
+      "zh": "轴向载荷",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "shafts-bearings",
+          "section": "read-bearing-structure-and-load-direction"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "rolling-bearing-17712ca",
+      "en": "rolling bearing",
+      "zh": "滚动轴承",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "shafts-bearings",
+          "section": "read-bearing-structure-and-load-direction"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "sliding-bearing-268c368",
+      "en": "sliding bearing",
+      "zh": "滑动轴承",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "shafts-bearings",
+          "section": "read-bearing-structure-and-load-direction"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "power-745ef4c",
+      "en": "power",
+      "zh": "功率",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "work-energy-power",
+          "section": "read-how-fast-does-the-machine-do-the-work"
+        },
+        {
+          "article": "power-transmission",
+          "section": "read-choosing-a-power-path"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "belt-drive-c79832b",
+      "en": "belt drive",
+      "zh": "带传动",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "power-transmission",
+          "section": "read-choosing-a-power-path"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "chain-drive-3bab516",
+      "en": "chain drive",
+      "zh": "链传动",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "power-transmission",
+          "section": "read-choosing-a-power-path"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "worm-gear-set-62e4e27",
+      "en": "worm gear set",
+      "zh": "蜗杆传动",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "power-transmission",
+          "section": "read-worms-couplings-and-clutches"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "coupling-d35a766",
+      "en": "coupling",
+      "zh": "联轴器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "power-transmission",
+          "section": "read-worms-couplings-and-clutches"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "clutch-ae81096",
+      "en": "clutch",
+      "zh": "离合器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "power-transmission",
+          "section": "read-worms-couplings-and-clutches"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "force-3256abf",
+      "en": "force",
+      "zh": "力",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "force-moment",
+          "section": "read-why-a-wrench-turns-a-bolt"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "moment-40c740b",
+      "en": "moment",
+      "zh": "力矩",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "force-moment",
+          "section": "read-why-a-wrench-turns-a-bolt"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "lever-arm-c491e58",
+      "en": "lever arm",
+      "zh": "力臂",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "force-moment",
+          "section": "read-why-a-wrench-turns-a-bolt"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "couple-da30c50",
+      "en": "couple",
+      "zh": "力偶",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "force-moment",
+          "section": "read-a-couple-can-turn-without-pushing-sideways"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "free-body-diagram-61c6d2d",
+      "en": "free-body diagram",
+      "zh": "受力图",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "static-equilibrium",
+          "section": "read-isolate-the-supported-beam"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "reaction-force-23672d9",
+      "en": "reaction force",
+      "zh": "约束反力",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "static-equilibrium",
+          "section": "read-isolate-the-supported-beam"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "static-equilibrium-d4f934b",
+      "en": "static equilibrium",
+      "zh": "静力平衡",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "static-equilibrium",
+          "section": "read-check-both-force-and-moment-balance"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "translation-b755255",
+      "en": "translation",
+      "zh": "平动",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "motion-newtons-laws",
+          "section": "read-describe-the-motion-first"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "rotation-b508561",
+      "en": "rotation",
+      "zh": "转动",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "motion-newtons-laws",
+          "section": "read-describe-the-motion-first"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "velocity-e98bcf8",
+      "en": "velocity",
+      "zh": "速度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "motion-newtons-laws",
+          "section": "read-describe-the-motion-first"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "acceleration-1ba6f5e",
+      "en": "acceleration",
+      "zh": "加速度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "motion-newtons-laws",
+          "section": "read-describe-the-motion-first"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "net-force-1c70603",
+      "en": "net force",
+      "zh": "合力",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "motion-newtons-laws",
+          "section": "read-ask-what-changes-the-motion"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "momentum-0613567",
+      "en": "momentum",
+      "zh": "动量",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "motion-newtons-laws",
+          "section": "read-ask-what-changes-the-motion"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "mechanical-work-6a22278",
+      "en": "mechanical work",
+      "zh": "机械功",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "work-energy-power",
+          "section": "read-why-a-lifting-drum-needs-energy"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "kinetic-energy-59f6f53",
+      "en": "kinetic energy",
+      "zh": "动能",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "work-energy-power",
+          "section": "read-why-a-lifting-drum-needs-energy"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "potential-energy-22366b5",
+      "en": "potential energy",
+      "zh": "势能",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "work-energy-power",
+          "section": "read-why-a-lifting-drum-needs-energy"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "voltage-61ffe6e",
+      "en": "voltage",
+      "zh": "电压",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "voltage-current-resistance",
+          "section": "read-a-lamp-needs-a-complete-path"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "current-072b086",
+      "en": "current",
+      "zh": "电流",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "voltage-current-resistance",
+          "section": "read-a-lamp-needs-a-complete-path"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "resistance-9e0a8b2",
+      "en": "resistance",
+      "zh": "电阻",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "voltage-current-resistance",
+          "section": "read-a-lamp-needs-a-complete-path"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ohm-s-law-5393a0b",
+      "en": "Ohm’s law",
+      "zh": "欧姆定律",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "voltage-current-resistance",
+          "section": "read-read-ohm-s-law-with-its-condition"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "series-circuit-e43b811",
+      "en": "series circuit",
+      "zh": "串联电路",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "basic-electrical-circuits",
+          "section": "read-one-path-or-several-branches"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "parallel-circuit-2c594d9",
+      "en": "parallel circuit",
+      "zh": "并联电路",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "basic-electrical-circuits",
+          "section": "read-one-path-or-several-branches"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "junction-3355657",
+      "en": "junction",
+      "zh": "节点",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "basic-electrical-circuits",
+          "section": "read-one-path-or-several-branches"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "capacitor-93d9545",
+      "en": "capacitor",
+      "zh": "电容器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "basic-electrical-circuits",
+          "section": "read-components-that-store-energy"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "inductor-e459c2c",
+      "en": "inductor",
+      "zh": "电感器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "basic-electrical-circuits",
+          "section": "read-components-that-store-energy"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "direct-current-13d4082",
+      "en": "direct current",
+      "zh": "直流电",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "ac-dc",
+          "section": "read-compare-current-over-time"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "alternating-current-f07cb84",
+      "en": "alternating current",
+      "zh": "交流电",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "ac-dc",
+          "section": "read-compare-current-over-time"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "frequency-a0d5634",
+      "en": "frequency",
+      "zh": "频率",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "ac-dc",
+          "section": "read-compare-current-over-time"
+        },
+        {
+          "article": "pwm-motor-control",
+          "section": "read-change-on-time-without-changing-the-period"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "three-phase-ac-5dbef85",
+      "en": "three-phase AC",
+      "zh": "三相交流电",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "ac-dc",
+          "section": "read-why-three-phases-help-motors"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "magnetic-flux-4cca229",
+      "en": "magnetic flux",
+      "zh": "磁通",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "induction-transformers",
+          "section": "read-move-a-magnet-near-a-coil"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "induced-voltage-c290cae",
+      "en": "induced voltage",
+      "zh": "感应电压",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "induction-transformers",
+          "section": "read-move-a-magnet-near-a-coil"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "lenz-s-law-ba7ac6b",
+      "en": "Lenz’s law",
+      "zh": "楞次定律",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "induction-transformers",
+          "section": "read-move-a-magnet-near-a-coil"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "transformer-75a6d89",
+      "en": "transformer",
+      "zh": "变压器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "induction-transformers",
+          "section": "read-how-a-transformer-uses-the-same-principle"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "stator-d073eff",
+      "en": "stator",
+      "zh": "定子",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "electric-motors-drives",
+          "section": "read-from-electrical-input-to-a-turning-shaft"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "rotor-7079bd0",
+      "en": "rotor",
+      "zh": "转子",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "electric-motors-drives",
+          "section": "read-from-electrical-input-to-a-turning-shaft"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "electric-drive-cc07d21",
+      "en": "electric drive",
+      "zh": "电气驱动",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "electric-motors-drives",
+          "section": "read-match-the-motor-to-the-load"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "relay-89cd45e",
+      "en": "relay",
+      "zh": "继电器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "electric-motors-drives",
+          "section": "read-match-the-motor-to-the-load"
+        },
+        {
+          "article": "transmission-systems",
+          "section": "read-a-command-path-is-different-from-a-power-path"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "link-66feaa7",
+      "en": "link",
+      "zh": "构件",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "mechanisms-pairs",
+          "section": "read-look-inside-a-moving-machine"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "frame-ec5ab0e",
+      "en": "frame",
+      "zh": "机架",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "mechanisms-pairs",
+          "section": "read-look-inside-a-moving-machine"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "kinematic-pair-f974832",
+      "en": "kinematic pair",
+      "zh": "运动副",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "mechanisms-pairs",
+          "section": "read-joints-determine-possible-motion"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "lower-pair-2b114d5",
+      "en": "lower pair",
+      "zh": "低副",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "mechanisms-pairs",
+          "section": "read-joints-determine-possible-motion"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "higher-pair-c74ad4a",
+      "en": "higher pair",
+      "zh": "高副",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "mechanisms-pairs",
+          "section": "read-joints-determine-possible-motion"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "degree-of-freedom-1a53cf4",
+      "en": "degree of freedom",
+      "zh": "自由度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "mechanism-mobility",
+          "section": "read-why-one-input-can-set-a-machine-s-position"
+        },
+        {
+          "article": "robot-structure",
+          "section": "read-describe-motion-at-each-joint"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "constraint-10bff93",
+      "en": "constraint",
+      "zh": "约束",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "mechanism-mobility",
+          "section": "read-use-the-idea-not-a-counting-shortcut"
+        },
+        {
+          "article": "parametric-solid-modeling",
+          "section": "read-keep-design-intent-when-a-dimension-changes"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "configuration-5463a44",
+      "en": "configuration",
+      "zh": "构型",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "mechanism-mobility",
+          "section": "read-why-one-input-can-set-a-machine-s-position"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "four-bar-linkage-a5905ca",
+      "en": "four-bar linkage",
+      "zh": "四杆机构",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "four-bar-linkages",
+          "section": "read-turn-a-rotating-input-into-a-swing"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "crank-87da19b",
+      "en": "crank",
+      "zh": "曲柄",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "four-bar-linkages",
+          "section": "read-turn-a-rotating-input-into-a-swing"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "rocker-2e499c4",
+      "en": "rocker",
+      "zh": "摇杆",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "four-bar-linkages",
+          "section": "read-turn-a-rotating-input-into-a-swing"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "coupler-25b0679",
+      "en": "coupler",
+      "zh": "连杆",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "four-bar-linkages",
+          "section": "read-turn-a-rotating-input-into-a-swing"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "slider-crank-0474a87",
+      "en": "slider-crank",
+      "zh": "曲柄滑块",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "slider-crank",
+          "section": "read-extremes-and-dead-center"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "connecting-rod-bb6b4fe",
+      "en": "connecting rod",
+      "zh": "连杆",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "slider-crank",
+          "section": "read-rotation-becomes-a-straight-reciprocating-path"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "stroke-94c9a2c",
+      "en": "stroke",
+      "zh": "行程",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "slider-crank",
+          "section": "read-rotation-becomes-a-straight-reciprocating-path"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "dead-center-2daf850",
+      "en": "dead center",
+      "zh": "死点",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "slider-crank",
+          "section": "read-extremes-and-dead-center"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "cam-e46fd9d",
+      "en": "cam",
+      "zh": "凸轮",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cam-mechanisms",
+          "section": "read-make-a-follower-pause-on-purpose"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "follower-0eabf4f",
+      "en": "follower",
+      "zh": "从动件",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cam-mechanisms",
+          "section": "read-make-a-follower-pause-on-purpose"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "rise-b9be92c",
+      "en": "rise",
+      "zh": "升程",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cam-mechanisms",
+          "section": "read-rise-dwell-and-return"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "dwell-f6f4ae8",
+      "en": "dwell",
+      "zh": "停歇",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cam-mechanisms",
+          "section": "read-rise-dwell-and-return"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "return-c1c8ff7",
+      "en": "return",
+      "zh": "回程",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cam-mechanisms",
+          "section": "read-rise-dwell-and-return"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "gear-train-ddbe78f",
+      "en": "gear train",
+      "zh": "轮系",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "gear-trains",
+          "section": "read-follow-the-moving-axes"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "fixed-axis-train-97b7303",
+      "en": "fixed-axis train",
+      "zh": "定轴轮系",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "gear-trains",
+          "section": "read-follow-the-moving-axes"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "planetary-train-93701aa",
+      "en": "planetary train",
+      "zh": "行星轮系",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "gear-trains",
+          "section": "read-an-axis-can-travel-too"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "carrier-01c3cd1",
+      "en": "carrier",
+      "zh": "行星架",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "gear-trains",
+          "section": "read-an-axis-can-travel-too"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "engineering-drawing-079cdfb",
+      "en": "engineering drawing",
+      "zh": "工程图纸",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "engineering-drawings",
+          "section": "read-send-a-part-to-a-maker"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "orthographic-projection-8d94989",
+      "en": "orthographic projection",
+      "zh": "正投影",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "engineering-drawings",
+          "section": "read-project-a-three-dimensional-object"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "projection-plane-734c45e",
+      "en": "projection plane",
+      "zh": "投影面",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "engineering-drawings",
+          "section": "read-project-a-three-dimensional-object"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "front-view-eae8872",
+      "en": "front view",
+      "zh": "主视图",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "three-views",
+          "section": "read-one-block-three-directions"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "top-view-2c2fc12",
+      "en": "top view",
+      "zh": "俯视图",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "three-views",
+          "section": "read-one-block-three-directions"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "right-side-view-80f8f9a",
+      "en": "right-side view",
+      "zh": "右视图",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "three-views",
+          "section": "read-one-block-three-directions"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "first-angle-projection-0769b1b",
+      "en": "first-angle projection",
+      "zh": "第一角法",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "three-views",
+          "section": "read-unfolding-changes-placement"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "third-angle-projection-f79d2ea",
+      "en": "third-angle projection",
+      "zh": "第三角法",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "three-views",
+          "section": "read-unfolding-changes-placement"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "prism-349373e",
+      "en": "prism",
+      "zh": "棱柱",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "solids-axonometric",
+          "section": "read-build-the-shape-from-simple-solids"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "composite-solid-c565265",
+      "en": "composite solid",
+      "zh": "组合体",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "solids-axonometric",
+          "section": "read-build-the-shape-from-simple-solids"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "axonometric-drawing-2026c74",
+      "en": "axonometric drawing",
+      "zh": "轴测图",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "solids-axonometric",
+          "section": "read-see-several-faces-at-once"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "visible-line-98e8eba",
+      "en": "visible line",
+      "zh": "可见轮廓线",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "drawing-lines-dimensions",
+          "section": "read-which-edges-can-we-really-see"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "hidden-line-fc6e5f9",
+      "en": "hidden line",
+      "zh": "虚线",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "drawing-lines-dimensions",
+          "section": "read-which-edges-can-we-really-see"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "center-line-eb863f1",
+      "en": "center line",
+      "zh": "中心线",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "drawing-lines-dimensions",
+          "section": "read-which-edges-can-we-really-see"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "dimension-line-8032dc6",
+      "en": "dimension line",
+      "zh": "尺寸线",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "drawing-lines-dimensions",
+          "section": "read-give-a-size-and-a-position"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "sectional-view-808ef71",
+      "en": "sectional view",
+      "zh": "剖视图",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "sectional-views",
+          "section": "read-a-bore-cannot-be-seen-from-outside"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "section-view-f84dad3",
+      "en": "section view",
+      "zh": "断面图",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "sectional-views",
+          "section": "read-separate-the-cut-shape-from-the-view-behind-it"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "cutting-plane-26336e1",
+      "en": "cutting plane",
+      "zh": "剖切面",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "sectional-views",
+          "section": "read-a-bore-cannot-be-seen-from-outside"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "hatching-5e44893",
+      "en": "hatching",
+      "zh": "剖面线",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "sectional-views",
+          "section": "read-a-bore-cannot-be-seen-from-outside"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "detail-view-5af4526",
+      "en": "detail view",
+      "zh": "局部放大图",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "sectional-views",
+          "section": "read-choose-a-view-for-the-actual-difficulty"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "auxiliary-view-0804c39",
+      "en": "auxiliary view",
+      "zh": "辅助视图",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "sectional-views",
+          "section": "read-choose-a-view-for-the-actual-difficulty"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "part-drawing-06a1cae",
+      "en": "part drawing",
+      "zh": "零件图",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "part-drawings-models",
+          "section": "read-one-sleeve-must-be-made-and-checked"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "title-block-94d9e29",
+      "en": "title block",
+      "zh": "标题栏",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "part-drawings-models",
+          "section": "read-one-sleeve-must-be-made-and-checked"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "tolerance-5fdd68c",
+      "en": "tolerance",
+      "zh": "公差",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "part-drawings-models",
+          "section": "read-one-sleeve-must-be-made-and-checked"
+        },
+        {
+          "article": "cad-cam-cae",
+          "section": "read-two-ways-to-communicate-one-design"
+        },
+        {
+          "article": "interchangeability-dimensional-tolerances",
+          "section": "read-separate-the-allowed-range-from-a-deviation"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "surface-roughness-e52c17d",
+      "en": "surface roughness",
+      "zh": "表面粗糙度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "part-drawings-models",
+          "section": "read-geometry-needs-technical-requirements"
+        },
+        {
+          "article": "machining-quality-planning",
+          "section": "read-a-shiny-sleeve-can-still-be-wrong"
+        },
+        {
+          "article": "geometrical-tolerances-roughness",
+          "section": "read-look-closer-at-the-surface"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "solid-model-1518195",
+      "en": "solid model",
+      "zh": "实体模型",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "part-drawings-models",
+          "section": "read-generate-views-then-verify-them"
+        },
+        {
+          "article": "parametric-solid-modeling",
+          "section": "read-a-volume-and-a-skin-describe-different-things"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "revision-c8632ad",
+      "en": "revision",
+      "zh": "修订",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "part-drawings-models",
+          "section": "read-one-sleeve-must-be-made-and-checked"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "assembly-drawing-34cc087",
+      "en": "assembly drawing",
+      "zh": "装配图",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "assembly-drawings-fasteners",
+          "section": "read-many-parts-must-share-one-arrangement"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "parts-list-0909f63",
+      "en": "parts list",
+      "zh": "明细表",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "assembly-drawings-fasteners",
+          "section": "read-many-parts-must-share-one-arrangement"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "external-thread-9036460",
+      "en": "external thread",
+      "zh": "外螺纹",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "assembly-drawings-fasteners",
+          "section": "read-read-a-thread-as-a-connection-feature"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "internal-thread-2541f00",
+      "en": "internal thread",
+      "zh": "内螺纹",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "assembly-drawings-fasteners",
+          "section": "read-read-a-thread-as-a-connection-feature"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "clearance-hole-8cfaf8d",
+      "en": "clearance hole",
+      "zh": "通孔／间隙孔",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "assembly-drawings-fasteners",
+          "section": "read-read-a-thread-as-a-connection-feature"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "hardness-0115603",
+      "en": "hardness",
+      "zh": "硬度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "engineering-materials",
+          "section": "read-a-shaft-and-a-base-do-different-jobs"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "toughness-b87dfae",
+      "en": "toughness",
+      "zh": "韧性",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "engineering-materials",
+          "section": "read-a-shaft-and-a-base-do-different-jobs"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ductility-64e6749",
+      "en": "ductility",
+      "zh": "延性",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "engineering-materials",
+          "section": "read-a-shaft-and-a-base-do-different-jobs"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "grey-cast-iron-85c3293",
+      "en": "grey cast iron",
+      "zh": "灰铸铁",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "engineering-materials",
+          "section": "read-steel-is-not-the-same-as-cast-iron"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "composite-3fad76c",
+      "en": "composite",
+      "zh": "复合材料",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "engineering-materials",
+          "section": "read-choose-among-material-families"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "microstructure-8afb556",
+      "en": "microstructure",
+      "zh": "微观组织",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "microstructure-heat-treatment",
+          "section": "read-the-same-steel-can-have-different-properties"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "grain-c859839",
+      "en": "grain",
+      "zh": "晶粒",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "microstructure-heat-treatment",
+          "section": "read-the-same-steel-can-have-different-properties"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "phase-8c3e660",
+      "en": "phase",
+      "zh": "相",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "microstructure-heat-treatment",
+          "section": "read-the-same-steel-can-have-different-properties"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "austenite-3bfd4a5",
+      "en": "austenite",
+      "zh": "奥氏体",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "microstructure-heat-treatment",
+          "section": "read-a-steel-hardening-route"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "martensite-f3f244f",
+      "en": "martensite",
+      "zh": "马氏体",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "microstructure-heat-treatment",
+          "section": "read-a-steel-hardening-route"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "quenching-377be97",
+      "en": "quenching",
+      "zh": "淬火",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "microstructure-heat-treatment",
+          "section": "read-a-steel-hardening-route"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "tempering-09319fc",
+      "en": "tempering",
+      "zh": "回火",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "microstructure-heat-treatment",
+          "section": "read-a-steel-hardening-route"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "casting-48d0264",
+      "en": "casting",
+      "zh": "铸造",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "forming-joining",
+          "section": "read-get-a-starting-shape-before-finishing-it"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "forging-27f0475",
+      "en": "forging",
+      "zh": "锻造",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "forming-joining",
+          "section": "read-deform-solid-metal-instead-of-melting-it"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "rolling-b312526",
+      "en": "rolling",
+      "zh": "轧制",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "forming-joining",
+          "section": "read-deform-solid-metal-instead-of-melting-it"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "extrusion-8cdfcd2",
+      "en": "extrusion",
+      "zh": "挤压",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "forming-joining",
+          "section": "read-deform-solid-metal-instead-of-melting-it"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "stamping-7612971",
+      "en": "stamping",
+      "zh": "冲压",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "forming-joining",
+          "section": "read-sheet-and-powder-need-different-routes"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "powder-metallurgy-25ee8ae",
+      "en": "powder metallurgy",
+      "zh": "粉末冶金",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "forming-joining",
+          "section": "read-sheet-and-powder-need-different-routes"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "welding-9a38825",
+      "en": "welding",
+      "zh": "焊接",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "forming-joining",
+          "section": "read-join-parts-then-inspect-the-joint"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "heat-affected-zone-85f0c89",
+      "en": "heat-affected zone",
+      "zh": "热影响区",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "forming-joining",
+          "section": "read-join-parts-then-inspect-the-joint"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "machining-5a6b998",
+      "en": "machining",
+      "zh": "机械加工",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "machining-cutting",
+          "section": "read-a-blank-still-has-extra-material"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "machine-tool-f66cf37",
+      "en": "machine tool",
+      "zh": "机床",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "machining-cutting",
+          "section": "read-a-blank-still-has-extra-material"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "workpiece-52fe5f7",
+      "en": "workpiece",
+      "zh": "工件",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "machining-cutting",
+          "section": "read-a-blank-still-has-extra-material"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "chip-ace558a",
+      "en": "chip",
+      "zh": "切屑",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "machining-cutting",
+          "section": "read-a-chip-is-formed-by-deformation"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "rake-face-84136ac",
+      "en": "rake face",
+      "zh": "前刀面",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "machining-cutting",
+          "section": "read-a-chip-is-formed-by-deformation"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "flank-b717f33",
+      "en": "flank",
+      "zh": "后刀面",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "machining-cutting",
+          "section": "read-a-chip-is-formed-by-deformation"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "fixture-327c8b4",
+      "en": "fixture",
+      "zh": "夹具",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "machining-cutting",
+          "section": "read-a-blank-still-has-extra-material"
+        },
+        {
+          "article": "cam-toolpaths-post",
+          "section": "read-choose-how-the-tool-can-reach-the-part"
+        },
+        {
+          "article": "workpiece-locating-clamping",
+          "section": "read-locate-first-hold-the-contacts-during-cutting"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "turning-a5cbe92",
+      "en": "turning",
+      "zh": "车削",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "turning-milling",
+          "section": "read-which-body-supplies-the-main-rotation"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "milling-1677b43",
+      "en": "milling",
+      "zh": "铣削",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "turning-milling",
+          "section": "read-which-body-supplies-the-main-rotation"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "cutting-speed-72bd47e",
+      "en": "cutting speed",
+      "zh": "切削速度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "turning-milling",
+          "section": "read-keep-the-three-cutting-quantities-separate"
+        },
+        {
+          "article": "cnc-process-planning",
+          "section": "read-select-tools-and-parameters-for-the-conditions"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "feed-per-revolution-5fa7dec",
+      "en": "feed per revolution",
+      "zh": "每转进给量",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "turning-milling",
+          "section": "read-keep-the-three-cutting-quantities-separate"
+        },
+        {
+          "article": "cnc-process-planning",
+          "section": "read-select-tools-and-parameters-for-the-conditions"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "feed-rate-a518c20",
+      "en": "feed rate",
+      "zh": "进给速度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "turning-milling",
+          "section": "read-keep-the-three-cutting-quantities-separate"
+        },
+        {
+          "article": "cnc-coordinates-programs",
+          "section": "read-read-positions-in-a-stated-mode"
+        },
+        {
+          "article": "cnc-process-planning",
+          "section": "read-select-tools-and-parameters-for-the-conditions"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "depth-of-cut-75d4e1b",
+      "en": "depth of cut",
+      "zh": "切削深度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "turning-milling",
+          "section": "read-keep-the-three-cutting-quantities-separate"
+        },
+        {
+          "article": "cnc-process-planning",
+          "section": "read-select-tools-and-parameters-for-the-conditions"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "drilling-1043261",
+      "en": "drilling",
+      "zh": "钻削",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "drilling-grinding",
+          "section": "read-make-a-hole-along-an-axis"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "flute-92e186e",
+      "en": "flute",
+      "zh": "螺旋槽",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "drilling-grinding",
+          "section": "read-make-a-hole-along-an-axis"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "reaming-cca7219",
+      "en": "reaming",
+      "zh": "铰削",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "drilling-grinding",
+          "section": "read-make-a-hole-along-an-axis"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "grinding-df51f69",
+      "en": "grinding",
+      "zh": "磨削",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "drilling-grinding",
+          "section": "read-many-small-edges-can-finish-a-surface"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "abrasive-grain-1131a84",
+      "en": "abrasive grain",
+      "zh": "磨粒",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "drilling-grinding",
+          "section": "read-many-small-edges-can-finish-a-surface"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "dressing-6f3f5d0",
+      "en": "dressing",
+      "zh": "修整",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "drilling-grinding",
+          "section": "read-many-small-edges-can-finish-a-surface"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "machining-accuracy-593c3e5",
+      "en": "machining accuracy",
+      "zh": "加工精度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "machining-quality-planning",
+          "section": "read-a-shiny-sleeve-can-still-be-wrong"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "process-planning-6256bf6",
+      "en": "process planning",
+      "zh": "工艺规划",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "machining-quality-planning",
+          "section": "read-make-a-workable-route"
+        },
+        {
+          "article": "cnc-process-planning",
+          "section": "read-start-with-the-drawing-not-the-program"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "roughing-c5c6917",
+      "en": "roughing",
+      "zh": "粗加工",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "machining-quality-planning",
+          "section": "read-make-a-workable-route"
+        },
+        {
+          "article": "roughing-finishing-inspection",
+          "section": "read-remove-bulk-material-then-approach-the-requirement"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "finishing-3668214",
+      "en": "finishing",
+      "zh": "精加工",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "machining-quality-planning",
+          "section": "read-why-the-result-can-differ-from-a-machine-setting"
+        },
+        {
+          "article": "roughing-finishing-inspection",
+          "section": "read-remove-bulk-material-then-approach-the-requirement"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "datum-22d6ca9",
+      "en": "datum",
+      "zh": "基准",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "machining-quality-planning",
+          "section": "read-make-a-workable-route"
+        },
+        {
+          "article": "workpiece-locating-clamping",
+          "section": "read-where-is-the-required-feature-measured-from"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "setpoint-db1539f",
+      "en": "setpoint",
+      "zh": "设定值",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "control-feedback",
+          "section": "read-a-conveyor-slows-when-a-heavy-object-arrives"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "feedback-6383a1c",
+      "en": "feedback",
+      "zh": "反馈",
+      "aliases": [
+        "反馈控制"
+      ],
+      "locations": [
+        {
+          "article": "control-feedback",
+          "section": "read-a-conveyor-slows-when-a-heavy-object-arrives"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "open-loop-control-9611428",
+      "en": "open-loop control",
+      "zh": "开环控制",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "control-feedback",
+          "section": "read-trace-the-controlled-quantity"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "closed-loop-control-0aaf601",
+      "en": "closed-loop control",
+      "zh": "闭环控制",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "control-feedback",
+          "section": "read-trace-the-controlled-quantity"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "error-7bb052b",
+      "en": "error",
+      "zh": "误差",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "control-feedback",
+          "section": "read-a-conveyor-slows-when-a-heavy-object-arrives"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "disturbance-f10018b",
+      "en": "disturbance",
+      "zh": "扰动",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "control-feedback",
+          "section": "read-a-conveyor-slows-when-a-heavy-object-arrives"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "system-modeling-8cc80b4",
+      "en": "system modeling",
+      "zh": "系统建模",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "control-modeling",
+          "section": "read-why-does-a-motor-take-time-to-speed-up"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "transfer-function-32096ef",
+      "en": "transfer function",
+      "zh": "传递函数",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "control-modeling",
+          "section": "read-describe-dynamics-with-an-input-output-block"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "linear-time-invariant-bf6f8d9",
+      "en": "linear time-invariant",
+      "zh": "线性时不变",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "control-modeling",
+          "section": "read-describe-dynamics-with-an-input-output-block"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "time-constant-aa7e7f2",
+      "en": "time constant",
+      "zh": "时间常数",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "control-modeling",
+          "section": "read-why-does-a-motor-take-time-to-speed-up"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "frequency-response-f80a05e",
+      "en": "frequency response",
+      "zh": "频率响应",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "control-modeling",
+          "section": "read-try-slowly-and-rapidly-changing-commands"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "phase-lag-a04bc32",
+      "en": "phase lag",
+      "zh": "相位滞后",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "control-modeling",
+          "section": "read-try-slowly-and-rapidly-changing-commands"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "transient-response-8769dc2",
+      "en": "transient response",
+      "zh": "暂态响应",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "control-response",
+          "section": "read-a-target-changes-the-machine-follows-over-time"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "steady-state-response-185fdad",
+      "en": "steady-state response",
+      "zh": "稳态响应",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "control-response",
+          "section": "read-a-target-changes-the-machine-follows-over-time"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "overshoot-ef0c683",
+      "en": "overshoot",
+      "zh": "超调",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "control-response",
+          "section": "read-separate-three-performance-questions"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "damping-cbe35be",
+      "en": "damping",
+      "zh": "阻尼",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "control-response",
+          "section": "read-watch-what-a-disturbance-leaves-behind"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "steady-state-error-44be3e6",
+      "en": "steady-state error",
+      "zh": "稳态误差",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "control-response",
+          "section": "read-separate-three-performance-questions"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "proportional-3ca6637",
+      "en": "proportional",
+      "zh": "比例",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "pid-control",
+          "section": "read-correct-what-is-wrong-now-and-what-remains"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "integral-15e5825",
+      "en": "integral",
+      "zh": "积分",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "pid-control",
+          "section": "read-correct-what-is-wrong-now-and-what-remains"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "derivative-5d96a2e",
+      "en": "derivative",
+      "zh": "微分",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "pid-control",
+          "section": "read-correct-what-is-wrong-now-and-what-remains"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "saturation-172669f",
+      "en": "saturation",
+      "zh": "饱和",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "pid-control",
+          "section": "read-real-hardware-changes-the-problem"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "anti-windup-173bf21",
+      "en": "anti-windup",
+      "zh": "抗积分饱和",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "pid-control",
+          "section": "read-real-hardware-changes-the-problem"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "mechanical-transmission-689b553",
+      "en": "mechanical transmission",
+      "zh": "机械传动",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "transmission-systems",
+          "section": "read-one-machine-can-use-three-transmission-methods"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "contactor-fce8163",
+      "en": "contactor",
+      "zh": "接触器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "transmission-systems",
+          "section": "read-a-command-path-is-different-from-a-power-path"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "motor-drive-39d1f7e",
+      "en": "motor drive",
+      "zh": "电机驱动器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "transmission-systems",
+          "section": "read-a-command-path-is-different-from-a-power-path"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "variable-frequency-drive-d85210b",
+      "en": "variable-frequency drive",
+      "zh": "变频驱动器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "transmission-systems",
+          "section": "read-choose-for-the-load-and-the-whole-system"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "slip-9563800",
+      "en": "slip",
+      "zh": "转差",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "transmission-systems",
+          "section": "read-choose-for-the-load-and-the-whole-system"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "pressure-d621b65",
+      "en": "pressure",
+      "zh": "压力",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "fluid-properties-pressure",
+          "section": "read-why-pressure-increases-with-depth"
+        },
+        {
+          "article": "hydraulic-components",
+          "section": "read-a-compact-cylinder-lifts-a-heavy-load"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "flow-rate-1b66c9a",
+      "en": "flow rate",
+      "zh": "流量",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "hydraulic-components",
+          "section": "read-a-compact-cylinder-lifts-a-heavy-load"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "pascal-s-principle-100cbdc",
+      "en": "Pascal’s principle",
+      "zh": "帕斯卡原理",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "hydraulic-components",
+          "section": "read-why-does-piston-area-change-the-force"
+        },
+        {
+          "article": "fluid-properties-pressure",
+          "section": "read-why-pressure-increases-with-depth"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "reservoir-23ec0e5",
+      "en": "reservoir",
+      "zh": "油箱",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "hydraulic-components",
+          "section": "read-a-compact-cylinder-lifts-a-heavy-load"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "cap-end-95e86b2",
+      "en": "cap end",
+      "zh": "无杆腔",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "hydraulic-components",
+          "section": "read-separate-force-from-speed"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "rod-end-d4e9f2a",
+      "en": "rod end",
+      "zh": "有杆腔",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "hydraulic-components",
+          "section": "read-separate-force-from-speed"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "positive-displacement-pump-741c2a7",
+      "en": "positive-displacement pump",
+      "zh": "容积式泵",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "hydraulic-pumps-valves",
+          "section": "read-the-pump-is-not-the-part-pushing-the-load"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "directional-control-valve-9d12f00",
+      "en": "directional control valve",
+      "zh": "方向控制阀",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "hydraulic-pumps-valves",
+          "section": "read-route-limit-and-meter-the-liquid"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "pressure-control-valve-1f0310a",
+      "en": "pressure control valve",
+      "zh": "压力控制阀",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "hydraulic-pumps-valves",
+          "section": "read-route-limit-and-meter-the-liquid"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "flow-control-valve-c22ee0a",
+      "en": "flow-control valve",
+      "zh": "流量控制阀",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "hydraulic-pumps-valves",
+          "section": "read-route-limit-and-meter-the-liquid"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "relief-valve-1274aa1",
+      "en": "relief valve",
+      "zh": "溢流阀",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "hydraulic-pumps-valves",
+          "section": "read-route-limit-and-meter-the-liquid"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "hydraulic-motor-4ea8d80",
+      "en": "hydraulic motor",
+      "zh": "液压马达",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "hydraulic-pumps-valves",
+          "section": "read-choose-linear-or-rotary-output"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "double-acting-cylinder-102c7ed",
+      "en": "double-acting cylinder",
+      "zh": "双作用液压缸",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "basic-hydraulic-circuits",
+          "section": "read-give-both-chambers-a-path"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "supply-9df7db3",
+      "en": "supply",
+      "zh": "供油",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "basic-hydraulic-circuits",
+          "section": "read-give-both-chambers-a-path"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "return-fc76582",
+      "en": "return",
+      "zh": "回油",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "basic-hydraulic-circuits",
+          "section": "read-give-both-chambers-a-path"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "tandem-center-1ea5cb0",
+      "en": "tandem center",
+      "zh": "串联中位",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "basic-hydraulic-circuits",
+          "section": "read-read-the-neutral-state-explicitly"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "pressure-relief-ab33e39",
+      "en": "pressure relief",
+      "zh": "溢流限压",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "basic-hydraulic-circuits",
+          "section": "read-give-both-chambers-a-path"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "mechatronic-system-953e0a3",
+      "en": "mechatronic system",
+      "zh": "机电一体化系统",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "mechatronic-architecture",
+          "section": "read-make-one-useful-machine-from-several-subsystems"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "architecture-1a92789",
+      "en": "architecture",
+      "zh": "系统架构",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "mechatronic-architecture",
+          "section": "read-make-one-useful-machine-from-several-subsystems"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "sequence-control-552b3c4",
+      "en": "sequence control",
+      "zh": "顺序控制",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "mechatronic-architecture",
+          "section": "read-an-event-can-choose-the-next-action"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "speed-regulation-340a6f5",
+      "en": "speed regulation",
+      "zh": "速度调节",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "mechatronic-architecture",
+          "section": "read-regulation-needs-a-measured-controlled-variable"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "subsystem-5841499",
+      "en": "subsystem",
+      "zh": "子系统",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "mechatronic-architecture",
+          "section": "read-regulation-needs-a-measured-controlled-variable"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "sensor-e595236",
+      "en": "sensor",
+      "zh": "传感器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "sensors-actuators",
+          "section": "read-how-does-a-controller-know-an-object-is-there"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "actuator-3768501",
+      "en": "actuator",
+      "zh": "执行器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "sensors-actuators",
+          "section": "read-how-does-a-controller-know-an-object-is-there"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "signal-acquisition-51fd178",
+      "en": "signal acquisition",
+      "zh": "信号采集",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "sensors-actuators",
+          "section": "read-turn-a-signal-into-usable-information"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "signal-processing-e17e0ad",
+      "en": "signal processing",
+      "zh": "信号处理",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "sensors-actuators",
+          "section": "read-turn-a-signal-into-usable-information"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "adc-d5db800",
+      "en": "ADC",
+      "zh": "模数转换器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "signals-conversion",
+          "section": "read-sample-first-then-assign-a-finite-code"
+        },
+        {
+          "article": "sensors-actuators",
+          "section": "read-turn-a-signal-into-usable-information"
+        },
+        {
+          "article": "signal-conditioning",
+          "section": "read-choose-times-then-represent-values"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "sampling-c272f33",
+      "en": "sampling",
+      "zh": "采样",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "signals-conversion",
+          "section": "read-sample-first-then-assign-a-finite-code"
+        },
+        {
+          "article": "sensors-actuators",
+          "section": "read-turn-a-signal-into-usable-information"
+        },
+        {
+          "article": "signal-conditioning",
+          "section": "read-make-a-weak-signal-usable"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "aliasing-e88e932",
+      "en": "aliasing",
+      "zh": "混叠",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "sensors-actuators",
+          "section": "read-turn-a-signal-into-usable-information"
+        },
+        {
+          "article": "signal-conditioning",
+          "section": "read-make-a-weak-signal-usable"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "requirements-a2adbe8",
+      "en": "requirements",
+      "zh": "需求",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "system-integration-design",
+          "section": "read-write-requirements-before-choosing-components"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "interface-dd75620",
+      "en": "interface",
+      "zh": "接口",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "system-integration-design",
+          "section": "read-parts-can-work-alone-and-fail-together"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "system-integration-fc2ff9d",
+      "en": "system integration",
+      "zh": "系统集成",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "system-integration-design",
+          "section": "read-parts-can-work-alone-and-fail-together"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "verification-7d35d67",
+      "en": "verification",
+      "zh": "验证",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "system-integration-design",
+          "section": "read-verify-normal-operation-and-fault-behavior"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "reliability-3f42283",
+      "en": "reliability",
+      "zh": "可靠性",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "system-integration-design",
+          "section": "read-verify-normal-operation-and-fault-behavior"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "safety-b925db5",
+      "en": "safety",
+      "zh": "安全性",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "system-integration-design",
+          "section": "read-verify-normal-operation-and-fault-behavior"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "maintainability-276386f",
+      "en": "maintainability",
+      "zh": "可维护性",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "system-integration-design",
+          "section": "read-write-requirements-before-choosing-components"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "link-5c15ed3",
+      "en": "link",
+      "zh": "连杆／构件",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "robot-structure",
+          "section": "read-describe-motion-at-each-joint"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "joint-47cca65",
+      "en": "joint",
+      "zh": "关节",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "robot-structure",
+          "section": "read-a-tool-that-can-change-its-task"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "revolute-joint-52745aa",
+      "en": "revolute joint",
+      "zh": "转动关节",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "robot-structure",
+          "section": "read-describe-motion-at-each-joint"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "prismatic-joint-fa2e05b",
+      "en": "prismatic joint",
+      "zh": "移动关节",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "robot-structure",
+          "section": "read-describe-motion-at-each-joint"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "scara-a34862e",
+      "en": "SCARA",
+      "zh": "选择顺应性装配机器人",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "robot-structure",
+          "section": "read-choose-a-useful-arrangement"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "workspace-561eae7",
+      "en": "workspace",
+      "zh": "工作空间",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "robot-workspace",
+          "section": "read-can-the-tool-reach-the-part"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "end-effector-772a6f4",
+      "en": "end effector",
+      "zh": "末端执行器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "robot-workspace",
+          "section": "read-the-tool-completes-the-job"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "position-24a18f1",
+      "en": "position",
+      "zh": "位置",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "robot-workspace",
+          "section": "read-can-the-tool-reach-the-part"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "orientation-a7fa2a5",
+      "en": "orientation",
+      "zh": "姿态",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "robot-workspace",
+          "section": "read-position-is-different-from-orientation"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "pose-b0955de",
+      "en": "pose",
+      "zh": "位姿",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "robot-workspace",
+          "section": "read-position-is-different-from-orientation"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "forward-kinematics-415c4c2",
+      "en": "forward kinematics",
+      "zh": "正运动学",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "robot-kinematics",
+          "section": "read-from-joint-angles-to-the-tool"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "inverse-kinematics-72a88fb",
+      "en": "inverse kinematics",
+      "zh": "逆运动学",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "robot-kinematics",
+          "section": "read-from-a-desired-point-back-to-joints"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "path-95e9ee5",
+      "en": "path",
+      "zh": "路径",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "robot-kinematics",
+          "section": "read-add-a-time-schedule"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "trajectory-88abf63",
+      "en": "trajectory",
+      "zh": "轨迹（含时间规律）",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "robot-kinematics",
+          "section": "read-add-a-time-schedule"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "positioning-accuracy-2b4df5d",
+      "en": "positioning accuracy",
+      "zh": "定位精度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "robot-positioning",
+          "section": "read-a-tight-group-may-miss-the-target"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "repeatability-6478235",
+      "en": "repeatability",
+      "zh": "重复定位精度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "robot-positioning",
+          "section": "read-a-tight-group-may-miss-the-target"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "backlash-7962444",
+      "en": "backlash",
+      "zh": "回程间隙",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "robot-positioning",
+          "section": "read-trace-the-physical-causes"
+        },
+        {
+          "article": "cnc-servo-control",
+          "section": "read-ask-where-position-is-measured"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "calibration-7775f70",
+      "en": "calibration",
+      "zh": "校准",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "robot-positioning",
+          "section": "read-trace-the-physical-causes"
+        },
+        {
+          "article": "sensor-performance",
+          "section": "read-compare-with-a-reference-then-interpret-the-error"
+        },
+        {
+          "article": "precision-measuring-instruments",
+          "section": "read-compare-surfaces-and-assess-the-result"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "proximity-sensor-071d724",
+      "en": "proximity sensor",
+      "zh": "接近传感器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "industrial-sensors",
+          "section": "read-detect-presence-or-measure-a-distance"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "displacement-f53096a",
+      "en": "displacement",
+      "zh": "位移",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "industrial-sensors",
+          "section": "read-detect-presence-or-measure-a-distance"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "rotary-encoder-401db3e",
+      "en": "rotary encoder",
+      "zh": "旋转编码器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "industrial-sensors",
+          "section": "read-turn-shaft-motion-into-pulses"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "strain-gauge-3b2f5b4",
+      "en": "strain gauge",
+      "zh": "应变片",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "industrial-sensors",
+          "section": "read-measure-deformation-force-pressure-and-temperature"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "wheatstone-bridge-54c3343",
+      "en": "Wheatstone bridge",
+      "zh": "惠斯通电桥",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "industrial-sensors",
+          "section": "read-measure-deformation-force-pressure-and-temperature"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "load-cell-1c06212",
+      "en": "load cell",
+      "zh": "称重／力传感器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "industrial-sensors",
+          "section": "read-measure-deformation-force-pressure-and-temperature"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "sensitivity-0284502",
+      "en": "sensitivity",
+      "zh": "灵敏度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "sensor-performance",
+          "section": "read-a-larger-signal-change-is-not-always-a-better-measurement"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "range-d34db2a",
+      "en": "range",
+      "zh": "量程范围",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "sensor-performance",
+          "section": "read-a-larger-signal-change-is-not-always-a-better-measurement"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "resolution-b2aa6e1",
+      "en": "resolution",
+      "zh": "分辨率",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "sensor-performance",
+          "section": "read-separate-resolution-accuracy-and-repeatability"
+        },
+        {
+          "article": "precision-measuring-instruments",
+          "section": "read-compare-surfaces-and-assess-the-result"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "accuracy-87862d4",
+      "en": "accuracy",
+      "zh": "准确度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "sensor-performance",
+          "section": "read-separate-resolution-accuracy-and-repeatability"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "repeatability-37e5123",
+      "en": "repeatability",
+      "zh": "重复性",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "sensor-performance",
+          "section": "read-separate-resolution-accuracy-and-repeatability"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "systematic-error-e744b8c",
+      "en": "systematic error",
+      "zh": "系统误差",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "sensor-performance",
+          "section": "read-compare-with-a-reference-then-interpret-the-error"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "random-error-20b98a8",
+      "en": "random error",
+      "zh": "随机误差",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "sensor-performance",
+          "section": "read-compare-with-a-reference-then-interpret-the-error"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "signal-conditioning-e94eaad",
+      "en": "signal conditioning",
+      "zh": "信号调理",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "signal-conditioning",
+          "section": "read-make-a-weak-signal-usable"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "quantization-771e439",
+      "en": "quantization",
+      "zh": "量化",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "signal-conditioning",
+          "section": "read-choose-times-then-represent-values"
+        },
+        {
+          "article": "signals-conversion",
+          "section": "read-sample-first-then-assign-a-finite-code"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "condition-monitoring-d8a5ef7",
+      "en": "condition monitoring",
+      "zh": "状态监测",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "signal-conditioning",
+          "section": "read-turn-readings-into-useful-monitoring"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "microcontroller-17fb1d8",
+      "en": "microcontroller",
+      "zh": "微控制器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "microcontrollers-io",
+          "section": "read-give-a-mechanical-device-a-small-computer"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "processor-acc4503",
+      "en": "processor",
+      "zh": "处理器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "microcontrollers-io",
+          "section": "read-give-a-mechanical-device-a-small-computer"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "memory-6705a5f",
+      "en": "memory",
+      "zh": "存储器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "microcontrollers-io",
+          "section": "read-give-a-mechanical-device-a-small-computer"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "i-o-224cf2a",
+      "en": "I/O",
+      "zh": "输入输出",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "microcontrollers-io",
+          "section": "read-separate-information-from-motor-power"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "timer-528eb70",
+      "en": "timer",
+      "zh": "定时器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "microcontrollers-io",
+          "section": "read-act-at-useful-times"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "interrupt-6aa68e0",
+      "en": "interrupt",
+      "zh": "中断",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "microcontrollers-io",
+          "section": "read-act-at-useful-times"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "latency-a41c5f7",
+      "en": "latency",
+      "zh": "延迟",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "microcontrollers-io",
+          "section": "read-act-at-useful-times"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "analog-signal-a2de6e9",
+      "en": "analog signal",
+      "zh": "模拟信号",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "signals-conversion",
+          "section": "read-represent-a-physical-signal"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "digital-signal-56051e9",
+      "en": "digital signal",
+      "zh": "数字信号",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "signals-conversion",
+          "section": "read-represent-a-physical-signal"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "dac-e3bff83",
+      "en": "DAC",
+      "zh": "数模转换器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "signals-conversion",
+          "section": "read-convert-codes-back-to-an-analog-output"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "bit-af95a7c",
+      "en": "bit",
+      "zh": "位",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "signals-conversion",
+          "section": "read-sample-first-then-assign-a-finite-code"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "pwm-5b6081d",
+      "en": "PWM",
+      "zh": "脉宽调制",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "pwm-motor-control",
+          "section": "read-change-on-time-without-changing-the-period"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "duty-cycle-67c7c00",
+      "en": "duty cycle",
+      "zh": "占空比",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "pwm-motor-control",
+          "section": "read-change-on-time-without-changing-the-period"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "period-6343b58",
+      "en": "period",
+      "zh": "周期",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "pwm-motor-control",
+          "section": "read-change-on-time-without-changing-the-period"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "motor-driver-0143876",
+      "en": "motor driver",
+      "zh": "电机驱动器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "pwm-motor-control",
+          "section": "read-state-what-the-driver-applies-to-the-load"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "back-electromotive-force-c9ba147",
+      "en": "back electromotive force",
+      "zh": "反电动势",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "pwm-motor-control",
+          "section": "read-state-what-the-driver-applies-to-the-load"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "cad-3ab309e",
+      "en": "CAD",
+      "zh": "计算机辅助设计",
+      "aliases": [
+        "computer-aided design"
+      ],
+      "locations": [
+        {
+          "article": "cad-cam-cae",
+          "section": "read-from-an-idea-to-a-manufacturable-part"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "cam-55fd1a9",
+      "en": "CAM",
+      "zh": "计算机辅助制造",
+      "aliases": [
+        "computer-aided manufacturing"
+      ],
+      "locations": [
+        {
+          "article": "cad-cam-cae",
+          "section": "read-from-an-idea-to-a-manufacturable-part"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "cae-af221da",
+      "en": "CAE",
+      "zh": "计算机辅助工程",
+      "aliases": [
+        "computer-aided engineering"
+      ],
+      "locations": [
+        {
+          "article": "cad-cam-cae",
+          "section": "read-from-an-idea-to-a-manufacturable-part"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "3d-model-f731ed1",
+      "en": "3D model",
+      "zh": "三维模型",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cad-cam-cae",
+          "section": "read-two-ways-to-communicate-one-design"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "sketch-1fd66ce",
+      "en": "sketch",
+      "zh": "草图",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "parametric-solid-modeling",
+          "section": "read-build-a-plate-in-consistent-steps"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "extrusion-519eb9d",
+      "en": "extrusion",
+      "zh": "拉伸",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "parametric-solid-modeling",
+          "section": "read-build-a-plate-in-consistent-steps"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "revolution-14ef502",
+      "en": "revolution",
+      "zh": "旋转成形",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "parametric-solid-modeling",
+          "section": "read-build-a-plate-in-consistent-steps"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "parametric-modeling-3dbb538",
+      "en": "parametric modeling",
+      "zh": "参数化建模",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "parametric-solid-modeling",
+          "section": "read-keep-design-intent-when-a-dimension-changes"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "surface-model-19a746c",
+      "en": "surface model",
+      "zh": "曲面模型",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "parametric-solid-modeling",
+          "section": "read-a-volume-and-a-skin-describe-different-things"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "toolpath-b578fab",
+      "en": "toolpath",
+      "zh": "刀具路径",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cam-toolpaths-post",
+          "section": "read-the-tool-center-is-not-always-on-the-part-edge"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "machining-strategy-1c77f06",
+      "en": "machining strategy",
+      "zh": "加工策略",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cam-toolpaths-post",
+          "section": "read-choose-how-the-tool-can-reach-the-part"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "post-processor-07da67e",
+      "en": "post-processor",
+      "zh": "后置处理器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cam-toolpaths-post",
+          "section": "read-translate-the-planned-motion-for-a-controller"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "stock-8a52eb8",
+      "en": "stock",
+      "zh": "毛坯",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cam-toolpaths-post",
+          "section": "read-choose-how-the-tool-can-reach-the-part"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "nc-program-093958a",
+      "en": "NC program",
+      "zh": "数控程序",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cam-toolpaths-post",
+          "section": "read-translate-the-planned-motion-for-a-controller"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "manufacturing-planning-5413750",
+      "en": "manufacturing planning",
+      "zh": "制造规划",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "digital-manufacturing-workflow",
+          "section": "read-define-the-plate-before-planning-the-cut"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "integration-3bc4e6d",
+      "en": "integration",
+      "zh": "集成",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "digital-manufacturing-workflow",
+          "section": "read-convert-a-plan-into-controlled-motion"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "inspection-e556ce4",
+      "en": "inspection",
+      "zh": "检测",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "digital-manufacturing-workflow",
+          "section": "read-close-the-loop-with-inspection"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "nc-7a3fcaf",
+      "en": "NC",
+      "zh": "数字控制",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-machines-systems",
+          "section": "read-repeat-a-planned-machining-motion"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "cnc-5e1495b",
+      "en": "CNC",
+      "zh": "计算机数字控制",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-machines-systems",
+          "section": "read-repeat-a-planned-machining-motion"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "cnc-controller-6e92b35",
+      "en": "CNC controller",
+      "zh": "数控控制器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-machines-systems",
+          "section": "read-follow-the-program-through-the-system"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "drive-system-1afea3e",
+      "en": "drive system",
+      "zh": "驱动系统",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-machines-systems",
+          "section": "read-follow-the-program-through-the-system"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "servo-motor-d687fc3",
+      "en": "servo motor",
+      "zh": "伺服电动机",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-machines-systems",
+          "section": "read-follow-the-program-through-the-system"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "interpolation-2b13d62",
+      "en": "interpolation",
+      "zh": "插补",
+      "aliases": [
+        "数控插补"
+      ],
+      "locations": [
+        {
+          "article": "cnc-machines-systems",
+          "section": "read-separate-geometry-commands-and-physical-response"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "machine-coordinate-system-999e626",
+      "en": "machine coordinate system",
+      "zh": "机床坐标系",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-coordinates-programs",
+          "section": "read-locate-the-part-inside-the-machine"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "workpiece-zero-5828761",
+      "en": "workpiece zero",
+      "zh": "工件零点",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-coordinates-programs",
+          "section": "read-locate-the-part-inside-the-machine"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "offset-e766404",
+      "en": "offset",
+      "zh": "偏置",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-coordinates-programs",
+          "section": "read-locate-the-part-inside-the-machine"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "g-code-dc977af",
+      "en": "G-code",
+      "zh": "G代码",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-coordinates-programs",
+          "section": "read-read-positions-in-a-stated-mode"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "absolute-coordinates-733a22d",
+      "en": "absolute coordinates",
+      "zh": "绝对坐标",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-coordinates-programs",
+          "section": "read-read-positions-in-a-stated-mode"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "linear-interpolation-56da948",
+      "en": "linear interpolation",
+      "zh": "直线插补",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-interpolation",
+          "section": "read-make-two-axes-describe-one-straight-line"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "circular-interpolation-05b652d",
+      "en": "circular interpolation",
+      "zh": "圆弧插补",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-interpolation",
+          "section": "read-follow-a-circle-with-changing-axis-contributions"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "axis-reference-5c0f8a8",
+      "en": "axis reference",
+      "zh": "轴参考值",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-interpolation",
+          "section": "read-references-are-not-measured-tool-positions"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "following-error-05eac27",
+      "en": "following error",
+      "zh": "随动误差",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-interpolation",
+          "section": "read-references-are-not-measured-tool-positions"
+        },
+        {
+          "article": "cnc-servo-control",
+          "section": "read-correction-has-a-sign-and-a-limit"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "servo-drive-d45e046",
+      "en": "servo drive",
+      "zh": "伺服驱动",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-servo-control",
+          "section": "read-compare-the-command-with-a-measurement"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "position-feedback-0b50733",
+      "en": "position feedback",
+      "zh": "位置反馈",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-servo-control",
+          "section": "read-correction-has-a-sign-and-a-limit"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "encoder-4b3f497",
+      "en": "encoder",
+      "zh": "编码器",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-servo-control",
+          "section": "read-ask-where-position-is-measured"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "linear-scale-71c501a",
+      "en": "linear scale",
+      "zh": "直线光栅尺",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-servo-control",
+          "section": "read-ask-where-position-is-measured"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "numerical-method-831cc3a",
+      "en": "numerical method",
+      "zh": "数值方法",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "numerical-methods-errors",
+          "section": "read-why-engineers-calculate-an-approximation"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "approximate-solution-9fbee8a",
+      "en": "approximate solution",
+      "zh": "近似解",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "numerical-methods-errors",
+          "section": "read-why-engineers-calculate-an-approximation"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "truncation-error-5820bed",
+      "en": "truncation error",
+      "zh": "截断误差",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "numerical-methods-errors",
+          "section": "read-separate-sources-of-numerical-error"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "rounding-error-6e888cc",
+      "en": "rounding error",
+      "zh": "舍入误差",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "numerical-methods-errors",
+          "section": "read-separate-sources-of-numerical-error"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "residual-c525729",
+      "en": "residual",
+      "zh": "残差",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "numerical-methods-errors",
+          "section": "read-check-what-a-stopping-rule-actually-proves"
+        },
+        {
+          "article": "interpolation-curve-fitting",
+          "section": "read-describe-a-trend-in-noisy-data"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "tolerance-c4e398d",
+      "en": "tolerance",
+      "zh": "容许误差",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "numerical-methods-errors",
+          "section": "read-check-what-a-stopping-rule-actually-proves"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "iteration-0e5d021",
+      "en": "iteration",
+      "zh": "迭代",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "iteration-convergence",
+          "section": "read-narrow-a-range-that-contains-an-answer"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "bisection-method-8f6afb1",
+      "en": "bisection method",
+      "zh": "二分法",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "iteration-convergence",
+          "section": "read-narrow-a-range-that-contains-an-answer"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "bracket-297a301",
+      "en": "bracket",
+      "zh": "包围区间",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "iteration-convergence",
+          "section": "read-narrow-a-range-that-contains-an-answer"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "convergence-0a02714",
+      "en": "convergence",
+      "zh": "收敛",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "iteration-convergence",
+          "section": "read-convergence-needs-conditions"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "error-bound-4ec9e05",
+      "en": "error bound",
+      "zh": "误差界",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "iteration-convergence",
+          "section": "read-update-by-signs-not-by-decorative-motion"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "interpolation-db1610f",
+      "en": "interpolation",
+      "zh": "插值",
+      "aliases": [
+        "数值插值"
+      ],
+      "locations": [
+        {
+          "article": "interpolation-curve-fitting",
+          "section": "read-estimate-between-measured-values"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "curve-fitting-794b2df",
+      "en": "curve fitting",
+      "zh": "曲线拟合",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "interpolation-curve-fitting",
+          "section": "read-describe-a-trend-in-noisy-data"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "least-squares-48dac59",
+      "en": "least squares",
+      "zh": "最小二乘",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "interpolation-curve-fitting",
+          "section": "read-describe-a-trend-in-noisy-data"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "extrapolation-60383e5",
+      "en": "extrapolation",
+      "zh": "外推",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "interpolation-curve-fitting",
+          "section": "read-estimate-between-measured-values"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "design-variable-3a7a411",
+      "en": "design variable",
+      "zh": "设计变量",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "engineering-optimization",
+          "section": "read-make-a-shaft-lighter-without-losing-its-function"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "objective-function-37a1550",
+      "en": "objective function",
+      "zh": "目标函数",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "engineering-optimization",
+          "section": "read-make-a-shaft-lighter-without-losing-its-function"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "constraint-914e416",
+      "en": "constraint",
+      "zh": "约束条件",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "engineering-optimization",
+          "section": "read-find-the-allowed-side-of-each-limit"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "feasible-region-fa5070c",
+      "en": "feasible region",
+      "zh": "可行区域",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "engineering-optimization",
+          "section": "read-find-the-allowed-side-of-each-limit"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "optimal-solution-366fec9",
+      "en": "optimal solution",
+      "zh": "最优解",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "engineering-optimization",
+          "section": "read-a-best-answer-is-only-as-broad-as-the-model"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "local-optimum-61c6a0f",
+      "en": "local optimum",
+      "zh": "局部最优",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "engineering-optimization",
+          "section": "read-a-best-answer-is-only-as-broad-as-the-model"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "global-optimum-786e17a",
+      "en": "global optimum",
+      "zh": "全局最优",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "engineering-optimization",
+          "section": "read-a-best-answer-is-only-as-broad-as-the-model"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "fluid-7474ce9",
+      "en": "fluid",
+      "zh": "流体",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "fluid-properties-pressure",
+          "section": "read-oil-and-air-can-both-flow"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "density-67aed3c",
+      "en": "density",
+      "zh": "密度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "fluid-properties-pressure",
+          "section": "read-oil-and-air-can-both-flow"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "hydrostatic-pressure-77e72e4",
+      "en": "hydrostatic pressure",
+      "zh": "静水压力",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "fluid-properties-pressure",
+          "section": "read-why-pressure-increases-with-depth"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "viscosity-b10aba3",
+      "en": "viscosity",
+      "zh": "黏度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "fluid-properties-pressure",
+          "section": "read-oil-and-air-can-both-flow"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "volumetric-flow-rate-00b1710",
+      "en": "volumetric flow rate",
+      "zh": "体积流量",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "fluid-flow-regimes",
+          "section": "read-a-fast-stream-is-not-necessarily-a-large-flow-rate"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "mean-velocity-92fbefc",
+      "en": "mean velocity",
+      "zh": "平均流速",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "fluid-flow-regimes",
+          "section": "read-a-fast-stream-is-not-necessarily-a-large-flow-rate"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "laminar-flow-ee9cc45",
+      "en": "laminar flow",
+      "zh": "层流",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "fluid-flow-regimes",
+          "section": "read-orderly-layers-or-irregular-fluctuations"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "turbulent-flow-73c0c5c",
+      "en": "turbulent flow",
+      "zh": "湍流",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "fluid-flow-regimes",
+          "section": "read-orderly-layers-or-irregular-fluctuations"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "reynolds-number-c76a88c",
+      "en": "Reynolds number",
+      "zh": "雷诺数",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "fluid-flow-regimes",
+          "section": "read-compare-inertia-and-viscosity"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "conservation-of-mass-fac3414",
+      "en": "conservation of mass",
+      "zh": "质量守恒",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "continuity-bernoulli",
+          "section": "read-keep-track-of-the-same-mass-flow"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "continuity-equation-28e6fbd",
+      "en": "continuity equation",
+      "zh": "连续性方程",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "continuity-bernoulli",
+          "section": "read-keep-track-of-the-same-mass-flow"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "bernoulli-s-equation-6f5adf3",
+      "en": "Bernoulli’s equation",
+      "zh": "伯努利方程",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "continuity-bernoulli",
+          "section": "read-state-the-conditions-before-comparing-pressure"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "pressure-loss-66b58c6",
+      "en": "pressure loss",
+      "zh": "压力损失",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "continuity-bernoulli",
+          "section": "read-a-real-pipe-converts-mechanical-energy"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "dissipation-c51e6b0",
+      "en": "dissipation",
+      "zh": "耗散",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "continuity-bernoulli",
+          "section": "read-a-real-pipe-converts-mechanical-energy"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "thermodynamic-system-ffb0ef8",
+      "en": "thermodynamic system",
+      "zh": "热力学系统",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "thermodynamics-energy",
+          "section": "read-choose-what-belongs-to-the-system"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "closed-system-1c32ed3",
+      "en": "closed system",
+      "zh": "闭口系统",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "thermodynamics-energy",
+          "section": "read-choose-what-belongs-to-the-system"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "temperature-508169c",
+      "en": "temperature",
+      "zh": "温度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "thermodynamics-energy",
+          "section": "read-choose-what-belongs-to-the-system"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "heat-7606ab9",
+      "en": "heat",
+      "zh": "热量",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "thermodynamics-energy",
+          "section": "read-choose-what-belongs-to-the-system"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "internal-energy-bc61929",
+      "en": "internal energy",
+      "zh": "内能",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "thermodynamics-energy",
+          "section": "read-choose-what-belongs-to-the-system"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "work-e3e4566",
+      "en": "work",
+      "zh": "功",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "thermodynamics-energy",
+          "section": "read-choose-what-belongs-to-the-system"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "first-law-001fa70",
+      "en": "first law",
+      "zh": "第一定律",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "thermodynamics-energy",
+          "section": "read-account-for-energy-crossing-the-boundary"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "conduction-5373948",
+      "en": "conduction",
+      "zh": "热传导",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "heat-transfer-modes",
+          "section": "read-a-hot-bearing-warms-its-housing"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "thermal-conductivity-85bd3f3",
+      "en": "thermal conductivity",
+      "zh": "导热系数",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "heat-transfer-modes",
+          "section": "read-a-hot-bearing-warms-its-housing"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "convection-8835094",
+      "en": "convection",
+      "zh": "热对流",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "heat-transfer-modes",
+          "section": "read-moving-air-carries-energy-away"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "forced-convection-6d689da",
+      "en": "forced convection",
+      "zh": "强制对流",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "heat-transfer-modes",
+          "section": "read-moving-air-carries-energy-away"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "natural-convection-008e8c0",
+      "en": "natural convection",
+      "zh": "自然对流",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "heat-transfer-modes",
+          "section": "read-moving-air-carries-energy-away"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "thermal-radiation-75ed327",
+      "en": "thermal radiation",
+      "zh": "热辐射",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "heat-transfer-modes",
+          "section": "read-surfaces-exchange-energy-even-across-a-vacuum"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "heat-engine-2370537",
+      "en": "heat engine",
+      "zh": "热机",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "heat-engines-cooling",
+          "section": "read-only-part-of-cyclic-heat-input-becomes-work"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "thermal-efficiency-32b8f45",
+      "en": "thermal efficiency",
+      "zh": "热效率",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "heat-engines-cooling",
+          "section": "read-only-part-of-cyclic-heat-input-becomes-work"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "second-law-b5e487f",
+      "en": "second law",
+      "zh": "第二定律",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "heat-engines-cooling",
+          "section": "read-energy-conservation-is-not-the-only-rule"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "cooling-system-dbe041a",
+      "en": "cooling system",
+      "zh": "冷却系统",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "heat-engines-cooling",
+          "section": "read-energy-conservation-is-not-the-only-rule"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "heat-rejection-bdd588d",
+      "en": "heat rejection",
+      "zh": "排热",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "heat-engines-cooling",
+          "section": "read-only-part-of-cyclic-heat-input-becomes-work"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "atom-f2981de",
+      "en": "atom",
+      "zh": "原子",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "atoms-bonds-materials",
+          "section": "read-why-a-metal-wire-and-a-plastic-cover-behave-differently"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ion-d0e2e03",
+      "en": "ion",
+      "zh": "离子",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "atoms-bonds-materials",
+          "section": "read-why-a-metal-wire-and-a-plastic-cover-behave-differently"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "molecule-c134ff1",
+      "en": "molecule",
+      "zh": "分子",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "atoms-bonds-materials",
+          "section": "read-why-a-metal-wire-and-a-plastic-cover-behave-differently"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ionic-bond-6f22db6",
+      "en": "ionic bond",
+      "zh": "离子键",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "atoms-bonds-materials",
+          "section": "read-three-useful-bonding-models"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "covalent-bond-17277e9",
+      "en": "covalent bond",
+      "zh": "共价键",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "atoms-bonds-materials",
+          "section": "read-three-useful-bonding-models"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "metallic-bond-b2902bf",
+      "en": "metallic bond",
+      "zh": "金属键",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "atoms-bonds-materials",
+          "section": "read-three-useful-bonding-models"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "polymer-chain-2b0ad73",
+      "en": "polymer chain",
+      "zh": "高分子链",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "atoms-bonds-materials",
+          "section": "read-a-chain-can-change-in-its-service-environment"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "material-degradation-5223f34",
+      "en": "material degradation",
+      "zh": "材料劣化",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "atoms-bonds-materials",
+          "section": "read-a-chain-can-change-in-its-service-environment"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "chemical-reaction-d2c72e8",
+      "en": "chemical reaction",
+      "zh": "化学反应",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "chemical-reactions-rates",
+          "section": "read-new-substances-require-a-rearrangement"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "reactant-59fc0aa",
+      "en": "reactant",
+      "zh": "反应物",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "chemical-reactions-rates",
+          "section": "read-new-substances-require-a-rearrangement"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "product-b41797f",
+      "en": "product",
+      "zh": "生成物",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "chemical-reactions-rates",
+          "section": "read-new-substances-require-a-rearrangement"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "reaction-rate-fb07388",
+      "en": "reaction rate",
+      "zh": "反应速率",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "chemical-reactions-rates",
+          "section": "read-favorable-chemistry-can-still-be-slow"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "activation-energy-b1fb0c3",
+      "en": "activation energy",
+      "zh": "活化能",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "chemical-reactions-rates",
+          "section": "read-favorable-chemistry-can-still-be-slow"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "catalyst-a87ac00",
+      "en": "catalyst",
+      "zh": "催化剂",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "chemical-reactions-rates",
+          "section": "read-favorable-chemistry-can-still-be-slow"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "chemical-equilibrium-c6c3481",
+      "en": "chemical equilibrium",
+      "zh": "化学平衡",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "chemical-reactions-rates",
+          "section": "read-rate-and-final-equilibrium-are-different-questions"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "solution-7bcc63a",
+      "en": "solution",
+      "zh": "溶液",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "solutions-ph",
+          "section": "read-a-coolant-is-more-than-a-liquid-label"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "solute-c358b2a",
+      "en": "solute",
+      "zh": "溶质",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "solutions-ph",
+          "section": "read-a-coolant-is-more-than-a-liquid-label"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "solvent-96db783",
+      "en": "solvent",
+      "zh": "溶剂",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "solutions-ph",
+          "section": "read-a-coolant-is-more-than-a-liquid-label"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "concentration-46156c7",
+      "en": "concentration",
+      "zh": "浓度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "solutions-ph",
+          "section": "read-state-how-much-solute-is-present"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "acid-7342b19",
+      "en": "acid",
+      "zh": "酸",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "solutions-ph",
+          "section": "read-acidity-needs-a-chemical-and-temperature-context"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "base-ca57573",
+      "en": "base",
+      "zh": "碱",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "solutions-ph",
+          "section": "read-acidity-needs-a-chemical-and-temperature-context"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ph-3421cbe",
+      "en": "pH",
+      "zh": "酸碱度指标",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "solutions-ph",
+          "section": "read-acidity-needs-a-chemical-and-temperature-context"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "oxidation-197137c",
+      "en": "oxidation",
+      "zh": "氧化",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "redox-electrochemistry",
+          "section": "read-one-species-loses-electrons-and-another-gains-them"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "reduction-f0705e2",
+      "en": "reduction",
+      "zh": "还原",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "redox-electrochemistry",
+          "section": "read-one-species-loses-electrons-and-another-gains-them"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "electron-transfer-7d8bbcf",
+      "en": "electron transfer",
+      "zh": "电子转移",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "redox-electrochemistry",
+          "section": "read-one-species-loses-electrons-and-another-gains-them"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "anode-f6bc5c9",
+      "en": "anode",
+      "zh": "阳极",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "redox-electrochemistry",
+          "section": "read-define-electrodes-by-reaction-not-a-fixed-sign"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "cathode-c53263a",
+      "en": "cathode",
+      "zh": "阴极",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "redox-electrochemistry",
+          "section": "read-define-electrodes-by-reaction-not-a-fixed-sign"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "electrolyte-2323644",
+      "en": "electrolyte",
+      "zh": "电解质",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "redox-electrochemistry",
+          "section": "read-trace-the-metallic-and-liquid-paths-separately"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "galvanic-cell-9b7b96f",
+      "en": "galvanic cell",
+      "zh": "原电池",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "redox-electrochemistry",
+          "section": "read-trace-the-metallic-and-liquid-paths-separately"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "electrolytic-cell-8ae93b6",
+      "en": "electrolytic cell",
+      "zh": "电解池",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "redox-electrochemistry",
+          "section": "read-define-electrodes-by-reaction-not-a-fixed-sign"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "corrosion-8dc1eac",
+      "en": "corrosion",
+      "zh": "腐蚀",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "metal-corrosion-protection",
+          "section": "read-a-wet-steel-surface-can-form-a-small-cell"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "rusting-4b59b39",
+      "en": "rusting",
+      "zh": "生锈",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "metal-corrosion-protection",
+          "section": "read-a-wet-steel-surface-can-form-a-small-cell"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "electrochemical-corrosion-0c2f2f8",
+      "en": "electrochemical corrosion",
+      "zh": "电化学腐蚀",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "metal-corrosion-protection",
+          "section": "read-a-wet-steel-surface-can-form-a-small-cell"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "galvanic-corrosion-30e05a9",
+      "en": "galvanic corrosion",
+      "zh": "电偶腐蚀",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "metal-corrosion-protection",
+          "section": "read-different-contacting-metals-can-change-the-cell"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "galvanization-b647852",
+      "en": "galvanization",
+      "zh": "镀锌",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "metal-corrosion-protection",
+          "section": "read-different-contacting-metals-can-change-the-cell"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "protective-coating-df6dcbc",
+      "en": "protective coating",
+      "zh": "防护涂层",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "metal-corrosion-protection",
+          "section": "read-protect-the-surface-and-choose-a-compatible-material"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "passivation-cb2d18f",
+      "en": "passivation",
+      "zh": "钝化",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "metal-corrosion-protection",
+          "section": "read-protect-the-surface-and-choose-a-compatible-material"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "interchangeability-2e2f7e3",
+      "en": "interchangeability",
+      "zh": "互换性",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "interchangeability-dimensional-tolerances",
+          "section": "read-why-are-replacement-parts-possible"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "nominal-size-910991d",
+      "en": "nominal size",
+      "zh": "公称尺寸",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "interchangeability-dimensional-tolerances",
+          "section": "read-why-are-replacement-parts-possible"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "actual-size-96f0e61",
+      "en": "actual size",
+      "zh": "实际尺寸",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "interchangeability-dimensional-tolerances",
+          "section": "read-why-are-replacement-parts-possible"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "upper-limit-of-size-cdfa9dd",
+      "en": "upper limit of size",
+      "zh": "最大极限尺寸",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "interchangeability-dimensional-tolerances",
+          "section": "read-separate-the-allowed-range-from-a-deviation"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "lower-limit-of-size-87395d9",
+      "en": "lower limit of size",
+      "zh": "最小极限尺寸",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "interchangeability-dimensional-tolerances",
+          "section": "read-separate-the-allowed-range-from-a-deviation"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "deviation-fddbd8c",
+      "en": "deviation",
+      "zh": "偏差",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "interchangeability-dimensional-tolerances",
+          "section": "read-separate-the-allowed-range-from-a-deviation"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "fit-eba87a0",
+      "en": "fit",
+      "zh": "配合",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "clearance-transition-interference-fits",
+          "section": "read-will-the-shaft-slide-into-the-sleeve"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "clearance-fit-5a0cd78",
+      "en": "clearance fit",
+      "zh": "间隙配合",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "clearance-transition-interference-fits",
+          "section": "read-classify-the-whole-bands-not-one-measured-pair"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "transition-fit-c32a301",
+      "en": "transition fit",
+      "zh": "过渡配合",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "clearance-transition-interference-fits",
+          "section": "read-classify-the-whole-bands-not-one-measured-pair"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "interference-fit-34aa428",
+      "en": "interference fit",
+      "zh": "过盈配合",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "clearance-transition-interference-fits",
+          "section": "read-classify-the-whole-bands-not-one-measured-pair"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "hole-basis-system-6ae6271",
+      "en": "hole-basis system",
+      "zh": "基孔制",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "clearance-transition-interference-fits",
+          "section": "read-keep-one-reference-band"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "shaft-basis-system-c3323ac",
+      "en": "shaft-basis system",
+      "zh": "基轴制",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "clearance-transition-interference-fits",
+          "section": "read-keep-one-reference-band"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "geometrical-tolerance-fb780fc",
+      "en": "geometrical tolerance",
+      "zh": "几何公差",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "geometrical-tolerances-roughness",
+          "section": "read-can-a-part-have-the-right-size-but-the-wrong-shape"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "flatness-1c1a3c5",
+      "en": "flatness",
+      "zh": "平面度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "geometrical-tolerances-roughness",
+          "section": "read-can-a-part-have-the-right-size-but-the-wrong-shape"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "straightness-8c3b901",
+      "en": "straightness",
+      "zh": "直线度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "geometrical-tolerances-roughness",
+          "section": "read-can-a-part-have-the-right-size-but-the-wrong-shape"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "perpendicularity-ce89904",
+      "en": "perpendicularity",
+      "zh": "垂直度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "geometrical-tolerances-roughness",
+          "section": "read-control-orientation-relative-to-a-reference"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "ra-a2fedda",
+      "en": "Ra",
+      "zh": "轮廓算术平均高度",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "geometrical-tolerances-roughness",
+          "section": "read-look-closer-at-the-surface"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "measurement-637b706",
+      "en": "measurement",
+      "zh": "测量",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "precision-measuring-instruments",
+          "section": "read-choose-the-instrument-for-the-feature"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "vernier-caliper-fd38839",
+      "en": "vernier caliper",
+      "zh": "游标卡尺",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "precision-measuring-instruments",
+          "section": "read-choose-the-instrument-for-the-feature"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "micrometer-89eb63b",
+      "en": "micrometer",
+      "zh": "千分尺",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "precision-measuring-instruments",
+          "section": "read-a-screw-converts-rotation-into-a-small-distance"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "dial-indicator-55ace36",
+      "en": "dial indicator",
+      "zh": "百分表",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "precision-measuring-instruments",
+          "section": "read-compare-surfaces-and-assess-the-result"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "measurement-error-7811b97",
+      "en": "measurement error",
+      "zh": "测量误差",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "precision-measuring-instruments",
+          "section": "read-compare-surfaces-and-assess-the-result"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "blank-81886e4",
+      "en": "blank",
+      "zh": "毛坯",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-process-planning",
+          "section": "read-start-with-the-drawing-not-the-program"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "machining-operation-3968049",
+      "en": "machining operation",
+      "zh": "加工工序",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-process-planning",
+          "section": "read-start-with-the-drawing-not-the-program"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "cutting-tool-2fdd2d1",
+      "en": "cutting tool",
+      "zh": "切削刀具",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-process-planning",
+          "section": "read-select-tools-and-parameters-for-the-conditions"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "tool-wear-e49eec8",
+      "en": "tool wear",
+      "zh": "刀具磨损",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "cnc-process-planning",
+          "section": "read-select-tools-and-parameters-for-the-conditions"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "locating-31d1cc5",
+      "en": "locating",
+      "zh": "定位",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "workpiece-locating-clamping",
+          "section": "read-locate-first-hold-the-contacts-during-cutting"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "clamping-23835d5",
+      "en": "clamping",
+      "zh": "夹紧",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "workpiece-locating-clamping",
+          "section": "read-locate-first-hold-the-contacts-during-cutting"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "workholding-05071ed",
+      "en": "workholding",
+      "zh": "工件装夹",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "workpiece-locating-clamping",
+          "section": "read-locate-first-hold-the-contacts-during-cutting"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "machining-allowance-628d53e",
+      "en": "machining allowance",
+      "zh": "加工余量",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "roughing-finishing-inspection",
+          "section": "read-name-the-allowance-direction"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "dimensional-accuracy-b48eb4e",
+      "en": "dimensional accuracy",
+      "zh": "尺寸准确性",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "roughing-finishing-inspection",
+          "section": "read-inspect-the-result-then-decide"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "surface-quality-4f6fa2c",
+      "en": "surface quality",
+      "zh": "表面质量",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "roughing-finishing-inspection",
+          "section": "read-inspect-the-result-then-decide"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "process-inspection-b6ed4dc",
+      "en": "process inspection",
+      "zh": "工序检验",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "roughing-finishing-inspection",
+          "section": "read-inspect-the-result-then-decide"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "stress-amplitude-1030636",
+      "en": "stress amplitude",
+      "zh": "应力幅",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "fatigue-failure",
+          "section": "read-static-and-repeated-loading"
+        }
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "mean-stress-c086724",
+      "en": "mean stress",
+      "zh": "平均应力",
+      "aliases": [],
+      "locations": [
+        {
+          "article": "fatigue-failure",
+          "section": "read-static-and-repeated-loading"
+        }
+      ],
+      "status": "pending"
+    }
+  ]
+}

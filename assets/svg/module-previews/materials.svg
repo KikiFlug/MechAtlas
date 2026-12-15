@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 280" role="img" aria-labelledby="title desc">
+<title id="title">Different material properties / 不同材料性能</title><desc id="desc">Concept preview, not to scale; read the linked article for the full technical diagram. / 概念预览，不按比例；完整教学图解见链接文章。</desc>
+<defs><style>
+text{font-family:Arial,"PingFang SC","Noto Sans SC",sans-serif;fill:#e7eff4}
+.en{font-size:18px;font-weight:600}.zh{font-size:15px;fill:#b0c2ce}.formula{font-size:21px}
+.accent{fill:#e7aa7b}.cyan{fill:#8ccbdc}
+.solid{fill:#25485d;stroke:#8ccbdc;stroke-width:2.5}.outline{fill:none;stroke:#8ccbdc;stroke-width:2.5}
+.moving{fill:#e7aa7b1f;stroke:#e7aa7b;stroke-width:2.5}.joint{fill:#b0c2ce;stroke:#10253b;stroke-width:2}
+.guide{fill:none;stroke:#819eaf;stroke-width:1.5}.dashed{stroke-dasharray:5 5}
+.axis{fill:none;stroke:#b0c2ce;stroke-width:7}.link{fill:none;stroke:#8ccbdc;stroke-width:8}
+.motion-link{fill:none;stroke:#e7aa7b;stroke-width:7}.load{fill:none;stroke:#e7aa7b;stroke-width:2.5}
+.signal{fill:none;stroke:#8ccbdc;stroke-width:2.5}.return{fill:none;stroke:#b0c2ce;stroke-width:2.5}
+</style>
+<marker id="blue-tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#8ccbdc"/></marker>
+<marker id="copper-tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#e7aa7b"/></marker>
+<marker id="grey-tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#b0c2ce"/></marker>
+</defs><rect width="440" height="280" fill="#10253b"/><text x="110" y="28" text-anchor="middle" class="en text" lang="en">Strength</text><text x="110" y="49" text-anchor="middle" class="zh text" lang="zh-CN">强度</text><text x="330" y="28" text-anchor="middle" class="en text" lang="en">Hardness</text><text x="330" y="49" text-anchor="middle" class="zh text" lang="zh-CN">硬度</text><rect x="79" y="78" width="62" height="26" class="solid"/><path d="M77 91H42" class="load" marker-end="url(#copper-tip)"/><path d="M143 91H178" class="load" marker-end="url(#copper-tip)"/><rect x="287" y="94" width="86" height="18" class="solid"/><circle cx="330" cy="78" r="14" class="joint"/><path d="M330 53V61" class="load"/><text x="110" y="158" text-anchor="middle" class="en text" lang="en">Toughness</text><text x="110" y="179" text-anchor="middle" class="zh text" lang="zh-CN">韧性</text><text x="330" y="158" text-anchor="middle" class="en text" lang="en">Ductility</text><text x="330" y="179" text-anchor="middle" class="zh text" lang="zh-CN">延性</text><path d="M66 211H145V239H66Z" class="solid"/><path d="M105 211L115 222 109 231" class="load"/><path d="M277 212H299Q330 224 361 212H383V239H361Q330 227 299 239H277Z" class="solid"/></svg>

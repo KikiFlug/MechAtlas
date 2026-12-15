@@ -195,8 +195,41 @@
     },
     'stress-curve': {
       duration: 7000,
-      html: () => svg(`${label(145,62,'Tensile specimen','拉伸试样')}<path d="M335 295 L690 295 M335 295 L335 100" stroke="#17324a" stroke-width="2"/><path d="M335 295 L410 210 L440 206 Q500 170 555 142 Q600 130 625 153 Q655 195 670 247" fill="none" stroke="#267b9a" stroke-width="4"/><circle id="curve-dot" cx="335" cy="295" r="8" fill="#c85e45"/><path id="specimen" d="M116 130 L174 130 L174 270 L116 270 Z" fill="#a9cbd6" stroke="#17324a" stroke-width="2"/><path id="grips" d="M105 130 L185 130 M105 270 L185 270" stroke="#17324a" stroke-width="5"/><text id="phase-en" x="510" y="82" text-anchor="middle" class="svg-label"></text><text id="phase-zh" x="510" y="102" text-anchor="middle" class="svg-zh"></text>${label(512,337,'Engineering strain →','工程应变 →')}${label(335,75,'Engineering stress ↑','工程应力 ↑','start')}${label(380,386,'Typical ductile metal; qualitative stages','典型延性金属；定性阶段')}`, 'Typical ductile metal tensile test / 典型延性金属拉伸试验'),
-      update: (s,t) => {const pts=[[335,295],[410,210],[440,206],[555,142],[625,153],[670,247]], phases=[['Elastic','弹性'],['Yield','屈服'],['Plastic','塑性'],['Ultimate tensile strength','抗拉强度'],['Necking','颈缩'],['Fracture','断裂']];let u=t*5,i=Math.min(4,Math.floor(u)),f=u-i;const x=pts[i][0]+(pts[i+1][0]-pts[i][0])*f,y=pts[i][1]+(pts[i+1][1]-pts[i][1])*f;s.querySelector('#curve-dot').setAttribute('cx',x);s.querySelector('#curve-dot').setAttribute('cy',y);const height=140+90*t;const top=200-height/2,bottom=200+height/2,neck=Math.max(0,t-.7)*65;let shape=`M116 ${top} L174 ${top} L174 172 Q${174-neck} 200 174 228 L174 ${bottom} L116 ${bottom} L116 228 Q${116+neck} 200 116 172 Z`;if(t>=.99)shape=`M116 ${top} L174 ${top} L174 181 Q${155-neck/2} 188 145 188 Q${135+neck/2} 188 116 181 Z M116 219 Q${135+neck/2} 212 145 212 Q${155-neck/2} 212 174 219 L174 ${bottom} L116 ${bottom} Z`;s.querySelector('#specimen').setAttribute('d',shape);s.querySelector('#grips').setAttribute('d',`M105 ${top} L185 ${top} M105 ${bottom} L185 ${bottom}`);const p=t<.22?phases[0]:t<.32?phases[1]:t<.7?phases[2]:t<.78?phases[3]:t<.99?phases[4]:phases[5];s.querySelector('#phase-en').textContent=p[0];s.querySelector('#phase-zh').textContent=p[1];}
+      html: () => svg(`${label(145,62,'Tensile specimen','拉伸试样')}<path d="M335 295 L690 295 M335 295 L335 100" stroke="#17324a" stroke-width="2"/><path d="M335 295 L410 210 L440 206 Q500 170 555 142 Q600 130 625 153 Q655 195 670 247" fill="none" stroke="#267b9a" stroke-width="4"/><circle id="curve-dot" cx="335" cy="295" r="8" fill="#c85e45"/><path id="specimen" d="M116 130 L174 130 L174 270 L116 270 Z" fill="#a9cbd6" stroke="#17324a" stroke-width="2"/><path id="grips" d="M105 130 L185 130 M105 270 L185 270" stroke="#17324a" stroke-width="5"/><text id="phase-en" x="510" y="27" text-anchor="middle" class="svg-label"></text><text id="phase-zh" x="510" y="47" text-anchor="middle" class="svg-zh"></text>${label(512,337,'Engineering strain →','工程应变 →')}${label(335,75,'Engineering stress ↑','工程应力 ↑','start')}${label(380,386,'Typical ductile metal; qualitative stages','典型延性金属；定性阶段')}`, 'Typical ductile metal tensile test / 典型延性金属拉伸试验'),
+      update: (s,t) => {
+        // Follow the two lines and three quadratic segments in the drawing.
+        // On the second quadratic, y = 142 - 24u + 35u² is smallest at u = 12/35.
+        const peak = 12/35;
+        const segments = [
+          [0, .22, [335,295], [372.5,252.5], [410,210]],
+          [.22, .32, [410,210], [425,208], [440,206]],
+          [.32, .58, [440,206], [500,170], [555,142]],
+          [.58, .86, [555,142], [600,130], [625,153]],
+          [.86, 1, [625,153], [655,195], [670,247]]
+        ];
+        const [start,end,a,b,c] = segments.find(seg => t <= seg[1]);
+        let u = (t-start)/(end-start);
+        if (start === .58) {
+          // Hold the maximum while its label is visible.
+          u = t < .68 ? peak*(t-start)/(.68-start) :
+            t <= .76 ? peak : peak+(1-peak)*(t-.76)/(end-.76);
+        }
+        if (t >= .99) u = 1;
+        const [x,y] = a.map((v,i) => (1-u)**2*v + 2*(1-u)*u*b[i] + u*u*c[i]);
+        s.querySelector('#curve-dot').setAttribute('cx',x);
+        s.querySelector('#curve-dot').setAttribute('cy',y);
+        const height = 140 + 90*(x-335)/335;
+        const top = 200-height/2, bottom = 200+height/2, neck = Math.max(0,t-.76)*80;
+        let shape=`M116 ${top} L174 ${top} L174 172 Q${174-neck} 200 174 228 L174 ${bottom} L116 ${bottom} L116 228 Q${116+neck} 200 116 172 Z`;
+        if(t>=.99)shape=`M116 ${top} L174 ${top} L174 181 Q${155-neck/2} 188 145 188 Q${135+neck/2} 188 116 181 Z M116 219 Q${135+neck/2} 212 145 212 Q${155-neck/2} 212 174 219 L174 ${bottom} L116 ${bottom} Z`;
+        s.querySelector('#specimen').setAttribute('d',shape);
+        s.querySelector('#grips').setAttribute('d',`M105 ${top} L185 ${top} M105 ${bottom} L185 ${bottom}`);
+        const phases = [['Elastic','弹性'],['Yield','屈服'],['Plastic','塑性'],
+          ['Ultimate tensile strength','抗拉强度'],['Necking','颈缩'],['Fracture','断裂']];
+        const phase = t < .22 ? 0 : t < .32 ? 1 : t < .68 ? 2 : t <= .76 ? 3 : t < .99 ? 4 : 5;
+        s.querySelector('#phase-en').textContent = phases[phase][0];
+        s.querySelector('#phase-zh').textContent = phases[phase][1];
+      }
     }
   };
   function mount(root) {

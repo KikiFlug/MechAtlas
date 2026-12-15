@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 280" role="img" aria-labelledby="title desc">
+<title id="title">Negative feedback: measured output returns to comparison / 负反馈：测量输出返回比较点</title><desc id="desc">Concept preview, not to scale; read the linked article for the full technical diagram. / 概念预览，不按比例；完整教学图解见链接文章。</desc>
+<defs><style>
+text{font-family:Arial,"PingFang SC","Noto Sans SC",sans-serif;fill:#e7eff4}
+.en{font-size:18px;font-weight:600}.zh{font-size:15px;fill:#b0c2ce}.formula{font-size:21px}
+.accent{fill:#e7aa7b}.cyan{fill:#8ccbdc}
+.solid{fill:#25485d;stroke:#8ccbdc;stroke-width:2.5}.outline{fill:none;stroke:#8ccbdc;stroke-width:2.5}
+.moving{fill:#e7aa7b1f;stroke:#e7aa7b;stroke-width:2.5}.joint{fill:#b0c2ce;stroke:#10253b;stroke-width:2}
+.guide{fill:none;stroke:#819eaf;stroke-width:1.5}.dashed{stroke-dasharray:5 5}
+.axis{fill:none;stroke:#b0c2ce;stroke-width:7}.link{fill:none;stroke:#8ccbdc;stroke-width:8}
+.motion-link{fill:none;stroke:#e7aa7b;stroke-width:7}.load{fill:none;stroke:#e7aa7b;stroke-width:2.5}
+.signal{fill:none;stroke:#8ccbdc;stroke-width:2.5}.return{fill:none;stroke:#b0c2ce;stroke-width:2.5}
+</style>
+<marker id="blue-tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#8ccbdc"/></marker>
+<marker id="copper-tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#e7aa7b"/></marker>
+<marker id="grey-tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#b0c2ce"/></marker>
+</defs><rect width="440" height="280" fill="#10253b"/><text x="39" y="40" text-anchor="middle" class="en text" lang="en">Target</text><text x="39" y="61" text-anchor="middle" class="zh text" lang="zh-CN">目标</text><circle cx="82" cy="116" r="18" class="moving"/><text x="70" y="122" class="formula">+</text><text x="92" y="157" class="formula">−</text><rect x="145" y="86" width="105" height="60" class="solid"/><rect x="288" y="86" width="112" height="60" class="solid"/><path d="M22 116H61" class="signal" marker-end="url(#blue-tip)"/><path d="M101 116H142" class="signal" marker-end="url(#blue-tip)"/><path d="M251 116H284" class="signal" marker-end="url(#blue-tip)"/><path d="M401 116H424" class="signal" marker-end="url(#blue-tip)"/><path d="M414 116V222H82V137" class="signal" marker-end="url(#blue-tip)"/><text x="197.5" y="110" text-anchor="middle" class="en text" lang="en">Controller</text><text x="197.5" y="131" text-anchor="middle" class="zh text" lang="zh-CN">控制器</text><text x="344" y="110" text-anchor="middle" class="en text" lang="en">Plant</text><text x="344" y="131" text-anchor="middle" class="zh text" lang="zh-CN">被控对象</text><text x="252" y="193" text-anchor="middle" class="en text" lang="en">Feedback</text><text x="252" y="214" text-anchor="middle" class="zh text" lang="zh-CN">反馈</text></svg>

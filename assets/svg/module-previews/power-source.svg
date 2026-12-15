@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 280" role="img" aria-labelledby="title desc">
+<title id="title">Motor: stator, rotor and shaft / 电动机：定子、转子与轴</title><desc id="desc">Concept preview, not to scale; read the linked article for the full technical diagram. / 概念预览，不按比例；完整教学图解见链接文章。</desc>
+<defs><style>
+text{font-family:Arial,"PingFang SC","Noto Sans SC",sans-serif;fill:#e7eff4}
+.en{font-size:18px;font-weight:600}.zh{font-size:15px;fill:#b0c2ce}.formula{font-size:21px}
+.accent{fill:#e7aa7b}.cyan{fill:#8ccbdc}
+.solid{fill:#25485d;stroke:#8ccbdc;stroke-width:2.5}.outline{fill:none;stroke:#8ccbdc;stroke-width:2.5}
+.moving{fill:#e7aa7b1f;stroke:#e7aa7b;stroke-width:2.5}.joint{fill:#b0c2ce;stroke:#10253b;stroke-width:2}
+.guide{fill:none;stroke:#819eaf;stroke-width:1.5}.dashed{stroke-dasharray:5 5}
+.axis{fill:none;stroke:#b0c2ce;stroke-width:7}.link{fill:none;stroke:#8ccbdc;stroke-width:8}
+.motion-link{fill:none;stroke:#e7aa7b;stroke-width:7}.load{fill:none;stroke:#e7aa7b;stroke-width:2.5}
+.signal{fill:none;stroke:#8ccbdc;stroke-width:2.5}.return{fill:none;stroke:#b0c2ce;stroke-width:2.5}
+</style>
+<marker id="blue-tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#8ccbdc"/></marker>
+<marker id="copper-tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#e7aa7b"/></marker>
+<marker id="grey-tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#b0c2ce"/></marker>
+</defs><rect width="440" height="280" fill="#10253b"/><circle cx="220" cy="139" r="77" class="solid"/><circle cx="220" cy="139" r="45" class="moving"/><circle cx="220" cy="139" r="13" class="joint"/><path d="M64 84H126L158 100 M371 84H314L257 115 M220 153V218" class="guide"/><text x="64" y="41" text-anchor="middle" class="en text" lang="en">Stator</text><text x="64" y="62" text-anchor="middle" class="zh text" lang="zh-CN">定子</text><text x="371" y="41" text-anchor="middle" class="en accent" lang="en">Rotor</text><text x="371" y="62" text-anchor="middle" class="zh accent" lang="zh-CN">转子</text><text x="220" y="241" text-anchor="middle" class="en text" lang="en">Shaft</text><text x="220" y="262" text-anchor="middle" class="zh text" lang="zh-CN">输出轴</text></svg>

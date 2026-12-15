@@ -1,0 +1,2823 @@
+{
+  "readingPaths": [
+    [
+      "force-moment",
+      "motion-newtons-laws",
+      "work-energy-power",
+      "electric-motors-drives",
+      "power-transmission",
+      "gear-transmission",
+      "shafts-bearings",
+      "mechanical-connections",
+      "friction-wear-lubrication"
+    ],
+    [
+      "voltage-current-resistance",
+      "basic-electrical-circuits",
+      "ac-dc",
+      "induction-transformers",
+      "electric-motors-drives"
+    ],
+    [
+      "force-moment",
+      "static-equilibrium",
+      "load-deformation",
+      "stress-strain",
+      "stress-strain-curve",
+      "bending-torsion",
+      "strength-stiffness-stability",
+      "fatigue-failure",
+      "engineering-optimization"
+    ],
+    [
+      "numerical-methods-errors",
+      "iteration-convergence",
+      "interpolation-curve-fitting",
+      "engineering-optimization"
+    ],
+    [
+      "mechanisms-pairs",
+      "mechanism-mobility",
+      "four-bar-linkages",
+      "slider-crank",
+      "cam-mechanisms",
+      "gear-trains",
+      "robot-structure",
+      "robot-workspace",
+      "robot-kinematics",
+      "robot-positioning"
+    ],
+    [
+      "engineering-materials",
+      "atoms-bonds-materials",
+      "microstructure-heat-treatment",
+      "forming-joining",
+      "machining-cutting",
+      "turning-milling",
+      "drilling-grinding",
+      "machining-quality-planning"
+    ],
+    [
+      "chemical-reactions-rates",
+      "solutions-ph",
+      "redox-electrochemistry",
+      "metal-corrosion-protection",
+      "engineering-materials"
+    ],
+    [
+      "engineering-drawings",
+      "three-views",
+      "solids-axonometric",
+      "sectional-views",
+      "drawing-lines-dimensions",
+      "part-drawings-models",
+      "assembly-drawings-fasteners",
+      "mechanical-connections"
+    ],
+    [
+      "cad-cam-cae",
+      "parametric-solid-modeling",
+      "digital-manufacturing-workflow",
+      "cnc-process-planning",
+      "workpiece-locating-clamping",
+      "cam-toolpaths-post",
+      "cnc-machines-systems",
+      "cnc-coordinates-programs",
+      "cnc-interpolation",
+      "cnc-servo-control",
+      "roughing-finishing-inspection",
+      "machining-quality-planning"
+    ],
+    [
+      "interchangeability-dimensional-tolerances",
+      "clearance-transition-interference-fits",
+      "geometrical-tolerances-roughness",
+      "precision-measuring-instruments"
+    ],
+    [
+      "transmission-systems",
+      "fluid-properties-pressure",
+      "fluid-flow-regimes",
+      "continuity-bernoulli",
+      "hydraulic-components",
+      "hydraulic-pumps-valves",
+      "basic-hydraulic-circuits",
+      "thermodynamics-energy",
+      "heat-transfer-modes",
+      "heat-engines-cooling"
+    ],
+    [
+      "mechatronic-architecture",
+      "industrial-sensors",
+      "sensor-performance",
+      "signal-conditioning",
+      "signals-conversion",
+      "microcontrollers-io",
+      "pwm-motor-control",
+      "sensors-actuators",
+      "control-feedback",
+      "control-modeling",
+      "control-response",
+      "pid-control",
+      "system-integration-design"
+    ]
+  ],
+  "foundation": {
+    "gear-transmission": [
+      "force-moment",
+      "work-energy-power"
+    ],
+    "electric-motors-drives": [
+      "force-moment",
+      "work-energy-power"
+    ],
+    "load-deformation": [
+      "static-equilibrium"
+    ],
+    "stress-strain": [
+      "load-deformation"
+    ],
+    "bending-torsion": [
+      "stress-strain",
+      "force-moment"
+    ],
+    "engineering-materials": [
+      "stress-strain-curve"
+    ],
+    "engineering-optimization": [
+      "strength-stiffness-stability",
+      "numerical-methods-errors"
+    ],
+    "mechanism-mobility": [
+      "mechanisms-pairs"
+    ],
+    "four-bar-linkages": [
+      "mechanism-mobility"
+    ],
+    "slider-crank": [
+      "mechanisms-pairs"
+    ],
+    "cam-mechanisms": [
+      "mechanisms-pairs"
+    ],
+    "robot-kinematics": [
+      "robot-workspace",
+      "control-feedback"
+    ],
+    "robot-positioning": [
+      "sensor-performance",
+      "robot-kinematics"
+    ],
+    "part-drawings-models": [
+      "engineering-drawings",
+      "drawing-lines-dimensions"
+    ],
+    "cad-cam-cae": [
+      "three-views",
+      "sectional-views"
+    ],
+    "cnc-servo-control": [
+      "control-feedback",
+      "control-response"
+    ],
+    "cnc-machines-systems": [
+      "industrial-sensors",
+      "control-feedback"
+    ],
+    "cnc-process-planning": [
+      "part-drawings-models"
+    ],
+    "metal-corrosion-protection": [
+      "redox-electrochemistry"
+    ],
+    "basic-hydraulic-circuits": [
+      "hydraulic-components"
+    ],
+    "hydraulic-components": [
+      "fluid-properties-pressure",
+      "fluid-flow-regimes"
+    ],
+    "control-response": [
+      "control-modeling"
+    ],
+    "pid-control": [
+      "control-response"
+    ],
+    "pwm-motor-control": [
+      "microcontrollers-io"
+    ],
+    "signal-conditioning": [
+      "industrial-sensors"
+    ]
+  },
+  "application": {
+    "work-energy-power": [
+      "gear-transmission"
+    ],
+    "gear-transmission": [
+      "shafts-bearings",
+      "friction-wear-lubrication"
+    ],
+    "static-equilibrium": [
+      "load-deformation"
+    ],
+    "force-moment": [
+      "gear-transmission"
+    ],
+    "stress-strain": [
+      "engineering-optimization"
+    ],
+    "gear-trains": [
+      "power-transmission"
+    ],
+    "robot-kinematics": [
+      "robot-positioning"
+    ],
+    "control-feedback": [
+      "cnc-servo-control",
+      "mechatronic-architecture"
+    ],
+    "signals-conversion": [
+      "pwm-motor-control"
+    ],
+    "sensor-performance": [
+      "robot-positioning"
+    ],
+    "friction-wear-lubrication": [
+      "heat-transfer-modes"
+    ],
+    "heat-engines-cooling": [
+      "basic-hydraulic-circuits"
+    ],
+    "precision-measuring-instruments": [
+      "roughing-finishing-inspection"
+    ],
+    "machining-quality-planning": [
+      "interchangeability-dimensional-tolerances"
+    ],
+    "system-integration-design": [
+      "robot-positioning"
+    ],
+    "engineering-optimization": [
+      "engineering-materials"
+    ],
+    "drawing-lines-dimensions": [
+      "interchangeability-dimensional-tolerances"
+    ]
+  },
+  "compare": [
+    [
+      "cnc-interpolation",
+      "interpolation-curve-fitting"
+    ],
+    [
+      "four-bar-linkages",
+      "slider-crank"
+    ],
+    [
+      "robot-positioning",
+      "sensor-performance"
+    ],
+    [
+      "signal-conditioning",
+      "signals-conversion"
+    ],
+    [
+      "power-transmission",
+      "transmission-systems"
+    ]
+  ],
+  "extra": {
+    "mechanical-design#ask-what-is-torque": [
+      "force-moment#read-why-a-wrench-turns-a-bolt"
+    ],
+    "mechanical-design#ask-why-does-a-shaft-experience-bending-as-well-as-torsion": [
+      "bending-torsion#read-shaft-torsion-and-combined-loading"
+    ],
+    "mechanical-design#ask-why-are-fatigue-and-lubrication-important": [
+      "friction-wear-lubrication#read-contact-and-material-loss"
+    ],
+    "mechanical-design#ask-what-can-lubrication-not-replace": [
+      "friction-wear-lubrication#read-why-lubrication-works"
+    ],
+    "theoretical-mechanics#ask-how-is-work-different-from-power": [
+      "work-energy-power#read-how-fast-does-the-machine-do-the-work"
+    ],
+    "theory-of-machines-and-mechanisms#ask-how-can-rotation-become-oscillation-or-straight-line-motion": [
+      "slider-crank#read-rotation-becomes-a-straight-reciprocating-path"
+    ],
+    "theory-of-machines-and-mechanisms#ask-why-does-the-slider-reverse-direction": [
+      "slider-crank#read-extremes-and-dead-center"
+    ],
+    "theory-of-machines-and-mechanisms#ask-how-can-we-prescribe-another-output-motion": [
+      "gear-trains#read-follow-the-moving-axes"
+    ],
+    "mechanical-drawing-and-digital-representation-part-ii#ask-why-is-nominal-size-alone-not-enough": [
+      "interchangeability-dimensional-tolerances#read-separate-the-allowed-range-from-a-deviation"
+    ],
+    "fundamentals-of-mechanical-manufacturing-technology#ask-why-not-finish-every-surface-immediately": [
+      "roughing-finishing-inspection#read-remove-bulk-material-then-approach-the-requirement"
+    ],
+    "mechanical-electrical-and-hydraulic-transmission-and-control#ask-how-does-a-directional-valve-reverse-a-cylinder": [
+      "basic-hydraulic-circuits#read-reverse-the-connections-not-just-an-arrow"
+    ],
+    "mechanical-electrical-and-hydraulic-transmission-and-control#ask-what-does-pascal-s-principle-tell-us": [
+      "fluid-properties-pressure#read-why-pressure-increases-with-depth"
+    ],
+    "design-of-mechatronic-mechanical-systems#ask-why-does-sampling-time-matter": [
+      "signals-conversion#read-sample-first-then-assign-a-finite-code"
+    ],
+    "design-of-mechatronic-mechanical-systems#ask-can-a-motor-encoder-always-show-actual-belt-speed": [
+      "sensors-actuators#read-how-does-a-controller-know-an-object-is-there"
+    ],
+    "robotics-technology#ask-what-does-a-degree-of-freedom-mean": [
+      "mechanism-mobility#read-why-one-input-can-set-a-machine-s-position"
+    ],
+    "robotics-technology#ask-how-do-we-choose-an-end-effector": [
+      "robot-workspace#read-the-tool-completes-the-job"
+    ],
+    "robotics-technology#ask-how-is-a-trajectory-different-from-a-path": [
+      "robot-kinematics#read-add-a-time-schedule"
+    ],
+    "sensing-and-intelligent-testing-technology#ask-is-sampling-the-same-as-quantization": [
+      "signals-conversion#read-sample-first-then-assign-a-finite-code"
+    ],
+    "microcomputer-control-technology-for-electromechanical-systems#ask-does-an-interrupt-make-the-response-instantaneous": [
+      "microcontrollers-io#read-act-at-useful-times"
+    ],
+    "numerical-control-technology-and-systems#ask-do-the-shown-reference-points-mean-the-machine-stops-at-each-one": [
+      "cnc-interpolation#fig-cnc-linear-coordination"
+    ],
+    "numerical-control-technology-and-systems#ask-how-does-circular-interpolation-differ-from-a-straight-line": [
+      "cnc-interpolation#fig-cnc-circular-coordination"
+    ],
+    "fluid-mechanics-and-fundamentals-of-thermal-engineering#ask-why-is-pressure-greater-deeper-in-a-static-liquid": [
+      "fluid-properties-pressure#read-why-pressure-increases-with-depth"
+    ],
+    "interchangeability-and-technical-measurement#ask-why-is-a-fine-scale-not-enough-for-a-reliable-result": [
+      "precision-measuring-instruments#read-compare-surfaces-and-assess-the-result"
+    ],
+    "numerical-control-machining-processes#ask-why-can-roughing-leave-material-for-finishing": [
+      "roughing-finishing-inspection#read-name-the-allowance-direction"
+    ],
+    "numerical-control-machining-processes#ask-why-inspect-after-the-final-programmed-cut": [
+      "roughing-finishing-inspection#read-inspect-the-result-then-decide"
+    ],
+    "mechanical-drawing-and-digital-representation-part-i#ask-can-one-picture-always-define-a-part-completely": [
+      "engineering-drawings#read-send-a-part-to-a-maker"
+    ],
+    "mechanical-drawing-and-digital-representation-part-i#ask-how-do-the-three-views-match": [
+      "three-views#read-one-block-three-directions"
+    ],
+    "mechanical-drawing-and-digital-representation-part-i#ask-does-the-object-change-between-these-methods": [
+      "three-views#read-unfolding-changes-placement"
+    ],
+    "mechanical-drawing-and-digital-representation-part-i#ask-why-should-we-not-measure-the-printed-line-as-the-required-size": [
+      "drawing-lines-dimensions#read-give-a-size-and-a-position"
+    ],
+    "engineering-chemistry#ask-how-are-atoms-ions-and-molecules-different": [
+      "atoms-bonds-materials#read-why-a-metal-wire-and-a-plastic-cover-behave-differently"
+    ],
+    "engineering-chemistry#ask-do-electrons-make-the-entire-metal-move-when-it-conducts": [
+      "atoms-bonds-materials#read-let-electrons-move-without-moving-the-whole-wire"
+    ],
+    "engineering-chemistry#ask-is-the-anode-always-positive": [
+      "redox-electrochemistry#read-define-electrodes-by-reaction-not-a-fixed-sign"
+    ],
+    "engineering-chemistry#ask-do-electrons-travel-freely-through-the-electrolyte-like-a-metal-wire": [
+      "redox-electrochemistry#read-trace-the-metallic-and-liquid-paths-separately"
+    ],
+    "engineering-chemistry#ask-is-every-metal-corrosion-product-rust": [
+      "metal-corrosion-protection#read-water-and-oxygen-have-different-roles"
+    ],
+    "engineering-chemistry#ask-can-a-damaged-zinc-coating-still-protect-iron": [
+      "metal-corrosion-protection#read-different-contacting-metals-can-change-the-cell"
+    ],
+    "mechanical-drawing-and-digital-representation-part-ii#ask-is-a-section-view-the-same-as-a-sectional-view": [
+      "sectional-views#read-separate-the-cut-shape-from-the-view-behind-it"
+    ],
+    "mechanical-drawing-and-digital-representation-part-ii#ask-does-the-cut-mean-the-real-part-is-broken": [
+      "sectional-views#read-a-bore-cannot-be-seen-from-outside"
+    ],
+    "mechanical-drawing-and-digital-representation-part-ii#ask-how-can-a-bolted-connection-be-read-in-an-assembly": [
+      "assembly-drawings-fasteners#read-read-a-thread-as-a-connection-feature"
+    ],
+    "mechanical-drawing-and-digital-representation-part-ii#ask-does-a-correct-model-guarantee-a-complete-drawing": [
+      "part-drawings-models#read-generate-views-then-verify-them"
+    ],
+    "mechanical-drawing-and-digital-representation-part-ii#ask-should-every-surface-have-the-tightest-requirement": [
+      "part-drawings-models#read-geometry-needs-technical-requirements"
+    ],
+    "theoretical-mechanics#ask-why-is-a-longer-wrench-often-easier-to-use": [
+      "force-moment#read-why-a-wrench-turns-a-bolt"
+    ],
+    "theoretical-mechanics#ask-why-must-we-draw-support-reactions": [
+      "static-equilibrium#read-isolate-the-supported-beam"
+    ],
+    "theoretical-mechanics#ask-can-a-body-have-zero-speed-but-nonzero-acceleration": [
+      "motion-newtons-laws#read-describe-the-motion-first"
+    ],
+    "theory-of-machines-and-mechanisms#ask-what-is-the-difference-between-a-part-and-a-link": [
+      "mechanisms-pairs#read-look-inside-a-moving-machine"
+    ],
+    "theory-of-machines-and-mechanisms#ask-how-do-lower-and-higher-pairs-differ": [
+      "mechanisms-pairs#read-joints-determine-possible-motion"
+    ],
+    "theory-of-machines-and-mechanisms#ask-does-one-degree-of-freedom-mean-constant-output-speed": [
+      "mechanism-mobility#read-use-the-idea-not-a-counting-shortcut"
+    ],
+    "theory-of-machines-and-mechanisms#ask-what-keeps-a-follower-against-a-cam": [
+      "cam-mechanisms#read-rise-dwell-and-return"
+    ],
+    "fundamentals-of-control-engineering-in-mechanical-engineering#ask-why-use-measured-speed-rather-than-the-command-alone": [
+      "control-feedback#read-a-conveyor-slows-when-a-heavy-object-arrives"
+    ],
+    "fundamentals-of-control-engineering-in-mechanical-engineering#ask-can-feedback-remove-every-error": [
+      "control-feedback#read-correction-has-practical-limits"
+    ],
+    "fundamentals-of-control-engineering-in-mechanical-engineering#ask-is-every-system-with-a-sensor-a-closed-loop-regulator": [
+      "control-feedback#read-trace-the-controlled-quantity"
+    ],
+    "fundamentals-of-control-engineering-in-mechanical-engineering#ask-does-a-fast-response-always-have-high-accuracy": [
+      "control-response#read-separate-three-performance-questions"
+    ],
+    "fundamentals-of-control-engineering-in-mechanical-engineering#ask-does-every-oscillation-mean-instability": [
+      "control-response#read-watch-what-a-disturbance-leaves-behind"
+    ],
+    "fundamentals-of-control-engineering-in-mechanical-engineering#ask-can-a-stable-system-still-perform-poorly": [
+      "control-response#read-separate-three-performance-questions"
+    ],
+    "mechanics-of-materials#ask-how-can-we-identify-internal-force-at-a-section": [
+      "load-deformation#read-external-loads-and-internal-response"
+    ],
+    "mechanics-of-materials#ask-when-can-we-use-f-a": [
+      "stress-strain#read-force-per-area-and-relative-change"
+    ],
+    "mechanics-of-materials#ask-what-does-young-s-modulus-tell-us": [
+      "stress-strain-curve#read-reading-the-curve"
+    ],
+    "mechanics-of-materials#ask-why-can-a-shaft-have-both-bending-and-torsion": [
+      "bending-torsion#read-shaft-torsion-and-combined-loading"
+    ],
+    "mechanics-of-materials#ask-why-is-yield-strength-alone-not-enough-for-a-slender-column": [
+      "strength-stiffness-stability#read-buckling-under-compression"
+    ],
+    "engineering-materials-and-forming-technology#ask-are-hardness-and-toughness-the-same": [
+      "engineering-materials#read-a-shaft-and-a-base-do-different-jobs"
+    ],
+    "engineering-materials-and-forming-technology#ask-why-can-a-shaft-and-a-machine-base-use-different-materials": [
+      "engineering-materials#read-a-shaft-and-a-base-do-different-jobs"
+    ],
+    "engineering-materials-and-forming-technology#ask-do-two-pieces-of-the-same-steel-always-have-the-same-properties": [
+      "microstructure-heat-treatment#read-the-same-steel-can-have-different-properties"
+    ],
+    "engineering-materials-and-forming-technology#ask-why-is-quenching-alone-often-not-the-final-step": [
+      "microstructure-heat-treatment#read-a-steel-hardening-route"
+    ],
+    "engineering-materials-and-forming-technology#ask-why-can-a-casting-still-need-machining": [
+      "forming-joining#read-get-a-starting-shape-before-finishing-it"
+    ],
+    "engineering-materials-and-forming-technology#ask-must-forging-always-be-hot": [
+      "forming-joining#read-deform-solid-metal-instead-of-melting-it"
+    ],
+    "fluid-mechanics-and-fundamentals-of-thermal-engineering#ask-why-does-a-smaller-pipe-section-need-higher-mean-velocity-at-fixed-flow": [
+      "continuity-bernoulli#read-keep-track-of-the-same-mass-flow"
+    ],
+    "fluid-mechanics-and-fundamentals-of-thermal-engineering#ask-what-sign-convention-does-u-q-w-use-here": [
+      "thermodynamics-energy#read-account-for-energy-crossing-the-boundary"
+    ],
+    "fluid-mechanics-and-fundamentals-of-thermal-engineering#ask-does-gas-expansion-always-keep-temperature-constant": [
+      "thermodynamics-energy#read-expansion-does-not-specify-a-unique-thermal-process"
+    ],
+    "fluid-mechanics-and-fundamentals-of-thermal-engineering#ask-does-conduction-require-the-solid-to-move": [
+      "heat-transfer-modes#read-a-hot-bearing-warms-its-housing"
+    ],
+    "fluid-mechanics-and-fundamentals-of-thermal-engineering#ask-does-radiation-need-air-between-the-surfaces": [
+      "heat-transfer-modes#read-surfaces-exchange-energy-even-across-a-vacuum"
+    ],
+    "numerical-methods-and-optimization-design#ask-do-more-printed-digits-guarantee-a-reliable-result": [
+      "numerical-methods-errors#read-why-engineers-calculate-an-approximation"
+    ],
+    "numerical-methods-and-optimization-design#ask-can-smaller-steps-always-improve-accuracy": [
+      "numerical-methods-errors#read-separate-sources-of-numerical-error"
+    ],
+    "numerical-methods-and-optimization-design#ask-how-do-we-decide-when-to-stop-bisection": [
+      "iteration-convergence#read-update-by-signs-not-by-decorative-motion"
+    ],
+    "numerical-methods-and-optimization-design#ask-does-every-iterative-rule-converge": [
+      "iteration-convergence#read-convergence-needs-conditions"
+    ],
+    "numerical-methods-and-optimization-design#ask-what-is-a-feasible-region": [
+      "engineering-optimization#read-find-the-allowed-side-of-each-limit"
+    ],
+    "numerical-methods-and-optimization-design#ask-how-does-a-local-optimum-differ-from-a-global-optimum": [
+      "engineering-optimization#read-a-best-answer-is-only-as-broad-as-the-model"
+    ],
+    "mechanical-design#ask-why-is-a-strong-part-not-always-a-good-design": [
+      "strength-stiffness-stability#read-three-design-questions"
+    ],
+    "mechanical-design#ask-how-do-radial-and-axial-loads-differ": [
+      "shafts-bearings#read-bearing-structure-and-load-direction"
+    ],
+    "mechanical-design#ask-what-is-gear-ratio": [
+      "gear-transmission#read-ratio-speed-and-power"
+    ],
+    "mechanical-design#ask-where-can-fatigue-start": [
+      "fatigue-failure#read-concentrations-and-prevention"
+    ],
+    "robotics-technology#ask-can-inverse-kinematics-have-more-than-one-solution": [
+      "robot-kinematics#read-from-a-desired-point-back-to-joints"
+    ],
+    "robotics-technology#ask-can-two-planar-joints-freely-set-the-full-tool-pose": [
+      "robot-kinematics#read-from-a-desired-point-back-to-joints"
+    ],
+    "robotics-technology#ask-can-a-robot-repeat-well-but-miss-the-target": [
+      "robot-positioning#read-a-tight-group-may-miss-the-target"
+    ],
+    "fundamentals-of-electrical-engineering#ask-does-ohm-s-law-describe-every-component": [
+      "voltage-current-resistance#read-read-ohm-s-law-with-its-condition"
+    ],
+    "fundamentals-of-electrical-engineering#ask-why-can-one-open-series-component-stop-the-whole-path": [
+      "basic-electrical-circuits#read-one-path-or-several-branches"
+    ],
+    "fundamentals-of-electrical-engineering#ask-does-an-ac-waveform-always-have-to-be-sinusoidal": [
+      "ac-dc#read-compare-current-over-time"
+    ],
+    "fundamentals-of-electrical-engineering#ask-why-is-a-motor-s-shaft-power-lower-than-its-electrical-input-power": [
+      "electric-motors-drives#read-match-the-motor-to-the-load"
+    ],
+    "fundamentals-of-electrical-engineering#ask-why-does-steady-dc-not-sustain-transformer-action": [
+      "induction-transformers#read-how-a-transformer-uses-the-same-principle"
+    ],
+    "fundamentals-of-electrical-engineering#ask-why-is-motor-speed-alone-insufficient-for-a-lifting-machine": [
+      "electric-motors-drives#read-match-the-motor-to-the-load"
+    ],
+    "fundamentals-of-mechanical-manufacturing-technology#ask-is-a-chip-simply-scraped-off-dust": [
+      "machining-cutting#read-a-chip-is-formed-by-deformation"
+    ],
+    "fundamentals-of-mechanical-manufacturing-technology#ask-what-do-cutting-speed-feed-and-depth-of-cut-mean-in-turning": [
+      "turning-milling#read-keep-the-three-cutting-quantities-separate"
+    ],
+    "fundamentals-of-mechanical-manufacturing-technology#ask-why-is-diameter-change-twice-the-radial-depth-of-cut": [
+      "turning-milling#read-keep-the-three-cutting-quantities-separate"
+    ],
+    "fundamentals-of-mechanical-manufacturing-technology#ask-does-every-milling-tooth-cut-continuously": [
+      "turning-milling#read-which-body-supplies-the-main-rotation"
+    ],
+    "fundamentals-of-mechanical-manufacturing-technology#ask-why-can-the-machine-setting-differ-from-the-finished-size": [
+      "machining-quality-planning#read-why-the-result-can-differ-from-a-machine-setting"
+    ],
+    "sensing-and-intelligent-testing-technology#ask-can-a-single-encoder-channel-tell-rotation-direction": [
+      "industrial-sensors#read-turn-shaft-motion-into-pulses"
+    ],
+    "sensing-and-intelligent-testing-technology#ask-why-does-a-strain-gauge-need-a-measuring-circuit": [
+      "industrial-sensors#read-measure-deformation-force-pressure-and-temperature"
+    ],
+    "sensing-and-intelligent-testing-technology#ask-how-do-systematic-and-random-errors-differ": [
+      "sensor-performance#read-compare-with-a-reference-then-interpret-the-error"
+    ],
+    "sensing-and-intelligent-testing-technology#ask-what-does-calibration-do": [
+      "sensor-performance#read-compare-with-a-reference-then-interpret-the-error"
+    ],
+    "sensing-and-intelligent-testing-technology#ask-does-a-threshold-alarm-prove-a-particular-fault": [
+      "signal-conditioning#read-turn-readings-into-useful-monitoring"
+    ],
+    "interchangeability-and-technical-measurement#ask-is-tolerance-the-error-of-one-manufactured-shaft": [
+      "interchangeability-dimensional-tolerances#read-separate-the-allowed-range-from-a-deviation"
+    ],
+    "interchangeability-and-technical-measurement#ask-why-can-an-acceptable-size-reading-still-be-insufficient": [
+      "geometrical-tolerances-roughness#read-can-a-part-have-the-right-size-but-the-wrong-shape"
+    ],
+    "interchangeability-and-technical-measurement#ask-can-one-pair-with-clearance-belong-to-a-transition-design": [
+      "clearance-transition-interference-fits#read-classify-the-whole-bands-not-one-measured-pair"
+    ],
+    "cad-cam-technology#ask-how-does-changing-a-parameter-update-a-model": [
+      "parametric-solid-modeling#read-keep-design-intent-when-a-dimension-changes"
+    ],
+    "cad-cam-technology#ask-does-a-3d-model-replace-every-drawing-requirement": [
+      "part-drawings-models#read-generate-views-then-verify-them"
+    ],
+    "cad-cam-technology#ask-is-the-tool-center-always-on-the-finished-boundary": [
+      "cam-toolpaths-post#read-the-tool-center-is-not-always-on-the-part-edge"
+    ],
+    "cad-cam-technology#ask-does-a-simulated-toolpath-prove-machining-quality": [
+      "cam-toolpaths-post#read-the-tool-center-is-not-always-on-the-part-edge"
+    ],
+    "cad-cam-technology#ask-can-the-same-post-processor-be-used-for-any-machine": [
+      "cam-toolpaths-post#read-translate-the-planned-motion-for-a-controller"
+    ],
+    "cad-cam-technology#ask-what-must-be-rechecked-after-a-design-change": [
+      "digital-manufacturing-workflow#read-convert-a-plan-into-controlled-motion"
+    ],
+    "mechanical-electrical-and-hydraulic-transmission-and-control#ask-why-might-a-screw-be-useful-in-a-positioning-axis": [
+      "transmission-systems#read-one-machine-can-use-three-transmission-methods"
+    ],
+    "mechanical-electrical-and-hydraulic-transmission-and-control#ask-how-is-a-relay-different-from-a-contactor": [
+      "transmission-systems#read-a-command-path-is-different-from-a-power-path"
+    ],
+    "mechanical-electrical-and-hydraulic-transmission-and-control#ask-does-a-frequency-command-guarantee-exact-motor-speed": [
+      "transmission-systems#read-a-command-path-is-different-from-a-power-path"
+    ],
+    "mechanical-electrical-and-hydraulic-transmission-and-control#ask-why-can-extension-and-retraction-speeds-differ": [
+      "hydraulic-components#read-separate-force-from-speed"
+    ],
+    "microcomputer-control-technology-for-electromechanical-systems#ask-is-a-microcontroller-the-same-as-a-complete-desktop-computer": [
+      "microcontrollers-io#read-give-a-mechanical-device-a-small-computer"
+    ],
+    "microcomputer-control-technology-for-electromechanical-systems#ask-why-do-input-and-output-interfaces-need-matching": [
+      "microcontrollers-io#read-separate-information-from-motor-power"
+    ],
+    "microcomputer-control-technology-for-electromechanical-systems#ask-how-are-sampling-and-quantization-different": [
+      "signals-conversion#read-sample-first-then-assign-a-finite-code"
+    ],
+    "microcomputer-control-technology-for-electromechanical-systems#ask-can-a-microcontroller-pin-directly-power-a-large-motor": [
+      "microcontrollers-io#read-separate-information-from-motor-power"
+    ],
+    "microcomputer-control-technology-for-electromechanical-systems#ask-does-50-duty-mean-exactly-half-motor-speed": [
+      "pwm-motor-control#read-use-feedback-when-speed-must-be-regulated"
+    ],
+    "numerical-control-technology-and-systems#ask-how-do-machine-and-workpiece-coordinates-differ": [
+      "cnc-coordinates-programs#read-locate-the-part-inside-the-machine"
+    ],
+    "numerical-control-technology-and-systems#ask-what-do-g00-g01-g02-and-g03-describe": [
+      "cnc-coordinates-programs#read-read-positions-in-a-stated-mode"
+    ],
+    "numerical-control-technology-and-systems#ask-what-is-following-error": [
+      "cnc-servo-control#read-compare-the-command-with-a-measurement"
+    ],
+    "numerical-control-technology-and-systems#ask-does-every-cnc-machine-use-the-same-position-sensor-arrangement": [
+      "cnc-servo-control#read-ask-where-position-is-measured"
+    ],
+    "design-of-mechatronic-mechanical-systems#ask-is-the-drive-the-same-as-the-motor": [
+      "mechatronic-architecture#read-make-one-useful-machine-from-several-subsystems"
+    ],
+    "design-of-mechatronic-mechanical-systems#ask-why-check-units-and-signal-range-at-the-input": [
+      "system-integration-design#read-parts-can-work-alone-and-fail-together"
+    ],
+    "design-of-mechatronic-mechanical-systems#ask-what-should-happen-if-an-object-jams-or-a-signal-is-lost": [
+      "system-integration-design#read-verify-normal-operation-and-fault-behavior"
+    ],
+    "design-of-mechatronic-mechanical-systems#ask-why-test-interfaces-before-complete-motion": [
+      "system-integration-design#read-verify-normal-operation-and-fault-behavior"
+    ],
+    "numerical-control-machining-processes#ask-should-a-clamp-press-on-an-unsupported-thin-region": [
+      "workpiece-locating-clamping#read-locate-first-hold-the-contacts-during-cutting"
+    ],
+    "numerical-control-machining-processes#ask-why-check-the-reference-after-regripping": [
+      "workpiece-locating-clamping#read-where-is-the-required-feature-measured-from"
+    ]
+  },
+  "supplement": {
+    "static-equilibrium": "theoretical-mechanics#learn-friction"
+  },
+  "coreSections": {
+    "mechanical-drawing-and-digital-representation-part-i": {
+      "learn-projection-of-points-lines-and-planes": [
+        "read-project-a-three-dimensional-object"
+      ],
+      "learn-three-principal-views": [
+        "read-one-block-three-directions"
+      ],
+      "learn-first-angle-and-third-angle-layouts": [
+        "read-unfolding-changes-placement"
+      ],
+      "learn-simple-solids-and-composite-parts": [
+        "read-build-the-shape-from-simple-solids"
+      ],
+      "learn-axonometric-view": [
+        "read-see-several-faces-at-once"
+      ],
+      "learn-visible-hidden-and-center-lines": [
+        "read-which-edges-can-we-really-see"
+      ],
+      "learn-size-and-location-dimensions": [
+        "read-give-a-size-and-a-position"
+      ],
+      "learn-drawings-and-digital-tools": [
+        "read-send-a-part-to-a-maker"
+      ]
+    },
+    "engineering-chemistry": {
+      "learn-atomic-structure-and-chemical-bonds": [
+        "read-why-a-metal-wire-and-a-plastic-cover-behave-differently",
+        "read-three-useful-bonding-models"
+      ],
+      "learn-chemical-reactions-and-reaction-rates": [
+        "read-new-substances-require-a-rearrangement"
+      ],
+      "learn-solutions-acids-bases-and-ph": [
+        "read-a-coolant-is-more-than-a-liquid-label"
+      ],
+      "learn-redox-and-electrochemistry": [
+        "read-trace-the-metallic-and-liquid-paths-separately"
+      ],
+      "learn-metal-corrosion-and-protection": [
+        "read-a-wet-steel-surface-can-form-a-small-cell"
+      ],
+      "learn-polymer-chemistry-and-durability": [
+        "read-a-chain-can-change-in-its-service-environment"
+      ]
+    },
+    "mechanical-drawing-and-digital-representation-part-ii": {
+      "learn-full-and-half-sectional-views": [
+        "read-a-bore-cannot-be-seen-from-outside"
+      ],
+      "learn-section-views-and-ribs": [
+        "read-separate-the-cut-shape-from-the-view-behind-it"
+      ],
+      "learn-partial-detail-and-auxiliary-views": [
+        "read-choose-a-view-for-the-actual-difficulty"
+      ],
+      "learn-threads-and-fastener-representation": [
+        "read-read-a-thread-as-a-connection-feature"
+      ],
+      "learn-a-part-drawing-for-a-flanged-sleeve": [
+        "read-one-sleeve-must-be-made-and-checked"
+      ],
+      "learn-assembly-structure-and-connections": [
+        "read-many-parts-must-share-one-arrangement"
+      ],
+      "learn-technical-requirements-and-reading-order": [
+        "read-geometry-needs-technical-requirements"
+      ],
+      "learn-from-solid-features-to-checked-drawings": [
+        "read-generate-views-then-verify-them"
+      ]
+    },
+    "theoretical-mechanics": {
+      "learn-statics-kinematics-and-dynamics": [
+        "read-describe-the-motion-first"
+      ],
+      "learn-particles-and-rigid-bodies": [
+        "read-why-a-wrench-turns-a-bolt"
+      ],
+      "learn-force-moment-and-lever-arm": [
+        "read-why-a-wrench-turns-a-bolt"
+      ],
+      "learn-couples": [
+        "read-a-couple-can-turn-without-pushing-sideways"
+      ],
+      "learn-constraints-and-reactions": [
+        "read-isolate-the-supported-beam"
+      ],
+      "learn-free-body-diagrams": [
+        "read-isolate-the-supported-beam"
+      ],
+      "learn-static-equilibrium": [
+        "read-check-both-force-and-moment-balance"
+      ],
+      "learn-friction": [
+        "read-check-both-force-and-moment-balance"
+      ],
+      "learn-translation-and-rotation": [
+        "read-describe-the-motion-first"
+      ],
+      "learn-displacement-velocity-and-acceleration": [
+        "read-describe-the-motion-first"
+      ],
+      "learn-newton-s-laws-and-momentum": [
+        "read-ask-what-changes-the-motion"
+      ],
+      "learn-work-energy-and-power": [
+        "read-why-a-lifting-drum-needs-energy"
+      ]
+    },
+    "theory-of-machines-and-mechanisms": {
+      "learn-parts-links-and-frames": [
+        "read-look-inside-a-moving-machine"
+      ],
+      "learn-kinematic-pairs": [
+        "read-joints-determine-possible-motion"
+      ],
+      "learn-mobility-and-constraints": [
+        "read-why-one-input-can-set-a-machine-s-position"
+      ],
+      "learn-four-bar-types": [
+        "read-turn-a-rotating-input-into-a-swing"
+      ],
+      "learn-dead-center-position": [
+        "read-extremes-and-dead-center"
+      ],
+      "learn-crank-slider-stroke": [
+        "read-rotation-becomes-a-straight-reciprocating-path"
+      ],
+      "learn-cam-motion-program": [
+        "read-rise-dwell-and-return"
+      ],
+      "learn-gear-meshing-and-involutes": [
+        "read-teeth-meshing-and-torque"
+      ],
+      "learn-fixed-axis-and-planetary-trains": [
+        "read-follow-the-moving-axes"
+      ],
+      "learn-mechanism-versus-component-design": [
+        "read-look-inside-a-moving-machine"
+      ]
+    },
+    "fundamentals-of-control-engineering-in-mechanical-engineering": {
+      "learn-control-targets-and-negative-feedback": [
+        "read-a-conveyor-slows-when-a-heavy-object-arrives"
+      ],
+      "learn-open-loop-and-closed-loop-control": [
+        "read-trace-the-controlled-quantity"
+      ],
+      "learn-physical-system-modeling": [
+        "read-why-does-a-motor-take-time-to-speed-up"
+      ],
+      "learn-transfer-functions": [
+        "read-describe-dynamics-with-an-input-output-block"
+      ],
+      "learn-transient-and-steady-state-response": [
+        "read-a-target-changes-the-machine-follows-over-time"
+      ],
+      "learn-stability-and-steady-state-error": [
+        "read-watch-what-a-disturbance-leaves-behind"
+      ],
+      "learn-proportional-integral-and-derivative-control": [
+        "read-correct-what-is-wrong-now-and-what-remains"
+      ],
+      "learn-frequency-response-and-applications": [
+        "read-try-slowly-and-rapidly-changing-commands"
+      ]
+    },
+    "mechanics-of-materials": {
+      "learn-loads-and-internal-forces": [
+        "read-external-loads-and-internal-response"
+      ],
+      "learn-stress-and-strain": [
+        "read-force-per-area-and-relative-change"
+      ],
+      "learn-normal-and-shear-stress": [
+        "read-direction-and-material-response"
+      ],
+      "learn-tension-and-compression": [
+        "read-from-loading-to-deformation"
+      ],
+      "learn-elasticity-plasticity-and-hooke-s-law": [
+        "read-reading-the-curve"
+      ],
+      "learn-stress-strain-curve-and-strengths": [
+        "read-reading-the-curve"
+      ],
+      "learn-shear-and-torsion": [
+        "read-shaft-torsion-and-combined-loading"
+      ],
+      "learn-bending-and-bending-moment": [
+        "read-beam-bending"
+      ],
+      "learn-strength-stiffness-and-stability": [
+        "read-three-design-questions"
+      ],
+      "learn-stress-concentration": [
+        "read-concentrations-and-prevention"
+      ],
+      "learn-column-buckling": [
+        "read-buckling-under-compression"
+      ]
+    },
+    "engineering-materials-and-forming-technology": {
+      "learn-material-families-and-non-ferrous-metals": [
+        "read-choose-among-material-families"
+      ],
+      "learn-steel-and-cast-iron": [
+        "read-steel-is-not-the-same-as-cast-iron"
+      ],
+      "learn-properties-and-material-selection": [
+        "read-a-shaft-and-a-base-do-different-jobs"
+      ],
+      "learn-microstructure-and-heat-treatment": [
+        "read-the-same-steel-can-have-different-properties"
+      ],
+      "learn-casting-and-forging": [
+        "read-get-a-starting-shape-before-finishing-it"
+      ],
+      "learn-rolling-and-extrusion": [
+        "read-deform-solid-metal-instead-of-melting-it"
+      ],
+      "learn-stamping-and-powder-metallurgy": [
+        "read-sheet-and-powder-need-different-routes"
+      ],
+      "learn-welding-and-route-selection": [
+        "read-join-parts-then-inspect-the-joint"
+      ]
+    },
+    "fluid-mechanics-and-fundamentals-of-thermal-engineering": {
+      "learn-fluid-properties-and-pressure": [
+        "read-oil-and-air-can-both-flow"
+      ],
+      "learn-flow-rate-and-flow-regimes": [
+        "read-orderly-layers-or-irregular-fluctuations",
+        "read-compare-inertia-and-viscosity"
+      ],
+      "learn-continuity-bernoulli-and-losses": [
+        "read-keep-track-of-the-same-mass-flow"
+      ],
+      "learn-thermodynamics-and-the-first-law": [
+        "read-choose-what-belongs-to-the-system",
+        "read-account-for-energy-crossing-the-boundary"
+      ],
+      "learn-conduction-convection-and-radiation": [
+        "read-a-hot-bearing-warms-its-housing"
+      ],
+      "learn-heat-engines-and-cooling": [
+        "read-only-part-of-cyclic-heat-input-becomes-work"
+      ]
+    },
+    "numerical-methods-and-optimization-design": {
+      "learn-numerical-computation-and-approximate-solutions": [
+        "read-why-engineers-calculate-an-approximation"
+      ],
+      "learn-error-and-convergence-checks": [
+        "read-separate-sources-of-numerical-error"
+      ],
+      "learn-iterative-methods": [
+        "read-narrow-a-range-that-contains-an-answer"
+      ],
+      "learn-interpolation-and-least-squares-fitting": [
+        "read-estimate-between-measured-values"
+      ],
+      "learn-design-variables-and-objective-functions": [
+        "read-make-a-shaft-lighter-without-losing-its-function"
+      ],
+      "learn-constraints-feasibility-and-optimality": [
+        "read-find-the-allowed-side-of-each-limit",
+        "read-a-best-answer-is-only-as-broad-as-the-model"
+      ]
+    },
+    "mechanical-design": {
+      "learn-design-requirements-and-factor-of-safety": [
+        "read-three-design-questions"
+      ],
+      "learn-strength-and-fatigue-failure": [
+        "read-static-and-repeated-loading"
+      ],
+      "learn-friction-wear-and-lubrication": [
+        "read-contact-and-material-loss"
+      ],
+      "learn-threaded-and-keyed-connections": [
+        "read-threaded-joints"
+      ],
+      "learn-shaft-structure-and-design": [
+        "read-shaft-function-and-loading"
+      ],
+      "learn-rolling-and-sliding-bearings": [
+        "read-bearing-structure-and-load-direction"
+      ],
+      "learn-radial-and-axial-loads": [
+        "read-bearing-structure-and-load-direction"
+      ],
+      "learn-gear-transmission": [
+        "read-teeth-meshing-and-torque"
+      ],
+      "learn-worm-gear-transmission": [
+        "read-worms-couplings-and-clutches"
+      ],
+      "learn-belt-and-chain-drives": [
+        "read-choosing-a-power-path"
+      ],
+      "learn-couplings-and-clutches": [
+        "read-worms-couplings-and-clutches"
+      ],
+      "learn-springs": [
+        "read-shaft-hub-connections-and-springs"
+      ]
+    },
+    "robotics-technology": {
+      "learn-robot-structure-and-classification": [
+        "read-a-tool-that-can-change-its-task"
+      ],
+      "learn-links-joints-and-degrees-of-freedom": [
+        "read-describe-motion-at-each-joint"
+      ],
+      "learn-end-effectors-and-workspace": [
+        "read-can-the-tool-reach-the-part"
+      ],
+      "learn-forward-and-inverse-kinematics": [
+        "read-from-joint-angles-to-the-tool"
+      ],
+      "learn-trajectory-and-motion-control": [
+        "read-add-a-time-schedule"
+      ],
+      "learn-accuracy-and-repeatability": [
+        "read-a-tight-group-may-miss-the-target"
+      ]
+    },
+    "fundamentals-of-electrical-engineering": {
+      "learn-voltage-current-and-resistance": [
+        "read-a-lamp-needs-a-complete-path"
+      ],
+      "learn-ohm-s-law-and-its-limits": [
+        "read-read-ohm-s-law-with-its-condition"
+      ],
+      "learn-series-and-parallel-connections": [
+        "read-one-path-or-several-branches"
+      ],
+      "learn-kirchhoff-s-laws": [
+        "read-one-path-or-several-branches"
+      ],
+      "learn-capacitors-and-inductors": [
+        "read-components-that-store-energy"
+      ],
+      "learn-dc-and-ac": [
+        "read-compare-current-over-time"
+      ],
+      "learn-electrical-power-and-energy": [
+        "read-match-the-motor-to-the-load"
+      ],
+      "learn-electromagnetic-induction": [
+        "read-move-a-magnet-near-a-coil"
+      ],
+      "learn-transformers": [
+        "read-how-a-transformer-uses-the-same-principle"
+      ],
+      "learn-three-phase-ac": [
+        "read-why-three-phases-help-motors"
+      ],
+      "learn-electric-motors-and-drives": [
+        "read-from-electrical-input-to-a-turning-shaft"
+      ],
+      "learn-relays-and-basic-control": [
+        "read-match-the-motor-to-the-load"
+      ]
+    },
+    "fundamentals-of-mechanical-manufacturing-technology": {
+      "learn-manufacturing-route-and-machine-tools": [
+        "read-a-blank-still-has-extra-material"
+      ],
+      "learn-cutting-tools-and-chip-formation": [
+        "read-a-chip-is-formed-by-deformation"
+      ],
+      "learn-cutting-speed-feed-and-depth": [
+        "read-keep-the-three-cutting-quantities-separate"
+      ],
+      "learn-turning-and-milling": [
+        "read-which-body-supplies-the-main-rotation"
+      ],
+      "learn-drilling-and-hole-making": [
+        "read-make-a-hole-along-an-axis"
+      ],
+      "learn-grinding-and-abrasive-action": [
+        "read-many-small-edges-can-finish-a-surface"
+      ],
+      "learn-accuracy-and-surface-quality": [
+        "read-a-shiny-sleeve-can-still-be-wrong"
+      ],
+      "learn-process-planning-and-reference-surfaces": [
+        "read-make-a-workable-route"
+      ]
+    },
+    "sensing-and-intelligent-testing-technology": {
+      "learn-sensors-and-measurement-systems": [
+        "read-how-does-a-controller-know-an-object-is-there"
+      ],
+      "learn-common-sensors-and-working-principles": [
+        "read-detect-presence-or-measure-a-distance"
+      ],
+      "learn-sensitivity-range-and-resolution": [
+        "read-a-larger-signal-change-is-not-always-a-better-measurement"
+      ],
+      "learn-measurement-errors-and-calibration": [
+        "read-compare-with-a-reference-then-interpret-the-error"
+      ],
+      "learn-signal-conditioning-and-acquisition": [
+        "read-make-a-weak-signal-usable"
+      ],
+      "learn-intelligent-measurement-and-monitoring": [
+        "read-turn-readings-into-useful-monitoring"
+      ]
+    },
+    "interchangeability-and-technical-measurement": {
+      "learn-dimensions-tolerances-and-interchangeability": [
+        "read-separate-the-allowed-range-from-a-deviation"
+      ],
+      "learn-hole-and-shaft-fits": [
+        "read-classify-the-whole-bands-not-one-measured-pair",
+        "read-keep-one-reference-band"
+      ],
+      "learn-geometrical-tolerances-and-roughness": [
+        "read-can-a-part-have-the-right-size-but-the-wrong-shape",
+        "read-control-orientation-relative-to-a-reference",
+        "read-look-closer-at-the-surface"
+      ],
+      "learn-technical-measurement-and-instruments": [
+        "read-choose-the-instrument-for-the-feature",
+        "read-a-screw-converts-rotation-into-a-small-distance"
+      ]
+    },
+    "cad-cam-technology": {
+      "learn-cad-cam-and-cae": [
+        "read-from-an-idea-to-a-manufacturable-part"
+      ],
+      "learn-2d-drawings-and-modeling-features": [
+        "read-build-a-plate-in-consistent-steps"
+      ],
+      "learn-parametric-modeling": [
+        "read-keep-design-intent-when-a-dimension-changes"
+      ],
+      "learn-solid-and-surface-models": [
+        "read-a-volume-and-a-skin-describe-different-things"
+      ],
+      "learn-toolpaths-strategy-and-post-processing": [
+        "read-the-tool-center-is-not-always-on-the-part-edge"
+      ],
+      "learn-integrated-cad-cam-workflow": [
+        "read-define-the-plate-before-planning-the-cut"
+      ]
+    },
+    "mechanical-electrical-and-hydraulic-transmission-and-control": {
+      "learn-mechanical-transmission-in-systems": [
+        "read-choosing-a-power-path"
+      ],
+      "learn-motors-relays-and-contactors": [
+        "read-a-command-path-is-different-from-a-power-path"
+      ],
+      "learn-variable-frequency-motor-drives": [
+        "read-a-command-path-is-different-from-a-power-path"
+      ],
+      "learn-hydraulic-pressure-flow-and-pascal-s-principle": [
+        "read-why-does-piston-area-change-the-force"
+      ],
+      "learn-hydraulic-system-layout": [
+        "read-a-compact-cylinder-lifts-a-heavy-load"
+      ],
+      "learn-pumps-cylinders-and-hydraulic-motors": [
+        "read-the-pump-is-not-the-part-pushing-the-load"
+      ],
+      "learn-direction-pressure-and-flow-valves": [
+        "read-route-limit-and-meter-the-liquid"
+      ],
+      "learn-basic-hydraulic-circuits-and-limits": [
+        "read-give-both-chambers-a-path"
+      ]
+    },
+    "microcomputer-control-technology-for-electromechanical-systems": {
+      "learn-microcomputers-and-microcontrollers": [
+        "read-give-a-mechanical-device-a-small-computer"
+      ],
+      "learn-input-and-output-interfaces": [
+        "read-separate-information-from-motor-power"
+      ],
+      "learn-analog-and-digital-signals": [
+        "read-represent-a-physical-signal"
+      ],
+      "learn-sampling-adc-and-dac": [
+        "read-sample-first-then-assign-a-finite-code"
+      ],
+      "learn-timers-and-interrupts": [
+        "read-act-at-useful-times"
+      ],
+      "learn-pwm-and-actuator-control": [
+        "read-state-what-the-driver-applies-to-the-load"
+      ]
+    },
+    "numerical-control-technology-and-systems": {
+      "learn-cnc-technology-and-machine-tools": [
+        "read-repeat-a-planned-machining-motion"
+      ],
+      "learn-cnc-system-architecture": [
+        "read-follow-the-program-through-the-system"
+      ],
+      "learn-machine-and-workpiece-coordinates": [
+        "read-locate-the-part-inside-the-machine"
+      ],
+      "learn-programs-and-g-code": [
+        "read-read-positions-in-a-stated-mode"
+      ],
+      "learn-linear-and-circular-interpolation": [
+        "read-make-two-axes-describe-one-straight-line",
+        "read-follow-a-circle-with-changing-axis-contributions"
+      ],
+      "learn-servo-drives-and-position-feedback": [
+        "read-compare-the-command-with-a-measurement"
+      ]
+    },
+    "design-of-mechatronic-mechanical-systems": {
+      "learn-requirements-and-system-architecture": [
+        "read-make-one-useful-machine-from-several-subsystems"
+      ],
+      "learn-mechanical-and-drive-matching": [
+        "read-choosing-a-power-path"
+      ],
+      "learn-sensors-and-actuators": [
+        "read-how-does-a-controller-know-an-object-is-there"
+      ],
+      "learn-signal-acquisition-and-processing": [
+        "read-turn-a-signal-into-usable-information"
+      ],
+      "learn-sequence-logic-and-feedback-regulation": [
+        "read-regulation-needs-a-measured-controlled-variable"
+      ],
+      "learn-mechanical-electrical-and-information-interfaces": [
+        "read-parts-can-work-alone-and-fail-together"
+      ],
+      "learn-system-integration-and-test-verification": [
+        "read-verify-normal-operation-and-fault-behavior"
+      ],
+      "learn-reliability-safety-and-maintainability": [
+        "read-verify-normal-operation-and-fault-behavior"
+      ]
+    },
+    "numerical-control-machining-processes": {
+      "learn-cnc-process-planning": [
+        "read-start-with-the-drawing-not-the-program",
+        "read-order-operations-around-useful-references"
+      ],
+      "learn-locating-datums-and-clamping": [
+        "read-where-is-the-required-feature-measured-from",
+        "read-locate-first-hold-the-contacts-during-cutting"
+      ],
+      "learn-cutting-tools-and-parameters": [
+        "read-select-tools-and-parameters-for-the-conditions"
+      ],
+      "learn-roughing-finishing-and-quality-control": [
+        "read-remove-bulk-material-then-approach-the-requirement",
+        "read-name-the-allowance-direction",
+        "read-inspect-the-result-then-decide"
+      ]
+    }
+  },
+  "shaftCase": [
+    {
+      "article": "electric-motors-drives",
+      "section": "read-match-the-motor-to-the-load",
+      "en": "What must the motor deliver at the shaft?",
+      "zh": "电机在轴端要提供什么？",
+      "course": "fundamentals-of-electrical-engineering",
+      "bridge": {
+        "en": "Check torque at the required speed. The gear must carry this torque.",
+        "zh": "在要求的转速下核对转矩，再看齿轮如何传递它。"
+      }
+    },
+    {
+      "article": "gear-transmission",
+      "section": "read-teeth-meshing-and-torque",
+      "en": "How does the gear transmit torque?",
+      "zh": "齿轮如何传递转矩？",
+      "course": "theory-of-machines-and-mechanisms",
+      "bridge": {
+        "en": "The tangential tooth force turns the gear. The shaft also carries a sideways load.",
+        "zh": "轮齿的切向力使齿轮转动，轴也承受横向载荷。"
+      }
+    },
+    {
+      "article": "shafts-bearings",
+      "section": "read-shaft-function-and-loading",
+      "en": "How do the bearings share the load?",
+      "zh": "两个轴承如何分担载荷？",
+      "course": "mechanical-design",
+      "bridge": {
+        "en": "The supports share the sideways load. Their positions affect how much the shaft bends.",
+        "zh": "两处支承共同承担横向载荷，支承位置影响轴的挠度。"
+      }
+    },
+    {
+      "article": "bending-torsion",
+      "section": "read-shaft-torsion-and-combined-loading",
+      "en": "Why does the shaft bend as it twists?",
+      "zh": "传动轴为什么会同时弯曲和扭转？",
+      "course": "mechanics-of-materials",
+      "bridge": {
+        "en": "Torque twists the shaft. The sideways force and bearing reactions bend it. Follow one point as it turns.",
+        "zh": "转矩使轴扭转，横向力与轴承反力使轴弯曲。接下来跟踪轴表面的同一个点。"
+      }
+    },
+    {
+      "article": "fatigue-failure",
+      "section": "read-static-and-repeated-loading",
+      "en": "Why can a steady force cause repeated stress?",
+      "zh": "稳定的力为何会引起交变应力？",
+      "course": "mechanics-of-materials",
+      "bridge": {
+        "en": "That point can alternate between tension and compression. Keep fatigue in mind when checking the simpler model below.",
+        "zh": "这个点可能交替受拉和受压。下一步简化模型时，要记住真实轴还需要考虑疲劳。"
+      }
+    },
+    {
+      "article": "engineering-optimization",
+      "section": "read-find-the-allowed-side-of-each-limit",
+      "en": "In pure torsion, which limit sets the diameter?",
+      "zh": "只看纯扭转时，哪项限制决定直径？",
+      "course": "numerical-methods-and-optimization-design",
+      "bridge": {
+        "en": "The 22 mm shaft passes the stress check but twists too far. A gear shaft also needs bending and fatigue checks.",
+        "zh": "算例中直径 22 毫米的轴满足应力限制，扭转角却超限。带齿轮的轴还需校核弯曲与疲劳。"
+      }
+    }
+  ],
+  "shaftPractice": "mechanical-design#ask-why-does-a-shaft-experience-bending-as-well-as-torsion",
+  "caseStudies": [
+    {
+      "id": "shaft",
+      "en": "Transmission shaft",
+      "zh": "传动轴案例",
+      "aliases": [
+        "传动轴",
+        "drive shaft",
+        "弯扭组合"
+      ],
+      "problem": {
+        "en": "Can a shaft be strong enough and still twist too far?",
+        "zh": "传动轴强度足够，为什么还可能扭转过大？"
+      },
+      "recap": {
+        "en": "A gear can bend a shaft while the shaft transmits torque. I would check both stress and deformation. In the simple torsion example, the stress is low enough but the shaft twists too far. A rotating shaft also needs a fatigue check.",
+        "zh": "轴传递转矩时，齿轮还可能使轴弯曲。我会同时检查应力和变形。在简化的纯扭转算例中，应力符合要求，但扭转角过大。转轴还需要校核疲劳。"
+      }
+    },
+    {
+      "id": "slider",
+      "en": "Slider-crank pump",
+      "zh": "曲柄滑块泵",
+      "aliases": [
+        "机构运动",
+        "滑块换向",
+        "往复泵",
+        "slider crank",
+        "reciprocating pump"
+      ],
+      "problem": {
+        "en": "Why does the slider reverse while the crank keeps turning?",
+        "zh": "曲柄连续转动，滑块为什么会在行程两端换向？"
+      },
+      "practice": "theory-of-machines-and-mechanisms#ask-why-does-the-slider-reverse-direction",
+      "steps": [
+        {
+          "article": "motion-newtons-laws",
+          "section": "read-describe-the-motion-first",
+          "course": "theoretical-mechanics",
+          "en": "Which part rotates and which part slides?",
+          "zh": "哪个构件转动，哪个构件平动？",
+          "bridge": {
+            "en": "The crank rotates about a fixed axis. The slider moves along a line. Look for the parts that guide it.",
+            "zh": "曲柄绕固定轴线转动，滑块沿直线移动。先找出限制滑块运动的结构。"
+          }
+        },
+        {
+          "article": "mechanisms-pairs",
+          "section": "read-joints-determine-possible-motion",
+          "course": "theory-of-machines-and-mechanisms",
+          "en": "What keeps the slider on a straight path?",
+          "zh": "什么使滑块沿直线运动？",
+          "bridge": {
+            "en": "The joints let the rod turn at both ends. The guide only lets the slider move along its axis.",
+            "zh": "连杆两端的铰链允许相对转动，导轨只允许滑块沿导轨轴线移动。"
+          }
+        },
+        {
+          "article": "mechanism-mobility",
+          "section": "read-use-the-idea-not-a-counting-shortcut",
+          "course": "theory-of-machines-and-mechanisms",
+          "en": "Does one input mean constant output speed?",
+          "zh": "一个输入是否意味着输出匀速？",
+          "bridge": {
+            "en": "For a given assembly, the crank angle fixes the slider position. Equal angle changes can give different travel distances.",
+            "zh": "装配分支给定时，曲柄角度决定滑块位置。曲柄转过相同角度，滑块的位移大小却可能不同。"
+          }
+        },
+        {
+          "article": "slider-crank",
+          "section": "read-extremes-and-dead-center",
+          "course": "theory-of-machines-and-mechanisms",
+          "en": "What happens at the end of the stroke?",
+          "zh": "行程端点发生了什么？",
+          "bridge": {
+            "en": "In the in-line pump, the crank and rod line up. The slider speed reaches zero for an instant and then the slider reverses.",
+            "zh": "对心机构中，曲柄与连杆在端点共线。滑块速度瞬间为零，随后换向。"
+          }
+        }
+      ],
+      "recap": {
+        "en": "The crank turns and the rod moves the slider along a straight guide. The rod has a fixed length. When the crank and rod line up in this pump, the slider reaches the end of its stroke. Its speed is zero for an instant, then it moves back.",
+        "zh": "曲柄旋转，连杆带动滑块沿直导轨移动。连杆长度固定。在这台泵的对心机构中，曲柄和连杆共线时滑块到达行程端点。滑块速度瞬间为零，随后反向移动。"
+      }
+    },
+    {
+      "id": "conveyor",
+      "en": "Conveyor speed control",
+      "zh": "输送带调速",
+      "aliases": [
+        "传送带调速",
+        "传感与控制",
+        "闭环调速",
+        "带速反馈",
+        "belt speed"
+      ],
+      "problem": {
+        "en": "A box arrives. How can we tell if the belt keeps its speed?",
+        "zh": "检测到箱子到达，能说明带速保持稳定吗？"
+      },
+      "practice": "design-of-mechatronic-mechanical-systems#ask-is-object-detection-the-same-as-closed-loop-speed-control",
+      "steps": [
+        {
+          "article": "mechatronic-architecture",
+          "section": "read-an-event-can-choose-the-next-action",
+          "course": "design-of-mechatronic-mechanical-systems",
+          "en": "What does the arrival signal tell us?",
+          "zh": "到达信号说明了什么？",
+          "bridge": {
+            "en": "It tells us when to start the next action. To regulate speed, we also need a speed measurement.",
+            "zh": "到达信号可触发下一步动作。要调节速度，还需要速度测量值。"
+          }
+        },
+        {
+          "article": "industrial-sensors",
+          "section": "read-turn-shaft-motion-into-pulses",
+          "course": "sensing-and-intelligent-testing-technology",
+          "en": "What does an encoder measure?",
+          "zh": "编码器测到了什么？",
+          "bridge": {
+            "en": "An incremental encoder sends pulses as the shaft turns. Count them over a known time to estimate shaft speed.",
+            "zh": "增量式编码器在轴转动时产生脉冲。在已知时间内计数，可以估算轴转速。"
+          }
+        },
+        {
+          "article": "sensors-actuators",
+          "section": "read-how-does-a-controller-know-an-object-is-there",
+          "course": "sensing-and-intelligent-testing-technology",
+          "en": "What if the belt slips?",
+          "zh": "如果输送带打滑呢？",
+          "bridge": {
+            "en": "The motor can turn while the belt lags. Choose a measurement point that represents the motion we want to control.",
+            "zh": "电机转动时，带的实际运动可能落后。测量位置应能反映希望控制的运动。"
+          }
+        },
+        {
+          "article": "control-feedback",
+          "section": "read-a-conveyor-slows-when-a-heavy-object-arrives",
+          "course": "fundamentals-of-control-engineering-in-mechanical-engineering",
+          "en": "How does the controller detect a drop in speed?",
+          "zh": "控制器如何发现速度下降？",
+          "bridge": {
+            "en": "Compare the measured speed with the target in the same units. The difference guides the correction.",
+            "zh": "用相同单位比较实测速度与目标速度。两者之差为修正提供依据。"
+          }
+        },
+        {
+          "article": "pwm-motor-control",
+          "section": "read-use-feedback-when-speed-must-be-regulated",
+          "course": "microcomputer-control-technology-for-electromechanical-systems",
+          "en": "What changes after the comparison?",
+          "zh": "比较之后调节什么？",
+          "bridge": {
+            "en": "In this drive, the controller changes the duty cycle, the fraction of each period that the signal is on. Measure the speed again to see the effect.",
+            "zh": "在这种驱动中，控制器调整占空比，即每个周期内信号导通的时间比例。再次测量速度，就能看到调节效果。"
+          }
+        }
+      ],
+      "recap": {
+        "en": "The arrival sensor tells us a box is there. To control belt speed, we need to measure it and compare it with the target. The controller adjusts the drive to reduce the difference. If the belt slips, motor speed alone can mislead us.",
+        "zh": "到达传感器说明箱子已经到位。要控制带速，就要测量带速并与目标值比较。控制器调整驱动指令以减小差值。若输送带打滑，仅看电机转速可能导致误判。"
+      }
+    },
+    {
+      "id": "machining",
+      "en": "Machining a stepped shaft",
+      "zh": "阶梯轴制造",
+      "aliases": [
+        "机械制造",
+        "阶梯轴加工",
+        "加工与检验",
+        "stepped shaft",
+        "process planning"
+      ],
+      "problem": {
+        "en": "The program finished. Does the shaft meet the drawing?",
+        "zh": "程序执行完毕，怎样判断阶梯轴是否符合图纸？"
+      },
+      "practice": "numerical-control-machining-processes#ask-why-inspect-after-the-final-programmed-cut",
+      "steps": [
+        {
+          "article": "cnc-process-planning",
+          "section": "read-start-with-the-drawing-not-the-program",
+          "course": "numerical-control-machining-processes",
+          "en": "Which features must we check?",
+          "zh": "要检查哪些特征？",
+          "bridge": {
+            "en": "Read the diameters, shoulder positions and surface requirements. They guide the order of operations.",
+            "zh": "先读出直径、轴肩位置和表面要求，据此安排工序。"
+          }
+        },
+        {
+          "article": "workpiece-locating-clamping",
+          "section": "read-return-to-the-stepped-shaft",
+          "course": "numerical-control-machining-processes",
+          "en": "Where is the reference after a new setup?",
+          "zh": "重新装夹后，定位参考在哪里？",
+          "bridge": {
+            "en": "Check the reference face and axis again. A shift here can change the position of a shoulder.",
+            "zh": "重新核对参考端面和轴线。若定位发生偏移，轴肩位置可能随之改变。"
+          }
+        },
+        {
+          "article": "roughing-finishing-inspection",
+          "section": "read-name-the-allowance-direction",
+          "course": "numerical-control-machining-processes",
+          "en": "How much material remains on each side?",
+          "zh": "每侧还留有多少材料？",
+          "bridge": {
+            "en": "For concentric turning from 24.6 to 24.0 mm, the diameter drops by 0.6 mm. Each side loses 0.3 mm.",
+            "zh": "同轴车削从直径 24.6 毫米加工到 24.0 毫米，直径减小 0.6 毫米，单边去除 0.3 毫米。"
+          }
+        },
+        {
+          "article": "precision-measuring-instruments",
+          "section": "read-a-screw-converts-rotation-into-a-small-distance",
+          "course": "interchangeability-and-technical-measurement",
+          "en": "How can we measure the outside diameter?",
+          "zh": "如何测量外径？",
+          "bridge": {
+            "en": "An outside micrometer measures between two faces. Check the range and use consistent contact force.",
+            "zh": "外径千分尺测量两个测量面之间的距离。需核对量程并保持测力一致。"
+          }
+        },
+        {
+          "article": "geometrical-tolerances-roughness",
+          "section": "read-can-a-part-have-the-right-size-but-the-wrong-shape",
+          "course": "interchangeability-and-technical-measurement",
+          "en": "Can a diameter reading prove the whole shape is right?",
+          "zh": "一个直径读数能证明整体形状合格吗？",
+          "bridge": {
+            "en": "One reading checks one location. Compare the finished part with all the size, geometry and surface requirements on its drawing.",
+            "zh": "一次读数只反映一个位置。检验成品还要对照图纸上的全部尺寸、几何和表面要求。"
+          }
+        }
+      ],
+      "recap": {
+        "en": "The program describes the planned motion. The setup and tool wear can affect the actual shaft. I would check the diameters and shoulder positions. I would also check the shape and surface against the drawing.",
+        "zh": "程序描述规划的运动。装夹和刀具磨损都会影响实际加工出的轴。我会检查直径和轴肩位置，并对照图纸检查形状和表面。"
+      }
+    },
+    {
+      "id": "cylinder",
+      "en": "Hydraulic cylinder reversal",
+      "zh": "液压缸换向",
+      "aliases": [
+        "液压系统",
+        "液压换向",
+        "伸出与缩回",
+        "hydraulic lift",
+        "液压升降"
+      ],
+      "problem": {
+        "en": "With the same inlet flow, why can a cylinder return faster?",
+        "zh": "进油流量相同，液压缸为什么可能缩回得更快？"
+      },
+      "practice": "mechanical-electrical-and-hydraulic-transmission-and-control#ask-why-can-extension-and-retraction-speeds-differ",
+      "steps": [
+        {
+          "article": "fluid-properties-pressure",
+          "section": "read-why-pressure-increases-with-depth",
+          "course": "fluid-mechanics-and-fundamentals-of-thermal-engineering",
+          "en": "How does oil pressure act on a piston?",
+          "zh": "油压怎样作用于活塞？",
+          "bridge": {
+            "en": "Pressure acts normal to the face. To find the net force, consider both faces and their effective areas.",
+            "zh": "压力垂直作用于活塞端面。计算净液压力时，要考虑两面的压力及各自的有效面积。"
+          }
+        },
+        {
+          "article": "fluid-flow-regimes",
+          "section": "read-a-fast-stream-is-not-necessarily-a-large-flow-rate",
+          "course": "fluid-mechanics-and-fundamentals-of-thermal-engineering",
+          "en": "What does flow rate measure?",
+          "zh": "流量描述什么量？",
+          "bridge": {
+            "en": "Volume flow rate tells us how much oil enters each second. The same volume can fill different lengths of two chambers.",
+            "zh": "体积流量说明每秒有多少油进入。相同体积的油在两个腔内可以充满不同长度的空间。"
+          }
+        },
+        {
+          "article": "hydraulic-pumps-valves",
+          "section": "read-the-pump-is-not-the-part-pushing-the-load",
+          "course": "mechanical-electrical-and-hydraulic-transmission-and-control",
+          "en": "What does the pump supply?",
+          "zh": "泵提供什么？",
+          "bridge": {
+            "en": "The pump supplies flow. The load and flow resistance affect the pressure needed to move the piston.",
+            "zh": "泵提供流量。推动活塞所需的压力受负载和流动阻力影响。"
+          }
+        },
+        {
+          "article": "hydraulic-components",
+          "section": "read-separate-force-from-speed",
+          "course": "mechanical-electrical-and-hydraulic-transmission-and-control",
+          "en": "Why does the rod change the speed?",
+          "zh": "活塞杆为何影响速度？",
+          "bridge": {
+            "en": "For steady motion with no leakage and incompressible oil, divide inlet flow by the effective inlet area. The rod takes up part of that area on one side.",
+            "zh": "在稳定运动、无泄漏且油液不可压缩的条件下，速度等于进油流量除以进油腔的有效面积。活塞杆占去了一侧的部分面积。"
+          }
+        },
+        {
+          "article": "basic-hydraulic-circuits",
+          "section": "read-reverse-the-connections-not-just-an-arrow",
+          "course": "mechanical-electrical-and-hydraulic-transmission-and-control",
+          "en": "Where does the oil go during retraction?",
+          "zh": "缩回时油液流向哪里？",
+          "bridge": {
+            "en": "Oil enters the rod end and leaves the cap end. With the same inlet flow, the smaller rod-side area gives a higher ideal speed.",
+            "zh": "油液进入有杆腔，从无杆腔流出。进油流量相同时，有杆腔有效面积较小，因此理想缩回速度更高。"
+          }
+        }
+      ],
+      "recap": {
+        "en": "During retraction, oil enters the rod side and leaves the other side. The rod makes the effective area smaller. With the same inlet flow and no leakage, the piston moves faster if the oil is treated as incompressible.",
+        "zh": "缩回时油液进入有杆腔，从另一腔流出。活塞杆使有效面积减小。在进油流量相同、无泄漏且把油液视为不可压缩的条件下，缩回速度更高。"
+      }
+    },
+    {
+      "id": "cooling",
+      "en": "Cooling a hydraulic system",
+      "zh": "液压系统散热",
+      "aliases": [
+        "散热与冷却",
+        "热力系统",
+        "热量传递",
+        "油液升温",
+        "heat transfer",
+        "oil cooler"
+      ],
+      "problem": {
+        "en": "Where does lost mechanical energy go as the oil warms up?",
+        "zh": "油温升高时，损失的机械能去了哪里？"
+      },
+      "practice": "fluid-mechanics-and-fundamentals-of-thermal-engineering#ask-does-conduction-require-the-solid-to-move",
+      "steps": [
+        {
+          "article": "friction-wear-lubrication",
+          "section": "read-contact-and-material-loss",
+          "course": "mechanical-design",
+          "en": "What happens at sliding surfaces?",
+          "zh": "滑动接触面发生了什么？",
+          "bridge": {
+            "en": "Friction resists sliding. Some mechanical energy becomes internal energy in the parts and lubricant.",
+            "zh": "摩擦阻碍相对滑动，部分机械能转化为零件和润滑剂的内能。"
+          }
+        },
+        {
+          "article": "continuity-bernoulli",
+          "section": "read-a-real-pipe-converts-mechanical-energy",
+          "course": "fluid-mechanics-and-fundamentals-of-thermal-engineering",
+          "en": "Why can pressure fall at constant flow speed?",
+          "zh": "管内流速不变，压力为何仍会下降？",
+          "bridge": {
+            "en": "In a horizontal pipe of constant diameter, friction can reduce pressure even at steady speed. Some mechanical energy becomes internal energy.",
+            "zh": "在水平等径管内，即使流速稳定，摩擦也会使压力下降。部分机械能转化为内能。"
+          }
+        },
+        {
+          "article": "thermodynamics-energy",
+          "section": "read-choose-what-belongs-to-the-system",
+          "course": "fluid-mechanics-and-fundamentals-of-thermal-engineering",
+          "en": "How does internal energy differ from heat?",
+          "zh": "内能和热量有什么区别？",
+          "bridge": {
+            "en": "Oil has internal energy. When warmer oil transfers energy to a cooler wall because of the temperature difference, we call that transfer heat.",
+            "zh": "油液具有内能。较热的油因温差向较冷的壁面传递能量，这种传递的能量称为热量。"
+          }
+        },
+        {
+          "article": "heat-transfer-modes",
+          "section": "read-a-hot-bearing-warms-its-housing",
+          "course": "fluid-mechanics-and-fundamentals-of-thermal-engineering",
+          "en": "How does energy cross a solid wall?",
+          "zh": "能量如何穿过固体壁面？",
+          "bridge": {
+            "en": "As in a bearing housing, energy passes through the solid by conduction. The wall can stay in place.",
+            "zh": "与轴承座中的传热类似，能量通过热传导穿过固体，壁面可保持静止。"
+          }
+        },
+        {
+          "article": "heat-engines-cooling",
+          "section": "read-a-hydraulic-lift-also-needs-a-thermal-path",
+          "course": "fluid-mechanics-and-fundamentals-of-thermal-engineering",
+          "en": "What carries energy away from the cooler?",
+          "zh": "什么把能量从冷却器带走？",
+          "bridge": {
+            "en": "Energy passes from the oil to the wall by convection, through the wall by conduction and into the moving cooling fluid by convection.",
+            "zh": "热量从油液通过对流传到壁面，经传导穿过壁面，再通过对流传给流动的冷却介质。"
+          }
+        }
+      ],
+      "recap": {
+        "en": "Friction in the circuit changes mechanical energy into internal energy. The oil can get warmer. In a cooler, heat moves from the oil to the wall, through the wall and into the cooling fluid. The wall conducts heat while the fluids carry it away by convection.",
+        "zh": "回路中的摩擦将机械能转化为内能，油温可能升高。在冷却器中，热量从油液传到壁面，穿过壁面后进入冷却介质。壁面通过传导传热，流体侧通过对流换热。"
+      }
+    }
+  ],
+  "oralTrials": {
+    "fundamentals-of-control-engineering-in-mechanical-engineering": {
+      "topic": {
+        "en": "Overshoot",
+        "zh": "超调"
+      },
+      "question": "ask-does-a-fast-response-always-have-high-accuracy",
+      "article": "control-response",
+      "section": "read-separate-three-performance-questions",
+      "prompt": {
+        "en": "The target is 1. The output peaks at 0.95 and settles at 0.90. Is there any overshoot?",
+        "zh": "目标为 1，输出峰值为 0.95，最终稳定在 0.90。有没有超调？"
+      },
+      "answer": {
+        "en": "Yes. The peak is 0.05 above the final value. The final value is 0.10 below the target. That gap is the steady-state error.",
+        "zh": "有。峰值比最终值高 0.05。最终值比目标低 0.10，这个差值是稳态误差。"
+      },
+      "check": {
+        "en": "Which value did you compare with the peak? Which did you compare with the target?",
+        "zh": "你用哪个值和峰值比较？又用哪个值和目标比较？"
+      }
+    },
+    "sensing-and-intelligent-testing-technology": {
+      "topic": {
+        "en": "Measurement error",
+        "zh": "测量误差"
+      },
+      "question": "ask-how-do-systematic-and-random-errors-differ",
+      "article": "sensor-performance",
+      "section": "read-compare-with-a-reference-then-interpret-the-error",
+      "prompt": {
+        "en": "A force sensor always reads 101 N for a 100 N reference. Can averaging remove this offset?",
+        "zh": "参考力为 100 N，力传感器每次都显示 101 N。取平均能消除这个偏移吗？"
+      },
+      "answer": {
+        "en": "No. The reading is 1 N too high. The average is still 101 N. Averaging can reduce random variation, but this offset stays.",
+        "zh": "不能。读数偏高 1 N，平均值仍是 101 N。取平均可以减小随机波动的影响，但这个固定偏移仍然存在。"
+      },
+      "check": {
+        "en": "Did you give the sign of the error and explain why the average stays high?",
+        "zh": "你说明了误差的正负，以及平均值为什么仍偏高吗？"
+      }
+    },
+    "numerical-methods-and-optimization-design": {
+      "topic": {
+        "en": "Bisection",
+        "zh": "二分法"
+      },
+      "question": "ask-how-do-we-decide-when-to-stop-bisection",
+      "article": "iteration-convergence",
+      "section": "read-narrow-a-range-that-contains-an-answer",
+      "prompt": {
+        "en": "Take f(x) = x − 2 on [1, 3]. The midpoint is 2. Which half would you keep?",
+        "zh": "函数 f(x) = x − 2，区间为 [1, 3]，中点是 2。你会保留哪一半？"
+      },
+      "answer": {
+        "en": "Neither. The function is continuous and its end values have opposite signs. At the midpoint, f(2) = 0. We have found a root, so we can stop.",
+        "zh": "两边都不用保留。函数连续，两端函数值异号。在中点处 f(2) = 0，已经找到一个根，可以停止。"
+      },
+      "check": {
+        "en": "Did you check the function value before choosing a smaller interval?",
+        "zh": "你在缩小区间前检查了中点的函数值吗？"
+      }
+    }
+  },
+  "speakingPaths": [
+    {
+      "id": "shaft",
+      "title": {
+        "en": "Why can a shaft fail?",
+        "zh": "轴为什么会失效？"
+      },
+      "steps": [
+        {
+          "course": "theoretical-mechanics",
+          "term": "lever-arm-c491e58",
+          "starter": {
+            "en": "For the same force, the turning effect depends on …",
+            "zh": "力相同时，转动效应取决于……"
+          },
+          "meaning": {
+            "en": "The lever arm is the shortest distance from the pivot to the line of action of the force.",
+            "zh": "力臂是从支点到力的作用线的最短距离。"
+          },
+          "bridge": {
+            "en": "Now consider a gear. Its force can also bend the shaft.",
+            "zh": "换成齿轮，轮齿上的力还可能让轴弯曲。"
+          },
+          "exercise": {
+            "topic": {
+              "en": "lever arm",
+              "zh": "力臂"
+            },
+            "article": "force-moment",
+            "section": "read-why-a-wrench-turns-a-bolt",
+            "question": "ask-why-is-a-longer-wrench-often-easier-to-use",
+            "prompt": {
+              "en": "Two people push equally hard at the same point on a wrench. Can they produce different moments?",
+              "zh": "两个人在扳手同一点各自施加大小相同的力，产生的力矩可能不同吗？"
+            },
+            "answer": {
+              "en": "Yes. The direction matters. A sideways push at right angles gives the largest moment. A force through the pivot gives zero moment.",
+              "zh": "可以。方向很重要。垂直于扳手的推力产生最大力矩，作用线通过支点的力产生的力矩为零。"
+            },
+            "check": {
+              "en": "Can you point out the lever arm in each case?",
+              "zh": "你能分别指出这两种情况下的力臂吗？"
+            }
+          },
+          "variation": {
+            "prompt": {
+              "en": "You double the force but halve the lever arm. What happens to the moment about the bolt?",
+              "zh": "力增大到原来的两倍，力臂减半。力对螺栓中心的力矩怎样变化？"
+            },
+            "answer": {
+              "en": "The magnitude stays the same. I multiply the force by the perpendicular distance. The two changes cancel.",
+              "zh": "力矩大小不变。用力的大小乘以垂直距离，两项变化正好抵消。"
+            }
+          }
+        },
+        {
+          "course": "mechanics-of-materials",
+          "term": "torsion-7440478",
+          "starter": {
+            "en": "The gear transmits torque, and it also …",
+            "zh": "齿轮传递转矩，同时也……"
+          },
+          "meaning": {
+            "en": "Torsion is the twisting of a part under a torque.",
+            "zh": "扭转是零件在扭矩作用下产生的扭曲变形。"
+          },
+          "bridge": {
+            "en": "As the shaft turns, the stress at one point can change repeatedly.",
+            "zh": "轴旋转时，同一点的应力可能反复变化。"
+          },
+          "exercise": {
+            "topic": {
+              "en": "torsion",
+              "zh": "扭转"
+            },
+            "article": "bending-torsion",
+            "section": "read-shaft-torsion-and-combined-loading",
+            "question": "ask-why-can-a-shaft-have-both-bending-and-torsion",
+            "prompt": {
+              "en": "A gear sits between two bearings. Why might its shaft bend while it twists?",
+              "zh": "齿轮安装在两个轴承之间。为什么轴可能在扭转的同时发生弯曲？"
+            },
+            "answer": {
+              "en": "The gear transmits torque, which twists the shaft. The teeth also push sideways on the shaft through the gear. This load causes bending.",
+              "zh": "齿轮传递转矩，使轴扭转。轮齿上的力还通过齿轮横向作用于轴，造成弯曲。"
+            },
+            "check": {
+              "en": "Did you explain what causes each type of deformation?",
+              "zh": "你分别解释了两种变形的原因吗？"
+            }
+          },
+          "variation": {
+            "prompt": {
+              "en": "Imagine a straight shaft under pure torque. Does it still bend in this model?",
+              "zh": "设一根直轴只受纯转矩。在这个模型中，它还会弯曲吗？"
+            },
+            "answer": {
+              "en": "Take a uniform round shaft. The torque twists it. With no bending moment, the shaft stays straight.",
+              "zh": "以等截面圆轴为例，转矩使它扭转。没有弯矩，轴线仍然是直的。"
+            }
+          }
+        },
+        {
+          "course": "mechanical-design",
+          "term": "stress-concentration-b2efb93",
+          "starter": {
+            "en": "Under repeated loading, a small crack can …",
+            "zh": "在重复载荷下，小裂纹可能……"
+          },
+          "meaning": {
+            "en": "A stress concentration is a local rise in stress, often near a sudden change in shape.",
+            "zh": "应力集中是局部应力升高的现象，常出现在形状突变处。"
+          },
+          "bridge": {
+            "en": "Avoiding sharp corners helps. How should we choose the material?",
+            "zh": "避免尖角有帮助。材料又该怎么选？"
+          },
+          "exercise": {
+            "topic": {
+              "en": "stress concentration",
+              "zh": "应力集中"
+            },
+            "article": "fatigue-failure",
+            "section": "read-concentrations-and-prevention",
+            "question": "ask-where-can-fatigue-start",
+            "prompt": {
+              "en": "A shaft passes a static strength check. Why might a crack still start near a sharp shoulder?",
+              "zh": "一根轴通过了静强度校核。为什么轴肩尖角附近仍可能出现裂纹？"
+            },
+            "answer": {
+              "en": "The shoulder can cause a stress concentration. Repeated loading can start a small crack there. The crack can grow over many cycles.",
+              "zh": "轴肩处可能产生应力集中。重复加载可能在那里引起小裂纹，裂纹经过许多次循环可能逐渐扩展。"
+            },
+            "check": {
+              "en": "Did you mention both the shape and the repeated load?",
+              "zh": "你提到了几何形状和重复载荷两个因素吗？"
+            }
+          },
+          "variation": {
+            "prompt": {
+              "en": "The sharp shoulder now has a smooth curve. Can the shaft still fail under repeated loads?",
+              "zh": "轴肩的尖角改成圆滑过渡后，轴在反复载荷下还可能失效吗？"
+            },
+            "answer": {
+              "en": "Yes. A smooth curve can reduce the local stress. Repeated loads can still cause fatigue.",
+              "zh": "可能。圆滑过渡可降低局部应力，反复载荷仍可能引起疲劳。"
+            }
+          }
+        },
+        {
+          "course": "engineering-materials-and-forming-technology",
+          "term": "toughness-b87dfae",
+          "starter": {
+            "en": "Hardness tells me about …, while toughness tells me about …",
+            "zh": "硬度说明……，而韧性说明……"
+          },
+          "meaning": {
+            "en": "Toughness describes how much energy a material can absorb before it breaks.",
+            "zh": "韧性描述材料断裂前吸收能量的能力。"
+          },
+          "bridge": {
+            "en": "Even a tough steel can rust. What keeps water away from its surface?",
+            "zh": "韧性好的钢也可能生锈。怎样减少水与钢表面的接触？"
+          },
+          "exercise": {
+            "topic": {
+              "en": "toughness",
+              "zh": "韧性"
+            },
+            "article": "engineering-materials",
+            "section": "read-a-shaft-and-a-base-do-different-jobs",
+            "question": "ask-are-hardness-and-toughness-the-same",
+            "prompt": {
+              "en": "A part may take a sudden impact. Is high hardness enough to choose a material?",
+              "zh": "零件可能受到突然冲击。只看高硬度就能选材吗？"
+            },
+            "answer": {
+              "en": "No. Hardness tells us how well the material resists indentation. For impact, we also need to consider toughness. A hard material can still crack easily.",
+              "zh": "不能。硬度说明材料抵抗压入的能力。承受冲击时还要考虑韧性。硬度高的材料仍可能容易开裂。"
+            },
+            "check": {
+              "en": "Can you explain what the material needs to absorb before it breaks?",
+              "zh": "你能说出材料断裂前需要吸收什么吗？"
+            }
+          },
+          "variation": {
+            "prompt": {
+              "en": "Two samples have the same hardness. Must they absorb the same energy before breaking?",
+              "zh": "两件试样的硬度相同，断裂前吸收的能量一定相同吗？"
+            },
+            "answer": {
+              "en": "No. They may resist indentation equally well and still have different toughness. I would compare them under the same test conditions.",
+              "zh": "不一定。它们抵抗压入的能力可能相同，韧性却可能不同。我会在相同试验条件下比较。"
+            }
+          }
+        },
+        {
+          "course": "engineering-chemistry",
+          "term": "protective-coating-df6dcbc",
+          "starter": {
+            "en": "An intact coating can slow rusting because …",
+            "zh": "完整的涂层能减缓生锈，因为……"
+          },
+          "meaning": {
+            "en": "A protective coating is a layer that reduces contact between a surface and its environment.",
+            "zh": "防护涂层是减少材料表面与环境接触的一层覆盖物。"
+          },
+          "exercise": {
+            "topic": {
+              "en": "protective coating",
+              "zh": "防护涂层"
+            },
+            "article": "metal-corrosion-protection",
+            "section": "read-protect-the-surface-and-choose-a-compatible-material",
+            "question": "ask-can-a-damaged-zinc-coating-still-protect-iron",
+            "prompt": {
+              "en": "Why can a scratch in a painted steel part matter in damp air?",
+              "zh": "在潮湿空气里，钢件漆面上的一道划痕为什么值得注意？"
+            },
+            "answer": {
+              "en": "Paint helps keep water and oxygen away from steel. A deep scratch can expose the steel. Rust can start there in damp air.",
+              "zh": "油漆有助于隔开水、氧气与钢。深划痕可能露出钢表面，潮湿空气中这里可能开始生锈。"
+            },
+            "check": {
+              "en": "Can you explain why damage to the barrier matters?",
+              "zh": "你能解释这层屏障受损会产生什么影响吗？"
+            }
+          },
+          "variation": {
+            "prompt": {
+              "en": "The coating looks intact. Why check which coolant touches it?",
+              "zh": "涂层看起来完好，为什么还要检查它接触哪种冷却液？"
+            },
+            "answer": {
+              "en": "The coating must suit its environment. A different coolant may damage the barrier and expose the metal.",
+              "zh": "涂层要适应使用环境。换用其他冷却液可能损伤屏障，使金属暴露。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "fit",
+      "title": {
+        "en": "From a drawing to a fitted shaft",
+        "zh": "从图纸到孔轴配合"
+      },
+      "steps": [
+        {
+          "course": "mechanical-drawing-and-digital-representation-part-i",
+          "term": "top-view-2c2fc12",
+          "starter": {
+            "en": "The front view shows …, but I also need …",
+            "zh": "主视图给出了……，但我还需要……"
+          },
+          "meaning": {
+            "en": "A top view shows a part from above. It gives width and depth.",
+            "zh": "俯视图从上往下看零件，表达宽度和深度。"
+          },
+          "bridge": {
+            "en": "Another outside view may still leave the inside unclear.",
+            "zh": "多看一个外部视图，内部结构仍可能不够清楚。"
+          },
+          "exercise": {
+            "topic": {
+              "en": "top view",
+              "zh": "俯视图"
+            },
+            "article": "three-views",
+            "section": "read-one-block-three-directions",
+            "question": "ask-how-do-the-three-views-match",
+            "prompt": {
+              "en": "Two solid blocks have the same front view. Must they have the same depth?",
+              "zh": "两个实心块的主视图相同，深度一定相同吗？"
+            },
+            "answer": {
+              "en": "No. The front view shows width and height. The blocks can have different depths. I can compare their top views to see the difference.",
+              "zh": "不一定。主视图表达宽和高，两个块体的深度可能不同。比较俯视图就能看出这种差异。"
+            },
+            "check": {
+              "en": "Which dimension is missing from the front view?",
+              "zh": "主视图缺少哪个方向的尺寸？"
+            }
+          },
+          "variation": {
+            "prompt": {
+              "en": "Only the depth of a rectangular block increases. Which views change in size?",
+              "zh": "长方体只有深度增加。哪些视图的外形尺寸会改变？"
+            },
+            "answer": {
+              "en": "The top and side views both show depth, so both change. The front view still shows the same width and height.",
+              "zh": "俯视图和侧视图都显示深度，因此都会改变。主视图显示的宽度和高度不变。"
+            }
+          }
+        },
+        {
+          "course": "mechanical-drawing-and-digital-representation-part-ii",
+          "term": "hatching-5e44893",
+          "starter": {
+            "en": "The cutting plane passes through …",
+            "zh": "剖切面穿过……"
+          },
+          "meaning": {
+            "en": "Hatching is a pattern of lines that marks material cut by an imaginary plane.",
+            "zh": "剖面线是标明假想剖切面切到实体材料的一组图线。"
+          },
+          "bridge": {
+            "en": "Once we can see the bore, we can ask how the shaft fits inside it.",
+            "zh": "看清内孔以后，就可以讨论轴和孔怎样配合。"
+          },
+          "exercise": {
+            "topic": {
+              "en": "hatching",
+              "zh": "剖面线"
+            },
+            "article": "sectional-views",
+            "section": "read-a-bore-cannot-be-seen-from-outside",
+            "question": "ask-is-a-section-view-the-same-as-a-sectional-view",
+            "prompt": {
+              "en": "A cutting plane passes through the center of a hollow sleeve. Why is the bore left blank?",
+              "zh": "剖切面经过空心套筒的轴线，为什么孔内留白？"
+            },
+            "answer": {
+              "en": "Hatching marks the solid material cut by the plane. The bore is empty. Only the cut walls of the sleeve need hatching here.",
+              "zh": "剖面线标出剖切面切到的实体材料。孔内是空的，这里只需给切到的套筒壁画剖面线。"
+            },
+            "check": {
+              "en": "Did you distinguish an empty space from a cut surface?",
+              "zh": "你区分了空腔与被剖切的实体表面吗？"
+            }
+          },
+          "variation": {
+            "prompt": {
+              "en": "Now the sleeve has no bore. What changes in the cut face?",
+              "zh": "现在把套筒改成无孔的实心件。剖切面上的图案有什么变化？"
+            },
+            "answer": {
+              "en": "The plane now cuts solid material through the center. Hatching extends across the area that was empty.",
+              "zh": "剖切平面现在穿过中心的实体材料。原来留白的区域也要画剖面线。"
+            }
+          }
+        },
+        {
+          "course": "interchangeability-and-technical-measurement",
+          "term": "transition-fit-c32a301",
+          "starter": {
+            "en": "This pair has clearance, but the drawing allows …",
+            "zh": "这一对有间隙，但图纸允许……"
+          },
+          "meaning": {
+            "en": "A transition fit can give either clearance or interference within the allowed size limits.",
+            "zh": "过渡配合在允许的尺寸范围内既可能出现间隙，也可能出现过盈。"
+          },
+          "bridge": {
+            "en": "The size limits are on the drawing. How can machining meet them?",
+            "zh": "图纸给出了极限尺寸。加工时怎样达到这些要求？"
+          },
+          "exercise": {
+            "topic": {
+              "en": "transition fit",
+              "zh": "过渡配合"
+            },
+            "article": "clearance-transition-interference-fits",
+            "section": "read-classify-the-whole-bands-not-one-measured-pair",
+            "question": "ask-can-one-pair-with-clearance-belong-to-a-transition-design",
+            "prompt": {
+              "en": "One shaft slides into its hole with clearance. Does this prove the design uses a clearance fit?",
+              "zh": "一根轴装进孔里时有间隙，这能证明设计采用了间隙配合吗？"
+            },
+            "answer": {
+              "en": "No. That result describes one pair. I need the size limits of both parts. Other allowed pairs might have interference.",
+              "zh": "不能。这个结果只描述一对零件。我还要看孔和轴的极限尺寸，其他合格组合可能出现过盈。"
+            },
+            "check": {
+              "en": "Can you explain why one measurement cannot classify the fit?",
+              "zh": "你能解释为什么一次测量无法确定配合类型吗？"
+            }
+          },
+          "variation": {
+            "prompt": {
+              "en": "The smallest hole equals the largest shaft. All other allowed pairs have a gap. Which fit is this?",
+              "zh": "最小孔径等于最大轴径，其他允许的组合都有间隙。这是哪种配合？"
+            },
+            "answer": {
+              "en": "It is a clearance fit. The minimum clearance is zero. No allowed pair gives interference.",
+              "zh": "这是间隙配合。最小间隙为零，所有允许的组合都不会产生过盈。"
+            }
+          }
+        },
+        {
+          "course": "numerical-control-machining-processes",
+          "term": "process-planning-6256bf6",
+          "starter": {
+            "en": "First I remove …, then I leave …",
+            "zh": "我先去除……，再留下……"
+          },
+          "meaning": {
+            "en": "Process planning means choosing the operations and their order to meet the drawing requirements.",
+            "zh": "工艺规划是为满足图纸要求而选择工序并确定先后顺序。"
+          },
+          "bridge": {
+            "en": "How much material does the final turning pass remove from each side?",
+            "zh": "最后一次车削在径向去掉多少材料？"
+          },
+          "exercise": {
+            "topic": {
+              "en": "process planning",
+              "zh": "工艺规划"
+            },
+            "article": "cnc-process-planning",
+            "section": "read-order-operations-around-useful-references",
+            "question": "ask-why-can-roughing-leave-material-for-finishing",
+            "prompt": {
+              "en": "Why might a machinist stop rough turning before reaching the final diameter?",
+              "zh": "粗车时为什么可能在达到最终直径前就停下？"
+            },
+            "answer": {
+              "en": "Rough turning removes most of the material. A small allowance leaves metal for a finishing cut. We then check the size and surface.",
+              "zh": "粗车去掉大部分材料。留少量余量给精车切削，随后检查尺寸和表面。"
+            },
+            "check": {
+              "en": "Did you explain what the remaining material is for?",
+              "zh": "你说明了保留这部分材料的用途吗？"
+            }
+          },
+          "variation": {
+            "prompt": {
+              "en": "After rough turning, the shaft is already below its minimum diameter. Can a finishing cut fix it?",
+              "zh": "外圆粗车后，轴径已小于允许的最小直径。精车能补救吗？"
+            },
+            "answer": {
+              "en": "No. A finishing cut removes more material. It cannot increase the diameter. An earlier size check can catch this problem.",
+              "zh": "不能。精车还会去除材料，无法增大直径。提前检查尺寸有助于发现这个问题。"
+            }
+          }
+        },
+        {
+          "course": "fundamentals-of-mechanical-manufacturing-technology",
+          "term": "depth-of-cut-75d4e1b",
+          "starter": {
+            "en": "The diameter changes by …, so the radius changes by …",
+            "zh": "直径变化……，因此半径变化……"
+          },
+          "meaning": {
+            "en": "In straight outside turning, the depth of cut is the radial thickness removed in one pass.",
+            "zh": "外圆车削时，切削深度是一次走刀去掉的径向厚度。"
+          },
+          "exercise": {
+            "topic": {
+              "en": "depth of cut",
+              "zh": "切削深度"
+            },
+            "article": "turning-milling",
+            "section": "read-keep-the-three-cutting-quantities-separate",
+            "question": "ask-why-is-diameter-change-twice-the-radial-depth-of-cut",
+            "prompt": {
+              "en": "One turning pass reduces a diameter from 30 mm to 28 mm. What is the radial depth of cut?",
+              "zh": "一次车削使直径从 30 毫米减到 28 毫米，径向切深是多少？"
+            },
+            "answer": {
+              "en": "The diameter decreases by 2 mm. The radius decreases by half that amount. With the same axis, the depth of cut is 1 mm.",
+              "zh": "直径减小 2 毫米，半径减小量是它的一半。轴线不变时，切削深度为 1 毫米。"
+            },
+            "check": {
+              "en": "Did you name the radial direction and give the unit?",
+              "zh": "你说清了径向并给出了单位吗？"
+            }
+          },
+          "variation": {
+            "prompt": {
+              "en": "A straight outside cut removes 0.5 mm radially. How much does the diameter decrease?",
+              "zh": "同轴车削外圆时，沿径向切去 0.5 mm。直径减小多少？"
+            },
+            "answer": {
+              "en": "The radius decreases by 0.5 mm. The diameter changes by twice that amount, so it decreases by 1 mm.",
+              "zh": "半径减小 0.5 mm。直径的变化量是它的两倍，因此减小 1 mm。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "belt",
+      "title": {
+        "en": "Can we trust the belt speed?",
+        "zh": "带速读数可靠吗？"
+      },
+      "steps": [
+        {
+          "course": "fundamentals-of-electrical-engineering",
+          "term": "rotor-7079bd0",
+          "starter": {
+            "en": "Some of the electrical input becomes …",
+            "zh": "一部分电输入转化成了……"
+          },
+          "meaning": {
+            "en": "The rotor is the part of the motor that turns.",
+            "zh": "转子是电动机中旋转的部分。"
+          },
+          "bridge": {
+            "en": "How does a controller tell the drive how long to switch on?",
+            "zh": "控制器怎样告诉驱动器每个周期导通多长时间？"
+          },
+          "exercise": {
+            "topic": {
+              "en": "rotor",
+              "zh": "转子"
+            },
+            "article": "electric-motors-drives",
+            "section": "read-from-electrical-input-to-a-turning-shaft",
+            "question": "ask-why-is-a-motor-s-shaft-power-lower-than-its-electrical-input-power",
+            "prompt": {
+              "en": "A motor runs at steady speed. Why is its shaft power lower than its electrical input power?",
+              "zh": "电动机匀速运行，为什么轴功率低于电输入功率？"
+            },
+            "answer": {
+              "en": "Some energy heats the windings. Friction also causes losses as the rotor turns. Only part of the input reaches the shaft as useful power.",
+              "zh": "部分能量使绕组发热。转子转动时，摩擦也会产生损耗。只有一部分输入作为有用功率传到轴端。"
+            },
+            "check": {
+              "en": "Can you name one electrical loss and one mechanical loss?",
+              "zh": "你能各举一种电气损耗和机械损耗吗？"
+            }
+          },
+          "variation": {
+            "prompt": {
+              "en": "A motor delivers torque but its shaft is stationary. Is it delivering mechanical power through the shaft?",
+              "zh": "电机产生了转矩，但轴静止。此时有机械功率通过轴输出吗？"
+            },
+            "answer": {
+              "en": "No. Shaft power is torque times angular speed. The speed is zero, so the shaft power is zero.",
+              "zh": "没有。轴功率等于转矩乘以角速度。角速度为零，所以轴功率为零。"
+            },
+            "section": "read-match-the-motor-to-the-load"
+          }
+        },
+        {
+          "course": "microcomputer-control-technology-for-electromechanical-systems",
+          "term": "duty-cycle-67c7c00",
+          "starter": {
+            "en": "During each cycle, the signal stays high for …",
+            "zh": "在每个周期内，信号保持高电平的时间占……"
+          },
+          "meaning": {
+            "en": "Duty cycle is the fraction of one period for which the signal is high.",
+            "zh": "占空比是高电平时间占一个周期的比例。"
+          },
+          "bridge": {
+            "en": "To check the actual speed, what should we measure on a conveyor?",
+            "zh": "要核实输送带的实际速度，应该测哪里？"
+          },
+          "exercise": {
+            "topic": {
+              "en": "duty cycle",
+              "zh": "占空比"
+            },
+            "article": "pwm-motor-control",
+            "section": "read-change-on-time-without-changing-the-period",
+            "question": "ask-does-50-duty-mean-exactly-half-motor-speed",
+            "prompt": {
+              "en": "A pulse is high for 1 ms every 4 ms. Does this tell us the motor speed?",
+              "zh": "一个脉冲信号每 4 毫秒有 1 毫秒为高电平。这能告诉我们电机转速吗？"
+            },
+            "answer": {
+              "en": "The duty cycle is one quarter, or 25%. It describes the signal. Motor speed also depends on the drive, the motor and the load.",
+              "zh": "占空比是四分之一，即 25%。它描述信号。电机转速还取决于驱动器、电机和负载。"
+            },
+            "check": {
+              "en": "Did you distinguish the timing of the command from the motion of the shaft?",
+              "zh": "你区分了指令的时间特征和电机轴的运动吗？"
+            }
+          },
+          "variation": {
+            "prompt": {
+              "en": "A pulse stays high for 1 ms. Its period falls from 4 ms to 2 ms. How does the duty cycle change?",
+              "zh": "脉冲高电平仍持续 1 ms，周期从 4 ms 缩短为 2 ms。占空比怎样变化？"
+            },
+            "answer": {
+              "en": "The duty cycle rises from 25% to 50%. The high time stays the same, but the period is half as long.",
+              "zh": "占空比从 25% 升到 50%。高电平持续时间不变，周期减半。"
+            }
+          }
+        },
+        {
+          "course": "design-of-mechatronic-mechanical-systems",
+          "term": "speed-regulation-340a6f5",
+          "starter": {
+            "en": "The sensor measures …, but we want to know …",
+            "zh": "传感器测的是……，但我们想知道的是……"
+          },
+          "meaning": {
+            "en": "Speed regulation means adjusting a drive to keep speed close to a target.",
+            "zh": "速度调节是通过调整驱动，使速度接近目标值。"
+          },
+          "bridge": {
+            "en": "What if the sensor is in the right place but always reads too high?",
+            "zh": "如果测量位置正确，但传感器读数总偏高呢？"
+          },
+          "exercise": {
+            "topic": {
+              "en": "speed regulation",
+              "zh": "速度调节"
+            },
+            "article": "mechatronic-architecture",
+            "section": "read-regulation-needs-a-measured-controlled-variable",
+            "question": "ask-can-a-motor-encoder-always-show-actual-belt-speed",
+            "prompt": {
+              "en": "The motor turns at the target speed, but boxes move too slowly. How could that happen?",
+              "zh": "电机达到了目标转速，箱子却移动得太慢，可能是什么原因？"
+            },
+            "answer": {
+              "en": "The belt may slip. An encoder on the motor measures shaft motion. For belt speed regulation, we need reliable information about the belt itself.",
+              "zh": "输送带可能打滑。电机上的编码器测量轴的运动。调节带速需要可靠地了解输送带本身的运动。"
+            },
+            "check": {
+              "en": "Did you say what the encoder measures and where slip can matter?",
+              "zh": "你解释了编码器测什么，以及打滑会影响什么吗？"
+            }
+          },
+          "variation": {
+            "prompt": {
+              "en": "The belt runs at the target speed. Could a box on it still move too slowly?",
+              "zh": "输送带达到目标速度，带上的箱子仍可能走得太慢吗？"
+            },
+            "answer": {
+              "en": "Yes. The box can slip on the belt. If box speed matters, I need information about the motion of the box.",
+              "zh": "可能。箱子会相对输送带打滑。若关心箱子的速度，就需要了解箱子本身的运动。"
+            }
+          }
+        },
+        {
+          "course": "sensing-and-intelligent-testing-technology",
+          "term": "systematic-error-e744b8c",
+          "starter": {
+            "en": "Each reading is … above the reference, so the average …",
+            "zh": "每次读数都比参考值高……，因此平均值……"
+          },
+          "meaning": {
+            "en": "A systematic error stays constant or changes predictably under the same measurement conditions.",
+            "zh": "在相同测量条件下，系统误差保持恒定或按可预测的方式变化。"
+          },
+          "bridge": {
+            "en": "Now compare two other values in a control system, the target and the final output.",
+            "zh": "再比较控制系统中的两个量，目标值和最终输出值。"
+          },
+          "variation": {
+            "prompt": {
+              "en": "A sensor gives the same reading every time. Does that prove it is accurate?",
+              "zh": "传感器每次读数都相同，就能证明它准确吗？"
+            },
+            "answer": {
+              "en": "No. Matching readings show good repeatability under the same conditions. I still need a reference value to check the error.",
+              "zh": "不能。相同条件下读数一致，说明重复性好。仍需参考值才能检查误差。"
+            },
+            "section": "read-separate-resolution-accuracy-and-repeatability"
+          }
+        },
+        {
+          "course": "fundamentals-of-control-engineering-in-mechanical-engineering",
+          "term": "overshoot-ef0c683",
+          "starter": {
+            "en": "I compare the peak with …, then compare the final value with …",
+            "zh": "我先把峰值与……比较，再把最终值与……比较。"
+          },
+          "meaning": {
+            "en": "For a rising step response, overshoot measures how far the peak rises above the final steady value.",
+            "zh": "对于上升阶跃响应，超调量表示峰值高出最终稳态值的部分。"
+          },
+          "variation": {
+            "prompt": {
+              "en": "The target is 1. The output rises smoothly to 0.90 and never goes above it. What error remains?",
+              "zh": "目标为 1，输出平稳升到 0.90 后保持不变，全程没有超过这个值。还剩什么误差？"
+            },
+            "answer": {
+              "en": "There is no overshoot. The final value is below the target, so the steady-state error is positive. It is 0.10.",
+              "zh": "没有超调。最终值低于目标，所以稳态误差为正，数值是 0.10。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "position",
+      "title": {
+        "en": "How does a machine reach a point?",
+        "zh": "机器怎样到达目标点？"
+      },
+      "steps": [
+        {
+          "course": "cad-cam-technology",
+          "term": "constraint-10bff93",
+          "starter": {
+            "en": "The dimension changes, but the rule keeps …",
+            "zh": "尺寸发生变化，但这条规则使……保持不变。"
+          },
+          "meaning": {
+            "en": "A constraint is a rule that limits how a model can change.",
+            "zh": "约束是限制模型如何变化的规则。"
+          },
+          "bridge": {
+            "en": "The model gives the target point. How does the machine move toward it?",
+            "zh": "模型给出了目标点，机床怎样运动到那里？"
+          },
+          "exercise": {
+            "topic": {
+              "en": "constraint",
+              "zh": "约束"
+            },
+            "article": "parametric-solid-modeling",
+            "section": "read-keep-design-intent-when-a-dimension-changes",
+            "question": "ask-how-does-changing-a-parameter-update-a-model",
+            "prompt": {
+              "en": "A hole must stay halfway along a plate. The plate gets longer. What should happen to the hole center?",
+              "zh": "孔必须保持在板长的中点。板变长后，孔中心的位置应怎样变化？"
+            },
+            "answer": {
+              "en": "The center should stay halfway between the ends. A midpoint constraint keeps this relation. The distance from either end increases.",
+              "zh": "孔中心应保持在两端之间的中点。中点约束维持这个关系。孔中心到任一端的距离都会增加。"
+            },
+            "check": {
+              "en": "Did you explain which relation stays fixed and which distance changes?",
+              "zh": "你说明了哪一项关系保持不变、哪一段距离发生变化吗？"
+            }
+          },
+          "variation": {
+            "prompt": {
+              "en": "The plate gets longer. The hole stays a fixed distance from the left end. Will it stay centered?",
+              "zh": "板变长了，孔中心到左端的距离保持不变。孔还能保持居中吗？"
+            },
+            "answer": {
+              "en": "No. Half the length has changed. To keep the hole centered, I would link its position to the midpoint.",
+              "zh": "不能。板长的一半已经改变。要让孔居中，我会把孔的位置与中点关联。"
+            }
+          }
+        },
+        {
+          "course": "numerical-control-technology-and-systems",
+          "term": "linear-interpolation-56da948",
+          "starter": {
+            "en": "Both axes use the same fraction of …",
+            "zh": "两个轴使用相同的……进度比例。"
+          },
+          "meaning": {
+            "en": "Linear interpolation gives intermediate reference positions along a straight line.",
+            "zh": "直线插补沿直线路径给出中间参考位置。"
+          },
+          "bridge": {
+            "en": "A robot can reach a point by moving joints. Is there only one way to do that?",
+            "zh": "机器人可以通过关节运动到达一个点。它只有一种到达方式吗？"
+          },
+          "exercise": {
+            "topic": {
+              "en": "linear interpolation",
+              "zh": "直线插补"
+            },
+            "article": "cnc-interpolation",
+            "section": "read-make-two-axes-describe-one-straight-line",
+            "question": "ask-do-the-shown-reference-points-mean-the-machine-stops-at-each-one",
+            "prompt": {
+              "en": "A straight path runs from (0, 0) to (60, 30) mm. Where is the halfway reference point?",
+              "zh": "直线路径从 (0, 0) 到 (60, 30) 毫米。走到一半时的参考点在哪里？"
+            },
+            "answer": {
+              "en": "Both axes reach half of their planned travel. The reference point is (30, 15) mm. This is a command. The actual position can differ.",
+              "zh": "两轴都达到各自计划行程的一半。参考点是 (30, 15) 毫米。这是指令，实际位置可能不同。"
+            },
+            "check": {
+              "en": "Can you explain how the two axes stay coordinated?",
+              "zh": "你能说明两个轴如何保持协调吗？"
+            }
+          },
+          "variation": {
+            "prompt": {
+              "en": "The straight path starts at (10, 20) mm and ends at (50, 40) mm. Where is its midpoint?",
+              "zh": "直线路径从 (10, 20) mm 出发，到达 (50, 40) mm。中点在哪里？"
+            },
+            "answer": {
+              "en": "I add half of each axis movement to its starting coordinate. The midpoint is (30, 30) mm.",
+              "zh": "在各轴的起始坐标上分别加上该轴位移的一半。中点为 (30, 30) mm。"
+            }
+          }
+        },
+        {
+          "course": "robotics-technology",
+          "term": "inverse-kinematics-72a88fb",
+          "starter": {
+            "en": "The tip can reach the same point with …",
+            "zh": "末端可以用……到达同一个点。"
+          },
+          "meaning": {
+            "en": "Inverse kinematics finds joint values for a required tool position or pose.",
+            "zh": "逆运动学根据指定的工具位置或位姿求关节变量。"
+          },
+          "bridge": {
+            "en": "Solvers need a stopping rule. Try one on a simple equation.",
+            "zh": "求解过程需要停止条件。先用一个简单方程试一试。"
+          },
+          "exercise": {
+            "topic": {
+              "en": "inverse kinematics",
+              "zh": "逆运动学"
+            },
+            "article": "robot-kinematics",
+            "section": "read-from-a-desired-point-back-to-joints",
+            "question": "ask-can-inverse-kinematics-have-more-than-one-solution",
+            "prompt": {
+              "en": "A two-link arm reaches a point in a plane. Does the point tell us where the elbow is?",
+              "zh": "平面双连杆机械臂到达一个点。这个点能唯一确定肘部在哪里吗？"
+            },
+            "answer": {
+              "en": "Not always. The elbow may be on either side of the line from the base to the point. The tool can then face different directions. Joint limits may rule out one solution.",
+              "zh": "不一定。肘部可能位于基座到目标点连线的任一侧。工具的朝向可能因此不同。关节限位可能排除其中一种解。"
+            },
+            "check": {
+              "en": "Did you separate tool position from tool orientation?",
+              "zh": "你区分了工具的位置和姿态吗？"
+            }
+          },
+          "variation": {
+            "prompt": {
+              "en": "The target point is within reach. Can a required tool angle still rule out a solution?",
+              "zh": "目标点在可达范围内。指定工具角度后，原来的解还可能被排除吗？"
+            },
+            "answer": {
+              "en": "Yes. A joint configuration can give the right position but the wrong tool angle. I need to check both.",
+              "zh": "可能。一组关节位置可以使工具到达目标点，但工具角度不符合要求。位置和角度都要检查。"
+            }
+          }
+        },
+        {
+          "course": "numerical-methods-and-optimization-design",
+          "term": "bisection-method-8f6afb1",
+          "starter": {
+            "en": "At the midpoint, I first check …",
+            "zh": "在中点处，我先检查……"
+          },
+          "meaning": {
+            "en": "The bisection method tests the midpoint of an interval and narrows the interval if needed.",
+            "zh": "二分法检查区间中点，必要时再把区间缩小一半。"
+          },
+          "variation": {
+            "prompt": {
+              "en": "A continuous function is positive at both ends of an interval. Does that rule out a root inside?",
+              "zh": "连续函数在区间两端的值都为正，能排除区间内有根吗？"
+            },
+            "answer": {
+              "en": "No. The curve can dip below zero and rise again. The signs at the ends alone cannot settle this question.",
+              "zh": "不能。曲线可能降到零以下再升回来。仅凭两端同号，无法判断区间内是否有根。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "piston",
+      "title": {
+        "en": "Motion and flow in a cylinder",
+        "zh": "活塞运动与流量"
+      },
+      "steps": [
+        {
+          "course": "theory-of-machines-and-mechanisms",
+          "term": "slider-crank-0474a87",
+          "starter": {
+            "en": "The crank keeps turning, but the slider …",
+            "zh": "曲柄继续旋转，但滑块……"
+          },
+          "meaning": {
+            "en": "A slider-crank links a rotating crank to a slider through a connecting rod.",
+            "zh": "曲柄滑块机构通过连杆把旋转的曲柄与滑块连接起来。"
+          },
+          "bridge": {
+            "en": "In a pump, the slider can move a piston. What happens when liquid enters a narrower pipe?",
+            "zh": "在泵中，滑块可以带动活塞。液体流入较细的管道时会怎样？"
+          },
+          "exercise": {
+            "topic": {
+              "en": "slider-crank",
+              "zh": "曲柄滑块"
+            },
+            "article": "slider-crank",
+            "section": "read-extremes-and-dead-center",
+            "question": "ask-why-does-the-slider-reverse-direction",
+            "prompt": {
+              "en": "At the end of its stroke, a slider stops for an instant. Must the crank stop too?",
+              "zh": "滑块在行程端点瞬时停止，曲柄也必须停下吗？"
+            },
+            "answer": {
+              "en": "No. The crank can keep turning. The guide keeps the slider on a straight line. At the end of its travel, the slider reverses direction.",
+              "zh": "不必。曲柄可以继续转动。导轨使滑块沿直线运动。滑块到达行程端点时改变运动方向。"
+            },
+            "check": {
+              "en": "Did you describe the motion of each part separately?",
+              "zh": "你分别说明了两个构件的运动吗？"
+            }
+          },
+          "variation": {
+            "prompt": {
+              "en": "In an in-line slider-crank, the crank radius doubles. The rod is still longer than the crank. What happens to the stroke?",
+              "zh": "对心曲柄滑块机构的曲柄半径变为原来的两倍，连杆仍比曲柄长。行程怎样变化？"
+            },
+            "answer": {
+              "en": "The stroke doubles. It is the distance between the two end positions. Here that distance is twice the crank radius.",
+              "zh": "行程也变为原来的两倍。行程是两个极限位置之间的距离，这里等于曲柄半径的两倍。"
+            }
+          }
+        },
+        {
+          "course": "fluid-mechanics-and-fundamentals-of-thermal-engineering",
+          "term": "continuity-equation-28e6fbd",
+          "starter": {
+            "en": "The same volume passes each section every second, so …",
+            "zh": "每秒通过各截面的体积相同，因此……"
+          },
+          "meaning": {
+            "en": "The continuity equation expresses conservation of mass in a flow.",
+            "zh": "连续性方程表达流动中的质量守恒。"
+          },
+          "bridge": {
+            "en": "Now apply the same volume balance to a moving piston.",
+            "zh": "再把相同的体积平衡思路用到运动的活塞上。"
+          },
+          "exercise": {
+            "topic": {
+              "en": "continuity equation",
+              "zh": "连续性方程"
+            },
+            "article": "continuity-bernoulli",
+            "section": "read-keep-track-of-the-same-mass-flow",
+            "question": "ask-why-does-a-smaller-pipe-section-need-higher-mean-velocity-at-fixed-flow",
+            "prompt": {
+              "en": "Water flows steadily through a full pipe with no leaks or branches. The area halves. What happens to the mean speed?",
+              "zh": "水在无泄漏、无分支的满管内稳定流动。截面积减半，平均流速怎样变化？"
+            },
+            "answer": {
+              "en": "Treat water as incompressible. The volume flow rate stays the same. It equals area times mean speed, so the mean speed doubles.",
+              "zh": "把水视为不可压缩流体。体积流量保持不变，等于截面积乘平均流速，因此平均流速变为两倍。"
+            },
+            "check": {
+              "en": "Did you say what stays constant and why?",
+              "zh": "你说明了哪个量保持不变以及原因吗？"
+            }
+          },
+          "variation": {
+            "prompt": {
+              "en": "A circular pipe has half the diameter at its outlet. The volume flow rate stays the same. How does mean speed change?",
+              "zh": "圆管出口直径是入口的一半，体积流量保持不变。平均流速怎样变化？"
+            },
+            "answer": {
+              "en": "The area falls to one quarter because it depends on diameter squared. The mean speed becomes four times the inlet speed.",
+              "zh": "面积与直径的平方成正比，因此出口面积为入口的四分之一。出口平均流速变为入口的四倍。"
+            }
+          }
+        },
+        {
+          "course": "mechanical-electrical-and-hydraulic-transmission-and-control",
+          "term": "rod-end-d4e9f2a",
+          "starter": {
+            "en": "For the same inlet flow, a smaller area means …",
+            "zh": "进油流量相同时，较小的面积意味着……"
+          },
+          "meaning": {
+            "en": "The rod end is the cylinder chamber where the piston rod takes up part of the area.",
+            "zh": "有杆腔是液压缸中活塞杆占去部分截面积的一侧腔室。"
+          },
+          "exercise": {
+            "topic": {
+              "en": "rod end",
+              "zh": "有杆腔"
+            },
+            "article": "hydraulic-components",
+            "section": "read-separate-force-from-speed",
+            "question": "ask-why-can-extension-and-retraction-speeds-differ",
+            "prompt": {
+              "en": "A single-rod cylinder gets the same inlet flow in both directions. Why can it retract faster?",
+              "zh": "单出杆液压缸两个方向的进油流量相同，为什么缩回时可能更快？"
+            },
+            "answer": {
+              "en": "Assume steady motion, incompressible oil and no leakage. The rod reduces the effective area on its side. The same oil volume then moves the piston farther each second.",
+              "zh": "假设运动稳定、油液不可压缩且无泄漏。活塞杆使有杆侧有效面积变小。每秒流入相同体积的油，活塞就移动得更远。"
+            },
+            "check": {
+              "en": "Did you compare the inlet areas under the same flow conditions?",
+              "zh": "你在相同流量条件下比较了两个方向的进油面积吗？"
+            }
+          },
+          "variation": {
+            "prompt": {
+              "en": "A single-rod cylinder extends steadily. Is the return flow as large as the inlet flow?",
+              "zh": "单杆液压缸匀速伸出时，回油流量与进油流量一样大吗？"
+            },
+            "answer": {
+              "en": "No. Assume incompressible oil and no leaks. The rod reduces the effective area. During steady extension, less oil leaves than enters each second.",
+              "zh": "不一样。假设油液不可压缩且无泄漏。活塞杆使有杆腔的有效面积减小。匀速伸出时，相同时间内流出的油比流入的少。"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "termGuides": {
+    "torque": {
+      "en": "Torque is a turning effect about an axis. In shaft design, ask how it twists the shaft. In a drive, ask how it turns the load.",
+      "zh": "扭矩和转矩都描述绕轴的转动效应。分析轴时关注它怎样使轴扭转，分析传动时关注它怎样带动负载。"
+    },
+    "link": {
+      "en": "A link is a member of a mechanism. In a robot arm, look for the rigid members joined at the joints.",
+      "zh": "link 泛指机构中的构件。在机械臂中，可以沿着关节找出相互连接的刚性连杆。"
+    },
+    "constraint": {
+      "en": "What is limited? A joint limits motion, a sketch rule limits geometry, and a design constraint limits which solutions are allowed.",
+      "zh": "先看什么受到限制。运动副限制运动，草图约束限制几何变化，设计约束条件限定可行方案。"
+    },
+    "cam": {
+      "en": "A cam moves a follower as its profile passes it. CAM stands for computer-aided manufacturing. It can help plan toolpaths.",
+      "zh": "凸轮通过轮廓带动从动件。大写 CAM 也可表示计算机辅助制造，可用于规划刀具路径。"
+    },
+    "return": {
+      "en": "For a cam, the follower moves back during the return. In a hydraulic circuit, follow the oil flowing back toward the tank.",
+      "zh": "在凸轮机构中，回程指从动件往回运动。在液压回路中，回油指油液向油箱流回。"
+    },
+    "tolerance": {
+      "en": "On a drawing, dimensional tolerance is the difference between the upper and lower size limits. In a calculation, a tolerance sets an acceptable error.",
+      "zh": "图样上的尺寸公差是上、下极限尺寸之差。数值计算中的容许误差说明误差最多可以有多大。"
+    },
+    "extrusion": {
+      "en": "In forming, material passes through a die opening. In CAD, an extrusion extends a profile to create a feature.",
+      "zh": "成形加工中的挤压使材料通过模孔。CAD 中的拉伸是把轮廓沿一定方向延伸，生成特征。"
+    },
+    "repeatability": {
+      "en": "Compare repeated results under the same conditions. For a robot, compare the positions reached. For a sensor, compare readings of the same input.",
+      "zh": "要在相同条件下比较多次结果。机器人的重复定位精度看多次到达的位置，传感器的重复性看相同输入下的多次读数。"
+    },
+    "interpolation": {
+      "en": "In CNC, interpolation generates intermediate commands along a path. In numerical methods, it estimates values between known data points.",
+      "zh": "数控插补沿指定路径生成中间指令。数值插值利用已知数据点估计其间的数值。"
+    },
+    "连杆": {
+      "en": "In a four-bar linkage, the coupler joins the two links attached to the frame. In a slider-crank, the connecting rod joins the crank and slider.",
+      "zh": "四杆机构的 coupler 连接两个与机架相连的活动杆。曲柄滑块机构的 connecting rod 连接曲柄与滑块。"
+    },
+    "电机驱动器": {
+      "en": "Here, motor drive describes how the unit controls power to the motor. Motor driver emphasizes the circuit that supplies current. These functions can be in the same unit.",
+      "zh": "在本站的传动系统中，motor drive 强调按指令调节电机供电。在脉宽调制中，motor driver 强调供给电流的电路。这些功能可由同一装置实现。"
+    },
+    "毛坯": {
+      "en": "Stock often means the material available for machining. A blank is a starting piece for a part. The same piece can have both names.",
+      "zh": "stock 常指供加工的原材料，blank 常指用来制成某个零件的初始坯件。同一块材料可能有这两种叫法。"
+    }
+  }
+}

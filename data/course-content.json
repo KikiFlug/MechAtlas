@@ -1,8 +1,8 @@
 {
   "mechanics-of-materials": {
     "overview": {
-      "en": "**Mechanics of materials** (材料力学) studies how solid members respond to loads. It connects **internal force** (内力), **stress** (应力), and **strain** (应变) with deformation and failure. We use it to check strength, stiffness, and stability.",
-      "zh": "**材料力学**（mechanics of materials）研究固体构件受载后的响应。它将**内力**（internal force）、**应力**（stress）、**应变**（strain）与变形和失效联系起来，用于校核强度、刚度和稳定性。"
+      "en": "**Mechanics of materials** (材料力学) studies how loads create internal forces, stress and strain. Parts can bend or twist. Some changes disappear after unloading, while others remain. We check strength, stiffness and stability to see if a part can do its job.",
+      "zh": "**材料力学**研究载荷怎样引起内力、应力和应变。零件可能弯曲或扭转。有些变形在卸载后消失，有些会保留。我们通过校核强度、刚度和稳定性判断零件能否正常工作。"
     },
     "questions": [
       {
@@ -26,7 +26,11 @@
               "zh": "在思维中将构件截开并取其中一侧。截面上的力和力矩必须与这一侧的外载荷保持平衡。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Loads and internal forces",
+          "zh": "载荷与内力"
+        }
       },
       {
         "q": {
@@ -34,8 +38,8 @@
           "zh": "应力和应变有何区别？"
         },
         "a": {
-          "en": "**Stress** (应力) describes internal force per unit area at a point; **strain** (应变) describes relative deformation. Normal stress acts perpendicular to a section, while shear stress acts along it.",
-          "zh": "**应力**（stress）描述一点处单位面积上的内力，**应变**（strain）描述相对变形。正应力垂直于截面，剪应力沿截面作用。"
+          "en": "**Stress** (应力) describes internal force per unit area on a chosen section. Normal stress acts across the section. Shear stress acts along it. **Strain** (应变) measures relative deformation, such as extension divided by the original length.",
+          "zh": "**应力**描述选定截面上单位面积所承受的内力。正应力垂直于截面，剪应力沿截面切向作用。**应变**描述相对变形，例如伸长量与原长之比。"
         },
         "articleId": "stress-strain",
         "followUps": [
@@ -45,11 +49,15 @@
               "zh": "何时可使用 σ = F/A？"
             },
             "a": {
-              "en": "For a straight prismatic bar under centered axial load, F/A gives the average normal stress on a section away from local disturbances.",
-              "zh": "对中心轴向受载的等截面直杆，F/A 可表示远离局部扰动处截面的平均正应力。"
+              "en": "For a straight bar under axial load, σ = F/A gives the average normal stress. F is the axial force and A is the cross-sectional area. With a uniform bar and centered load, local stress approaches this average away from holes and load points.",
+              "zh": "直杆承受轴向载荷时，σ = F/A 给出平均正应力。F 是轴力，A 是截面积。对均匀等截面直杆，在中心轴向载荷下，远离孔和载荷作用点处的局部应力接近这个平均值。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Stress and strain",
+          "zh": "应力与应变"
+        }
       },
       {
         "q": {
@@ -72,7 +80,11 @@
               "zh": "杨氏模量 E 是应力应变曲线线弹性段的斜率。在相同单轴应力下，E 越大，弹性应变越小。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Elastic and plastic deformation",
+          "zh": "弹性与塑性变形"
+        }
       },
       {
         "q": {
@@ -95,7 +107,11 @@
               "zh": "传递的扭矩使轴扭转；齿轮或带轮的作用力还会横向加载轴，导致弯曲。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Bending and torsion",
+          "zh": "弯曲与扭转"
+        }
       },
       {
         "q": {
@@ -118,7 +134,11 @@
               "zh": "它可能在压力下突然侧向弯曲。其形状、长度、支承条件和刚度都会影响屈曲载荷。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Strength, stiffness and stability",
+          "zh": "强度、刚度与稳定性"
+        }
       }
     ],
     "coreKnowledge": [
@@ -324,7 +344,11 @@
               "zh": "它可能变形过大、磨损过快，或难以制造和维护。设计需要综合多项要求。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Design requirements",
+          "zh": "设计要求"
+        }
       },
       {
         "q": {
@@ -357,7 +381,11 @@
               "zh": "转矩使轴扭转。齿轮或带轮施加的横向力使它在支承间弯曲。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Shafts",
+          "zh": "轴"
+        }
       },
       {
         "q": {
@@ -380,7 +408,11 @@
               "zh": "径向载荷垂直于轴线，轴向载荷沿轴线作用。不同轴承承受两类载荷的能力不同。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Bearings",
+          "zh": "轴承"
+        }
       },
       {
         "q": {
@@ -388,8 +420,8 @@
           "zh": "齿轮如何传递运动和转矩？"
         },
         "a": {
-          "en": "Gear teeth mesh and transmit force from a driving gear to a driven gear. In an ideal external pair, the speed ratio follows tooth counts; a slower driven gear can have greater torque, ignoring losses.",
-          "zh": "齿轮通过轮齿啮合，将主动轮的作用力传给从动轮。理想外啮合齿轮副的转速比由齿数决定；忽略损失时，较慢的从动轮可获得较大转矩。"
+          "en": "The teeth of the driving gear push the teeth of the driven gear. In a simple external gear pair, the tooth counts set the speed ratio. If we ignore losses, the slower gear carries more torque.",
+          "zh": "主动齿轮的轮齿推动从动齿轮的轮齿。在简单外啮合齿轮副中，齿数决定转速比。忽略损失时，转速较低的齿轮传递的转矩较大。"
         },
         "articleId": "gear-transmission",
         "followUps": [
@@ -403,7 +435,11 @@
               "zh": "对简单外啮合齿轮副，转速比的大小 n₁/n₂ 等于齿数比 z₂/z₁；n 为转速，z 为齿数。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Gear drives",
+          "zh": "齿轮传动"
+        }
       },
       {
         "q": {
@@ -436,7 +472,11 @@
               "zh": "润滑不能代替正确的承载能力、对中和材料选择。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Fatigue and lubrication",
+          "zh": "疲劳与润滑"
+        }
       }
     ],
     "coreKnowledge": [
@@ -460,8 +500,8 @@
         "titleZh": "强度与疲劳失效",
         "paragraphs": [
           {
-            "en": "A static strength check addresses yielding or fracture under a stated load. **Fatigue failure** (疲劳失效) develops under repeated stress: a crack may start at a surface or notch, grow over cycles, and finally cause fracture. Mean stress, stress range, surface condition, and geometry matter; static strength alone is insufficient.",
-            "zh": "静强度校核关注给定载荷下的屈服或断裂。**疲劳失效**（fatigue failure）发生在重复应力下：裂纹可能从表面或缺口萌生，随循环扩展，最终断裂。平均应力、应力幅、表面状态和几何形状均有影响；仅校核静强度不够。"
+            "en": "A static check asks if one load can cause yielding or fracture. On a rotating shaft, a small crack can start at a notch and grow over many stress cycles. This is **fatigue failure** (疲劳失效). Describe a cycle by its mean stress and its stress amplitude, half the difference between the highest and lowest stresses. Surface condition and shape also matter.",
+            "zh": "静强度校核考察一次加载能否引起屈服或断裂。转轴上的微小裂纹可能从缺口萌生，经过多次应力循环逐渐扩展并导致**疲劳失效**（fatigue failure）。描述循环时可用平均应力和应力幅，后者是最大与最小应力之差的一半。表面状态和几何形状也会影响疲劳寿命。"
           }
         ],
         "answer": {
@@ -540,8 +580,8 @@
           }
         ],
         "answer": {
-          "en": "Radial load acts across the axis; axial load acts along the axis. The bearing arrangement must handle both as required.",
-          "zh": "径向载荷垂直于轴线，轴向载荷沿轴线；轴承布置应按需承受两者。"
+          "en": "A sideways force gives a radial load. A push along the shaft gives an axial load. I would check which loads the bearings can carry.",
+          "zh": "侧向力产生径向载荷，沿轴线的推力产生轴向载荷。我会检查轴承能承受哪些方向的载荷。"
         },
         "articleId": "shafts-bearings"
       },
@@ -628,13 +668,14 @@
       "mechanical-connections",
       "friction-wear-lubrication",
       "power-transmission",
-      "strength-stiffness-stability"
+      "strength-stiffness-stability",
+      "bending-torsion"
     ]
   },
   "fundamentals-of-electrical-engineering": {
     "overview": {
-      "en": "**Fundamentals of electrical engineering** (电工学基础) explains how voltage drives current through a circuit and how electrical power is used. We study simple circuits, alternating current, and the basic principles of transformers and electric motors. In a machine, a motor changes electrical energy into shaft rotation.",
-      "zh": "**电工学基础**（fundamentals of electrical engineering）解释电压如何驱动电路中的电流，以及电功率如何被利用。我们学习简单电路、交流电，以及变压器和电动机的基本原理。在机器中，电动机将电能转化为轴的旋转。"
+      "en": "**Electrical engineering** (电工学) connects voltage, current and resistance in circuits. We compare series and parallel connections and study direct and alternating current. Electrical power tells us how fast energy moves. Transformers change AC voltage, and motors turn electrical energy into mechanical work.",
+      "zh": "**电工学**研究电路中电压、电流和电阻的关系。我们比较串联与并联，学习直流电与交流电。电功率说明电能传递的快慢。变压器改变交流电压，电动机把电能转化为机械功。"
     },
     "questions": [
       {
@@ -643,8 +684,8 @@
           "zh": "电压、电流和电阻有什么关系？"
         },
         "a": {
-          "en": "**Voltage** (电压) is electric potential difference between two points. **Current** (电流) is the rate of charge flow. **Resistance** (电阻) opposes current. For an ohmic resistor at a fixed temperature, Ohm’s law is V = IR: at fixed R, a higher V gives a higher I.",
-          "zh": "**电压**（voltage）是两点间的电势差；**电流**（current）是电荷流动的速率；**电阻**（resistance）阻碍电流。对温度固定的欧姆电阻，欧姆定律为 V = IR：R 不变时，V 越高，I 越大。"
+          "en": "**Voltage** (电压) is the potential difference between two points. **Current** (电流) measures charge flow per unit time. **Resistance** (电阻) opposes current. For an ohmic resistor at fixed temperature, Ohm’s law gives V = IR. V is voltage, I is current and R is resistance.",
+          "zh": "**电压**是两点间的电势差。**电流**表示单位时间内通过的电荷量。**电阻**阻碍电流。在温度不变时，欧姆电阻满足欧姆定律 V = IR。V 是电压，I 是电流，R 是电阻。"
         },
         "articleId": "voltage-current-resistance",
         "followUps": [
@@ -658,7 +699,11 @@
               "zh": "不适用。R 为常数的 V = IR 描述规定条件下的欧姆电阻；二极管等许多元件的电压与电流关系是非线性的。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Voltage, current and resistance",
+          "zh": "电压、电流与电阻"
+        }
       },
       {
         "q": {
@@ -666,8 +711,8 @@
           "zh": "串联与并联电路有什么区别？"
         },
         "a": {
-          "en": "In a **series circuit** (串联电路), components share one path and carry the same current; their voltage drops add to the source voltage. In a **parallel circuit** (并联电路), branches have the same voltage, while branch currents add at a junction.",
-          "zh": "在**串联电路**（series circuit）中，元件位于同一条路径，电流相同；各元件电压降之和等于电源电压。在**并联电路**（parallel circuit）中，各支路两端电压相同；支路电流在节点汇合。"
+          "en": "In a **series circuit** (串联电路), components share one path and carry the same current. Their voltage drops add up to the supply voltage. In a **parallel circuit** (并联电路), branches have the same voltage. The total current is the sum of the branch currents.",
+          "zh": "在**串联电路**中，元件共用一条路径，电流相同。各元件电压降之和等于电源电压。在**并联电路**中，各支路两端电压相同，总电流等于各支路电流之和。"
         },
         "articleId": "basic-electrical-circuits",
         "followUps": [
@@ -681,7 +726,11 @@
               "zh": "断路使唯一的闭合路径中断。并联电路中，其他完好的支路仍可能与电源构成闭合路径。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Series and parallel circuits",
+          "zh": "串联与并联"
+        }
       },
       {
         "q": {
@@ -704,7 +753,11 @@
               "zh": "不一定。交流是指电流方向周期性反转。电力系统常见正弦波，但也有其他交变波形。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "AC and DC",
+          "zh": "交流电与直流电"
+        }
       },
       {
         "q": {
@@ -712,8 +765,8 @@
           "zh": "电功率说明什么？"
         },
         "a": {
-          "en": "**Electrical power** (电功率) is the rate of electrical energy transfer. For a DC device absorbing power, P = VI, where P is power, V is the voltage across it, and I is current through it. If power stays constant, energy transferred in time t is E = Pt. A motor turns some of this input into shaft power.",
-          "zh": "**电功率**（electrical power）是电能传递速率。对吸收电功率的直流器件，P = VI，其中 P 为功率，V 为器件两端电压，I 为通过器件的电流。若功率恒定，时间 t 内传递的能量 E = Pt。电机把其中一部分输入变成轴功率。"
+          "en": "**Electrical power** (电功率) tells us how fast electrical energy is transferred. For a DC device absorbing power, P = VI. P is power, V is voltage and I is current. At constant power, the energy E transferred in time t is E = Pt. A motor delivers part of its input power at the shaft.",
+          "zh": "**电功率**表示电能传递的快慢。对吸收功率的直流器件，P = VI。P 是功率，V 是电压，I 是电流。功率恒定时，时间 t 内传递的电能 E 满足 E = Pt。电机在轴端输出部分输入功率。"
         },
         "articleId": "electric-motors-drives",
         "followUps": [
@@ -723,11 +776,15 @@
               "zh": "为什么电机轴功率低于电输入功率？"
             },
             "a": {
-              "en": "Some electrical energy becomes heat in the motor, and some mechanical energy is lost to friction. Efficiency is useful shaft power divided by electrical input power; it is below one for a real motor.",
-              "zh": "部分电能在电机中变成热，部分机械能损失于摩擦。效率等于有用轴功率除以电输入功率；真实电机的效率小于 1。"
+              "en": "Some input energy heats the windings. Friction also produces heat. In steady operation, efficiency is useful shaft power divided by electrical input power. These losses keep it below one.",
+              "zh": "部分输入能量使绕组发热，摩擦也会产生热量。稳定运行时，效率等于有用轴功率除以电输入功率。这些损耗使效率小于一。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Electrical power",
+          "zh": "电功率"
+        }
       },
       {
         "q": {
@@ -750,7 +807,11 @@
               "zh": "开关瞬态结束后，稳定直流电产生近乎恒定的磁通。没有变化的磁通，次级就没有持续的感应电压。普通交流变压器不应直接接入稳定直流电。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Transformers",
+          "zh": "变压器"
+        }
       },
       {
         "q": {
@@ -758,8 +819,8 @@
           "zh": "电动机如何驱动机器？"
         },
         "a": {
-          "en": "An **electric motor** (电动机) uses magnetic interaction to produce **torque** (转矩), a turning effect on its rotor. The rotor turns a shaft, so electrical input becomes mechanical output. The motor and transmission must supply suitable speed and torque to the load; some input energy is lost as heat and friction.",
-          "zh": "**电动机**（electric motor）通过磁相互作用产生**转矩**（torque），即作用在转子上的转动效应。转子带动轴旋转，电输入因而转为机械输出。电机及传动装置须为负载提供合适的转速和转矩；部分输入能量会以热和摩擦等形式损失。"
+          "en": "An **electric motor** (电动机) uses magnetic forces to produce **torque** (转矩), a turning effect on the rotor. The rotor turns the shaft. A lifting drum needs enough torque at the required speed. Some input power heats the windings or is lost to friction.",
+          "zh": "**电动机**用磁力在转子上产生转动效应，即**转矩**。转子带动轴旋转。提升卷筒在规定转速下需要足够的转矩。部分输入功率使绕组发热或损耗于摩擦。"
         },
         "articleId": "electric-motors-drives",
         "followUps": [
@@ -773,7 +834,11 @@
               "zh": "卷筒还需要足够的转矩来克服负载。在轴上，机械功率 P = Tω，其中 T 为转矩，ω 为角速度。减速器可用转速换取转矩，但存在损失。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Motors",
+          "zh": "电动机"
+        }
       }
     ],
     "coreKnowledge": [
@@ -827,8 +892,8 @@
         "titleZh": "基尔霍夫定律",
         "paragraphs": [
           {
-            "en": "Kirchhoff’s current law says currents entering a junction equal currents leaving it; this expresses charge conservation. Kirchhoff’s voltage law says signed voltage changes around a closed loop sum to zero in the usual lumped-circuit model; this expresses energy accounting. Choose current and loop directions before applying signs.",
-            "zh": "基尔霍夫电流定律指出流入节点的电流之和等于流出电流之和，体现电荷守恒。基尔霍夫电压定律指出在通常的集总电路模型中，闭合回路各电压变化的代数和为零，体现能量关系。应用符号前要先约定电流和回路方向。"
+            "en": "Apply Kirchhoff’s laws to a simple DC circuit. At a junction, a current of 3 amperes splits into 1 and 2 amperes. This balance follows from charge conservation. In a loop, a rise of 6 volts balances drops of 4 and 2 volts. Choose the loop direction before assigning signs.",
+            "zh": "以简单直流电路说明基尔霍夫定律。节点处流入的 3 安培电流分成 1 安培和 2 安培两路，这种平衡体现电荷守恒。沿闭合回路，6 伏的电压升高与 4 伏和 2 伏的电压降相抵。确定正负号前要先约定绕行方向。"
           }
         ],
         "answer": {
@@ -872,8 +937,8 @@
         "titleZh": "电功率与电能",
         "paragraphs": [
           {
-            "en": "Electrical power is the rate of energy transfer: P = VI for an element with the passive sign convention. P is watts, V volts, and I amperes. Energy over a time interval is E = Pt only when power is constant; E is energy and t is time. For a resistor, electrical energy mainly becomes heat; a motor converts part of it to mechanical output.",
-            "zh": "电功率是能量传递速率：采用被动符号约定时，元件有 P = VI。P 单位为瓦特，V 为伏特，I 为安培。只有功率恒定时，某时间段的能量才可写成 E = Pt，其中 E 为能量、t 为时间。电阻主要将电能转为热，电动机则将其中一部分转为机械输出。"
+            "en": "Electrical power is the rate of energy transfer. For steady DC, let current I enter the positive terminal of a device with voltage V. Its absorbed power is P = VI. We use watts for P, volts for V and amperes for I. For periodic AC, use the root mean square (RMS) values of voltage and current. Their product is the apparent power. To find average active power, average the instantaneous voltage times current over a cycle. For constant power, the energy E transferred over time t is E = Pt. A resistor mainly releases heat. A motor delivers part of its input as mechanical power.",
+            "zh": "电功率是能量传递速率。稳恒直流下，设电流 I 流入电压为 V 的器件的正端，器件吸收的功率为 P = VI。P 用瓦特，V 用伏特，I 用安培。对于周期性交流电，电压与电流各自的有效值（均方根值，RMS）相乘得到视在功率。求平均有功功率时，对电压与电流瞬时值的乘积取一个周期的平均。功率恒定时，时间 t 内传递的能量 E 满足 E = Pt。电阻主要发热，电动机把部分输入转化为机械功率。"
           }
         ],
         "answer": {
@@ -978,8 +1043,8 @@
           "zh": "力与力矩有何区别？"
         },
         "a": {
-          "en": "A **force** (力) can change translation or deform a body. A **moment** (力矩) describes its turning tendency about a point or axis. Its magnitude is M = Fd, where d is the perpendicular distance from the pivot to the force’s line of action; the direction and chosen pivot also matter.",
-          "zh": "**力**（force）可改变物体的平动或使其变形；**力矩**（moment）描述力绕一点或一轴的转动效应。其大小 M = Fd，其中 d 是支点到力的作用线的垂直距离；方向及所选支点也很重要。"
+          "en": "A force can change motion or shape. Its **moment** (力矩) measures the turning effect about a chosen point. In a plane, the magnitude is M = Fd. F is the force magnitude. The lever arm d is the perpendicular distance from the point to the line of action.",
+          "zh": "力能改变运动或形状。力对选定点的**力矩**表示其转动效应。在平面问题中，力矩大小 M = Fd。F 是力的大小，力臂 d 是取矩点到力作用线的垂直距离。"
         },
         "articleId": "force-moment",
         "followUps": [
@@ -989,11 +1054,15 @@
               "zh": "为什么较长的扳手通常更省力？"
             },
             "a": {
-              "en": "For the same perpendicular force, a longer lever arm gives a larger moment about the bolt. If the force acts along the wrench, the perpendicular lever arm is nearly zero and the turning effect is small.",
-              "zh": "在垂直力相同的情况下，较长力臂对螺栓产生更大力矩。若力沿扳手方向作用，垂直力臂接近零，转动效应就小。"
+              "en": "A longer wrench lets me push farther from the bolt. With the same perpendicular force, I get a larger moment. A push through the pivot gives zero moment.",
+              "zh": "长扳手让我可以在离螺栓更远处施力。垂直推力相同时，力矩更大。若推力的作用线通过支点，力矩为零。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Force and moment",
+          "zh": "力与力矩"
+        }
       },
       {
         "q": {
@@ -1001,8 +1070,8 @@
           "zh": "静力学中的平衡是什么意思？"
         },
         "a": {
-          "en": "For a rigid body at rest, **static equilibrium** (静力平衡) requires both zero net external force and zero net external moment: ΣF = 0 and ΣM = 0. A **free-body diagram** (受力图) isolates the body and shows applied forces and support reactions before we check those conditions. Here Σ means sum, F is force, and M is moment about a chosen point.",
-          "zh": "对静止刚体，**静力平衡**（static equilibrium）要求外力合力与外力矩合量都为零：ΣF = 0、ΣM = 0。**受力图**（free-body diagram）先把物体单独取出，标出外力与支座反力，再检查这些条件。其中 Σ 表示求和，F 为力，M 为关于所选点的力矩。"
+          "en": "For **static equilibrium** (静力平衡), a rigid body at rest must satisfy two conditions. The external forces must balance, ΣF = 0. Their moments and any applied couples must also balance, ΣM = 0. Here Σ means sum, F means force and M means moment about the chosen point. A **free-body diagram** (受力图) shows the loads and support reactions on the isolated body.",
+          "zh": "静止刚体处于**静力平衡**时须满足两个条件。外力平衡，即 ΣF = 0。外力矩与外加力偶矩也要平衡，即 ΣM = 0。Σ 表示求和，F 表示力，M 表示对选定点的力矩。**受力图**表示隔离物体所受的载荷和支座反力。"
         },
         "articleId": "static-equilibrium",
         "followUps": [
@@ -1016,7 +1085,11 @@
               "zh": "支座限制某些运动，并对物体施加力或力矩。漏掉其反力会使力与力矩平衡不完整；反力方向应依据支座模型判断。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Static equilibrium",
+          "zh": "静力平衡"
+        }
       },
       {
         "q": {
@@ -1039,7 +1112,11 @@
               "zh": "可以。在转折点，速度可瞬时为零，而合力仍使加速度不为零。速度是位置变化率；加速度是速度变化率。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Kinematics",
+          "zh": "运动学"
+        }
       },
       {
         "q": {
@@ -1062,7 +1139,11 @@
               "zh": "功是传递的能量，单位焦耳；功率是单位时间完成的功，单位瓦特。两台机器可以做相同的功，但较快完成的机器平均功率更高。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Dynamics",
+          "zh": "动力学"
+        }
       }
     ],
     "coreKnowledge": [
@@ -1101,8 +1182,8 @@
         "titleZh": "力、力矩与力臂",
         "paragraphs": [
           {
-            "en": "Force has magnitude, direction, and point of application. A moment about a pivot measures turning tendency. For a force perpendicular to its lever arm, M = Fd, where d is the shortest distance to the force line of action. Changing the pivot changes the moment of a force about that pivot.",
-            "zh": "力具有大小、方向和作用点。关于支点的力矩衡量转动趋势。力与力臂垂直时，M = Fd，其中 d 是支点到力作用线的最短距离。改变支点，会改变该力关于支点的力矩。"
+            "en": "For the same force on a wrench, compare two lines of action. The one farther from the bolt center gives a larger moment. If the line passes through the center, the moment about that point is zero. Always name the point and the sense of rotation.",
+            "zh": "对扳手施加大小相同的力，比较两条作用线。作用线离螺栓中心越远，力矩越大。若作用线穿过中心，对该点的力矩就为零。说明力矩时应指出取矩点和转动方向。"
           }
         ],
         "answer": {
@@ -1256,8 +1337,8 @@
   },
   "theory-of-machines-and-mechanisms": {
     "overview": {
-      "en": "**Theory of machines and mechanisms** (机械原理) studies how connected links move and pass motion. It explains how a rotating input can become an oscillating or straight-line output. We use the motion relationship to choose a suitable mechanism.",
-      "zh": "**机械原理**（theory of machines and mechanisms）研究相互连接的构件如何运动和传递运动。它解释旋转输入怎样变成摆动或直线输出，并用运动关系选择合适的机构。"
+      "en": "A **mechanism** (机构) uses connected links to guide motion. We ask how the links can move and how many independent inputs they need. A rotating input can make a rocker swing or a slider move back and forth. We choose a mechanism for the output motion we want.",
+      "zh": "**机构**利用相连的构件引导运动。我们研究构件能怎样运动，需要几个独立输入。旋转输入可以让摇杆摆动或滑块往复移动。我们根据所需输出运动选择机构。"
     },
     "questions": [
       {
@@ -1281,7 +1362,11 @@
               "zh": "**零件**（part）是一个制造件。**构件**（link）在运动分析中作为一个整体运动；多个刚性连接的零件可组成一个构件。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Mechanisms and machines",
+          "zh": "机构与机器"
+        }
       },
       {
         "q": {
@@ -1304,7 +1389,11 @@
               "zh": "**低副**（lower pair）以面接触，如铰链或滑动导轨；**高副**（higher pair）理想化为点或线接触，如凸轮与从动件、啮合轮齿。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Link connections",
+          "zh": "构件连接"
+        }
       },
       {
         "q": {
@@ -1312,8 +1401,8 @@
           "zh": "机构自由度说明什么？"
         },
         "a": {
-          "en": "The **degree of freedom** (自由度) is the number of independent inputs needed to fix a mechanism's position. A usual planar four-bar linkage has one degree of freedom: set the crank angle and the other link positions follow, if assembly mode is fixed.",
-          "zh": "**自由度**（degree of freedom）是确定机构位置所需的独立输入数。一般平面四杆机构有一个自由度：在装配分支确定时，给定曲柄角度，其余构件位置随之确定。"
+          "en": "A **degree of freedom** (自由度) counts one independent choice of position. A typical planar crank-rocker has one degree of freedom. For a fixed assembly branch, the crank angle determines the other link positions. It does not set a constant output speed.",
+          "zh": "一个**自由度**对应一个独立的位置变量。典型平面曲柄摇杆机构有一个自由度。装配分支确定时，曲柄角决定其余构件的位置。输出速度仍可变化。"
         },
         "articleId": "mechanism-mobility",
         "followUps": [
@@ -1327,7 +1416,11 @@
               "zh": "不是。一个输入位置确定机构构型，但输出速度可在周期内变化。曲柄匀速转动时，摇杆通常并非匀速摆动。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Degrees of freedom",
+          "zh": "自由度"
+        }
       },
       {
         "q": {
@@ -1335,8 +1428,8 @@
           "zh": "旋转如何变成摆动或直线运动？"
         },
         "a": {
-          "en": "A **four-bar linkage** (四杆机构) can turn crank rotation into rocker oscillation. A **slider-crank mechanism** (曲柄滑块机构) connects a rotating crank to a slider constrained by a straight guide; the slider moves back and forth.",
-          "zh": "**四杆机构**（four-bar linkage）可把曲柄旋转变成摇杆摆动。**曲柄滑块机构**（slider-crank mechanism）将旋转曲柄连接到沿直导轨运动的滑块，使其往复运动。"
+          "en": "A **four-bar linkage** (四杆机构) can turn crank rotation into rocker motion. In a **slider-crank mechanism** (曲柄滑块机构), a connecting rod joins the crank to a slider. A straight guide makes the slider move back and forth along one line.",
+          "zh": "**四杆机构**可以把曲柄旋转变为摇杆摆动。在**曲柄滑块机构**中，连杆连接曲柄和滑块。直导轨使滑块沿一条直线往复运动。"
         },
         "articleId": "four-bar-linkages",
         "followUps": [
@@ -1350,7 +1443,11 @@
               "zh": "曲柄继续转动，但连杆长度和直导轨限定了滑块的行程。滑块在行程两端瞬时速度为零，随后反向。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Rockers and sliders",
+          "zh": "摇杆与滑块"
+        }
       },
       {
         "q": {
@@ -1373,7 +1470,11 @@
               "zh": "弹簧或外载荷可使力封闭式从动件压在凸轮上。必须按预定速度核查接触；仅有轮廓示意并不能保证始终接触。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Output motion",
+          "zh": "输出运动"
+        }
       }
     ],
     "coreKnowledge": [
@@ -1540,8 +1641,8 @@
   },
   "mechanical-drawing-and-digital-representation-part-i": {
     "overview": {
-      "en": "**Engineering drawing** (工程图纸) communicates a part's shape and size for manufacture. **Orthographic projection** (正投影) turns a three-dimensional part into aligned two-dimensional views. Line types and dimensions help another person read those views correctly.",
-      "zh": "**工程图纸**（engineering drawing）向制造人员传达零件形状和大小。**正投影**（orthographic projection）把三维零件表达为相互对应的二维视图；图线和尺寸帮助读图者正确理解。"
+      "en": "An **engineering drawing** (工程图纸) shows the shape and size of a part. **Orthographic projection** (正投影) gives several views. The projection method tells us where to place them. Lines and dimensions help us read the drawing.",
+      "zh": "**工程图纸**表达零件的形状和大小。**正投影**可得到多个视图，投影方法决定视图的布置方式。图线和尺寸帮助我们读图。"
     },
     "questions": [
       {
@@ -1565,7 +1666,11 @@
               "zh": "不能。背面或内部特征可能被遮挡，斜看立体图也未必显示真实长度。要选择足够的视图和尺寸，清楚定义零件。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Purpose of drawings",
+          "zh": "图纸的用途"
+        }
       },
       {
         "q": {
@@ -1573,8 +1678,8 @@
           "zh": "正投影如何形成视图？"
         },
         "a": {
-          "en": "Parallel sight lines meet a projection plane at right angles. A front view shows width and height; a top view shows width and depth; a side view shows depth and height. They are views of the same object, not separate objects.",
-          "zh": "平行的视线垂直投向投影面。主视图显示宽和高，俯视图显示宽和深，侧视图显示深和高。它们表达同一个物体，而不是三个物体。"
+          "en": "Parallel lines of sight meet the projection plane at right angles. The front view shows width and height. The top view shows width and depth. The side view shows depth and height. All three views describe the same part.",
+          "zh": "平行视线垂直于投影面。主视图显示宽和高，俯视图显示宽和深，侧视图显示深和高。三个视图表达同一个零件。"
         },
         "articleId": "three-views",
         "followUps": [
@@ -1588,7 +1693,11 @@
               "zh": "主视图与俯视图宽度对应，主视图与侧视图高度对应，俯视图与侧视图深度对应。相关视图中的边和特征应相互对齐。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Orthographic views",
+          "zh": "正投影视图"
+        }
       },
       {
         "q": {
@@ -1611,7 +1720,11 @@
               "zh": "不会。主视、俯视和右视的形状相同；变化的是投影面展开后它们在图纸上的位置。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Projection methods",
+          "zh": "投影方法"
+        }
       },
       {
         "q": {
@@ -1634,7 +1747,11 @@
               "zh": "图纸可能以不同的比例打印或发生缩放变形。应读取标注的尺寸数值和单位；图线只帮助识别被标注的特征。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Lines and dimensions",
+          "zh": "图线与尺寸"
+        }
       }
     ],
     "coreKnowledge": [
@@ -1803,7 +1920,11 @@
               "zh": "不是。这是图纸表达方法。实际零件保持完整，其他视图仍表达完整零件。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Sectional views",
+          "zh": "剖视图"
+        }
       },
       {
         "q": {
@@ -1826,7 +1947,11 @@
               "zh": "实际制造尺寸会变化。名义尺寸是标称目标；公差说明允许什么变化。允许界限须适合零件功能。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Part drawings",
+          "zh": "零件图"
+        }
       },
       {
         "q": {
@@ -1849,7 +1974,11 @@
               "zh": "螺栓穿过留有周边空隙的通孔，并与螺母内螺纹连接。螺栓头与螺母夹紧零件。应检查接触面和装配操作空间。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Assembly drawings",
+          "zh": "装配图"
+        }
       },
       {
         "q": {
@@ -1872,7 +2001,11 @@
               "zh": "不能。图纸可能缺少材料、允许偏差和表面要求。模型修改后，发布前还须核查工程图。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Views from a model",
+          "zh": "从模型生成视图"
+        }
       },
       {
         "q": {
@@ -1895,7 +2028,11 @@
               "zh": "不应如此。工作接触面可能比非工作外表面需要更精细的表面或更严格的尺寸界限。要求应由功能决定，并会影响制造成本。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Technical requirements",
+          "zh": "技术要求"
+        }
       }
     ],
     "coreKnowledge": [
@@ -2028,8 +2165,8 @@
   },
   "engineering-materials-and-forming-technology": {
     "overview": {
-      "en": "**Engineering materials** (工程材料) are chosen for the job a part must do. Their properties depend on composition and **microstructure** (微观组织), the small-scale arrangement inside the material. **Heat treatment** (热处理) uses controlled heating and cooling to change properties, while **casting** (铸造) shapes liquid metal in a mold and **forging** (锻造) shapes solid metal by compression.",
-      "zh": "**工程材料**（engineering materials）应按零件任务选择。性能取决于成分和**微观组织**（microstructure），即材料内部微小尺度的结构安排。**热处理**（heat treatment）通过受控加热冷却改变性能；**铸造**（casting）让液态金属在铸型内成形，**锻造**（forging）通过压缩使固态金属成形。"
+      "en": "We choose **engineering materials** (工程材料) for the job a part must do. Properties depend on composition and **microstructure** (微观组织), the small-scale structure inside a material. **Heat treatment** (热处理) changes properties through controlled heating and cooling. **Casting** (铸造) shapes liquid metal in a mold. **Forging** (锻造) shapes solid metal by compression.",
+      "zh": "我们按零件的用途选择**工程材料**。性能取决于成分和**微观组织**，即材料内部微小尺度的结构。**热处理**通过受控加热与冷却改变性能。**铸造**让液态金属在铸型内成形。**锻造**通过压缩使固态金属成形。"
     },
     "questions": [
       {
@@ -2063,7 +2200,11 @@
               "zh": "轴需要承受重复载荷的强度与韧性。底座还需要刚度和用于消耗振动能量的减振能力。轴常可选钢，底座可选灰铸铁；具体牌号仍须核查。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Material selection",
+          "zh": "选材"
+        }
       },
       {
         "q": {
@@ -2086,7 +2227,11 @@
               "zh": "不一定。不同的加热、冷却和变形过程可能形成不同组织。性能必须同时对应材料牌号与处理状态。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Microstructure",
+          "zh": "微观组织"
+        }
       },
       {
         "q": {
@@ -2109,7 +2254,11 @@
               "zh": "钢可能很硬却较脆，并存在内应力。回火帮助平衡硬度与韧性；结果取决于钢成分、截面大小及完整处理过程。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Heat treatment",
+          "zh": "热处理"
+        }
       },
       {
         "q": {
@@ -2132,7 +2281,11 @@
               "zh": "铸造成形的工作面可能不满足最终尺寸和表面要求。因此留出称为**加工余量**（machining allowance）的额外材料，之后再去除。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Casting",
+          "zh": "铸造"
+        }
       },
       {
         "q": {
@@ -2155,7 +2308,11 @@
               "zh": "不一定。可按材料与工艺采用热锻或冷锻。热锻通常降低变形抗力；冷锻可改善尺寸控制，但需要合适的延性和作用力。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Forging",
+          "zh": "锻造"
+        }
       }
     ],
     "coreKnowledge": [
@@ -2289,8 +2446,8 @@
   },
   "fundamentals-of-mechanical-manufacturing-technology": {
     "overview": {
-      "en": "**Machining** (机械加工) removes unwanted material to make a part. In **turning** (车削), the workpiece rotates; in **milling** (铣削), the cutting tool rotates while tool and workpiece also feed relative to each other. **Process planning** (工艺规划) selects operations and checks in a useful order to meet size and surface requirements.",
-      "zh": "**机械加工**（machining）通过去除多余材料制成零件。**车削**（turning）中工件旋转；**铣削**（milling）中刀具旋转，刀具与工件还相对进给。**工艺规划**（process planning）按合理顺序选择工序和检验，以满足尺寸和表面要求。"
+      "en": "**Machining** (机械加工) removes unwanted material to make a part. In **turning** (车削), the workpiece rotates. In **milling** (铣削), the cutting tool rotates. Both use a feed motion between tool and workpiece. **Process planning** (工艺规划) puts operations and checks in order to meet size and surface requirements.",
+      "zh": "**机械加工**通过去除多余材料制成零件。**车削**时工件旋转，**铣削**时刀具旋转。两者都有刀具与工件之间的进给运动。**工艺规划**安排工序与检验的顺序，以满足尺寸和表面要求。"
     },
     "questions": [
       {
@@ -2314,7 +2471,11 @@
               "zh": "不是。常见延性金属切削中，刀刃前方强烈的塑性剪切变形形成切屑。切屑沿引导它的刀具表面，即**前刀面**（rake face）流出。脆性材料可产生破碎切屑。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Chip formation",
+          "zh": "切屑形成"
+        }
       },
       {
         "q": {
@@ -2322,8 +2483,8 @@
           "zh": "车削怎样形成圆柱面？"
         },
         "a": {
-          "en": "A lathe holds and rotates the workpiece. A cutting tool feeds parallel to its axis to turn an outside cylinder. Feeding across an end makes a flat end face. The rotating workpiece supplies the main cutting motion, while feed brings new material to the cutting edge.",
-          "zh": "车床夹持并旋转工件。刀具平行轴线进给可车外圆，沿端面横向进给可车端面。工件旋转提供主切削运动，进给使新材料进入切削刃。"
+          "en": "A lathe holds and rotates the workpiece. A cutting tool feeds parallel to its axis to turn an outside cylinder. Feeding across an end makes a flat end face. The rotating workpiece supplies the main cutting motion, while feed brings new material to the cutting edge. In straight outside turning, **depth of cut** (切削深度) is measured radially.",
+          "zh": "车床夹持并旋转工件。刀具平行轴线进给可车外圆，沿端面横向进给可车端面。工件旋转提供主切削运动，进给使新材料进入切削刃。车削外圆时，**切削深度**沿径向量取。"
         },
         "articleId": "turning-milling",
         "followUps": [
@@ -2343,11 +2504,15 @@
               "zh": "为什么直径变化是径向切深的两倍？"
             },
             "a": {
-              "en": "A cylindrical radius decreases by the depth of cut. Diameter is twice radius, so a radial removal of a gives a diameter reduction of 2a in this ideal outside-turning case.",
-              "zh": "圆柱半径减少一个切深。直径为半径两倍，因此理想外圆车削中，径向去除 a 时直径减少 2a。"
+              "en": "The diameter is twice the radius. In ideal outside turning, a radial depth of cut a reduces the radius by a. The diameter therefore decreases by 2a.",
+              "zh": "直径是半径的两倍。理想外圆车削中，径向切深为 a，半径就减少 a，因而直径减少 2a。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Turning",
+          "zh": "车削"
+        }
       },
       {
         "q": {
@@ -2370,7 +2535,11 @@
               "zh": "通常不是。常见铣削中，各刀齿依次切入和离开工件。这种间断接触会产生变化的力，因此可靠夹持与足够刚度很重要。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Milling",
+          "zh": "铣削"
+        }
       },
       {
         "q": {
@@ -2393,7 +2562,11 @@
               "zh": "切削力可使刀具或工件变形，热会改变尺寸，刀具磨损会改变刃口位置。夹持与测量误差同样重要。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Size and surface checks",
+          "zh": "尺寸与表面检查"
+        }
       },
       {
         "q": {
@@ -2416,7 +2589,11 @@
               "zh": "后续重切削或热处理可能改变零件。通常先建立合适的定位参照面、去除主要余量，再精加工关键特征。具体顺序取决于零件和材料。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Process planning",
+          "zh": "工艺路线"
+        }
       }
     ],
     "coreKnowledge": [
@@ -2550,8 +2727,8 @@
   },
   "fundamentals-of-control-engineering-in-mechanical-engineering": {
     "overview": {
-      "en": "A **control system** (控制系统) makes a machine follow a target, such as a desired motor speed. **Feedback** (反馈) returns a measured output for comparison with the target. A controller uses the difference to adjust the input. The course also explains how the output changes with time and whether the system remains stable, meaning its response stays well behaved after a small disturbance.",
-      "zh": "**控制系统**（control system）使机器按目标运行，例如达到期望的电机转速。**反馈**（feedback）把测得的输出送回，与目标比较。控制器利用差值调整输入。本课还解释输出怎样随时间变化，以及系统是否保持稳定，即受到小扰动后响应能否保持良好。"
+      "en": "A **control system** (控制系统) helps a machine follow a target, such as a motor speed. **Feedback** (反馈) sends a measured output back to the controller. We compare control with and without feedback. We also study how the output changes over time and whether the system is stable.",
+      "zh": "**控制系统**帮助机器跟随目标，例如电机的目标转速。**反馈**把测得的输出送回控制器。我们比较有反馈和无反馈的控制，也研究输出随时间的变化和系统的稳定性。"
     },
     "questions": [
       {
@@ -2560,8 +2737,8 @@
           "zh": "反馈怎样帮助电机保持转速？"
         },
         "a": {
-          "en": "A speed sensor measures the output. The **setpoint** (设定值) is the desired speed. The controller forms the **error** (误差), e = r − yₘ, where r is the setpoint and yₘ is the measured speed in the same units. It changes the drive command to reduce this error. The motor still needs time and enough available torque to respond.",
-          "zh": "转速传感器测量输出。**设定值**（setpoint）是期望转速。控制器计算**误差**（error），e = r − yₘ，其中 r 为设定值，yₘ 为使用相同单位的测量转速。控制器改变驱动指令以减小误差。电机仍需要时间及足够的可用转矩来响应。"
+          "en": "The desired speed r is the **setpoint** (设定值). A sensor measures speed yₘ in the same units. The controller calculates the **error** (误差) e = r − yₘ. It adjusts the drive command to reduce this error. The motor needs time and enough torque to respond.",
+          "zh": "期望转速 r 是**设定值**。传感器用相同单位测得转速 yₘ。控制器计算**误差** e = r − yₘ，并调整驱动指令以减小误差。电机需要时间和足够的转矩才能响应。"
         },
         "articleId": "control-feedback",
         "followUps": [
@@ -2585,7 +2762,11 @@
               "zh": "不能。测量误差、驱动输出极限和延迟会限制修正能力。控制器使用基于测量的误差；错误测量可能掩盖实际输出偏差。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Speed feedback",
+          "zh": "转速反馈"
+        }
       },
       {
         "q": {
@@ -2604,11 +2785,15 @@
               "zh": "所有带传感器的系统都是闭环调节系统吗？"
             },
             "a": {
-              "en": "No. An object sensor may only start the next conveyor step. It does not regulate belt speed unless measured belt speed is compared with a speed target and used to adjust the drive.",
-              "zh": "不是。物体传感器可能只启动输送机的下一步骤。如果没有将测得的带速与速度目标比较并用于调整驱动，就不是带速闭环调节。"
+              "en": "No. An object sensor may simply start the next conveyor step. For belt speed feedback, the controller compares measured belt speed with a target. It uses the difference to adjust the drive.",
+              "zh": "不一定。物体传感器可能只触发下一步输送动作。采用带速反馈时，控制器将测得的带速与目标比较，再根据差值调整驱动。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Open and closed loops",
+          "zh": "开环与闭环"
+        }
       },
       {
         "q": {
@@ -2616,8 +2801,8 @@
           "zh": "为什么输出可能超调或振荡？"
         },
         "a": {
-          "en": "**Dynamic response** (动态响应) is how the output changes with time. Stored energy and delay can keep the output moving after the error becomes small. **Overshoot** (超调) means going beyond the final target in a step response. **Oscillation** (振荡) is repeated variation. Too much corrective action can make oscillations worse; feedback alone does not guarantee stability.",
-          "zh": "**动态响应**（dynamic response）是输出随时间的变化。储存的能量与延迟可能使输出在误差变小后仍继续变化。**超调**（overshoot）指阶跃响应超过最终目标；**振荡**（oscillation）指反复变化。过强的修正可能加重振荡；有反馈并不保证稳定。"
+          "en": "The **dynamic response** (动态响应) shows how the output changes over time. Stored energy and delays can keep it moving after the error becomes small. For a step up, **overshoot** (超调) is the amount the peak rises above the final steady value. **Oscillation** (振荡) is a repeated rise and fall. Strong correction can make it worse. A fast response may still leave a steady error.",
+          "zh": "**动态响应**描述输出随时间的变化。储能和延迟可能让输出在误差变小后继续变化。对于向上变化的阶跃响应，**超调**是峰值高出最终稳态值的部分。**振荡**是反复起伏，过强的修正可能加剧振荡。快速响应仍可能留下稳态误差。"
         },
         "articleId": "control-response",
         "followUps": [
@@ -2627,8 +2812,8 @@
               "zh": "响应快就一定精度高吗？"
             },
             "a": {
-              "en": "No. Speed describes how quickly the output changes or settles. **Steady-state error** (稳态误差) is the remaining target-to-output difference after transients have died away, if a steady state exists. A fast response can still leave an error.",
-              "zh": "不一定。速度描述输出改变或稳定下来的快慢。若存在稳态，**稳态误差**（steady-state error）是暂态消失后目标与输出仍存在的差值。快速响应仍可能留下误差。"
+              "en": "No. A system can respond quickly and settle below the target. For a constant target, subtract the final output from the target. The difference is the **steady-state error** (稳态误差).",
+              "zh": "不一定。系统可以响应很快，最终却稳定在目标值以下。对于恒定目标，用目标值减去最终稳定的输出值，所得差值就是**稳态误差**。"
             }
           },
           {
@@ -2637,11 +2822,15 @@
               "zh": "所有振荡都意味着不稳定吗？"
             },
             "a": {
-              "en": "No. A damped oscillation becomes smaller and can settle. A growing oscillation is unstable. An ideal sustained oscillation does not decay, so it is not asymptotically stable; this means it does not return to equilibrium after a disturbance.",
-              "zh": "不是。衰减振荡逐渐变小并可收敛；增长振荡不稳定。理想等幅振荡不衰减，因此不具备渐近稳定性，也就是扰动后不会回到平衡状态。"
+              "en": "No. A damped oscillation gets smaller and can settle. A growing oscillation indicates instability. A sustained oscillation never dies away, so the system does not return to its equilibrium.",
+              "zh": "不一定。衰减振荡的幅度逐渐变小，可以趋于平稳。振幅持续增长表示不稳定。等幅持续振荡不会衰减，系统无法回到原平衡状态。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Overshoot and oscillation",
+          "zh": "超调与振荡"
+        }
       },
       {
         "q": {
@@ -2649,8 +2838,8 @@
           "zh": "怎样判断控制系统是否稳定？"
         },
         "a": {
-          "en": "First define a model and the operating range. For a linear system, **stability** (稳定性) can mean that every bounded input gives a bounded output. An **asymptotically stable** (渐近稳定的) equilibrium also returns after a small initial disturbance. A limited test is useful evidence, but a response that merely looks calm for a short time is not proof.",
-          "zh": "首先明确模型与工作范围。对线性系统，**稳定性**（stability）可指每个有界输入都产生有界输出。**渐近稳定的**（asymptotically stable）平衡状态还会在受到小初始扰动后恢复。有限测试提供有用证据，但短时间看起来平稳不能证明稳定。"
+          "en": "First specify the model and operating range. For **bounded-input, bounded-output stability** (有界输入有界输出稳定性), start with zero initial conditions. Every bounded input must give a bounded output. For **asymptotic stability** (渐近稳定性), a small initial disturbance must stay small and die away without further forcing. A short test cannot prove stability.",
+          "zh": "先明确模型与工作范围。判断**有界输入有界输出稳定性**时，从零初始条件出发，每个有界输入都必须产生有界输出。判断平衡点的**渐近稳定性**时，在没有后续外部激励的条件下，微小初始扰动引起的偏离应保持很小并逐渐消失。短时间测试不能证明稳定性。"
         },
         "articleId": "control-response",
         "followUps": [
@@ -2664,7 +2853,11 @@
               "zh": "会。它可能太慢、超调过大，或保留较大稳态误差。稳定性、响应速度与精度是不同要求。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Stability",
+          "zh": "稳定性"
+        }
       }
     ],
     "coreKnowledge": [
@@ -2823,7 +3016,11 @@
               "zh": "丝杠与受导向的螺母可把电机旋转转为可控直线位移。**导程**（lead）是相对转一圈的轴向前进量。间隙可造成反向空程，因此精度还取决于丝杠类型、导向和测量。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Mechanical transmission",
+          "zh": "机械传动"
+        }
       },
       {
         "q": {
@@ -2842,8 +3039,8 @@
               "zh": "继电器与接触器有什么区别？"
             },
             "a": {
-              "en": "Both can use a control signal to operate contacts. A **relay** (继电器) commonly switches control or smaller loads; a contactor is built for repeated switching of power loads such as motors. Ratings and application determine the actual choice. Neither replaces required overload or fault protection.",
-              "zh": "两者都可用控制信号操作触点。**继电器**（relay）常切换控制回路或较小负载；接触器面向电机等功率负载的频繁通断。实际选择由额定值与用途决定；两者都不能替代所需过载或故障保护。"
+              "en": "Both can use a signal to operate contacts. A **relay** (继电器) often switches a control circuit or a small load. A contactor can switch power loads such as motors repeatedly. Check the ratings for the application. Overload and fault protection are separate functions.",
+              "zh": "两者都可通过信号操作触点。**继电器**常通断控制电路或较小负载。接触器可反复通断电机等功率负载。选择时要核对额定参数。过载与故障保护是另外的功能。"
             }
           },
           {
@@ -2856,7 +3053,11 @@
               "zh": "不能。交流电机的同步转速取决于频率与极数。感应电机通常存在**转差**（slip），即实际转速与同步转速的差别。负载与驱动控制方式也有影响；精确调速可能需要反馈。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Electrical drives",
+          "zh": "电气驱动"
+        }
       },
       {
         "q": {
@@ -2864,8 +3065,8 @@
           "zh": "压力与流量怎样影响液压缸？"
         },
         "a": {
-          "en": "**Pressure** (压力) is normal force per area. A pressure difference acting on piston areas produces cylinder force. **Flow rate** (流量) is liquid volume passing per unit time. For ideal steady extension, v = QA/AA, where v is piston speed, QA inlet flow and AA cap-end area. Force must also include rod-side pressure and friction. More pressure does not directly mean more speed.",
-          "zh": "**压力**（pressure）是单位面积上的法向力。两腔压力作用于活塞面积而产生缸力。**流量**（flow rate）是单位时间通过的液体体积。理想稳定伸出时，v = QA/AA，其中 v 为活塞速度，QA 为入口流量，AA 为无杆腔面积。力还须考虑有杆腔压力与摩擦。压力更高不直接意味着速度更快。"
+          "en": "**Pressure** (压力) is normal force per unit area. Each chamber acts on a different area in a single-rod cylinder. For extension, subtract the rod-side pressure force from the cap-side pressure force. Friction also resists motion. **Flow rate** (流量) is volume per unit time. For steady extension with incompressible oil and no leakage, speed v = QA/AA. QA is inlet flow and AA is full piston area.",
+          "zh": "**压力**是单位面积上的法向力。单出杆缸两腔的作用面积不同。伸出时，无杆腔压力产生的力减去有杆腔压力产生的力，得到液压力的合力。摩擦还会阻碍运动。**流量**是单位时间通过的体积。油液视为不可压缩、无泄漏且稳定伸出时，速度 v = QA/AA。QA 是进油流量，AA 是活塞完整截面积。"
         },
         "articleId": "hydraulic-components",
         "followUps": [
@@ -2889,7 +3090,11 @@
               "zh": "施加于密闭静止液体的压力变化会传遍液体。相同高度的理想活塞承受相同压力增量，因此较大面积得到较大力增量。这不表示有流动损失的回路中各点压力都相同。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Cylinder force and speed",
+          "zh": "液压缸的力与速度"
+        }
       },
       {
         "q": {
@@ -2912,7 +3117,11 @@
               "zh": "伸出时，泵口P接无杆腔口A，有杆腔口B接油箱口T；缩回时，P接B而A接T。进油与回油通路缺一不可。溢流阀从压力油路向油箱提供限压通路。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Pumps, valves and actuators",
+          "zh": "泵、阀与执行元件"
+        }
       }
     ],
     "coreKnowledge": [
@@ -2997,8 +3206,8 @@
         "articleId": "hydraulic-pumps-valves",
         "paragraphs": [
           {
-            "en": "A positive-displacement pump moves a volume of liquid each cycle; actual flow is reduced by leakage. A cylinder converts liquid power into linear force and motion. For steady extension, F = pA AA − pB AB − Ff. pA and pB are chamber gauge pressures, measured relative to the surrounding atmosphere, AA the cap-end area, AB the rod-side annular area, and Ff friction opposing extension. A hydraulic motor gives shaft torque and rotation. None creates energy.",
-            "zh": "容积式泵每周期排送一定体积液体，实际流量因泄漏而减小。液压缸把液压功率转为直线力与运动。稳定伸出时 F = pA AA − pB AB − Ff。pA、pB 为相对周围大气压测得的两腔表压力，AA 为无杆腔面积，AB 为有杆腔环形面积，Ff 为阻碍伸出的摩擦力。液压马达输出轴转矩与旋转；这些元件均不创造能量。"
+            "en": "A positive-displacement pump moves a volume of liquid each cycle. Leakage reduces the flow it delivers. A cylinder converts hydraulic power into linear force and motion. For steady extension, the available force F = pA AA − pB AB − Ff. The gauge pressures pA and pB are measured relative to the surrounding atmosphere. AA is the full piston area at the cap end. AB is the annular area around the rod. Friction Ff opposes extension. A hydraulic motor provides shaft torque and rotation. None of these components creates energy.",
+            "zh": "容积式泵每周期排送一定体积的液体，泄漏会减小输出流量。液压缸把液压功率转化为直线力与运动。稳定伸出时，可用伸出力 F = pA AA − pB AB − Ff。两腔表压力 pA 和 pB 均以周围大气压为参考。AA 是无杆腔的完整活塞面积，AB 是有杆腔的环形面积。摩擦力 Ff 阻碍伸出。液压马达输出轴转矩与旋转。这些元件均不创造能量。"
           }
         ],
         "answer": {
@@ -3049,8 +3258,8 @@
   },
   "design-of-mechatronic-mechanical-systems": {
     "overview": {
-      "en": "A **mechatronic system** (机电一体化系统) combines mechanical parts, drives, sensors and a controller to perform a task. In a teaching conveyor, a sensor detects an object, the controller decides the next action, and a drive powers the motor and belt. This may be simple sequence control; speed regulation needs a speed measurement compared with a target. System design starts with requirements and checks that the parts, connections and complete machine work together.",
-      "zh": "**机电一体化系统**（mechatronic system）组合机械部件、驱动、传感器与控制器来完成任务。教学输送设备中，传感器检测物体，控制器决定下一动作，驱动器为电机和输送带供能。这可以是简单顺序控制；速度调节则需要把速度测量与目标比较。系统设计从需求出发，检查部件、连接与整机能否协同工作。"
+      "en": "A **mechatronic system** (机电一体化系统) combines mechanical parts, sensors, drives and a controller. On a conveyor, a sensor detects an object. The controller reads the signal and tells the drive when to power the motor. Detecting an object can start a step. Regulating belt speed also needs speed information. We test the whole machine against its requirements.",
+      "zh": "**机电一体化系统**结合机械部件、传感器、驱动器与控制器。以输送设备为例，传感器检测物体。控制器读取信号，指示驱动器何时为电机供能。检测到物体可以触发一个步骤。调节带速还需要速度信息。我们按需求测试整机。"
     },
     "questions": [
       {
@@ -3074,7 +3283,11 @@
               "zh": "不同。驱动器按指令调节电功率，电机把它转为转矩与旋转，机械传动再将运动送到输送带。它们的速度、转矩与连接要求必须匹配。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Conveyor components",
+          "zh": "输送设备的组成"
+        }
       },
       {
         "q": {
@@ -3107,7 +3320,11 @@
               "zh": "控制器必须正确解释信号。电压不会自动等于速度或距离，换算关系须由比例标定定义。超出允许输入范围的信号可能被误读或损坏硬件。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Signal acquisition",
+          "zh": "信号采集"
+        }
       },
       {
         "q": {
@@ -3115,8 +3332,8 @@
           "zh": "物体检测等于闭环速度控制吗？"
         },
         "a": {
-          "en": "No. **Sequence control** (顺序控制) changes actions according to events or a programmed order. A presence detector can trigger a stop or a transfer step. **Closed-loop speed control** (闭环速度控制) measures speed, compares it with a speed setpoint and adjusts the drive to reduce the difference. The same machine can contain both functions.",
-          "zh": "不等于。**顺序控制**（sequence control）按事件或程序顺序改变动作。有无检测器可触发停止或转运步骤。**闭环速度控制**（closed-loop speed control）测量速度，与速度设定值比较，并调整驱动以减小差值。同一机器可同时含两种功能。"
+          "en": "No. **Sequence control** (顺序控制) changes actions according to events or a programmed order. A presence detector can trigger a stop or a transfer step. **Closed-loop speed control** (闭环速度控制) measures speed, compares it with a speed setpoint and adjusts the drive to reduce the difference. The same machine can contain both functions. A motor encoder measures shaft motion. Belt slip can make the belt speed differ from the expected value.",
+          "zh": "不等于。**顺序控制**（sequence control）按事件或程序顺序改变动作。有无检测器可触发停止或转运步骤。**闭环速度控制**（closed-loop speed control）测量速度，与速度设定值比较，并调整驱动以减小差值。同一机器可同时含两种功能。电机编码器测量轴的运动。打滑会让实际带速偏离预期值。"
         },
         "articleId": "mechatronic-architecture",
         "followUps": [
@@ -3130,7 +3347,11 @@
               "zh": "不一定。**编码器**（encoder）把轴运动转为信号，用于求角度或估计转速。带打滑时，电机运动未必等于带运动。应按需求选择测量位置。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Detection and speed control",
+          "zh": "检测与调速"
+        }
       },
       {
         "q": {
@@ -3163,7 +3384,11 @@
               "zh": "子系统单独可用，却可能与其他部件交换错误信号。逐接口检查范围、单位和时序，有助于在多功能共同运行前定位原因。最终整机仍须单独测试。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Integration and testing",
+          "zh": "集成与测试"
+        }
       }
     ],
     "coreKnowledge": [
@@ -3309,8 +3534,8 @@
           "zh": "连杆与关节如何带动工具？"
         },
         "a": {
-          "en": "A **link** (连杆) is treated as rigid. A **joint** (关节) allows relative motion between links. A revolute joint allows rotation; a prismatic joint allows straight translation. Connected joint motions move the **end effector** (末端执行器), the tool that does the task.",
-          "zh": "**连杆**（link）被视为刚体。**关节**（joint）允许构件间相对运动。转动关节允许旋转，移动关节允许直线平移。相连关节的运动带动完成任务的工具，即**末端执行器**（end effector）。"
+          "en": "A **link** (连杆) is treated as rigid. A **joint** (关节) allows relative motion between links. A revolute joint allows rotation; a prismatic joint allows straight translation. Connected joint motions move the **end effector** (末端执行器), the tool that does the task. The number of independent motions gives the **degrees of freedom** (自由度).",
+          "zh": "**连杆**（link）被视为刚体。**关节**（joint）允许构件间相对运动。转动关节允许旋转，移动关节允许直线平移。相连关节的运动带动完成任务的工具，即**末端执行器**（end effector）。独立运动的数目就是**自由度**。"
         },
         "articleId": "robot-structure",
         "followUps": [
@@ -3334,7 +3559,11 @@
               "zh": "工具须匹配任务与工件。夹爪需要合适接触形状和夹持力，其质量与大小影响承载和可达范围。**工作空间**（workspace）是在规定条件下可达的位置集合。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Links and joints",
+          "zh": "连杆与关节"
+        }
       },
       {
         "q": {
@@ -3367,7 +3596,11 @@
               "zh": "不能。只有两个独立关节坐标，无法任意指定x位置、y位置与工具角度这三个独立值。能到达一点不等于可实现任意姿态。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Robot kinematics",
+          "zh": "机器人运动学"
+        }
       },
       {
         "q": {
@@ -3400,7 +3633,11 @@
               "zh": "能。重复到达点可形成偏离指令点的紧凑点集，这说明重复性好但有偏差。应在相同负载与接近条件下检查目标误差和离散。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Tracking and repeatability",
+          "zh": "跟踪与重复定位"
+        }
       }
     ],
     "coreKnowledge": [
@@ -3528,7 +3765,11 @@
       "mechanism-mobility",
       "control-feedback",
       "industrial-sensors",
-      "pwm-motor-control"
+      "pwm-motor-control",
+      "sensor-performance",
+      "signal-conditioning",
+      "microcontrollers-io",
+      "signals-conversion"
     ]
   },
   "sensing-and-intelligent-testing-technology": {
@@ -3543,8 +3784,8 @@
           "zh": "传感器怎样获取物理信息？"
         },
         "a": {
-          "en": "A **sensor** (传感器) converts a physical quantity into a usable signal. A rotary encoder turns shaft movement into pulses. A strain gauge changes resistance with deformation; a calibrated elastic element can relate this deformation to force.",
-          "zh": "**传感器**（sensor）把物理量转换为可用信号。旋转编码器把轴运动变为脉冲；应变片随变形改变电阻，经校准弹性元件可把变形联系到力。"
+          "en": "A **sensor** (传感器) turns a physical quantity into a useful signal. An **incremental rotary encoder** (增量式旋转编码器) gives pulses as a shaft turns. A strain gauge changes resistance as it deforms. With a calibrated elastic element, we can relate this change to force.",
+          "zh": "**传感器**把物理量转换成可用信号。轴转动时，**增量式旋转编码器**输出脉冲。应变片随变形改变电阻。配合经过校准的弹性元件，可以把电阻变化与力联系起来。"
         },
         "articleId": "industrial-sensors",
         "followUps": [
@@ -3568,7 +3809,11 @@
               "zh": "应变片电阻变化很小。**电桥**（bridge）是电阻网络，在激励下把电阻不平衡转为电压，信号通常还须放大。温度和安装也影响结果。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Sensor signals",
+          "zh": "传感器信号"
+        }
       },
       {
         "q": {
@@ -3576,8 +3821,8 @@
           "zh": "哪些传感器性能与误差重要？"
         },
         "a": {
-          "en": "**Range** (量程范围) is the allowed measurement interval. **Sensitivity** (灵敏度) is output change per input change. **Resolution** (分辨率) is the smallest distinguishable input change. Accuracy concerns closeness to a reference, so high sensitivity or fine resolution alone does not guarantee it.",
-          "zh": "**量程范围**（range）是允许测量区间；**灵敏度**（sensitivity）是输出变化与输入变化之比；**分辨率**（resolution）是可区分的最小输入变化。准确度关注接近参考值，所以高灵敏度或精细分辨率本身不能保证准确。"
+          "en": "**Range** (量程范围) is the allowed measurement interval. **Sensitivity** (灵敏度) is output change per input change. **Resolution** (分辨率) is the smallest distinguishable input change. Accuracy concerns closeness to a reference, so high sensitivity or fine resolution alone does not guarantee it. Repeated readings help us study errors. **Calibration** (校准) relates readings to reference values.",
+          "zh": "**量程范围**（range）是允许测量区间；**灵敏度**（sensitivity）是输出变化与输入变化之比；**分辨率**（resolution）是可区分的最小输入变化。准确度关注接近参考值，所以高灵敏度或精细分辨率本身不能保证准确。重复读数有助于分析误差。**校准**建立读数与参考值之间的关系。"
         },
         "articleId": "sensor-performance",
         "followUps": [
@@ -3587,8 +3832,8 @@
               "zh": "系统误差与随机误差有何不同？"
             },
             "a": {
-              "en": "Systematic error is constant or predictable under stated conditions. Random error changes unpredictably between repeats. Averaging may reduce some random effects, but it does not generally remove a systematic offset.",
-              "zh": "系统误差在规定条件下恒定或可预测变化；随机误差在重复测量间不可预测变化。平均可能减小某些随机影响，却一般不能消除系统偏差。"
+              "en": "Weigh the same object several times. A fixed offset or predictable drift is a **systematic error** (系统误差). Unpredictable scatter comes from **random error** (随机误差). Averaging can reduce scatter, but a fixed offset remains.",
+              "zh": "把同一物体称量多次。固定偏移或可预测的漂移属于**系统误差**。读数间不可预测的波动来自**随机误差**。取平均可以减小波动的影响，固定偏移仍然存在。"
             }
           },
           {
@@ -3601,7 +3846,11 @@
               "zh": "**校准**（calibration）在考虑不确定度的条件下，将示值与参考输入比较，建立测量关系，可支持修正。调整是另一操作，校准不能消除全部误差或未来漂移。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Performance and errors",
+          "zh": "性能与误差"
+        }
       },
       {
         "q": {
@@ -3634,7 +3883,11 @@
               "zh": "不能。振动值较高可能有多个原因。须比较转速、负载和传感器安装，并检查信号有效性。报警说明需要调查，不等于唯一诊断。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Signal processing",
+          "zh": "信号处理"
+        }
       }
     ],
     "coreKnowledge": [
@@ -3701,8 +3954,8 @@
         "articleId": "sensor-performance",
         "paragraphs": [
           {
-            "en": "Error is indicated value minus reference value. Systematic effects are constant or predictable under stated conditions; random effects vary unpredictably between repeats.",
-            "zh": "误差为示值减参考值。系统影响在规定条件下恒定或可预测，随机影响在重复测量间不可预测变化。"
+            "en": "Suppose a force sensor reads 101 N for a reference force of 100 N. Its error for this reading is 101 − 100 = +1 N. Repeat the measurement under the same conditions. A persistent offset suggests a systematic effect. Unpredictable variation between readings points to a random component.",
+            "zh": "假设力传感器在参考力为 100 N 时显示 101 N，这次读数的误差是 101 − 100 = +1 N。在相同条件下重复测量，持续偏移提示可能存在系统影响，读数间不可预测的变化体现随机分量。"
           },
           {
             "en": "Calibration establishes the relation to a reference, with uncertainty considered. Corrections may reduce bias; adjustment and calibration differ. Drift can change the relation after calibration.",
@@ -3758,7 +4011,9 @@
       "industrial-sensors",
       "sensor-performance",
       "signal-conditioning",
-      "signals-conversion"
+      "signals-conversion",
+      "microcontrollers-io",
+      "pwm-motor-control"
     ]
   },
   "microcomputer-control-technology-for-electromechanical-systems": {
@@ -3798,7 +4053,11 @@
               "zh": "信号电压、参考或隔离与时间要求须适合两端设备。信息正确的信号仍可能损坏不兼容输入，或使其误判。接口连接的是信息，不只是导线。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Computer components",
+          "zh": "计算机组成"
+        }
       },
       {
         "q": {
@@ -3817,8 +4076,8 @@
               "zh": "采样与量化有何不同？"
             },
             "a": {
-              "en": "Sampling chooses the times of observation. Quantization assigns each amplitude to a finite code. More ADC bits can make ideal amplitude bins finer for the same span, but they do not increase sampling rate by themselves.",
-              "zh": "采样选择观察时刻，量化把每个幅值分配给有限编码。在相同跨度下，更多ADC位数可使理想幅值区间更细，但不会自行提高采样率。"
+              "en": "Sampling sets the observation times. **Quantization** (量化) maps each sampled amplitude to one of a finite number of levels. More ADC bits give finer ideal steps over the same range. They do not automatically increase the sampling rate.",
+              "zh": "采样确定观察时刻。**量化**把每个采样幅值映射到有限个等级之一。在相同范围内，模数转换器位数越多，理想量化间隔越小。位数增加不会自动提高采样率。"
             }
           },
           {
@@ -3831,7 +4090,11 @@
               "zh": "不会。中断请求处理，优先级、屏蔽和正在执行的工作可延迟服务。定时器规定间隔，软件仍须在所需期限前完成工作。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Sampling and timing",
+          "zh": "采样与定时"
+        }
       },
       {
         "q": {
@@ -3860,11 +4123,15 @@
               "zh": "50%占空比意味着电机转速恰为一半吗？"
             },
             "a": {
-              "en": "No. For an ideal output switching between 0 and the supply, 50% duty gives half the supply as average voltage. Actual speed also depends on load, motor dynamics and the drive. Speed regulation needs suitable measurement and feedback.",
-              "zh": "不意味着。理想输出在0和电源电压间切换时，50%占空比得到一半电源电压的平均值。实际转速还取决于负载、电机动态与驱动；调速需要合适测量和反馈。"
+              "en": "No. Suppose the output switches between zero and the supply voltage. At 50% duty, the average voltage is half the supply voltage. Speed also depends on the motor, drive and load.",
+              "zh": "不一定。假设输出在零和电源电压之间切换。占空比为 50% 时，平均电压为电源电压的一半。转速还取决于电机、驱动器和负载。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Motor commands",
+          "zh": "电机指令"
+        }
       }
     ],
     "coreKnowledge": [
@@ -3990,7 +4257,8 @@
       "signal-conditioning",
       "control-feedback",
       "electric-motors-drives",
-      "industrial-sensors"
+      "industrial-sensors",
+      "sensor-performance"
     ]
   },
   "cad-cam-technology": {
@@ -4016,8 +4284,8 @@
               "zh": "修改参数怎样更新模型？"
             },
             "a": {
-              "en": "A **parameter** (参数) is a value that drives geometry. A **constraint** (约束) is a rule, such as keeping a hole centered. If length changes from 60 to 80 mm and the hole stays at half the length, its center changes from 30 to 40 mm.",
-              "zh": "**参数**（parameter）是驱动几何的数值；**约束**（constraint）是孔保持居中等规则。长度由60改为80毫米，孔保持在长度一半处，则孔中心从30改为40毫米。"
+              "en": "A **parameter** (参数) is a value that controls geometry. A **constraint** (约束) is a rule, such as keeping a hole at mid-length. Suppose the length changes from 60 to 80 mm. The hole center then moves from 30 to 40 mm from the same end.",
+              "zh": "**参数**是控制几何形状的数值。**约束**是必须遵守的规则，例如让孔保持在长度中点。假设长度从 60 毫米改为 80 毫米，孔中心距同一端的距离就从 30 毫米变为 40 毫米。"
             }
           },
           {
@@ -4030,7 +4298,11 @@
               "zh": "不能。仅有几何可能遗漏材料、允许的尺寸变化或表面要求，应一同检查图纸及关联模型。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "CAD models",
+          "zh": "设计模型"
+        }
       },
       {
         "q": {
@@ -4063,7 +4335,11 @@
               "zh": "不能。预览使用简化几何与装夹信息，实际刀具磨损、变形和测量会影响结果，成品仍需检测。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "CAM inputs",
+          "zh": "制造规划的输入"
+        }
       },
       {
         "q": {
@@ -4071,8 +4347,8 @@
           "zh": "为什么需要后置处理？"
         },
         "a": {
-          "en": "A post-processor translates CAM motion information into instructions suited to the machine and controller. The CAD model describes geometry; the **NC program** (数控程序) describes controller operations and motion. They are different forms of information.",
-          "zh": "后置处理器把CAM运动信息转换为适合机床与控制器的指令。CAD模型描述几何，**数控程序**（NC program）描述控制器操作与运动，两者是不同形式的信息。"
+          "en": "A post-processor translates CAM motion information into instructions suited to the machine and controller. The CAD model describes geometry; the **NC program** (数控程序) describes controller operations and motion. They are different forms of information. After a design change, check the toolpath and the program again.",
+          "zh": "后置处理器把CAM运动信息转换为适合机床与控制器的指令。CAD模型描述几何，**数控程序**（NC program）描述控制器操作与运动，两者是不同形式的信息。设计修改后，要重新检查刀具路径和程序。"
         },
         "articleId": "cam-toolpaths-post",
         "followUps": [
@@ -4096,7 +4372,11 @@
               "zh": "应检查关联图纸、毛坯、夹持、刀具路径和后置输出，再按当前设计要求检测制造件。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Post-processing",
+          "zh": "后置处理"
+        }
       }
     ],
     "coreKnowledge": [
@@ -4106,8 +4386,8 @@
         "articleId": "cad-cam-cae",
         "paragraphs": [
           {
-            "en": "A lifting machine needs a small mounting plate with a hole. **Computer-aided design** (计算机辅助设计，CAD) helps create and modify its digital shape and drawing. **Computer-aided manufacturing** (计算机辅助制造，CAM) helps plan manufacturing operations and generate machining information. They support different parts of the same job.",
-            "zh": "提升设备需要一块带孔安装板。**计算机辅助设计**（computer-aided design，CAD）帮助建立和修改其数字形状及图纸；**计算机辅助制造**（computer-aided manufacturing，CAM）帮助规划制造工序、生成加工信息。两者支持同一任务的不同环节。"
+            "en": "Take a plate with a hole. **CAD** (计算机辅助设计) defines the hole size and location. **CAM** (计算机辅助制造) uses the design to plan how the tool will make the hole. Moving the hole means checking the toolpath again.",
+            "zh": "以带孔板为例。**CAD**（计算机辅助设计）定义孔径和孔位，**CAM**（计算机辅助制造）根据设计规划刀具如何加工孔。移动孔位后，刀具路径也要重新检查。"
           },
           {
             "en": "CAE means computer-aided engineering. It helps analyze performance using geometry, material, loads and support assumptions. It does not automatically prove a design is correct.",
@@ -4140,8 +4420,8 @@
         "articleId": "parametric-solid-modeling",
         "paragraphs": [
           {
-            "en": "**Parametric modeling** (参数化建模) controls a model using parameters, dimensions and constraints. A **parameter** (参数) is a value that drives the model. A **constraint** (约束) defines a geometric rule, such as perpendicular edges or a centered hole. Set the hole center at L/2 and W/2, where L is length and W is width.",
-            "zh": "**参数化建模**（parametric modeling）用参数、尺寸与约束控制模型。**参数**（parameter）是驱动模型的数值；**约束**（constraint）规定几何规则，例如边互相垂直或孔保持居中。可把孔中心设在L/2、W/2，其中L为长，W为宽。"
+            "en": "Should a hole stay in the middle when the plate gets longer? In **parametric modeling** (参数化建模), use the plate length as a parameter. Set the hole center halfway along that length. This rule keeps the hole centered in that direction.",
+            "zh": "板变长后，孔还要居中吗？在**参数化建模**中，可用板长作为参数，把孔中心沿长度方向的位置设为板长的一半。这项约束能让孔在该方向保持居中。"
           }
         ],
         "answer": {
@@ -4155,8 +4435,8 @@
         "articleId": "parametric-solid-modeling",
         "paragraphs": [
           {
-            "en": "A **solid model** (实体模型) represents a bounded material volume. It suits many prismatic and rotational machine parts and can support volume calculation. A **surface model** (曲面模型) represents one or more surface patches; an open patch alone has no enclosed material volume. It is useful for complex outer shapes, such as covers or blades.",
-            "zh": "**实体模型**（solid model）表示有边界的材料体积，适合很多棱柱形及回转机械零件，并可支持体积计算。**曲面模型**（surface model）表示一个或多个曲面片；单独开放曲面片没有封闭材料体积，适合外罩、叶片等复杂外形。"
+            "en": "To find the volume of a shaft, use a **solid model** (实体模型). It defines the material inside its boundary. A **surface model** (曲面模型) can describe the shape of a cover. One open patch alone leaves the volume undefined.",
+            "zh": "计算轴的体积可用**实体模型**，它定义了边界内的材料区域。**曲面模型**可描述外罩形状，单独一片开放曲面还不能确定体积。"
           }
         ],
         "answer": {
@@ -4204,7 +4484,8 @@
       "machining-quality-planning",
       "turning-milling",
       "cnc-machines-systems",
-      "cnc-interpolation"
+      "cnc-interpolation",
+      "engineering-optimization"
     ]
   },
   "numerical-control-technology-and-systems": {
@@ -4244,7 +4525,11 @@
               "zh": "G00请求快速定位，G01请求按进给速度直线插补，G02与G03请求所选平面中的顺时针和逆时针圆弧；具体含义及所需模式以控制器规范为准。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "CNC programs",
+          "zh": "数控程序"
+        }
       },
       {
         "q": {
@@ -4252,8 +4537,8 @@
           "zh": "插补怎样协调两轴？"
         },
         "a": {
-          "en": "It generates intermediate reference positions on the target path. For a straight line from (0,0) to (60,30) mm, x = 60u and y = 30u, where u is progress from 0 to 1. X and Y therefore stay coordinated.",
-          "zh": "它在目标路径上生成中间参考位置。从(0,0)到(60,30)毫米的直线可用x=60u、y=30u表示，u为0到1的进度，因此X与Y保持协调。"
+          "en": "**Interpolation** (插补) generates intermediate reference positions along a line or an arc. Take the line from (0,0) to (60,30) mm. Let progress u go from 0 to 1. The axis positions in millimeters are x = 60u and y = 30u. Both axes use the same u.",
+          "zh": "**插补**沿直线或圆弧生成中间参考位置。以从 (0,0) 到 (60,30) 毫米的直线为例。令进度 u 从 0 变到 1，两轴位置以毫米计，分别为 x = 60u 和 y = 30u。两轴共用同一个 u。"
         },
         "articleId": "cnc-interpolation",
         "followUps": [
@@ -4277,7 +4562,11 @@
               "zh": "协调位置位于指定圆上。圆心(30,0)、半径30毫米时，x=30+30cosθ、y=30sinθ。θ由0到90度时，两轴沿四分之一圆以不同变化率运动。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Interpolation",
+          "zh": "插补"
+        }
       },
       {
         "q": {
@@ -4310,7 +4599,11 @@
               "zh": "不是。系统可测电机转角、工作台位置或两者；一些数控轴使用开环步进驱动。电机反馈可能看不到传感器之后传动中的失动。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Position feedback",
+          "zh": "位置反馈"
+        }
       }
     ],
     "coreKnowledge": [
@@ -4320,8 +4613,8 @@
         "articleId": "cnc-machines-systems",
         "paragraphs": [
           {
-            "en": "A plate needs the same hole pattern on many parts. **Numerical control** (数字控制，NC) uses coded numerical instructions to control a machine. **Computer numerical control** (计算机数字控制，CNC) performs this task with a computer-based controller. A conventional manually operated machine relies more directly on an operator for motion and settings.",
-            "zh": "一批板件需要相同孔位。**数字控制**（numerical control，NC）利用编码的数值指令控制机器；**计算机数字控制**（computer numerical control，CNC）通过基于计算机的控制器完成任务。普通手动机床更直接依靠操作者控制运动与设置。"
+            "en": "What makes a machine a **CNC machine** (数控机床)? It uses a computer to read coded instructions and control motion. A program can repeat a hole pattern, but the result also depends on how the workpiece is held.",
+            "zh": "**数控机床**有何特点？计算机读取编码指令并控制运动。程序可以重复执行孔位加工，结果还取决于工件如何装夹。"
           },
           {
             "en": "A CNC lathe normally rotates the workpiece; a CNC mill rotates the cutter. CNC changes motion control, while the basic cutting principles remain.",
@@ -4339,8 +4632,8 @@
         "articleId": "cnc-machines-systems",
         "paragraphs": [
           {
-            "en": "A **CNC controller** (数控控制器) interprets the program and plans axis motion. A **drive system** (驱动系统) supplies controlled electrical power. A **servo motor** (伺服电动机) produces motion as part of a controlled drive. Mechanical transmission moves the tool or table. A **position sensor** (位置传感器) measures a position-related quantity for feedback where that loop is used.",
-            "zh": "**数控控制器**（CNC controller）解释程序并规划轴运动；**驱动系统**（drive system）提供受控电功率；**伺服电动机**（servo motor）作为受控驱动的一部分产生运动，机械传动使刀具或工作台移动。采用相应反馈环时，**位置传感器**（position sensor）测量与位置相关的量并提供反馈。"
+            "en": "Follow one axis command. The **controller** (控制器) plans motion. The drive supplies power and the servo motor turns. In a closed position loop, a sensor reports position so the controller can correct the motion.",
+            "zh": "沿一条轴指令来看。**控制器**规划运动，驱动器提供功率，伺服电动机转动。在位置闭环中，传感器反馈位置，控制器据此修正运动。"
           }
         ],
         "answer": {
@@ -4354,12 +4647,12 @@
         "articleId": "cnc-coordinates-programs",
         "paragraphs": [
           {
-            "en": "Imagine a three-axis vertical milling machine. In this top view, look from positive Z toward the XY plane: positive X is right, positive Y is up, and positive Z points toward the viewer. Z is parallel to the spindle axis. Coordinates describe the tool relative to the workpiece; table movement can be opposite to that relative tool motion. Other machine layouts require their own conventions.",
-            "zh": "设想三轴立式铣床。俯视图从Z正端看向XY平面：X正向右、Y正向上、Z正向朝观察者，Z轴平行主轴轴线。坐标描述刀具相对工件的位置；工作台运动可与刀具相对运动方向相反。其他机床布局须采用各自约定。"
+            "en": "A hole stays in the same place on a plate when we move the plate. Its position relative to the machine changes. This is why we must name the reference when we give a coordinate.",
+            "zh": "移动板件时，孔在板上的位置保持不变，相对机床的位置却改变了。所以给出坐标时要说清参考系。"
           },
           {
-            "en": "The **machine coordinate system** (机床坐标系) uses a machine reference. The **workpiece coordinate system** (工件坐标系) uses a useful reference on the part; its origin is the **workpiece zero** (工件零点). An **offset** (偏置) relates the two. With parallel axes, no rotation and no additional compensation, pM = o + pW. Here pM is machine position, pW is workpiece position and o is the workpiece-origin offset, all in the same length unit.",
-            "zh": "**机床坐标系**（machine coordinate system）使用机床参考；**工件坐标系**（workpiece coordinate system）使用零件上的合适参考，其原点为**工件零点**（workpiece zero）。**偏置**（offset）联系两者。轴平行、无旋转且无其他补偿时，pM=o+pW；pM为机床位置，pW为工件位置，o为工件原点偏置，长度单位相同。"
+            "en": "The **work zero** (工件零点) is the origin chosen for the part. With parallel axes in the same directions and no other compensation, add its machine coordinates to the point’s work coordinates to get the point’s machine coordinates.",
+            "zh": "**工件零点**是为零件选定的坐标原点。坐标轴平行同向且没有其他补偿时，将该原点的机床坐标加到某点的工件坐标上，就得到该点的机床坐标。"
           }
         ],
         "answer": {
@@ -4373,8 +4666,8 @@
         "articleId": "cnc-coordinates-programs",
         "paragraphs": [
           {
-            "en": "A **CNC program** (数控程序) describes requested motions and operations in blocks. **G-code** (G代码) is a common command form. G00 requests rapid positioning, while G01 requests a straight coordinated move at the specified feed. **Feed rate** (进给速度) means travel per unit time in the mode used here. Rapid positioning is not a cutting-feed command and should not be assumed to have an identical path rule on every controller.",
-            "zh": "**数控程序**（CNC program）按程序段描述期望运动和操作；**G代码**（G-code）是常见指令形式。G00请求快速定位，G01请求按指定进给速度协调直线运动；此处**进给速度**（feed rate）表示单位时间移动距离。快速定位不是切削进给指令，也不能假设各控制器采用完全相同的快速路径规则。"
+            "en": "In a **CNC program** (数控程序), G00 requests rapid positioning. G01 requests straight motion at a specified feed rate, the distance traveled per unit time in this example. A rapid move may follow a different path depending on the control.",
+            "zh": "在**数控程序**中，G00 表示快速定位，G01 表示按规定进给速度做直线运动。本例进给速度是单位时间内的移动距离。不同控制器的快速定位路径可能不同。"
           },
           {
             "en": "G02/G03 define clockwise/counterclockwise arcs in a selected plane. Endpoints, center or radius, units and modes must agree. The teaching fragments omit real setup and must not be run on a machine.",
@@ -4392,12 +4685,12 @@
         "articleId": "cnc-interpolation",
         "paragraphs": [
           {
-            "en": "To move from (0,0) to (60,30) mm, X and Y must progress together. **Linear interpolation** (直线插补) generates coordinated reference positions on the intended straight segment. Let u be a dimensionless progress value from 0 to 1. Then x = 60u mm and y = 30u mm. Each pair lies on y = x/2.",
-            "zh": "由(0,0)移动到(60,30)毫米时，X与Y须协调推进。**直线插补**（linear interpolation）在目标直线段上生成协调的参考位置。令无量纲进度u由0增到1，则x=60u毫米、y=30u毫米，每对坐标均位于y=x/2上。"
+            "en": "For a straight move from (0, 0) to (60, 30) mm, the halfway point is (30, 15) mm. **Linear interpolation** (直线插补) keeps both axes at the same fraction of their travel along this line.",
+            "zh": "沿直线从 (0, 0) 到 (60, 30) 毫米，中点是 (30, 15) 毫米。**直线插补**使两轴始终完成各自行程的相同比例。"
           },
           {
-            "en": "For the quarter circle centered at (30,0) mm with radius 30 mm, **circular interpolation** (圆弧插补) coordinates x = 30 + 30cosθ and y = 30sinθ, in millimetres. The angle θ runs from 0 to 90 degrees. This moves from (60,0) to (30,30) counterclockwise in the stated positive-Z view.",
-            "zh": "对于圆心(30,0)毫米、半径30毫米的四分之一圆，**圆弧插补**（circular interpolation）协调x=30+30cosθ、y=30sinθ，单位毫米。θ由0到90度，在前述Z正端视图中，从(60,0)逆时针到(30,30)。"
+            "en": "With **circular interpolation** (圆弧插补), the planned point stays at a fixed distance from the center. The two axes change their rates as the direction turns. The dots on the diagram show references along a continuous path.",
+            "zh": "采用**圆弧插补**时，规划点与圆心的距离保持不变。随着运动方向转动，两轴的速度分量不断变化。图中各点表示连续路径上的参考位置。"
           }
         ],
         "answer": {
@@ -4411,8 +4704,8 @@
         "articleId": "cnc-servo-control",
         "paragraphs": [
           {
-            "en": "A machine axis is commanded to reach 10 mm. In a position **feedback loop** (反馈环), a sensor returns a measured position. The controller compares it with the commanded position and adjusts a drive command. The drive supplies motor power, and the motor moves the axis through a transmission such as a screw.",
-            "zh": "机床轴接到到达10毫米的指令。在位置**反馈环**（feedback loop）中，传感器返回测量位置；控制器将其与指令位置比较并调节驱动指令。驱动器提供电机功率，电机再通过丝杠等传动使轴运动。"
+            "en": "If an axis command is 10 mm and the measured position is 9.8 mm, the **following error** (随动误差) is 0.2 mm. The controller uses this difference to adjust the drive. Where the sensor sits matters.",
+            "zh": "某轴的指令位置为 10 毫米，实测位置为 9.8 毫米，**随动误差**就是 0.2 毫米。控制器利用这个差值调整驱动指令，传感器装在哪里也很重要。"
           },
           {
             "en": "An encoder measures motor rotation; a table linear scale measures position closer to the output. Backlash is lost movement after reversal. Sensor location affects which transmission errors are observed.",
@@ -4437,13 +4730,14 @@
       "microcontrollers-io",
       "electric-motors-drives",
       "cam-toolpaths-post",
-      "interpolation-curve-fitting"
+      "interpolation-curve-fitting",
+      "digital-manufacturing-workflow"
     ]
   },
   "numerical-methods-and-optimization-design": {
     "overview": {
-      "en": "**Numerical methods** (数值方法) use calculation steps to find approximate engineering solutions. We check errors and **convergence** (收敛), meaning whether successive estimates approach a limit that solves the problem. **Optimization** (优化) changes design variables to improve an objective while satisfying constraints.",
-      "zh": "**数值方法**（numerical methods）通过计算步骤求工程问题的近似解。我们检查误差与**收敛**（convergence），即连续估计是否趋近一个满足问题的极限。**优化**（optimization）调整设计变量，在满足约束的同时改进目标。"
+      "en": "**Numerical methods** (数值方法) give approximate solutions to engineering problems. We check errors and **convergence** (收敛). Convergence means estimates approach a limit. We must still check whether that limit solves our problem. **Optimization** (优化) changes design variables to improve an objective while meeting constraints.",
+      "zh": "**数值方法**求工程问题的近似解。我们检查误差与**收敛**性。收敛表示估计值趋近一个极限。还需检查这个极限是否满足原问题。**优化**通过调整设计变量，在满足约束的同时改进目标。"
     },
     "questions": [
       {
@@ -4452,8 +4746,8 @@
           "zh": "数值近似解为什么有用？"
         },
         "a": {
-          "en": "Some engineering equations are hard to solve in a convenient exact form. A numerical method gives values accurate enough for a stated task. **Truncation error** (截断误差) comes from finite mathematical approximations; **rounding error** (舍入误差) comes from finite digits.",
-          "zh": "有些工程方程难以用方便的精确形式求解。数值方法给出满足指定任务精度的数值。**截断误差**（truncation error）来自有限数学近似，**舍入误差**（rounding error）来自有限数位。"
+          "en": "Some engineering equations are hard to solve exactly. We can compute an approximation and check its accuracy. **Truncation error** (截断误差) comes from replacing a mathematical process with a finite approximation. **Rounding error** (舍入误差) comes from using a limited number of digits.",
+          "zh": "有些工程方程难以精确求解。可以先算出近似值，再检查精度。**截断误差**来自用有限近似代替数学过程。**舍入误差**来自有限的数位。"
         },
         "articleId": "numerical-methods-errors",
         "followUps": [
@@ -4477,7 +4771,11 @@
               "zh": "不能。小步长可减小截断误差，但可能增加计算量和舍入影响；应比较适当细化结果并检查物理模型。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Approximation and error",
+          "zh": "近似与误差"
+        }
       },
       {
         "q": {
@@ -4485,8 +4783,8 @@
           "zh": "迭代怎样逼近解？"
         },
         "a": {
-          "en": "**Iteration** (迭代) updates an estimate by a rule. **Bisection** (二分法) halves a bracket containing a root: for a continuous function with opposite endpoint signs, keep the half whose endpoints remain opposite in sign.",
-          "zh": "**迭代**（iteration）按规则更新估计。**二分法**（bisection）把含根区间减半：函数连续且端点异号时，保留仍然异号的一半。"
+          "en": "**Iteration** (迭代) updates an estimate by a rule. For **bisection** (二分法), start with a continuous function whose values at the two ends have opposite signs. Check the midpoint. If the function is zero there, we have a root. Otherwise keep the half whose end values have opposite signs. This rule halves the interval each time we continue.",
+          "zh": "**迭代**按规则更新估计值。**二分法**要求函数在区间上连续，且两端的函数值异号。先检查中点。若中点函数值为零，就找到了根。否则保留两端函数值异号的那一半。每继续一步，区间长度减半。"
         },
         "articleId": "iteration-convergence",
         "followUps": [
@@ -4496,8 +4794,8 @@
               "zh": "怎样决定二分法何时停止？"
             },
             "a": {
-              "en": "The midpoint error is bounded by half the current bracket width. Stop when that bound meets the chosen tolerance, with a maximum iteration count as a backup. The tolerance states acceptable error.",
-              "zh": "中点误差不超过当前区间宽度的一半；该误差界满足选定容许误差时停止，并用最大迭代次数作备用限制。容许误差规定可接受误差。"
+              "en": "First check the midpoint. If the function is zero there, stop. Otherwise, half the current interval width bounds the midpoint error. Stop if this bound meets the tolerance, the allowed error. Reaching the iteration limit alone gives no such guarantee.",
+              "zh": "先检查中点。若中点函数值为零，就可以停止。否则，当前区间宽度的一半是中点误差的上界。若这个上界不超过容许误差，就可以停止。仅仅达到迭代次数上限，不能保证误差达标。"
             }
           },
           {
@@ -4510,7 +4808,11 @@
               "zh": "不是。有些会振荡或发散。二分法需要连续性和有效异号包围区间；基于切线的牛顿更新取决于初值和函数性质。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Iteration and convergence",
+          "zh": "迭代与收敛"
+        }
       },
       {
         "q": {
@@ -4518,8 +4820,8 @@
           "zh": "轴设计中的优化是什么意思？"
         },
         "a": {
-          "en": "A **design variable** (设计变量) is something we can change, such as diameter. The **objective function** (目标函数) may measure mass. **Constraints** (约束条件) require acceptable stress and deformation, so mass cannot be reduced without limits.",
-          "zh": "**设计变量**（design variable）是可改变的量，例如直径；**目标函数**（objective function）可衡量质量。**约束条件**（constraints）要求应力与变形合格，因此不能无限减轻质量。"
+          "en": "A **design variable** (设计变量) is something we can change, such as diameter. The **objective function** (目标函数) may measure mass. **Constraints** (约束条件) require acceptable stress and deformation, so mass cannot be reduced without limits. We compare feasible designs, either nearby or across the whole allowed range.",
+          "zh": "**设计变量**（design variable）是可改变的量，例如直径；**目标函数**（objective function）可衡量质量。**约束条件**（constraints）要求应力与变形合格，因此不能无限减轻质量。我们可以在局部邻域或整个允许范围内比较满足约束的可行设计。"
         },
         "articleId": "engineering-optimization",
         "followUps": [
@@ -4543,7 +4845,11 @@
               "zh": "局部最优在附近可行方案中最好，全局最优在全部可行方案中最好。仅找到改进的可行方案不能证明全局最优。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Optimization",
+          "zh": "优化"
+        }
       }
     ],
     "coreKnowledge": [
@@ -4553,8 +4859,8 @@
         "articleId": "numerical-methods-errors",
         "paragraphs": [
           {
-            "en": "A mechanical model may connect force and displacement through an equation that is hard to solve directly. An **analytical solution** (解析解) expresses the result in a mathematical form. A **numerical method** (数值方法) uses arithmetic steps to estimate values. It is useful when geometry, material behavior or the equation makes a convenient exact expression unavailable.",
-            "zh": "机械模型可能通过难以直接求解的方程联系力和位移。**解析解**（analytical solution）用数学形式表达结果；**数值方法**（numerical method）通过算术步骤估计数值。当几何、材料行为或方程使便于使用的精确表达难以获得时，数值方法很有用。"
+            "en": "How far will a loaded shaft bend? An **analytical solution** (解析解) gives a mathematical expression. A **numerical method** (数值方法) uses calculations to estimate the answer. For a complex shape, compare the estimate with the accuracy the design needs.",
+            "zh": "受载的轴会弯多少？**解析解**用数学表达式给出结果，**数值方法**通过计算估计结果。面对复杂形状，需判断估计的精度能否满足设计要求。"
           }
         ],
         "answer": {
@@ -4568,8 +4874,8 @@
         "articleId": "numerical-methods-errors",
         "paragraphs": [
           {
-            "en": "**Approximation error** (近似误差) is the difference between an approximation and its intended exact value. **Truncation error** (截断误差) comes from replacing an infinite or continuous mathematical process with a finite approximation, such as a finite series or time step. Stopping an iteration also leaves an iteration error.",
-            "zh": "**近似误差**（approximation error）是近似结果与所求精确值之间的差。**截断误差**（truncation error）来自用有限近似替代无限或连续数学过程，例如有限项级数或有限时间步。停止迭代还会留下迭代误差。"
+            "en": "Try a smaller step and compare the two results. A finite step can introduce **truncation error** (截断误差). The change between estimates helps us judge sensitivity to step size. The actual error is the difference from the exact result.",
+            "zh": "缩小步长后比较两次结果。用有限步长近似连续过程会引入**截断误差**。两次结果的变化能帮助判断结果对步长有多敏感，实际误差则要和精确值比较。"
           },
           {
             "en": "Rounding error comes from finite digits. Convergence means estimates approach a limit, but a solver must also check that the limit solves the equation. A residual measures equation imbalance, not directly the unknown’s error.",
@@ -4587,8 +4893,8 @@
         "articleId": "iteration-convergence",
         "paragraphs": [
           {
-            "en": "The **bisection method** (二分法) starts with a **bracket** (包围区间) [a,b]. For a continuous function, opposite endpoint signs f(a)f(b) < 0 guarantee at least one root inside. Evaluate the midpoint m = (a+b)/2, then keep the half with opposite endpoint signs. If f(m) = 0 exactly, the root is found. Here f(x) = x² − 2 and the starting bracket is [1,2].",
-            "zh": "**二分法**（bisection method）从**包围区间**（bracket）[a,b]开始。函数连续且端点异号f(a)f(b)<0时，可保证内部至少有一个根。计算中点m=(a+b)/2，再保留端点异号的一半；若f(m)恰为0，则找到根。本例f(x)=x²−2，起始区间[1,2]。"
+            "en": "To explain **bisection** (二分法), start with a continuous function whose values have opposite signs at the two ends. At least one root lies inside. Check the midpoint. If its value is zero, stop. Otherwise keep the half with opposite signs at its ends and repeat.",
+            "zh": "解释**二分法**时，先说明函数在区间内连续且两端函数值异号，区间内至少有一个根。检查中点，函数值为零就结束，否则保留两端函数值异号的一半并重复。"
           }
         ],
         "answer": {
@@ -4617,8 +4923,8 @@
         "articleId": "engineering-optimization",
         "paragraphs": [
           {
-            "en": "A smaller shaft uses less material, but it can twist too much or carry excessive stress. A **design variable** (设计变量) is a quantity the designer may change. An **objective function** (目标函数) measures what should improve. **Optimization** (优化) seeks the best value of that objective among allowed designs. Materials can also be choices in real design, but this example fixes the material and varies only diameter d.",
-            "zh": "较细的轴用料更少，却可能扭转过大或应力过高。**设计变量**（design variable）是设计者可改变的量，**目标函数**（objective function）衡量需要改进的目标，**优化**（optimization）在允许方案中寻找该目标的最好值。真实设计也可选择材料，但本例固定材料，仅改变直径d。"
+            "en": "For a solid shaft of fixed length and material, we can change the diameter. This makes it a **design variable** (设计变量). The **objective function** (目标函数) gives the mass for each diameter. A thinner shaft weighs less but twists more under the same torque.",
+            "zh": "实心圆轴的长度和材料给定后，可改变的直径就是**设计变量**。以减轻质量为目标时，**目标函数**给出每个直径对应的质量。直径越小，轴越轻，在相同转矩下扭转角也越大。"
           }
         ],
         "answer": {
@@ -4632,12 +4938,12 @@
         "articleId": "engineering-optimization",
         "paragraphs": [
           {
-            "en": "The strength limit gives d ≥ 20.399 mm; the twist limit gives d ≥ 24.575 mm. The **feasible region** (可行区域) contains designs satisfying both, so d ≥ about 24.575 mm here. Since mass increases with diameter, the continuous-model minimum is at the twist boundary, with mass about 1.862 kg. A practical size rounded upward to 24.58 mm passes both stated limits.",
-            "zh": "强度限值给出d≥20.399毫米，扭转角限值给出d≥24.575毫米。**可行区域**（feasible region）包含同时满足两项的方案，因此本例d至少约24.575毫米。质量随直径增加，连续模型的最小值位于扭转角边界，质量约1.862千克。实际数值向上取24.58毫米可通过这两项指定限值。"
+            "en": "Would a 22 mm diameter work in the pure torsion example? It passes the stress check but twists too far. The **feasible region** (可行区域) contains only diameters that pass both checks. Here the twist limit sets the smallest diameter.",
+            "zh": "纯扭转算例中，直径 22 毫米可行吗？它满足应力限制，扭转角却过大。**可行区域**只包含同时通过两项检查的直径。此例由扭转角限制决定最小直径。"
           },
           {
-            "en": "An **optimal solution** (最优解) is best within the stated feasible region and objective. A **local optimum** (局部最优) is best among nearby feasible choices; a **global optimum** (全局最优) is best among all feasible choices. The separate two-valley sketch illustrates this distinction. Our increasing one-variable shaft objective has no hidden lower valley within the stated feasible region.",
-            "zh": "**最优解**（optimal solution）是在指定可行区域与目标下最好的方案；**局部最优**（local optimum）在附近可行方案中最好，**全局最优**（global optimum）在全部可行方案中最好。另一张双谷定性图解释这种区别。本例单变量轴质量目标单调增加，在指定可行区域内没有隐藏的更低谷。"
+            "en": "A **local optimum** (局部最优解) is best among nearby feasible choices. A **global optimum** (全局最优解) is best among all feasible choices. Here mass rises with diameter, so the smallest feasible diameter gives the lowest mass. A gear shaft under bending needs additional checks.",
+            "zh": "**局部最优解**在附近的可行方案中最好，**全局最优解**在全部可行方案中最好。本例质量随直径增大，所以最小可行直径对应最小质量。带齿轮的轴还承受弯曲，需要另做校核。"
           }
         ],
         "answer": {
@@ -4681,8 +4987,8 @@
               "zh": "固定流量下，较小管道截面为何需要较高平均流速？"
             },
             "a": {
-              "en": "Steady incompressible flow without branches or leaks conserves volume flow. A₁v̄₁ = A₂v̄₂. Halving circular diameter quarters area, so mean velocity becomes four times as large. This alone does not determine pressure.",
-              "zh": "无分支或泄漏的稳定不可压缩流动保持体积流量，A₁v̄₁=A₂v̄₂。圆管直径减半使面积变为四分之一，平均流速因而变为四倍；该关系本身不确定压力。"
+              "en": "Assume steady, incompressible flow without branches or leaks. The volume flow stays constant. A₁v̄₁ = A₂v̄₂. A is area and v̄ is mean speed through each section. Half the diameter gives one quarter of the area, so the speed quadruples. Pressure needs a separate check.",
+              "zh": "假设流动稳定、流体不可压缩，且无分支和泄漏。体积流量保持不变，A₁v̄₁ = A₂v̄₂。A 表示截面积，v̄ 表示通过相应截面的平均流速。圆管直径减半，面积变为四分之一，平均流速就变为原来的四倍。压力还需另行判断。"
             }
           },
           {
@@ -4695,7 +5001,11 @@
               "zh": "上方液体需要支承。密度不变时，p=p₀+ρgh；p₀为液面压力，ρ为单位体积质量，g为重力加速度，h为液面下深度。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Pressure, flow and velocity",
+          "zh": "压力、流量与流速"
+        }
       },
       {
         "q": {
@@ -4703,8 +5013,8 @@
           "zh": "热量、功与内能有什么区别？"
         },
         "a": {
-          "en": "Heat is energy crossing a boundary because of temperature difference. Work transfers energy through organized action, such as a force moving a piston. Internal energy belongs to the system’s microscopic motion and interactions. For a simple **closed system** (闭口系统) with fixed mass, ΔU = Q − W when other energy changes are negligible.",
-          "zh": "热量是因温差跨边界传递的能量；功通过力推动活塞等有序作用传能。内能属于系统内部微观运动与相互作用。对质量固定且其他能量变化可忽略的简单**闭口系统**（closed system），ΔU=Q−W。"
+          "en": "Heat is energy crossing a boundary because of temperature difference. Work transfers energy through organized action, such as a force moving a piston. Internal energy belongs to the system’s microscopic motion and interactions. For a simple **closed system** (闭口系统) with fixed mass, ΔU = Q − W when other energy changes are negligible. For example, expanding gas can do work on a piston.",
+          "zh": "热量是因温差跨边界传递的能量；功通过力推动活塞等有序作用传能。内能属于系统内部微观运动与相互作用。对质量固定且其他能量变化可忽略的简单**闭口系统**（closed system），ΔU=Q−W。例如，膨胀的气体可对活塞做功。"
         },
         "articleId": "thermodynamics-energy",
         "followUps": [
@@ -4728,7 +5038,11 @@
               "zh": "不是。过程路径与能量传递很重要。选定的缓慢等压理想气体例子中，体积与温度均升高，其他膨胀可遵循不同路径。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Heat, work and energy",
+          "zh": "热量、功与能量"
+        }
       },
       {
         "q": {
@@ -4761,7 +5075,11 @@
               "zh": "不需要。电磁波可穿过真空，两表面均可发射和吸收辐射，净交换取决于温度、性质与几何。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Motor cooling",
+          "zh": "电机散热"
+        }
       }
     ],
     "coreKnowledge": [
@@ -4771,8 +5089,8 @@
         "articleId": "fluid-properties-pressure",
         "paragraphs": [
           {
-            "en": "**Density** (密度) is mass per volume: ρ = m/V. Here ρ is density in kg/m³, m is mass in kg and V is volume in m³. Density helps relate a liquid volume to its weight. It is different from viscosity: a dense liquid is not necessarily difficult to shear.",
-            "zh": "**密度**（density）是单位体积质量：ρ=m/V。ρ为密度，单位千克/米³；m为质量，单位千克；V为体积，单位米³。密度帮助把液体体积与重量联系起来。密度不同于黏度，密度大的液体不一定难以剪切。"
+            "en": "Which of two equal volumes has more mass? Compare their **density** (密度), the mass per unit volume. To explain why one oil flows less easily under the same conditions, also look at viscosity, its resistance to shear.",
+            "zh": "两份体积相等的液体，哪份质量更大？比较它们的**密度**，即单位体积的质量。要解释相同条件下一种油为何更难流动，还要看它抵抗剪切流动的黏度。"
           },
           {
             "en": "Pressure is normal force per area; hydrostatic pressure increases with depth for a constant-density static liquid. Viscosity describes resistance to relative shearing flow. Pascal’s principle concerns transmission of an applied pressure change through enclosed static liquid, not equal working pressures in every pipe.",
@@ -4790,12 +5108,12 @@
         "articleId": "fluid-flow-regimes",
         "paragraphs": [
           {
-            "en": "In **laminar flow** (层流), fluid motion is organized in layers with little macroscopic cross-stream mixing. In **turbulent flow** (湍流), velocity fluctuates and eddies promote mixing. An eddy is a swirling region of fluid motion. The diagram is a qualitative contrast, not a computed instantaneous velocity field.",
-            "zh": "**层流**（laminar flow）的运动有序分层，宏观横向混合较弱；**湍流**（turbulent flow）存在速度脉动，涡旋促进混合；涡旋是流体旋转运动的局部区域。图示为定性比较，不是计算得到的瞬时速度场。"
+            "en": "Volume flow rate tells us how much fluid passes each second. To describe how it moves, compare smooth layers in **laminar flow** (层流) with the speed fluctuations and mixing in **turbulent flow** (湍流).",
+            "zh": "体积流量说明每秒通过多少体积的流体。描述流动方式时，可比较**层流**中有序的流层与**湍流**中的速度脉动和混合。"
           },
           {
-            "en": "The **Reynolds number** (雷诺数) compares inertial and viscous effects. For a circular pipe, Re = ρv̄D/μ, where ρ is density, v̄ is mean speed, D is pipe diameter and μ is dynamic viscosity. Use consistent SI units; Re has no unit. Increasing speed or diameter at fixed fluid properties increases Re.",
-            "zh": "**雷诺数**（Reynolds number）比较惯性与黏性作用。圆管中Re=ρv̄D/μ，ρ为密度，v̄为平均流速，D为管径，μ为动力黏度。采用一致SI单位时，Re无量纲；流体性质不变时，提高速度或管径会增大Re。"
+            "en": "The **Reynolds number** (雷诺数) compares inertial and viscous effects. In the same round pipe with the same fluid properties, doubling the mean speed doubles this number. It helps us judge the flow regime.",
+            "zh": "**雷诺数**比较惯性作用和黏性作用。对同一圆管，流体性质不变时，平均流速加倍会使雷诺数加倍。它能帮助判断流态。"
           }
         ],
         "answer": {
@@ -4828,12 +5146,12 @@
         "articleId": "thermodynamics-energy",
         "paragraphs": [
           {
-            "en": "**Temperature** (温度) is a state property that determines the direction of spontaneous heat transfer between systems in thermal contact. **Internal energy** (内能) is energy associated with microscopic motion and interactions within the system. **Heat** (热量) is energy transferred because of temperature difference. A body has internal energy; heat is a transfer, not a substance stored inside it.",
-            "zh": "**温度**（temperature）是状态性质，决定热接触系统间自发传热的方向。**内能**（internal energy）是与系统内部微观运动和相互作用相关的能量；**热量**（heat）是因温差传递的能量。物体具有内能；热是传递方式，不是储存在内部的物质。"
+            "en": "A warm gas has **internal energy** (内能) from the motion and interactions of its particles. When the gas warms a cooler wall, the energy crossing the boundary because of the temperature difference is **heat** (热量).",
+            "zh": "温热气体的**内能**与其粒子的运动和相互作用有关。气体使较冷的壁面升温时，因温差穿过边界的能量称为**热量**。"
           },
           {
-            "en": "**Work** (功) transfers energy by a force acting through displacement, or another organized interaction. The **first law of thermodynamics** (热力学第一定律) expresses energy conservation. For our simple closed system with negligible changes in bulk kinetic and gravitational potential energy, ΔU = Q − W. ΔU is internal-energy change, Q is net heat into the gas and W is work done by the gas, all in joules.",
-            "zh": "**功**（work）通过力沿位移作用或其他有序相互作用传递能量。**热力学第一定律**（first law of thermodynamics）表达能量守恒。对本例忽略整体动能和重力势能变化的简单闭口系统，ΔU=Q−W。ΔU是内能变化，Q为气体净吸热，W为气体对外做功，单位均为焦耳。"
+            "en": "Consider a closed cylinder with a moving piston. If the gas takes in 50 joules of heat and does 20 joules of work on the piston, its internal energy rises by 30 joules. This uses the **first law** (热力学第一定律) with no change in bulk kinetic or potential energy.",
+            "zh": "考虑带活动活塞的封闭气缸。若气体吸热 50 焦耳，对活塞做功 20 焦耳，内能就增加 30 焦耳。这里按**热力学第一定律**核算，假设整体动能与势能不变。"
           }
         ],
         "answer": {
@@ -4862,8 +5180,8 @@
         "articleId": "heat-engines-cooling",
         "paragraphs": [
           {
-            "en": "A **heat engine** (热机) operates in a cycle, receives heat from a hot source and delivers net work while rejecting heat to a cooler sink. For a complete cycle, the working substance returns to its initial state, so its internal-energy change is zero. If input heat magnitude is Qh and rejected heat magnitude is Qc, net work is W = Qh − Qc.",
-            "zh": "**热机**（heat engine）循环运行，从高温热源吸热，输出净功并向低温热汇排热。一个完整循环后工质回到初态，内能变化为零。若吸热量的正值大小为Qh、排热量正值大小为Qc，则净功W=Qh−Qc。"
+            "en": "A **heat engine** (热机) returns to its starting state after each cycle. Its internal energy has no net change. Subtract the heat it releases from the heat it takes in to find the net work it delivers.",
+            "zh": "**热机**的工质每完成一个循环就回到初态，内能净变化为零。用吸收的热量减去排出的热量，就得到循环输出的净功。"
           },
           {
             "en": "Thermal efficiency is useful net cycle work divided by heat input. The second law forbids a cyclic engine converting heat from one reservoir entirely to net work without another effect. A cooling system removes unwanted energy; losses, mass flow, properties and environment affect temperature.",
@@ -4904,8 +5222,8 @@
           "zh": "化学结构怎样影响材料行为？"
         },
         "a": {
-          "en": "A **chemical bond** (化学键) holds atoms or ions together. Ionic bonding attracts opposite ions; covalent bonding shares electrons; metallic bonding uses delocalized electrons that are not confined to one atom. Mobile electrons help many metals conduct electricity.",
-          "zh": "**化学键**（chemical bond）使原子或离子结合。离子键吸引异号离子，共价键共享电子，金属键涉及不局限于单个原子的离域电子。可移动电子帮助很多金属导电。"
+          "en": "A **chemical bond** (化学键) holds atoms or ions together. In ionic bonding, opposite charges attract. In covalent bonding, atoms share electrons. In metallic bonding, some electrons can move among many atoms. These mobile electrons help metals conduct electricity.",
+          "zh": "**化学键**使原子或离子结合。离子键中，异号电荷相互吸引。共价键中，原子共享电子。金属键中，一些电子能在许多原子之间移动。这些可移动电子帮助金属导电。"
         },
         "articleId": "atoms-bonds-materials",
         "followUps": [
@@ -4929,7 +5247,11 @@
               "zh": "不会。外加电场下电子可漂移，而正金属离子实保持在固体结构中。电子运动传递电荷，不要求金属整体移动。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Chemical bonds",
+          "zh": "化学键"
+        }
       },
       {
         "q": {
@@ -4937,8 +5259,8 @@
           "zh": "氧化与还原怎样关联？"
         },
         "a": {
-          "en": "Oxidation releases electrons and reduction consumes them. For Zn → Zn²⁺ + 2e⁻ and Cu²⁺ + 2e⁻ → Cu, the same two electrons are transferred. The **anode** (阳极) is where oxidation occurs and the **cathode** (阴极) is where reduction occurs.",
-          "zh": "氧化释放电子，还原消耗电子。Zn→Zn²⁺+2e⁻与Cu²⁺+2e⁻→Cu之间转移同样的两个电子。**阳极**（anode）发生氧化，**阴极**（cathode）发生还原。"
+          "en": "Oxidation releases electrons and reduction consumes them. For Zn → Zn²⁺ + 2e⁻ and Cu²⁺ + 2e⁻ → Cu, the same two electrons are transferred. The **anode** (阳极) is where oxidation occurs and the **cathode** (阴极) is where reduction occurs. In the **electrolyte** (电解质), moving ions carry charge.",
+          "zh": "氧化释放电子，还原消耗电子。Zn→Zn²⁺+2e⁻与Cu²⁺+2e⁻→Cu之间转移同样的两个电子。**阳极**（anode）发生氧化，**阴极**（cathode）发生还原。在**电解质**中，移动的离子传递电荷。"
         },
         "articleId": "redox-electrochemistry",
         "followUps": [
@@ -4962,7 +5284,11 @@
               "zh": "不是。金属通道传递电子，电解质主要通过可移动离子导电。本例持续电池需要两种通道，电解质提供离子导电介质。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Oxidation and reduction",
+          "zh": "氧化与还原"
+        }
       },
       {
         "q": {
@@ -4991,11 +5317,15 @@
               "zh": "锌层受损后还能保护铁吗？"
             },
             "a": {
-              "en": "In the stated environment, connected zinc can oxidize first and supply electrons to iron. This consumes zinc. Protection depends on remaining zinc, electrical contact and electrolyte conditions; it is not unlimited.",
-              "zh": "指定环境下，相连锌可优先氧化并向铁提供电子，这会消耗锌。保护取决于剩余锌、电接触与电解质条件，并非无限有效。"
+              "en": "Yes, if the zinc and iron stay electrically connected under a suitable water film. Zinc can lose electrons first and protect the iron. This uses up the zinc.",
+              "zh": "能，前提是锌和铁保持电接触，并有合适的水膜。锌可以先失去电子，保护铁。这个过程会消耗锌。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Rust prevention",
+          "zh": "防锈"
+        }
       }
     ],
     "coreKnowledge": [
@@ -5005,12 +5335,12 @@
         "articleId": "atoms-bonds-materials",
         "paragraphs": [
           {
-            "en": "A neutral atom has equal numbers of protons and electrons. An **ion** (离子) is an atom or group with net electric charge after losing or gaining electrons. A **molecule** (分子) is a discrete group of chemically bonded atoms, such as H₂ or H₂O. An ionic crystal such as NaCl is an extended ion arrangement, not a collection of separate NaCl molecules.",
-            "zh": "中性原子的质子数与电子数相等。**离子**（ion）是失去或得到电子后具有净电荷的原子或原子团；**分子**（molecule）是H₂、H₂O等由化学键相连的独立原子集合。NaCl离子晶体是延伸的离子排列，不是独立NaCl分子的集合。"
+            "en": "Compare water and solid salt. A water **molecule** (分子) is a group of bonded atoms. An atom that gains or loses electrons becomes a charged **ion** (离子). Solid salt has a repeating pattern of positive and negative ions.",
+            "zh": "比较水和食盐晶体。水**分子**由化学键连接的原子组成。原子得到或失去电子会成为带电的**离子**。食盐晶体中正负离子有规律地重复排列。"
           },
           {
-            "en": "An **ionic bond** (离子键) is electrostatic attraction between oppositely charged ions. A **covalent bond** (共价键) involves shared electron density between atoms; a shared electron pair is a simple introductory picture. A **metallic bond** (金属键) links positive metal cores with delocalized electrons. Delocalized means that these electrons are not assigned to one atom or one bond.",
-            "zh": "**离子键**（ionic bond）是异号离子间的静电吸引。**共价键**（covalent bond）涉及原子间共享电子密度，共享电子对是入门图像。**金属键**（metallic bond）联系正金属离子实与离域电子；离域表示电子不归属于单个原子或单根键。"
+            "en": "An **ionic bond** (离子键) holds opposite charges together. In a **covalent bond** (共价键), atoms share electrons. In a metal, some electrons can move between many atoms. This helps explain why a wire conducts electricity.",
+            "zh": "**离子键**靠异号电荷间的吸引维系。形成**共价键**时，原子共享电子。金属中有些电子能在许多原子之间移动，这有助于解释金属导线为何导电。"
           }
         ],
         "answer": {
@@ -5043,8 +5373,8 @@
         "articleId": "solutions-ph",
         "paragraphs": [
           {
-            "en": "An industrial fluid can be a **solution** (溶液), a mixture uniform at the molecular or ionic scale. The **solvent** (溶剂) is the dissolving medium, and a **solute** (溶质) is a dissolved component. Water can dissolve some salts into ions. Not every coolant mixture is a true solution; some contain dispersed droplets or particles.",
-            "zh": "工业介质可以是**溶液**（solution），即在分子或离子尺度均匀的混合物。**溶剂**（solvent）是溶解介质，**溶质**（solute）是被溶解成分。水可使某些盐溶解为离子，但并非所有冷却介质混合物都是真溶液，有些含分散液滴或粒子。"
+            "en": "When salt dissolves evenly in water, water is the **solvent** (溶剂) and salt is the **solute** (溶质). Together they form a **solution** (溶液). A coolant with tiny oil drops dispersed in water has a different structure.",
+            "zh": "盐均匀溶于水时，水是**溶剂**，盐是**溶质**，两者形成**溶液**。若冷却液含有分散在水中的小油滴，其结构就不同。"
           },
           {
             "en": "Concentration states how much solute is present on a specified basis. An acid donates a proton and a base accepts one in the proton-transfer model. pH indicates hydronium activity, an effective concentration; neutral water is about pH 7 at 25 °C, and the neutral value changes with temperature.",
@@ -5092,12 +5422,12 @@
         "articleId": "atoms-bonds-materials",
         "paragraphs": [
           {
-            "en": "A **polymer** (高分子材料) contains very large molecules with repeated structural units. A **polymer chain** (高分子链) connects these units mainly by covalent bonds along its backbone. Chain structure and interactions between chains affect flexibility and chemical behavior. General material selection is already explained in the engineering materials article.",
-            "zh": "**高分子材料**（polymer）包含具有重复结构单元的巨大分子。**高分子链**（polymer chain）沿主链主要用共价键连接这些单元。链结构与链间相互作用影响柔性与化学行为；一般工程选材已在既有材料文章中解释。"
+            "en": "Why can a seal lose flexibility over time? A **polymer** (高分子) has long chains with repeating units. How easily these chains move past each other affects how the seal bends.",
+            "zh": "密封件用久后为何可能失去柔性？**高分子**具有由重复单元组成的长链。链之间相对移动的难易程度影响密封件的弯曲表现。"
           },
           {
-            "en": "**Material degradation** (材料劣化) is an unwanted change in useful properties. **Aging** (老化) describes change over service time under environmental and physical influences. Heat, oxygen, light or a chemical medium can alter chains or their arrangement; chain scission means breaking a chain, while crosslinking connects chains. Aging is not always chain breakage. **Chemical resistance** (耐化学腐蚀性) depends on the specific fluid, temperature, time and material formulation. Check compatibility for a seal or cover, not only its initial strength.",
-            "zh": "**材料劣化**（material degradation）是有用性能的不利变化；**老化**（aging）描述材料在环境与物理作用下随使用时间发生的变化。热、氧、光或化学介质可改变链或其排列；链断裂是长链断开，交联是链间连接。老化并非总是断链。**耐化学腐蚀性**（chemical resistance）取决于具体介质、温度、时间与材料配方。选择密封件或外罩时，须检查相容性，而不只看初始强度。"
+            "en": "Heat or chemicals can break chains or form links between them. This can change the seal as it ages. To judge **chemical resistance** (耐化学腐蚀性), name the fluid, temperature and time of contact.",
+            "zh": "热或化学介质可能使链断裂或使链间形成连接，改变密封件老化时的性能。判断**耐化学腐蚀性**时，应说明接触介质、温度和时间。"
           }
         ],
         "answer": {
@@ -5143,8 +5473,8 @@
               "zh": "公差是某根加工轴的误差吗？"
             },
             "a": {
-              "en": "No. For a nominal 20 mm shaft with limits 19.980 and 20.000 mm, tolerance is 0.020 mm. A measured local diameter of 19.990 mm has deviation −0.010 mm. These invented values describe different quantities.",
-              "zh": "不是。自设公称20毫米轴的极限为19.980和20.000毫米，公差是0.020毫米。测得局部直径19.990毫米的偏差为−0.010毫米。这些教学数值描述不同物理量。"
+              "en": "No. The drawing sets the size limits. Suppose two shafts have different measured diameters but the same nominal size and limits. Their deviations from nominal differ. The tolerance stays the same because it is the difference between the limits.",
+              "zh": "不是。图纸规定极限尺寸。假设两根轴的实测直径不同，但公称尺寸和极限尺寸相同。它们相对公称尺寸的偏差不同。公差仍相同，因为它是两个极限尺寸之差。"
             }
           },
           {
@@ -5157,7 +5487,11 @@
               "zh": "一次读数不能描述完整零件。**平面度**（flatness）关注表面形状，**表面粗糙度**（surface roughness）关注小尺度峰谷，需要分别规定和检查。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Tolerance and interchangeability",
+          "zh": "公差与互换性"
+        }
       },
       {
         "q": {
@@ -5176,8 +5510,8 @@
               "zh": "有间隙的一组零件可以属于过渡配合设计吗？"
             },
             "a": {
-              "en": "Yes. In our transition example the hole band is 20.000–20.020 mm and shaft band 19.990–20.030 mm. A 20.010 mm hole with a 20.000 mm shaft gives 0.010 mm clearance. Other allowed pairs can give interference.",
-              "zh": "可以。自设过渡例中孔带为20.000–20.020毫米，轴带为19.990–20.030毫米。20.010毫米孔与20.000毫米轴有0.010毫米间隙，其他允许组合可有过盈。"
+              "en": "Yes. In this teaching example, the hole limits are 20.000 and 20.020 mm. The shaft limits are 19.990 and 20.030 mm. A 20.010 mm hole and a 20.000 mm shaft give 0.010 mm clearance. Other allowed pairs can give interference.",
+              "zh": "可以。在这个教学示例中，孔的极限尺寸为 20.000 和 20.020 毫米，轴的极限尺寸为 19.990 和 20.030 毫米。20.010 毫米的孔配 20.000 毫米的轴，间隙为 0.010 毫米。其他允许组合也可能出现过盈。"
             }
           },
           {
@@ -5190,7 +5524,11 @@
               "zh": "对准、接触力、温度与校准也很重要。校准以不确定度联系仪器示值和参考值；此不确定度描述可合理赋予被测量的数值分散程度。接近极限的结果须使用实际量具规范和约定判定规则。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Fits and measurement",
+          "zh": "配合与测量"
+        }
       }
     ],
     "coreKnowledge": [
@@ -5200,12 +5538,12 @@
         "articleId": "interchangeability-dimensional-tolerances",
         "paragraphs": [
           {
-            "en": "The **upper limit of size** (最大极限尺寸) and **lower limit of size** (最小极限尺寸) bound the allowed size range. **Tolerance** (公差) is upper limit minus lower limit. **Deviation** (偏差) is a size minus the nominal size; it can be positive, zero or negative. Tolerance is not the error of an individual part.",
-            "zh": "**最大极限尺寸**（upper limit of size）与**最小极限尺寸**（lower limit of size）限定允许尺寸范围。**公差**（tolerance）等于最大极限尺寸减最小极限尺寸；**偏差**（deviation）是某尺寸减公称尺寸，可正、可零、可负。公差不是某个零件的加工误差。"
+            "en": "Can a replacement shaft fit without extra machining? Start with its allowed sizes. The **tolerance** (公差) is the width of this interval. A **deviation** (偏差) tells us how far a size lies above or below the nominal size.",
+            "zh": "换一根轴能否直接装配？先看尺寸允许范围。**公差**是这一范围的宽度，**偏差**表示某尺寸比公称尺寸大或小多少。"
           },
           {
-            "en": "In our invented 20 mm shaft example, the limits are 19.980 and 20.000 mm. Tolerance is 0.020 mm. Upper and lower deviations are 0 and −0.020 mm. A measured local diameter of 19.990 mm has a deviation of −0.010 mm. These are teaching values, not standard table values.",
-            "zh": "自设公称20毫米轴的极限为19.980和20.000毫米，公差为0.020毫米，上、下偏差分别为0和−0.020毫米。测得局部直径19.990毫米时，偏差为−0.010毫米。这些是教学数值，不是标准表值。"
+            "en": "Take a nominal diameter of 20 mm with limits of 19.980 and 20.000 mm. The tolerance is 0.020 mm. A reading of 19.990 mm has a deviation of −0.010 mm. The drawing sets the limits before we measure the part.",
+            "zh": "假设公称直径为 20 毫米，两极限为 19.980 和 20.000 毫米。公差为 0.020 毫米。测得 19.990 毫米时，偏差为 −0.010 毫米。测量之前，图纸已给出允许范围。"
           }
         ],
         "answer": {
@@ -5219,12 +5557,12 @@
         "articleId": "clearance-transition-interference-fits",
         "paragraphs": [
           {
-            "en": "With hole limits Dmin, Dmax and shaft limits dmin, dmax, Cmin = Dmin − dmax and Cmax = Dmax − dmin. Here min and max mean lower and upper limits. A **clearance fit** (间隙配合) has Cmin ≥ 0. An **interference fit** (过盈配合) has Cmax ≤ 0. A **transition fit** (过渡配合) allows both signs: Cmin < 0 < Cmax. Zero at a limiting pair means no positive gap and no interference at that pair.",
-            "zh": "孔极限为Dmin、Dmax，轴极限为dmin、dmax时，Cmin=Dmin−dmax，Cmax=Dmax−dmin；min和max分别表示最小、最大极限。**间隙配合**（clearance fit）满足Cmin≥0；**过盈配合**（interference fit）满足Cmax≤0；**过渡配合**（transition fit）允许两种符号，即Cmin<0<Cmax。某极限组合为零时，该组合既无正间隙也无过盈。"
+            "en": "Subtract the shaft size from the hole size. Check the smallest hole with the largest shaft, then the largest hole with the smallest shaft. If one result is negative and the other positive, a **transition fit** (过渡配合) allows either interference or clearance.",
+            "zh": "用孔径减去轴径。先用最小孔配最大轴，再用最大孔配最小轴。若结果一负一正，这种**过渡配合**既可能产生过盈，也可能产生间隙。"
           },
           {
-            "en": "A **hole-basis system** (基孔制) keeps a basic hole with zero lower deviation and changes shaft bands for different fits. A **shaft-basis system** (基轴制) keeps a basic shaft with zero upper deviation and changes hole bands. This is the basic idea only; no standard codes or grades are supplied.",
-            "zh": "**基孔制**（hole-basis system）固定下偏差为零的基准孔，通过改变轴公差带获得不同配合；**基轴制**（shaft-basis system）固定上偏差为零的基准轴，通过改变孔公差带获得不同配合。这里只讲基本思想，不提供标准代号或等级。"
+            "en": "To change the fit, we can keep the hole limits and change the shaft limits. In a **hole-basis system** (基孔制), the smallest hole equals the nominal size. In a **shaft-basis system** (基轴制), the largest shaft equals the nominal size.",
+            "zh": "改变配合可以固定孔的极限尺寸，调整轴的极限尺寸。**基孔制**中最小孔径等于公称尺寸，**基轴制**中最大轴径等于公称尺寸。"
           }
         ],
         "answer": {
@@ -5238,16 +5576,16 @@
         "articleId": "geometrical-tolerances-roughness",
         "paragraphs": [
           {
-            "en": "Yes. A few width readings can pass while a face is bowed. **Geometrical tolerance** (几何公差) limits a specified geometrical variation. **Flatness** (平面度) concerns a surface fitting between two parallel planes. **Straightness** (直线度) of a line concerns that line fitting between two parallel straight lines. These form requirements do not need a datum.",
-            "zh": "会。几个宽度读数可以合格，但表面仍可能弯曲。**几何公差**（geometrical tolerance）限制指定的几何变动。**平面度**（flatness）关注表面包容于两平行平面之间；线的**直线度**（straightness）关注该线包容于两平行直线之间。这些形状要求不需要基准。"
+            "en": "A plate can have the right thickness and still rock on a table. **Flatness** (平面度) limits the whole surface between two parallel planes. It checks shape without a reference face.",
+            "zh": "板厚合格，放在桌上仍可能晃动。**平面度**用两个平行平面限制整个被测表面，检查形状时无需另取基准面。"
           },
           {
-            "en": "A **datum** (基准) is an ideal reference established from specified part features. **Perpendicularity** (垂直度) limits orientation relative to a datum. For the surface example, two parallel bounding planes are perpendicular to the datum plane. A nominal right angle alone does not state an allowed error.",
-            "zh": "**基准**（datum）是从指定零件要素建立的理想参考。**垂直度**（perpendicularity）限制相对基准的方向。本表面例子中的两平行包容平面垂直于基准平面。只标公称直角，并没有规定允许误差。"
+            "en": "To check if a side stands square to the base, first establish a **datum** (基准), an ideal reference from the specified feature. **Perpendicularity** (垂直度) controls orientation relative to that reference.",
+            "zh": "要检查侧面相对底面是否垂直，先由指定要素建立理想参考，即**基准**。**垂直度**控制相对这一基准的方向。"
           },
           {
-            "en": "**Surface roughness** (表面粗糙度) describes small-scale surface peaks and valleys after the specified separation from larger-scale shape. It differs from form and orientation. **Ra** is the arithmetic mean of absolute heights z of the evaluated roughness profile about its mean line. Negative heights contribute positively through |z|. Ra is not the maximum peak-to-valley distance.",
-            "zh": "**表面粗糙度**（surface roughness）描述按规定与较大尺度形状分离后的表面小尺度峰谷，与形状及方向不同。**Ra**是所评定粗糙度轮廓相对中线高度z的绝对值的算术平均；负高度经|z|后也作正贡献。Ra不是最大峰谷高度差。"
+            "en": "Now look closely at the small peaks and valleys. **Ra** is the average absolute height of the assessed roughness profile from its mean line. A small Ra alone cannot prove the face is flat.",
+            "zh": "再看表面细小的峰谷。**Ra** 是所评定粗糙度轮廓相对中线高度绝对值的算术平均。仅凭 Ra 较小还无法判断整个表面是否平整。"
           }
         ],
         "answer": {
@@ -5261,12 +5599,12 @@
         "articleId": "precision-measuring-instruments",
         "paragraphs": [
           {
-            "en": "**Measurement** (测量) compares a defined quantity with a reference. A **vernier caliper** (游标卡尺) combines a main scale with a slightly different sliding scale. Appropriate jaws measure external or internal sizes; a depth rod measures depth. Contact geometry and alignment matter.",
-            "zh": "**测量**（measurement）把明确的量与参考进行比较。**游标卡尺**（vernier caliper）组合主尺和格距略有不同的滑动游标尺；合适的量爪测外部或内部尺寸，深度杆测深度。接触几何及对准很重要。"
+            "en": "For a quick size check, a **vernier caliper** (游标卡尺) can measure an outside diameter or a hole with different jaws. Choose the right contact faces and align them with the feature.",
+            "zh": "快速检查尺寸时，**游标卡尺**可用不同量爪测外径或孔径。要选择合适的接触面，并与被测要素对准。"
           },
           {
-            "en": "An outside **micrometer** (千分尺) measures between a fixed anvil and a moving spindle. A fine screw advances the spindle when the thimble turns. The sleeve shows complete travel increments; the thimble shows the remaining fraction. A force-limiting device helps control contact force.",
-            "zh": "外径**千分尺**（micrometer）在固定测砧与移动测微螺杆之间测量。微分筒转动时，精密螺旋使螺杆前进；固定套筒显示完整行程分量，微分筒显示剩余小数分量。限制测力装置帮助控制接触力。"
+            "en": "For a small shaft, an outside **micrometer** (千分尺) uses a screw to move one measuring face toward the other. Check its range and resolution and use a consistent measuring force.",
+            "zh": "测小轴外径时，外径**千分尺**通过螺旋使一个测量面接近另一个测量面。先核对量程和分辨率，再保持测力一致。"
           },
           {
             "en": "A dial indicator compares small plunger displacements with a set reference. Resolution is the smallest discernible indication change. Measurement error is measured value minus a reference; calibration establishes the reference relationship with uncertainty. Uncertainty describes the spread of values reasonably attributed to the measured quantity. More digits alone do not mean greater accuracy.",
@@ -5313,8 +5651,8 @@
               "zh": "粗加工为什么可为精加工留料？"
             },
             "a": {
-              "en": "**Machining allowance** (加工余量) is stock reserved for a later operation. It permits a later cut to approach the requirement. In our invented concentric turning example, 24.6 mm becomes 24.0 mm: radial stock is (24.6−24.0)/2=0.3 mm, not 0.6 mm.",
-              "zh": "**加工余量**（machining allowance）是为后续工序保留的材料，使后续切削可趋近要求。自设同轴车削例中，24.6毫米变为24.0毫米，径向余量为(24.6−24.0)/2=0.3毫米，而非0.6毫米。"
+              "en": "**Machining allowance** (加工余量) is material left for a later cut to reach the required size. In this teaching example, the diameter decreases from 24.6 to 24.0 mm. With the same axis, the radial allowance is half the diameter change. It is (24.6 − 24.0)/2 = 0.3 mm.",
+              "zh": "**加工余量**是为后续切削达到所需尺寸而留下的材料。在这个教学示例中，直径从 24.6 毫米减至 24.0 毫米。轴线不变时，径向余量是直径变化量的一半，即 (24.6 − 24.0)/2 = 0.3 毫米。"
             }
           },
           {
@@ -5327,7 +5665,11 @@
               "zh": "刀具磨损、热及装夹可改变结果。刀具磨损是切削区域逐渐损失或损伤。须用合适测量方法检验实际尺寸、规定几何及表面状况。程序尺寸不能证明零件符合要求。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Stepped shaft operations",
+          "zh": "阶梯轴加工工序"
+        }
       },
       {
         "q": {
@@ -5360,7 +5702,11 @@
               "zh": "新的接触可改变零件与主轴轴线关系，使后续切削位置变化。精加工重要表面前须重新建立相关参考并核实装夹。"
             }
           }
-        ]
+        ],
+        "topic": {
+          "en": "Locating and clamping",
+          "zh": "定位与夹紧"
+        }
       }
     ],
     "coreKnowledge": [
@@ -5370,12 +5716,12 @@
         "articleId": "cnc-process-planning",
         "paragraphs": [
           {
-            "en": "A CNC machine can follow a program while still making an unsuitable part. **Process planning** (工艺规划) chooses how to meet the drawing requirements. A **blank** (毛坯) is the starting workpiece before the planned shaping. A **machining operation** (加工工序) groups work at a defined stage and setup. Read material, sizes, geometry and surface requirements before selecting operations.",
-            "zh": "数控机床可能正确执行程序，却仍制成不合用的零件。**工艺规划**（process planning）选择怎样满足图纸要求；**毛坯**（blank）是计划成形前的起始工件，**加工工序**（machining operation）组合特定阶段与装夹下的工作。选择工序前须读材料、尺寸、几何及表面要求。"
+            "en": "Before writing a program, read the drawing. Which surfaces must fit together? Their size, shape and finish guide **process planning** (工艺规划), the choice and order of operations.",
+            "zh": "编程前先读图。哪些表面需要配合？这些面的尺寸、形状和表面要求决定如何选择并安排工序，这就是**工艺规划**。"
           },
           {
-            "en": "One teaching route selects round stock, establishes end and gripping references, plans workholding, rough turns, checks stock, finish turns and inspects. **Rough machining** (粗加工) removes most material; **finish machining** (精加工) approaches final requirements. **Inspection** (检验) compares results with specified requirements. Checks may occur between operations as well as at the end.",
-            "zh": "一种教学路线选择圆料，建立端面与夹持参考，规划装夹，粗车，检查余量，精车，再检验。**粗加工**（rough machining）去除大部分材料；**精加工**（finish machining）趋近最终要求；**检验**（inspection）把结果与规定要求比较。工序间及最后都可安排检查。"
+            "en": "For a stepped shaft, first plan how to hold the blank and establish a reference face. Rough turning removes most of the material. Check what remains before finish turning, then inspect the part against the drawing.",
+            "zh": "以阶梯轴为例，先规划如何夹持毛坯并建立参考端面。粗车去除大部分材料，精车前检查剩余材料，最后对照图纸检验零件。"
           }
         ],
         "answer": {
@@ -5389,12 +5735,12 @@
         "articleId": "workpiece-locating-clamping",
         "paragraphs": [
           {
-            "en": "A **datum** (基准) is a reference for geometrical relationships. A design reference expresses functional relationships in the drawing. A process reference is used to locate or measure the workpiece during manufacture. They may use the same feature, but need not. Changing references may introduce a dimension-transfer error that needs control.",
-            "zh": "**基准**（datum）为几何关系提供参考。设计参考表达图纸中的功能关系，工艺参考用于制造时定位或测量工件；它们可能使用同一要素，也可能不同。更换基准可能引入需要控制的尺寸换算误差。"
+            "en": "If a shoulder is dimensioned from one end face, that face gives a reference for its position. Using another face for machining may require a dimension conversion. Check how the change of **datum** (基准) affects the result.",
+            "zh": "若轴肩位置从某个端面标注，该端面就提供位置参考。加工时改用另一端面可能需要尺寸换算，需检查转换**基准**对结果的影响。"
           },
           {
-            "en": "**Locating** (定位) establishes workpiece position and orientation relative to the machining system. **Clamping** (夹紧) keeps it engaged with the locators under process loads. A **fixture** (夹具) is a device that holds and locates a workpiece. **Workholding** (工件装夹) is the overall means of locating, supporting and securing it. A physical element can serve more than one role, but the functions remain distinct.",
-            "zh": "**定位**（locating）确定工件相对加工系统的位置与方向；**夹紧**（clamping）使其在工艺载荷下保持与定位元件接触。**夹具**（fixture）是定位并保持工件的装置；**工件装夹**（workholding）是定位、支承与固定工件的整体方式。一个实体元件可兼具多个作用，但功能仍须区分。"
+            "en": "In a fixture, **locating** (定位) sets the position and orientation of the part. **Clamping** (夹紧) holds it against the locators. A clamp over a thin unsupported area may bend the part.",
+            "zh": "夹具中，**定位**确定零件的位置和方向，**夹紧**使零件贴紧定位元件。若夹紧力作用在无支承的薄弱区域，零件可能弯曲。"
           }
         ],
         "answer": {
@@ -5408,12 +5754,12 @@
         "articleId": "cnc-process-planning",
         "paragraphs": [
           {
-            "en": "A **cutting tool** (切削刀具) removes material with an edge. Select its material, shape and condition for the workpiece and operation. **Tool wear** (刀具磨损) is gradual loss or damage at the cutting region; it can change size, force and surface quality. Use the existing cutting articles for turning, milling and drilling principles.",
-            "zh": "**切削刀具**（cutting tool）用刃口去除材料，须按工件和加工方法选择刀具材料、形状与状态。**刀具磨损**（tool wear）是切削区域逐渐损失或损伤，可改变尺寸、切削力与表面质量。车削、铣削和钻削原理复用既有切削文章。"
+            "en": "Choose a cutting edge for the work material and the operation. **Tool wear** (刀具磨损) changes the edge over time. If dimensions drift while the program stays the same, the edge is one possible cause.",
+            "zh": "根据工件材料和工序选择刀刃。**刀具磨损**会逐渐改变刃口。程序不变而尺寸逐渐偏移时，刃口变化是可能原因之一。"
           },
           {
-            "en": "In turning, **cutting speed** (切削速度) is the surface speed relative to the edge. **Feed per revolution** (每转进给量) f is travel per spindle revolution; **feed rate** (进给速度) vf is travel per time. vf = f n, where n is spindle revolutions per time. **Depth of cut** (切削深度) ap is radial removal in a pass: ap=(diameter before − diameter after)/2. Material, tool, machine power and stiffness, efficiency and quality all limit choices. No real-machine settings are provided.",
-            "zh": "车削中，**切削速度**（cutting speed）是工件表面相对刃口的速度；**每转进给量**（feed per revolution）f是主轴每转的进给行程，**进给速度**（feed rate）vf是单位时间行程，vf=f n，其中n为单位时间主轴转数。**切削深度**（depth of cut）ap是单次走刀的径向去除量，ap=(加工前直径−加工后直径)/2。材料、刀具、机床功率及刚度、效率与质量共同限制参数选择；这里不提供真实机床设置。"
+            "en": "In turning, cutting speed describes the surface passing the edge. Feed per revolution is the tool travel in one turn. Multiply it by turns per minute to get travel per minute. Radial depth of cut is half the drop in diameter.",
+            "zh": "车削时，切削速度描述工件表面经过刃口的快慢。每转进给量是工件转一圈时的刀具进给行程，乘以每分钟转数就得到每分钟进给行程。径向切深等于直径减小量的一半。"
           }
         ],
         "answer": {
@@ -5427,16 +5773,16 @@
         "articleId": "roughing-finishing-inspection",
         "paragraphs": [
           {
-            "en": "**Roughing** (粗加工) mainly removes bulk material efficiently. **Finishing** (精加工) focuses on final size, geometry and surface requirements. In this diameter-only model, the established blank is 30 mm in diameter and 60 mm long. Roughing leaves diameters 24.6 and 18.6 mm; finishing targets 24 and 18 mm. Segment lengths stay 40 and 20 mm in every state.",
-            "zh": "**粗加工**（roughing）主要高效去除大量材料；**精加工**（finishing）着重最终尺寸、几何和表面要求。本仅考虑直径的模型中，已建立端面位置的毛坯直径30毫米、长60毫米；粗加工后直径为24.6及18.6毫米，精加工目标为24及18毫米。各阶段轴段长度均保持40与20毫米。"
+            "en": "Why stop rough turning before the final size? **Roughing** (粗加工) removes most of the stock. **Finishing** (精加工) uses the remaining material to reach the required size and surface quality.",
+            "zh": "粗车为什么要在达到最终尺寸前停下？**粗加工**去除大部分材料，**精加工**利用余下的材料达到规定的尺寸和表面质量。"
           },
           {
-            "en": "**Machining allowance** (加工余量) is material deliberately left for a later operation. For concentric external turning, radial finishing allowance a=(rough diameter − final diameter)/2. Here a is radial stock on one side. Both steps have a=0.3 mm; the diameter difference is 0.6 mm. These quantities must not be confused.",
-            "zh": "**加工余量**（machining allowance）是有意为后续工序保留的材料。同轴外圆车削中，径向精加工余量a=(粗加工直径−最终直径)/2，a表示单边径向留料。两轴段的a均为0.3毫米，直径差均为0.6毫米，两者不可混淆。"
+            "en": "A diameter must fall from 24.6 to 24.0 mm. The **machining allowance** (加工余量) is 0.6 mm across the diameter, or 0.3 mm on each side for concentric turning.",
+            "zh": "外径要从 24.6 毫米减到 24.0 毫米。按直径计，**加工余量**为 0.6 毫米。同轴车削时，单边径向余量为 0.3 毫米。"
           },
           {
-            "en": "**Dimensional accuracy** (尺寸准确性) concerns closeness to required size. **Surface quality** (表面质量) includes texture and relevant surface defects or altered condition. **Process inspection** (工序检验) checks a part during the route to catch problems before later work. Final inspection compares the finished part with its complete requirements, not only the programmed nominal dimensions.",
-            "zh": "**尺寸准确性**（dimensional accuracy）关注接近所需尺寸的程度；**表面质量**（surface quality）包括纹理及相关表面缺陷或状态变化；**工序检验**（process inspection）在工艺途中检查零件，及早发现问题。最终检验比较成品与完整要求，而非只比较程序中的公称尺寸。"
+            "en": "An in-process check can catch a size problem while material remains. At final inspection, compare the size, geometry and surface with the drawing. A program ending normally tells us only that the sequence finished.",
+            "zh": "工序检验能在仍有余量时发现尺寸问题。最终检验要对照图纸检查尺寸、几何和表面。程序正常结束只能说明指令序列执行完毕。"
           }
         ],
         "answer": {
