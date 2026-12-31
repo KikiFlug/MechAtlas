@@ -1,0 +1,2702 @@
+{
+  "mechanical-drawing-and-digital-representation-part-i": {
+    "station": "views",
+    "quiz": {
+      "question": {
+        "zh": "只看沿轴线的端视图，哪个尺寸无法直接读出？",
+        "en": "Which dimension is missing from the end view alone?"
+      },
+      "choices": [
+        {
+          "zh": "孔径",
+          "en": "Bore diameter"
+        },
+        {
+          "zh": "轴套总长",
+          "en": "Overall length"
+        },
+        {
+          "zh": "法兰外径",
+          "en": "Flange diameter"
+        }
+      ],
+      "correct": 1,
+      "reason": {
+        "zh": "轴向长度投影为一个点。转到主视图，就能看到两端面的距离。",
+        "en": "Axial length projects to a point. The front view shows the distance between the ends."
+      }
+    },
+    "topics": [
+      {
+        "id": "projection",
+        "name": {
+          "zh": "正投影",
+          "en": "Projection"
+        },
+        "core": 1,
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么轴套的投影会变短？",
+              "en": "Why can the sleeve look shorter in a view?"
+            },
+            "answer": {
+              "zh": "图中用一条线代表轴套的轴线段。正投影时，两端沿平行视线垂直落到投影面上。轴线段平行于投影面时才显示实长。",
+              "en": "The line shows the sleeve axis between its ends. Parallel rays meet the plane at right angles. We see the full length only when the line is parallel to the plane."
+            }
+          },
+          {
+            "question": {
+              "zh": "轴线与投影面的夹角增大时会怎样？",
+              "en": "What changes as the angle to the plane grows?"
+            },
+            "answer": {
+              "zh": "投影长度是实长乘以夹角的余弦。这里从 0° 转到 90°，两端的投影逐渐靠近，最后重合成一点。",
+              "en": "The projected length is the true length times the cosine of the angle. From 0° to 90°, the two projected ends move closer and finally meet."
+            }
+          },
+          {
+            "question": {
+              "zh": "沿轴线看，整个轴套也会变成一点吗？",
+              "en": "Does the whole sleeve become a point in the end view?"
+            },
+            "answer": {
+              "zh": "只有平行于视线的线段投成点。端面上的圆仍是圆，可以读孔径。要看总长，换到轴线平行于投影面的视图。",
+              "en": "Only lines along the viewing direction become points. The end circles stay round and show the bore diameter. To see the length, use a view with the axis parallel to the plane."
+            }
+          }
+        ],
+        "terms": [
+          "true-length",
+          "axis",
+          "projected-length"
+        ]
+      },
+      {
+        "id": "views",
+        "name": {
+          "zh": "三视图",
+          "en": "Three views"
+        },
+        "core": 2,
+        "questions": [
+          {
+            "question": {
+              "zh": "从哪边看能直接看到轴套的圆孔？",
+              "en": "Which view shows the round bore directly?"
+            },
+            "answer": {
+              "zh": "从右侧沿轴线看，孔口和外轮廓是同心圆。孔径为 20 mm。",
+              "en": "Look along the axis from the right. The bore and outer edges appear as concentric circles. The bore diameter is 20 mm."
+            },
+            "exampleSetting": 2
+          },
+          {
+            "question": {
+              "zh": "主视图里怎样辨认这个孔？",
+              "en": "How can we identify the bore in the front view?"
+            },
+            "answer": {
+              "zh": "主视图中，孔被外壁挡住，两条虚线表示孔的不可见轮廓。",
+              "en": "In the front view, the outer wall hides the bore. Two dashed lines show its hidden edges."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "三个视图怎样对齐？",
+              "en": "How do the three views line up?"
+            },
+            "answer": {
+              "zh": "主俯视图长对正，主侧视图高平齐，俯侧视图宽相等。",
+              "en": "Front and top share length. Front and side share height. Top and side share depth."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "axis",
+          "hidden"
+        ],
+        "follow": {
+          "course": "mechanical-drawing-and-digital-representation-part-ii",
+          "topic": "part",
+          "label": {
+            "zh": "读轴套零件图",
+            "en": "Read the part drawing"
+          }
+        }
+      },
+      {
+        "id": "angles",
+        "name": {
+          "zh": "投影方法",
+          "en": "View layout"
+        },
+        "core": 3,
+        "questions": [
+          {
+            "question": {
+              "zh": "俯视图应放在哪边？",
+              "en": "Where does the top view go?"
+            },
+            "answer": {
+              "zh": "第一角法放在主视图下方，第三角法放在上方。",
+              "en": "Below the front view in first-angle projection and above it in third-angle projection."
+            }
+          },
+          {
+            "question": {
+              "zh": "两个方法的位置为什么不同？",
+              "en": "Why do the layouts differ?"
+            },
+            "answer": {
+              "zh": "第一角法中物体在观察者与投影面之间，第三角法中投影面在两者之间。",
+              "en": "The object is in the middle in first angle. The plane is in the middle in third angle."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样避免把左右看反？",
+              "en": "How can we avoid reversing the sides?"
+            },
+            "answer": {
+              "zh": "先核对投影方法标记，再用法兰等不对称特征核对方向。",
+              "en": "Check the projection symbol first. Then find an asymmetric feature such as the flange."
+            }
+          }
+        ],
+        "terms": [
+          "right-view",
+          "axis"
+        ]
+      },
+      {
+        "id": "solids",
+        "name": {
+          "zh": "组合体",
+          "en": "Solids"
+        },
+        "core": 4,
+        "questions": [
+          {
+            "question": {
+              "zh": "这个轴套能分成哪些简单形状？",
+              "en": "Which simple shapes form the sleeve?"
+            },
+            "answer": {
+              "zh": "连接两个同轴圆柱，再减去贯穿中心的小圆柱。",
+              "en": "Join two cylinders on one axis. Remove a smaller cylinder through the centre."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么外形有一道台阶？",
+              "en": "Why is there a step on the outside?"
+            },
+            "answer": {
+              "zh": "两段圆柱直径不同，大直径的短段形成法兰。",
+              "en": "The diameters differ. The short, wider section forms the flange."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样确认中心已经贯通？",
+              "en": "How can we check that the bore goes through?"
+            },
+            "answer": {
+              "zh": "对照纵剖图，检查空腔是否连续通到两个端面。",
+              "en": "Check a lengthwise section. The opening must reach both ends."
+            }
+          }
+        ],
+        "terms": [
+          "flange",
+          "isometric"
+        ]
+      },
+      {
+        "id": "axon",
+        "name": {
+          "zh": "轴测图",
+          "en": "Axonometry"
+        },
+        "core": 5,
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么圆形端面看起来像椭圆？",
+              "en": "Why does a circular end look oval?"
+            },
+            "answer": {
+              "zh": "在斜着观察圆面时，它在图面上的正投影是椭圆。",
+              "en": "Seen at an oblique angle, the circular face projects as an ellipse."
+            }
+          },
+          {
+            "question": {
+              "zh": "轴测图有什么用？",
+              "en": "What does this view help us see?"
+            },
+            "answer": {
+              "zh": "在一张图中同时看到几个方向的形状，便于理解台阶与孔。",
+              "en": "It shows several directions at once. We can see how the step and bore fit together."
+            }
+          },
+          {
+            "question": {
+              "zh": "能量图上的椭圆确定孔径吗？",
+              "en": "Can we measure the ellipse to find bore size?"
+            },
+            "answer": {
+              "zh": "应读标注的直径。投影缩短和显示比例都会影响图上的长度。",
+              "en": "Read the stated diameter. Projection and display scale affect drawn lengths."
+            }
+          }
+        ],
+        "terms": [
+          "isometric",
+          "true-length"
+        ]
+      },
+      {
+        "id": "lines",
+        "name": {
+          "zh": "图线",
+          "en": "Line types"
+        },
+        "core": 6,
+        "questions": [
+          {
+            "question": {
+              "zh": "哪些线表示能看到的外形？",
+              "en": "Which lines show the visible shape?"
+            },
+            "answer": {
+              "zh": "粗实线表示可见轮廓，虚线表示被挡住的边。",
+              "en": "Thick continuous lines show visible outlines. Dashed lines show hidden edges."
+            }
+          },
+          {
+            "question": {
+              "zh": "中间的长短相间线是什么？",
+              "en": "What is the long and short line in the middle?"
+            },
+            "answer": {
+              "zh": "它是细点画线，标出圆柱的轴线。",
+              "en": "It is a thin chain line marking the cylinder axis."
+            }
+          },
+          {
+            "question": {
+              "zh": "若虚线正好与可见轮廓重合呢？",
+              "en": "What if a hidden edge coincides with a visible edge?"
+            },
+            "answer": {
+              "zh": "优先画可见轮廓，再用其他视图说明隐藏结构。",
+              "en": "Draw the visible edge first. Use another view to show the hidden feature."
+            }
+          }
+        ],
+        "terms": [
+          "hidden",
+          "axis",
+          "centre-line"
+        ]
+      },
+      {
+        "id": "dimensions",
+        "name": {
+          "zh": "尺寸标注",
+          "en": "Dimensions"
+        },
+        "core": 7,
+        "questions": [
+          {
+            "question": {
+              "zh": "直径和长度分别描述什么？",
+              "en": "What do diameter and length describe?"
+            },
+            "answer": {
+              "zh": "直径给出圆的大小，总长给出两端面的距离。",
+              "en": "Diameter gives circle size. Overall length gives the distance between the ends."
+            }
+          },
+          {
+            "question": {
+              "zh": "台阶放在哪里由什么决定？",
+              "en": "What locates the step?"
+            },
+            "answer": {
+              "zh": "从选定的端面到台阶面的距离确定它的轴向位置。",
+              "en": "The distance from a chosen end face locates it along the axis."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么不把每段和总长都作为独立要求？",
+              "en": "Why avoid specifying every segment and the total independently?"
+            },
+            "answer": {
+              "zh": "这些尺寸相互依赖，重复限制可能让公差要求冲突。",
+              "en": "They depend on each other. Redundant limits can conflict."
+            }
+          }
+        ],
+        "terms": [
+          "reference-face",
+          "scale"
+        ]
+      },
+      {
+        "id": "sheet",
+        "name": {
+          "zh": "数字图纸",
+          "en": "Digital sheet"
+        },
+        "core": 8,
+        "questions": [
+          {
+            "question": {
+              "zh": "模型变长后图纸上的视图会怎样？",
+              "en": "What happens to the view if the model gets longer?"
+            },
+            "answer": {
+              "zh": "关联视图在更新后会反映新几何形状。",
+              "en": "A linked view shows the new shape after an update."
+            }
+          },
+          {
+            "question": {
+              "zh": "尺寸数字会随打印比例改变吗？",
+              "en": "Does print scale change the stated dimension?"
+            },
+            "answer": {
+              "zh": "不会。尺寸数字描述实际大小，比例只改变图形大小。",
+              "en": "No. The value gives actual size. Scale changes the drawing size."
+            }
+          },
+          {
+            "question": {
+              "zh": "交付前还要检查什么？",
+              "en": "What else needs checking before release?"
+            },
+            "answer": {
+              "zh": "检查视图、单位、尺寸和版本，防止标注失去关联。",
+              "en": "Check views, units, dimensions and revision. Look for broken links."
+            }
+          }
+        ],
+        "terms": [
+          "scale",
+          "reference-face"
+        ]
+      }
+    ],
+    "terms": [
+      {
+        "id": "true-length",
+        "name": {
+          "zh": "实长",
+          "en": "True length"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "线段两端之间的实际直线距离。",
+          "en": "The actual straight distance between the ends of a segment."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "正投影何时显示实长？",
+              "en": "When does a view show true length?"
+            },
+            "answer": {
+              "zh": "线段平行于投影面时。",
+              "en": "When the segment is parallel to the plane."
+            }
+          },
+          {
+            "question": {
+              "zh": "若向视线方向倾斜呢？",
+              "en": "What if it tilts towards the viewer?"
+            },
+            "answer": {
+              "zh": "投影长度小于实长。",
+              "en": "Its projection is shorter."
+            }
+          }
+        ]
+      },
+      {
+        "id": "axis",
+        "name": {
+          "zh": "轴线",
+          "en": "Axis"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "圆柱各个横截面圆心所在的直线。",
+          "en": "The line through the centres of the circular sections of a cylinder."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "图中怎样标出轴线？",
+              "en": "How do we draw the axis?"
+            },
+            "answer": {
+              "zh": "用细点画线标出。",
+              "en": "Use a thin chain line."
+            }
+          },
+          {
+            "question": {
+              "zh": "轴线是可见的边吗？",
+              "en": "Is it a visible edge?"
+            },
+            "answer": {
+              "zh": "它是几何参考线，零件表面没有这条棱。",
+              "en": "It is a reference. There is no such edge on the part."
+            }
+          }
+        ]
+      },
+      {
+        "id": "right-view",
+        "name": {
+          "zh": "右视图",
+          "en": "Right view"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "从零件右侧向左观察得到的视图。",
+          "en": "A view looking at the part from its right side."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "第一角法中它在哪边？",
+              "en": "Where is it in first angle?"
+            },
+            "answer": {
+              "zh": "在主视图左边。",
+              "en": "To the left of the front view."
+            }
+          },
+          {
+            "question": {
+              "zh": "第三角法中呢？",
+              "en": "And in third angle?"
+            },
+            "answer": {
+              "zh": "在主视图右边，观察方向不变。",
+              "en": "On the right. The viewing direction stays the same."
+            }
+          }
+        ]
+      },
+      {
+        "id": "flange",
+        "name": {
+          "zh": "法兰",
+          "en": "Flange"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "沿零件外缘凸出的边或盘，可用于连接或定位。",
+          "en": "A projecting rim or disc used for connection or location."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "轴套的法兰怎样定位？",
+              "en": "How can a sleeve flange locate the part?"
+            },
+            "answer": {
+              "zh": "法兰端面靠住座面，限制一个方向的轴向移动。",
+              "en": "Its face rests against the housing and stops axial motion in one direction."
+            }
+          },
+          {
+            "question": {
+              "zh": "另一个方向也被限制了吗？",
+              "en": "Does that stop motion both ways?"
+            },
+            "answer": {
+              "zh": "单面接触只能承受压紧，另一方向还需其他限位。",
+              "en": "One face only takes compression. Another stop may be needed."
+            }
+          }
+        ]
+      },
+      {
+        "id": "isometric",
+        "name": {
+          "zh": "正等轴测",
+          "en": "Isometric view"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "三条互相垂直的坐标轴在图中具有相同轴向缩短率的正轴测图。",
+          "en": "An orthographic pictorial view with equal shortening along all three axes."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "三根正向轴线投影夹角是多少？",
+              "en": "What angle separates the projected positive axes?"
+            },
+            "answer": {
+              "zh": "常用布置中相邻两轴夹角为一百二十度。",
+              "en": "In the usual layout they are 120 degrees apart."
+            }
+          },
+          {
+            "question": {
+              "zh": "沿不同轴的同长线段呢？",
+              "en": "What about equal lengths along different axes?"
+            },
+            "answer": {
+              "zh": "按相同的轴向比例绘制，图上长度相同。",
+              "en": "They use the same scale and look equally long."
+            }
+          }
+        ]
+      },
+      {
+        "id": "hidden",
+        "name": {
+          "zh": "隐藏轮廓",
+          "en": "Hidden edge"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "从当前方向观察时被材料遮住的轮廓。",
+          "en": "An outline hidden by material in the current view."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "内孔一定画虚线吗？",
+              "en": "Is a bore always dashed?"
+            },
+            "answer": {
+              "zh": "沿轴线看时，入口的圆边可见，用实线。",
+              "en": "Looking down the bore, its visible rim is solid."
+            }
+          },
+          {
+            "question": {
+              "zh": "虚线太多怎么办？",
+              "en": "What if there are too many dashed lines?"
+            },
+            "answer": {
+              "zh": "选合适的剖视图，直接画出内部形状。",
+              "en": "Use a section to show the inside directly."
+            }
+          }
+        ]
+      },
+      {
+        "id": "reference-face",
+        "name": {
+          "zh": "尺寸基准",
+          "en": "Reference face"
+        },
+        "core": 7,
+        "definition": {
+          "zh": "用于确定其他特征位置的起始面。",
+          "en": "A face used as the origin for locating features."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么常选安装端面？",
+              "en": "Why use a mounting face?"
+            },
+            "answer": {
+              "zh": "可以直接表达装配关心的距离。",
+              "en": "It gives a distance that matters in assembly."
+            }
+          },
+          {
+            "question": {
+              "zh": "从不同端面标注要注意什么？",
+              "en": "What if dimensions start at opposite ends?"
+            },
+            "answer": {
+              "zh": "换算位置时要考虑总长及其允许变化。",
+              "en": "Include the overall length and its tolerance when converting positions."
+            }
+          }
+        ]
+      },
+      {
+        "id": "scale",
+        "name": {
+          "zh": "比例",
+          "en": "Scale"
+        },
+        "core": 8,
+        "definition": {
+          "zh": "图上长度与实际对应长度之比。",
+          "en": "Drawing length divided by actual length in the same units."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "一比二表示什么？",
+              "en": "What does one to two mean?"
+            },
+            "answer": {
+              "zh": "图上长度为实际长度的一半。",
+              "en": "The drawn length is half the real length."
+            }
+          },
+          {
+            "question": {
+              "zh": "实长四十毫米标多少？",
+              "en": "How do we label a real length of forty millimetres?"
+            },
+            "answer": {
+              "zh": "以毫米为单位时仍标四十。",
+              "en": "Still forty when the unit is millimetres."
+            }
+          }
+        ]
+      },
+      {
+        "id": "projected-length",
+        "name": {
+          "zh": "投影长度",
+          "en": "Projected length"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "线段两端投到平面后，两投影点之间的距离。",
+          "en": "The distance between the two projected ends of a line."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "怎样从图里找到这个长度？",
+              "en": "Where can I see this length?"
+            },
+            "answer": {
+              "zh": "沿视线找到两端在下方投影面上的落点。橙色线段连接这两个点。",
+              "en": "Follow the rays to the plane below. The orange line joins the two projected points."
+            }
+          },
+          {
+            "question": {
+              "zh": "夹角为 45° 时为什么约为 28.3 毫米？",
+              "en": "Why is it about 28.3 mm at 45°?"
+            },
+            "answer": {
+              "zh": "余弦是直角三角形中邻边与斜边的比。投影长是邻边，实长是斜边，40 乘以约 0.707 得到约 28.3。",
+              "en": "Cosine is the adjacent side divided by the hypotenuse in a right triangle. Here the projection is the adjacent side. The true length is the hypotenuse. So 40 times about 0.707 gives about 28.3."
+            }
+          }
+        ]
+      },
+      {
+        "id": "centre-line",
+        "name": {
+          "zh": "中心线",
+          "en": "Centre line"
+        },
+        "definition": {
+          "zh": "这里用细点画线表示圆柱的轴线，帮助确定孔和外圆的位置。",
+          "en": "Here a thin chain line marks the cylinder axis. It helps locate the bore and the outside surface."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "中心线表示一条实际的棱边吗？",
+              "en": "Is the centre line a real edge?"
+            },
+            "answer": {
+              "zh": "不是。它标出几何中心。车削后的光滑圆柱上并没有这条棱。",
+              "en": "No. It marks the geometric centre. There is no such edge on the smooth cylinder."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样把中心线和被挡住的孔边分开读？",
+              "en": "How can we tell it from a hidden edge of the bore?"
+            },
+            "answer": {
+              "zh": "中心线用长短相间的线段，隐藏轮廓用短虚线。再用端视图核对孔的位置。",
+              "en": "Look for alternating long and short strokes on the centre line. Hidden edges use short dashes. Check the end view as well."
+            }
+          }
+        ],
+        "core": 6
+      }
+    ],
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "lab": "projection"
+  },
+  "mechanical-drawing-and-digital-representation-part-ii": {
+    "station": "sections",
+    "quiz": {
+      "question": {
+        "zh": "轴向全剖图里，哪部分应当留白？",
+        "en": "What stays blank in the full axial section?"
+      },
+      "choices": [
+        {
+          "zh": "贯通的孔",
+          "en": "Through bore"
+        },
+        {
+          "zh": "剖到的法兰",
+          "en": "Cut flange"
+        },
+        {
+          "zh": "剖到的筒壁",
+          "en": "Cut wall"
+        }
+      ],
+      "correct": 0,
+      "reason": {
+        "zh": "孔内没有材料。沿孔壁查看，空腔应贯通两个端面。",
+        "en": "The bore contains no material. Follow the opening from end to end."
+      }
+    },
+    "topics": [
+      {
+        "id": "sections",
+        "name": {
+          "zh": "全剖与半剖",
+          "en": "Sections"
+        },
+        "core": 1,
+        "questions": [
+          {
+            "question": {
+              "zh": "剖开轴套后，为什么孔里没有斜线？",
+              "en": "Why is there no hatching in the bore?"
+            },
+            "answer": {
+              "zh": "斜线表示被剖切面切到的实体材料。孔中没有材料。",
+              "en": "Hatching marks solid material cut by the plane. The bore is empty."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "半剖视图保留了什么？",
+              "en": "What does a half section keep?"
+            },
+            "answer": {
+              "zh": "对称零件可在轴线两侧分别表示一半外形和一半内部结构。",
+              "en": "On a symmetric part, one half shows the outside and the other shows the inside."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "内部不对称时怎么办？",
+              "en": "What if the inside is not symmetric?"
+            },
+            "answer": {
+              "zh": "可用全剖或补充剖视图，避免漏掉关键结构。",
+              "en": "Use a full section or another cut so important features are clear."
+            },
+            "exampleSetting": 0
+          }
+        ],
+        "terms": [
+          "hatch",
+          "rib"
+        ]
+      },
+      {
+        "id": "cut",
+        "name": {
+          "zh": "断面与肋板",
+          "en": "Cut profiles"
+        },
+        "core": 2,
+        "questions": [
+          {
+            "question": {
+              "zh": "横切轴套会得到什么图形？",
+              "en": "What shape does a transverse cut give?"
+            },
+            "answer": {
+              "zh": "垂直于轴线切过筒身，断面是圆环。",
+              "en": "Cut the body normal to its axis. The profile is a ring."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "断面与剖视图有什么区别？",
+              "en": "How does a cut profile differ from a sectional view?"
+            },
+            "answer": {
+              "zh": "断面只画切到的形状，剖视图还画切面后可见的结构。",
+              "en": "A profile shows only the cut. A sectional view also shows visible features behind it."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "沿肋板长度方向剖切时呢？",
+              "en": "What if the cut runs along a rib?"
+            },
+            "answer": {
+              "zh": "按常用机械制图约定，纵向剖到的肋板通常不画剖面线，以免误读厚度。",
+              "en": "A rib cut lengthwise is normally left unhatched to avoid a false impression of thickness."
+            },
+            "exampleSetting": 0
+          }
+        ],
+        "terms": [
+          "rib",
+          "hatch"
+        ]
+      },
+      {
+        "id": "detail",
+        "name": {
+          "zh": "局部与斜面",
+          "en": "Detail view"
+        },
+        "core": 3,
+        "questions": [
+          {
+            "question": {
+              "zh": "怎样看清轴套端部的倒角？",
+              "en": "How can we see the small chamfer at the end?"
+            },
+            "answer": {
+              "zh": "把轴向剖面上的外棱圈出，单独放大。图中橙线表示切去尖角后形成的斜面轮廓，尺寸仍按实际大小标注。",
+              "en": "Circle the outer corner in the axial section and enlarge it. The orange line shows the sloping edge after we remove the corner. The dimensions still give the real size."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "图中 1 × 45° 的 1 指哪段？",
+              "en": "What does the 1 mean in 1 × 45° here?"
+            },
+            "answer": {
+              "zh": "它是从原尖角沿直边量取的 1 毫米。这里两边垂直，倒角为 45°，所以轴向和径向各退 1 毫米。",
+              "en": "It means 1 mm along a straight side from the old corner. The sides meet at a right angle. With a 45° chamfer, both the axial and radial distances are 1 mm."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "倒角增大后，端面还剩多宽？",
+              "en": "How much flat end face is left?"
+            },
+            "answer": {
+              "zh": "筒身外径 32 毫米，孔径 20 毫米，单侧壁厚为 6 毫米。只倒外角时，从 6 毫米中减去径向退让量。退 1 毫米就剩 5 毫米。",
+              "en": "The outside diameter is 32 mm and the bore is 20 mm. The wall is 6 mm thick. Only the outer edge is cut. Subtract the radial distance from 6 mm. A 1 mm cut leaves 5 mm."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "chamfer",
+          "wall",
+          "end-land"
+        ]
+      },
+      {
+        "id": "thread",
+        "name": {
+          "zh": "螺纹表示",
+          "en": "Threads"
+        },
+        "core": 4,
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么图中没有逐圈画螺旋线？",
+              "en": "Why are individual turns missing?"
+            },
+            "answer": {
+              "zh": "工程图用约定的粗细线表示螺纹，再用标注说明规格。",
+              "en": "A drawing uses conventional line weights and a thread callout."
+            }
+          },
+          {
+            "question": {
+              "zh": "外螺纹的粗实线表示哪里？",
+              "en": "What does the thick line on an external thread show?"
+            },
+            "answer": {
+              "zh": "表示牙顶所在的大径，细实线表示牙底所在的小径。",
+              "en": "It shows the major diameter at the crests. The thin line shows the minor diameter at the roots."
+            }
+          },
+          {
+            "question": {
+              "zh": "换成内螺纹呢？",
+              "en": "What changes for an internal thread?"
+            },
+            "answer": {
+              "zh": "可见牙顶仍用粗实线，但此时牙顶位于小径处。",
+              "en": "Visible crests still use thick lines, now at the minor diameter."
+            }
+          }
+        ],
+        "terms": [
+          "pitch",
+          "major-diameter"
+        ]
+      },
+      {
+        "id": "part",
+        "name": {
+          "zh": "轴套零件图",
+          "en": "Part drawing"
+        },
+        "core": 5,
+        "questions": [
+          {
+            "question": {
+              "zh": "哪些尺寸定义轴套主体？",
+              "en": "Which dimensions define the sleeve body?"
+            },
+            "answer": {
+              "zh": "先看孔径、筒身外径和长度，再看法兰直径与厚度。图中孔径 20 mm，筒身外径 28 mm，单边壁厚为 4 mm。",
+              "en": "Check the bore, body diameter and length. Then check the flange diameter and thickness. Here the body is 28 mm across and the bore is 20 mm. The wall is 4 mm thick."
+            },
+            "exampleSetting": 28
+          },
+          {
+            "question": {
+              "zh": "只给这些数字能验收吗？",
+              "en": "Are these numbers enough for inspection?"
+            },
+            "answer": {
+              "zh": "还要知道尺寸允许变化、形状和表面要求。",
+              "en": "We also need size limits, geometry and surface requirements."
+            }
+          },
+          {
+            "question": {
+              "zh": "孔径为什么值得单独检查？",
+              "en": "Why check the bore separately?"
+            },
+            "answer": {
+              "zh": "它直接影响与轴的配合，外径合格不能保证孔径合格。",
+              "en": "It affects the shaft fit. A correct outside diameter does not prove the bore is correct."
+            }
+          }
+        ],
+        "terms": [
+          "wall",
+          "seat"
+        ],
+        "follow": {
+          "course": "interchangeability-and-technical-measurement",
+          "topic": "fit",
+          "label": {
+            "zh": "判断孔轴配合",
+            "en": "Check the fit"
+          }
+        }
+      },
+      {
+        "id": "assembly",
+        "name": {
+          "zh": "装配关系",
+          "en": "Assembly"
+        },
+        "core": 6,
+        "questions": [
+          {
+            "question": {
+              "zh": "哪两个圆柱面相互配合？",
+              "en": "Which cylindrical surfaces fit together?"
+            },
+            "answer": {
+              "zh": "轴的外圆面与轴套的内孔面配合。",
+              "en": "The shaft surface fits the sleeve bore."
+            }
+          },
+          {
+            "question": {
+              "zh": "装配图与零件图各说明什么？",
+              "en": "What do assembly and part drawings tell us?"
+            },
+            "answer": {
+              "zh": "装配图说明位置、连接与配合，零件图给出制造单件的要求。",
+              "en": "An assembly drawing shows positions, joints and fits. A part drawing specifies one part."
+            }
+          },
+          {
+            "question": {
+              "zh": "轴能穿入就说明装配正确吗？",
+              "en": "Does insertion alone prove a good assembly?"
+            },
+            "answer": {
+              "zh": "还要检查定位、间隙和运动是否满足功能要求。",
+              "en": "Also check location, clearance and required motion."
+            }
+          }
+        ],
+        "terms": [
+          "seat",
+          "wall"
+        ]
+      },
+      {
+        "id": "requirements",
+        "name": {
+          "zh": "技术要求",
+          "en": "Requirements"
+        },
+        "core": 7,
+        "questions": [
+          {
+            "question": {
+              "zh": "读到孔径标注后还看什么？",
+              "en": "What follows the bore callout?"
+            },
+            "answer": {
+              "zh": "检查尺寸极限、几何公差和表面要求，再核对材料与说明。",
+              "en": "Check size limits, geometric tolerances and surface requirements. Then read material and notes."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么尺寸合格仍可能卡住？",
+              "en": "Why might a shaft stick even with acceptable sizes?"
+            },
+            "answer": {
+              "zh": "孔形误差或轴线偏斜也可能妨碍装配。",
+              "en": "Shape error or misalignment can also block assembly."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样安排检验？",
+              "en": "How can we plan inspection?"
+            },
+            "answer": {
+              "zh": "先找基准和受控特征，再分别选择尺寸及几何检测方法。",
+              "en": "Find the reference and controlled feature. Choose separate checks for size and geometry."
+            }
+          }
+        ],
+        "terms": [
+          "datum",
+          "revision"
+        ]
+      },
+      {
+        "id": "release",
+        "name": {
+          "zh": "图纸核查",
+          "en": "Drawing check"
+        },
+        "core": 8,
+        "questions": [
+          {
+            "question": {
+              "zh": "实体改动后，哪些图可能受影响？",
+              "en": "Which views may change after a model edit?"
+            },
+            "answer": {
+              "zh": "与改动特征相关的基本视图、剖视图和放大图都可能变化。",
+              "en": "Main views, sections and details linked to that feature may change."
+            }
+          },
+          {
+            "question": {
+              "zh": "更新视图就能交付吗？",
+              "en": "Can we release the drawing after updating views?"
+            },
+            "answer": {
+              "zh": "还要检查标注关联、缺漏、单位和技术要求。",
+              "en": "Also check linked dimensions, missing information, units and notes."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样防止车间用错版本？",
+              "en": "How can a shop avoid using an old drawing?"
+            },
+            "answer": {
+              "zh": "核对模型、图纸和加工文件的修订标识并控制发放。",
+              "en": "Match revision marks across the model, drawing and machining files. Control released copies."
+            }
+          }
+        ],
+        "terms": [
+          "revision",
+          "datum"
+        ]
+      }
+    ],
+    "terms": [
+      {
+        "id": "hatch",
+        "name": {
+          "zh": "剖面线",
+          "en": "Hatching"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "在剖切面切到的材料区域内绘制的细线。",
+          "en": "Thin lines marking material intersected by the cutting plane."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "同一零件的剖面线怎样画？",
+              "en": "How do we hatch the same part?"
+            },
+            "answer": {
+              "zh": "通常保持方向和间距一致。",
+              "en": "Normally use the same angle and spacing."
+            }
+          },
+          {
+            "question": {
+              "zh": "相邻零件怎么区分？",
+              "en": "How do we distinguish adjacent parts?"
+            },
+            "answer": {
+              "zh": "可以改变方向或间距，让接触边界清楚。",
+              "en": "Change angle or spacing to make the boundary clear."
+            }
+          }
+        ]
+      },
+      {
+        "id": "rib",
+        "name": {
+          "zh": "肋板",
+          "en": "Rib"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "连接或支撑壁面的薄板状加强结构。",
+          "en": "A thin web that stiffens or supports walls."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么加肋？",
+              "en": "Why add a rib?"
+            },
+            "answer": {
+              "zh": "可减小受载时的弯曲变形。",
+              "en": "It can reduce bending under load."
+            }
+          },
+          {
+            "question": {
+              "zh": "横向切过肋板时呢？",
+              "en": "What about a cut across the rib?"
+            },
+            "answer": {
+              "zh": "这时能表示真实厚度，通常画剖面线。",
+              "en": "This shows the thickness. The cut is normally hatched."
+            }
+          }
+        ]
+      },
+      {
+        "id": "chamfer",
+        "name": {
+          "zh": "倒角",
+          "en": "Chamfer"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "切去锐边形成的小斜面。",
+          "en": "A small sloping face made by removing a sharp edge."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "孔口倒角有什么用？",
+              "en": "Why chamfer a bore entrance?"
+            },
+            "answer": {
+              "zh": "可引导轴进入并减少锐边刮伤。",
+              "en": "It guides the shaft in and reduces scratching."
+            }
+          },
+          {
+            "question": {
+              "zh": "倒角和圆角有什么不同？",
+              "en": "How does it differ from a fillet?"
+            },
+            "answer": {
+              "zh": "倒角的轴向轮廓是直线，圆角用圆弧过渡。",
+              "en": "A chamfer gives a straight slope in profile. A fillet is curved."
+            }
+          }
+        ]
+      },
+      {
+        "id": "pitch",
+        "name": {
+          "zh": "螺距",
+          "en": "Pitch"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "沿轴线测得的相邻两牙对应点之间的距离。",
+          "en": "The axial distance between corresponding points on adjacent threads."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "转一圈就前进一个螺距吗？",
+              "en": "Does one turn advance one pitch?"
+            },
+            "answer": {
+              "zh": "单线螺纹相对转一圈时是这样。",
+              "en": "Yes for a single-start thread."
+            }
+          },
+          {
+            "question": {
+              "zh": "双线螺纹呢？",
+              "en": "What about a two-start thread?"
+            },
+            "answer": {
+              "zh": "每转前进两个螺距，这个距离叫导程。",
+              "en": "It advances two pitches per turn. That distance is the lead."
+            }
+          }
+        ]
+      },
+      {
+        "id": "wall",
+        "name": {
+          "zh": "壁厚",
+          "en": "Wall thickness"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "内外表面之间的材料厚度。",
+          "en": "Material thickness between the inner and outer surfaces."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "同轴圆筒的壁厚怎样求？",
+              "en": "How do we find wall thickness for concentric cylinders?"
+            },
+            "answer": {
+              "zh": "外径减内径，再除以二。",
+              "en": "Subtract the bore diameter from the outside diameter and divide by two."
+            }
+          },
+          {
+            "question": {
+              "zh": "孔偏心时呢？",
+              "en": "What if the bore is off centre?"
+            },
+            "answer": {
+              "zh": "周向壁厚不均匀，上式不能给出最薄处。",
+              "en": "Thickness varies around the bore. The formula no longer gives the minimum."
+            }
+          }
+        ]
+      },
+      {
+        "id": "seat",
+        "name": {
+          "zh": "定位面",
+          "en": "Locating face"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "装配时用来确定零件位置的接触面。",
+          "en": "A contact face that sets a part position in assembly."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "哪一面可限制轴向位置？",
+              "en": "Which face can set axial position?"
+            },
+            "answer": {
+              "zh": "法兰背面可以贴靠座面。",
+              "en": "The back of the flange can rest against a housing face."
+            }
+          },
+          {
+            "question": {
+              "zh": "若接触面有毛刺呢？",
+              "en": "What if the face has a burr?"
+            },
+            "answer": {
+              "zh": "凸出的残余材料会妨碍贴合，导致位置误差。",
+              "en": "The raised material may prevent full contact and shift the part."
+            }
+          }
+        ]
+      },
+      {
+        "id": "datum",
+        "name": {
+          "zh": "基准",
+          "en": "Datum"
+        },
+        "core": 7,
+        "definition": {
+          "zh": "用于确定位置或方向的理想几何参考。",
+          "en": "An ideal geometric reference for position or orientation."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "基准和实际表面相同吗？",
+              "en": "Is a datum the actual surface?"
+            },
+            "answer": {
+              "zh": "实际表面有误差，基准由指定要素按规则建立。",
+              "en": "A real surface has errors. We establish the datum from a specified feature."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么要统一基准？",
+              "en": "Why use a common datum?"
+            },
+            "answer": {
+              "zh": "让图纸要求与检验结果基于同一个参考。",
+              "en": "It makes the drawing and inspection refer to the same geometry."
+            }
+          }
+        ]
+      },
+      {
+        "id": "revision",
+        "name": {
+          "zh": "修订版",
+          "en": "Revision"
+        },
+        "core": 8,
+        "definition": {
+          "zh": "记录一次受控更改的文件版本。",
+          "en": "A document version identifying a controlled change."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "修订记录写什么？",
+              "en": "What does a revision record show?"
+            },
+            "answer": {
+              "zh": "说明改动内容和对应版本。",
+              "en": "It identifies the change and its version."
+            }
+          },
+          {
+            "question": {
+              "zh": "只改模型够吗？",
+              "en": "Is changing the model enough?"
+            },
+            "answer": {
+              "zh": "应检查并更新受影响的图纸、工艺和检验文件。",
+              "en": "Check and update affected drawings, process plans and inspection files."
+            }
+          }
+        ]
+      },
+      {
+        "id": "end-land",
+        "name": {
+          "zh": "端面剩余宽度",
+          "en": "Flat end width"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "这里指从孔边到外倒角起点的平面部分，沿半径量取。",
+          "en": "Here it is the radial width of the flat face from the bore to the chamfer."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么先把直径差除以二？",
+              "en": "Why halve the difference in diameters?"
+            },
+            "answer": {
+              "zh": "直径跨过两侧。单侧壁厚等于外半径减内半径。",
+              "en": "A diameter spans both sides. One wall is the outer radius minus the inner radius."
+            }
+          },
+          {
+            "question": {
+              "zh": "内孔边缘也倒角会怎样？",
+              "en": "What if the bore edge is chamfered too?"
+            },
+            "answer": {
+              "zh": "内倒角也占用端面。两处倒角没有相交时，还要减去内倒角的径向宽度。",
+              "en": "The inner chamfer takes up part of the face too. If the two cuts do not meet, subtract the radial width of the inner cut as well."
+            }
+          }
+        ]
+      },
+      {
+        "id": "major-diameter",
+        "name": {
+          "zh": "大径",
+          "en": "Major diameter"
+        },
+        "definition": {
+          "zh": "螺纹的大径是与外螺纹牙顶或内螺纹牙底相切的假想圆柱的直径。",
+          "en": "The major diameter is the largest thread diameter. It runs across the crests of an external thread or the roots of an internal thread."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "外螺纹的大径为什么在牙顶？",
+              "en": "Why is the major diameter at the crests on a bolt?"
+            },
+            "answer": {
+              "zh": "牙顶是螺纹凸起的顶部。螺栓牙顶离轴线最远。",
+              "en": "The crest is the top of a thread. On a bolt, it is farthest from the axis."
+            }
+          },
+          {
+            "question": {
+              "zh": "螺母的牙顶也对应大径吗？",
+              "en": "Do the crests inside a nut also give the major diameter?"
+            },
+            "answer": {
+              "zh": "不。螺母的牙顶向孔内突出，对应小径。凹槽底部才对应大径。",
+              "en": "No. They point into the hole and give the minor diameter. The bottoms of the grooves give the major diameter."
+            }
+          }
+        ],
+        "core": 4
+      }
+    ],
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "lab": "detail"
+  },
+  "interchangeability-and-technical-measurement": {
+    "station": "fit",
+    "quiz": {
+      "question": {
+        "zh": "图中的两条公差带对应哪种配合？",
+        "en": "Which fit do these two tolerance zones give?"
+      },
+      "choices": [
+        {
+          "zh": "间隙配合",
+          "en": "Clearance fit"
+        },
+        {
+          "zh": "过盈配合",
+          "en": "Interference fit"
+        },
+        {
+          "zh": "过渡配合",
+          "en": "Transition fit"
+        }
+      ],
+      "correct": 2,
+      "reason": {
+        "zh": "最小差值为 −10 μm，最大差值为 +30 μm，两种装配结果都可能出现。",
+        "en": "The differences range from −10 to +30 μm. Both interference and clearance are possible."
+      }
+    },
+    "topics": [
+      {
+        "id": "limits",
+        "name": {
+          "zh": "偏差与公差",
+          "en": "Size limits"
+        },
+        "core": 1,
+        "questions": [
+          {
+            "question": {
+              "zh": "两条界线之间表示什么？",
+              "en": "What lies between the limits?"
+            },
+            "answer": {
+              "zh": "允许的尺寸范围。最大极限尺寸减最小极限尺寸就是公差。",
+              "en": "They bound the allowed sizes. Tolerance is the upper limit minus the lower limit."
+            },
+            "exampleSetting": 10
+          },
+          {
+            "question": {
+              "zh": "恰好等于极限尺寸算越界吗？",
+              "en": "Is a size exactly at a limit outside the range?"
+            },
+            "answer": {
+              "zh": "只比较尺寸值时，两端都在范围内。偏差是尺寸减公称尺寸，可以为零。图中的公差始终为 20 微米。",
+              "en": "Both limits are included when comparing sizes alone. Deviation is size minus nominal size. It can be zero. The tolerance here stays at 20 μm."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "量表读数刚好在界线上，能直接验收吗？",
+              "en": "Can we accept a part just because the reading is at a limit?"
+            },
+            "answer": {
+              "zh": "还要考虑测量不确定度，也就是测量结果可能有多大分散，并按约定的验收规则判断。",
+              "en": "We also need the measurement uncertainty. It describes the spread of possible values. Apply the agreed acceptance rule."
+            },
+            "exampleSetting": 20
+          }
+        ],
+        "terms": [
+          "nominal",
+          "size-tolerance",
+          "uncertainty"
+        ]
+      },
+      {
+        "id": "fit",
+        "name": {
+          "zh": "孔轴配合",
+          "en": "Fits"
+        },
+        "core": 2,
+        "questions": [
+          {
+            "question": {
+              "zh": "最紧的一对，孔减轴是多少？",
+              "en": "How do we find the tightest fit?"
+            },
+            "answer": {
+              "zh": "用最小孔径减最大轴径。图中最小差值为零，最大差值为正。最紧时刚好接触，不会出现过盈，属于间隙配合。",
+              "en": "Subtract the largest shaft diameter from the smallest bore diameter. Here the minimum difference is zero and the maximum is positive. The parts can just touch. This is a clearance fit."
+            },
+            "exampleSetting": -20
+          },
+          {
+            "question": {
+              "zh": "轴的下偏差改为 +20 μm，最松时会有间隙吗？",
+              "en": "Set the lower shaft deviation to +20 μm. Can there be a gap?"
+            },
+            "answer": {
+              "zh": "用最大孔径减最小轴径。此时最大差值为零，最小差值为负，属于过盈配合。如果差值既可能为正又可能为负，就是过渡配合。",
+              "en": "Subtract the smallest shaft diameter from the largest bore diameter. Here the maximum difference is zero and the minimum is negative. This is an interference fit. If both signs are possible, it is a transition fit."
+            },
+            "exampleSetting": 20
+          },
+          {
+            "question": {
+              "zh": "只试装一对能确定配合类型吗？",
+              "en": "Can one trial assembly tell us the fit class?"
+            },
+            "answer": {
+              "zh": "不能。这一对零件只能说明一次装配的结果。公差是一个尺寸的上下限之差。图中孔和轴的公差各为 20 μm，孔径减轴径的范围为 −20 至 +20 μm，属于过渡配合。",
+              "en": "No. One assembly tells us about one pair. Tolerance is the range of one size. Each part has a tolerance of 20 μm. Bore minus shaft ranges from −20 to +20 μm. This is a transition fit."
+            },
+            "exampleSetting": 0
+          }
+        ],
+        "terms": [
+          "clearance",
+          "nominal",
+          "size-tolerance"
+        ],
+        "follow": {
+          "course": "cad-cam-technology",
+          "topic": "integration",
+          "label": {
+            "zh": "核对加工尺寸",
+            "en": "Check the finished size"
+          }
+        }
+      },
+      {
+        "id": "geometry",
+        "name": {
+          "zh": "几何与表面",
+          "en": "Geometry"
+        },
+        "core": 3,
+        "questions": [
+          {
+            "question": {
+              "zh": "轮廓中的大起伏和细小纹理一样吗？",
+              "en": "Are broad shape changes and fine texture the same?"
+            },
+            "answer": {
+              "zh": "大尺度轮廓偏离可能反映形状误差。细小表面起伏与粗糙度有关。",
+              "en": "Large profile changes may show form error. Fine surface variations relate to roughness."
+            }
+          },
+          {
+            "question": {
+              "zh": "测两点直径能代替圆度检查吗？",
+              "en": "Can a two-point size check replace a roundness check?"
+            },
+            "answer": {
+              "zh": "不能。不同轮廓可能得到相同的两点尺寸。",
+              "en": "No. Different profiles can give the same two-point size."
+            }
+          },
+          {
+            "question": {
+              "zh": "端面相对孔轴线是否垂直怎么查？",
+              "en": "How do we check if a face is square to the bore axis?"
+            },
+            "answer": {
+              "zh": "按图纸从孔建立基准轴线，再评价端面相对它的方向。",
+              "en": "Establish the datum axis from the bore as specified. Check face orientation against it."
+            }
+          }
+        ],
+        "terms": [
+          "roundness",
+          "resolution"
+        ]
+      },
+      {
+        "id": "gauge",
+        "name": {
+          "zh": "量具与测量",
+          "en": "Gauging"
+        },
+        "core": 4,
+        "questions": [
+          {
+            "question": {
+              "zh": "量表读数怎样换成孔径？",
+              "en": "How do we get the bore diameter from the gauge?"
+            },
+            "answer": {
+              "zh": "先用 20.000 毫米标准环规对零。本图规定正值表示孔更大。读数为正 10 微米时，孔径是 20.010 毫米。",
+              "en": "Set the gauge to zero with a 20.000 mm master ring. Here a positive reading means a larger bore. A reading of +10 micrometres gives 20.010 mm."
+            },
+            "exampleSetting": 10
+          },
+          {
+            "question": {
+              "zh": "配上直径 19.990 毫米的轴，差多少？",
+              "en": "What is the difference for a 19.990 mm shaft?"
+            },
+            "answer": {
+              "zh": "用测得的孔径减轴径。孔径为 20.010 毫米时，直径差为正 20 微米。负值表示这对零件在该处有过盈。",
+              "en": "Subtract the shaft size from the bore size. A 20.010 mm bore gives a difference of +20 micrometres. A negative value means interference at this section."
+            },
+            "exampleSetting": 10
+          },
+          {
+            "question": {
+              "zh": "一次读数能确定配合类型吗？",
+              "en": "Can one reading tell us the type of fit?"
+            },
+            "answer": {
+              "zh": "一次只反映一个位置。要换方向和深度复测，接近极限时还要考虑测量的不确定度。判断配合类型要比较孔和轴各自的尺寸上下限。",
+              "en": "One reading covers one position. Check other directions and depths. Near a limit, consider how uncertain the reading is. To classify the fit, compare both size limits of each part."
+            },
+            "exampleSetting": 10
+          }
+        ],
+        "terms": [
+          "master-ring",
+          "resolution",
+          "uncertainty"
+        ]
+      }
+    ],
+    "terms": [
+      {
+        "id": "nominal",
+        "name": {
+          "zh": "公称尺寸",
+          "en": "Nominal size"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "计算偏差时采用的基准尺寸。",
+          "en": "The reference size used to calculate deviations."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "它一定在允许范围中间吗？",
+              "en": "Is it always halfway between the limits?"
+            },
+            "answer": {
+              "zh": "不一定，公差带可以完全位于公称尺寸的一侧。",
+              "en": "No. The whole tolerance zone can lie on one side."
+            }
+          },
+          {
+            "question": {
+              "zh": "若孔的下偏差为零呢？",
+              "en": "What if the lower hole deviation is zero?"
+            },
+            "answer": {
+              "zh": "最小孔径等于公称尺寸。",
+              "en": "The smallest bore equals the nominal size."
+            }
+          }
+        ]
+      },
+      {
+        "id": "clearance",
+        "name": {
+          "zh": "间隙与过盈",
+          "en": "Clearance and interference"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "孔比轴大时直径差为间隙，轴比孔大时超出的量为过盈。",
+          "en": "A larger bore gives clearance. A larger shaft gives interference."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "直径间隙等于单侧间隙吗？",
+              "en": "Is diametral clearance the gap on one side?"
+            },
+            "answer": {
+              "zh": "理想同轴圆柱的单侧间隙是直径间隙的一半。",
+              "en": "For ideal concentric cylinders the radial gap is half the diametral clearance."
+            }
+          },
+          {
+            "question": {
+              "zh": "轴靠在孔的一侧呢？",
+              "en": "What if the shaft rests on one side?"
+            },
+            "answer": {
+              "zh": "接触侧间隙为零，对侧间隙等于直径间隙。",
+              "en": "The gap is zero at contact. The opposite gap equals the diametral clearance."
+            }
+          }
+        ]
+      },
+      {
+        "id": "roundness",
+        "name": {
+          "zh": "圆度",
+          "en": "Roundness"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "圆截面轮廓接近理想圆的程度。",
+          "en": "How closely a circular profile follows a perfect circle."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "圆度公差带是什么形状？",
+              "en": "What shape is a roundness tolerance zone?"
+            },
+            "answer": {
+              "zh": "同一平面内两个同心圆之间的区域，半径差为公差值。",
+              "en": "It lies between two concentric circles. Their radial difference is the tolerance."
+            }
+          },
+          {
+            "question": {
+              "zh": "检查一个截面足够吗？",
+              "en": "Does one section cover the whole bore?"
+            },
+            "answer": {
+              "zh": "它只说明该截面，其他位置仍需按要求检查。",
+              "en": "It describes that section only. Check other locations as required."
+            }
+          }
+        ]
+      },
+      {
+        "id": "resolution",
+        "name": {
+          "zh": "分辨力",
+          "en": "Resolution"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "测量系统能辨别的最小示值变化所对应的被测量变化。",
+          "en": "The smallest change in the measured quantity that produces a detectable reading change."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "显示位数多就一定准确吗？",
+              "en": "Do more digits guarantee accuracy?"
+            },
+            "answer": {
+              "zh": "不一定。仪器可能仍有系统偏差。",
+              "en": "No. The instrument may still have bias."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样核对读数？",
+              "en": "How do we check the reading?"
+            },
+            "answer": {
+              "zh": "用已知尺寸的标准件比较，并检查重复测量的变化。",
+              "en": "Compare with a known reference and check repeated readings."
+            }
+          }
+        ]
+      },
+      {
+        "id": "master-ring",
+        "name": {
+          "zh": "标准环规",
+          "en": "Master ring"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "内径已知的标准圆环，用来给内径量表设定比较基准。",
+          "en": "A ring with a known bore size. It sets the reference for the bore gauge."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "对零后量表显示的是什么？",
+              "en": "What does the gauge show after zeroing?"
+            },
+            "answer": {
+              "zh": "它显示被测孔相对基准孔的尺寸差。先确认量表实际的正负方向。",
+              "en": "It shows the difference from the reference bore. Check which direction means a larger bore on the actual gauge."
+            }
+          },
+          {
+            "question": {
+              "zh": "若基准实际为 20.002 毫米，读数为正 10 微米呢？",
+              "en": "What if the reference is 20.002 mm and the reading is +10 micrometres?"
+            },
+            "answer": {
+              "zh": "一千微米等于一毫米。把 0.010 毫米加到基准尺寸上，得到 20.012 毫米。",
+              "en": "There are 1,000 micrometres in a millimetre. Add 0.010 mm to the reference size to get 20.012 mm."
+            }
+          }
+        ]
+      },
+      {
+        "id": "size-tolerance",
+        "name": {
+          "zh": "尺寸公差",
+          "en": "Size tolerance"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "同一尺寸允许的上限与下限之差。",
+          "en": "The upper size limit minus the lower limit for the same feature."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "孔径允许 20.000 至 20.020 毫米，公差是多少？",
+              "en": "A bore may be 20.000 to 20.020 mm. What is its tolerance?"
+            },
+            "answer": {
+              "zh": "两者相减，公差为 0.020 毫米，也就是 20 微米。",
+              "en": "The difference is 0.020 mm, or 20 micrometres."
+            }
+          },
+          {
+            "question": {
+              "zh": "只知道公差，能判断与轴的配合吗？",
+              "en": "Can tolerance alone tell us the fit?"
+            },
+            "answer": {
+              "zh": "不能。相同宽度的允许区间可以在不同位置。孔和轴的上下限都要知道。",
+              "en": "No. The same width can cover different sizes. We need both limits for the bore and shaft."
+            }
+          }
+        ]
+      },
+      {
+        "id": "uncertainty",
+        "name": {
+          "zh": "测量不确定度",
+          "en": "Measurement uncertainty"
+        },
+        "definition": {
+          "zh": "测量不确定度描述根据现有信息，合理赋予被测量的值有多分散。这里测的是零件尺寸。",
+          "en": "Here we measure a size. Uncertainty describes the spread of values we can reasonably assign to that size."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "连续几次读数相同，不确定度就为零吗？",
+              "en": "Do identical readings mean zero uncertainty?"
+            },
+            "answer": {
+              "zh": "不一定。量具能分辨的最小变化有限，校准和温度也会影响结果。",
+              "en": "No. The gauge may miss small changes. Calibration and temperature also matter."
+            }
+          },
+          {
+            "question": {
+              "zh": "读数贴近尺寸上限时，为什么要考虑这个范围？",
+              "en": "Why does the spread matter near the upper size limit?"
+            },
+            "answer": {
+              "zh": "合理的尺寸值可能分布在界线两侧。要按约定的判定规则考虑不确定度，再判断是否接收。",
+              "en": "Plausible sizes may lie on both sides of the limit. Use the agreed decision rule to account for uncertainty."
+            }
+          }
+        ],
+        "core": 1
+      }
+    ],
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "lab": "gauge"
+  },
+  "cad-cam-technology": {
+    "station": "toolpath",
+    "quiz": {
+      "question": {
+        "zh": "筒身外径从 36 mm 车到 32 mm，单边共需去掉多少？",
+        "en": "Turning reduces the body diameter from 36 to 32 mm. How much comes off radially?"
+      },
+      "choices": [
+        {
+          "zh": "4 mm",
+          "en": "4 mm"
+        },
+        {
+          "zh": "2 mm",
+          "en": "2 mm"
+        },
+        {
+          "zh": "1 mm",
+          "en": "1 mm"
+        }
+      ],
+      "correct": 1,
+      "reason": {
+        "zh": "直径减少 4 mm，半径减少 2 mm。图中只考虑筒身外圆加工。",
+        "en": "Diameter falls by 4 mm, so radius falls by 2 mm. This example covers only the outside of the body."
+      }
+    },
+    "topics": [
+      {
+        "id": "digital",
+        "name": {
+          "zh": "设计与制造",
+          "en": "CAD and CAM"
+        },
+        "core": 1,
+        "questions": [
+          {
+            "question": {
+              "zh": "模型、分析和刀路各解决什么问题？",
+              "en": "What do the model, analysis and toolpath tell us?"
+            },
+            "answer": {
+              "zh": "计算机辅助设计定义形状，辅助工程分析预测响应，辅助制造规划如何加工。",
+              "en": "CAD defines shape. CAE predicts the response. CAM plans how to make the part."
+            }
+          },
+          {
+            "question": {
+              "zh": "分析时还需要什么？",
+              "en": "What else does analysis need?"
+            },
+            "answer": {
+              "zh": "要指定材料、载荷和支承条件，不能只看外形。",
+              "en": "It needs material, loads and supports as well as shape."
+            }
+          },
+          {
+            "question": {
+              "zh": "分析合格就能直接加工吗？",
+              "en": "Can we machine a part just because analysis looks good?"
+            },
+            "answer": {
+              "zh": "还需安排毛坯、装夹、刀具和加工顺序。",
+              "en": "We still need stock, workholding, tools and an operation sequence."
+            }
+          }
+        ],
+        "terms": [
+          "stock",
+          "simulation"
+        ]
+      },
+      {
+        "id": "features",
+        "name": {
+          "zh": "旋转特征",
+          "en": "Revolve"
+        },
+        "core": 2,
+        "questions": [
+          {
+            "question": {
+              "zh": "平面轮廓怎样变成轴套？",
+              "en": "How can a flat profile form a sleeve?"
+            },
+            "answer": {
+              "zh": "把封闭的半侧材料轮廓绕轴线旋转一周。",
+              "en": "Revolve a closed material profile on one side of the axis through a full turn."
+            }
+          },
+          {
+            "question": {
+              "zh": "中心为什么留有孔？",
+              "en": "Why is there a hole at the centre?"
+            },
+            "answer": {
+              "zh": "轮廓内边与轴线有距离，这个距离决定孔半径。",
+              "en": "The inner edge is away from the axis. The distance sets the bore radius."
+            }
+          },
+          {
+            "question": {
+              "zh": "生成图纸后怎么核对？",
+              "en": "How do we check the drawing?"
+            },
+            "answer": {
+              "zh": "对照剖面、端视图与模型尺寸，确认孔贯通并检查法兰位置。",
+              "en": "Compare the section, end view and model dimensions. Check the through bore and flange position."
+            }
+          }
+        ],
+        "terms": [
+          "profile",
+          "constraint"
+        ]
+      },
+      {
+        "id": "parameters",
+        "name": {
+          "zh": "参数化建模",
+          "en": "Parameters"
+        },
+        "core": 3,
+        "questions": [
+          {
+            "question": {
+              "zh": "改变孔径，壁厚怎样变化？",
+              "en": "How does bore size affect wall thickness?"
+            },
+            "answer": {
+              "zh": "外径固定且内外同轴时，孔径增大两毫米，壁厚减小一毫米。",
+              "en": "Keep the outside diameter fixed and the circles concentric. Widen the bore by two millimetres. The wall gets one millimetre thinner."
+            },
+            "exampleSetting": 22
+          },
+          {
+            "question": {
+              "zh": "为什么中心没有移动？",
+              "en": "Why does the centre stay in place?"
+            },
+            "answer": {
+              "zh": "同心约束让内外圆共用圆心，尺寸参数控制大小。",
+              "en": "A concentric constraint keeps one centre. The diameter parameter controls size."
+            },
+            "exampleSetting": 22
+          },
+          {
+            "question": {
+              "zh": "要保持壁厚不变怎么办？",
+              "en": "How can we keep wall thickness fixed?"
+            },
+            "answer": {
+              "zh": "让外径等于孔径加两倍壁厚，并检查法兰是否仍合适。",
+              "en": "Set outside diameter to bore diameter plus twice the wall thickness. Check the flange too."
+            },
+            "exampleSetting": 22
+          }
+        ],
+        "terms": [
+          "constraint",
+          "profile"
+        ]
+      },
+      {
+        "id": "surface",
+        "name": {
+          "zh": "实体与曲面",
+          "en": "Surfaces"
+        },
+        "core": 4,
+        "questions": [
+          {
+            "question": {
+              "zh": "只有外圆柱面能说明材料在哪里吗？",
+              "en": "Does the outer cylindrical surface alone define the material?"
+            },
+            "answer": {
+              "zh": "不能。单张开放曲面没有围成封闭体积。",
+              "en": "No. One open surface does not enclose a volume."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "怎样形成有通孔的实体？",
+              "en": "How can we make a solid with a through bore?"
+            },
+            "answer": {
+              "zh": "把外壁、内壁及两端环面连接起来，形成封闭的材料边界。",
+              "en": "Join the outer wall, bore and annular ends to close the material boundary."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "通孔为什么不算边界缺口？",
+              "en": "Why is a through bore not a gap in that boundary?"
+            },
+            "answer": {
+              "zh": "孔壁也属于边界，内外表面沿端面连续连接。",
+              "en": "The bore wall is part of the boundary. Both walls meet the end faces."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "volume",
+          "constraint"
+        ]
+      },
+      {
+        "id": "toolpath",
+        "name": {
+          "zh": "刀路与后置",
+          "en": "Toolpaths"
+        },
+        "core": 5,
+        "questions": [
+          {
+            "question": {
+              "zh": "刀尖为什么分几次接近外圆？",
+              "en": "Why does the tool approach the final diameter in passes?"
+            },
+            "answer": {
+              "zh": "粗加工先去掉大部分余量，精加工再得到所需的尺寸和表面。",
+              "en": "Roughing removes most stock. Finishing produces the required size and surface."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "刀路已经等于机床程序吗？",
+              "en": "Is the toolpath already a machine program?"
+            },
+            "answer": {
+              "zh": "还要用适合目标机床和控制器的后置处理器转换为指令。",
+              "en": "A suitable post processor converts the path into commands for the machine and controller."
+            },
+            "exampleSetting": 2
+          },
+          {
+            "question": {
+              "zh": "转换后还要检查什么？",
+              "en": "What needs checking after conversion?"
+            },
+            "answer": {
+              "zh": "核对坐标、刀具、进退刀和装夹，检查干涉与剩余材料。",
+              "en": "Check coordinates, tools, approach, exit and fixtures. Look for collisions and remaining stock."
+            },
+            "exampleSetting": 2
+          }
+        ],
+        "terms": [
+          "allowance",
+          "stock",
+          "post-processor"
+        ]
+      },
+      {
+        "id": "integration",
+        "name": {
+          "zh": "设计到检验",
+          "en": "Verification"
+        },
+        "core": 6,
+        "questions": [
+          {
+            "question": {
+              "zh": "粗车到直径 33 毫米后，怎样得到 32 毫米？",
+              "en": "How do we go from 33 mm after roughing to 32 mm?"
+            },
+            "answer": {
+              "zh": "直径要减小 1 毫米。理想外圆车削时，刀尖沿半径向内移 0.500 毫米，再沿轴线进给。",
+              "en": "The diameter must drop by 1 mm. In this ideal turning example, the tool moves in by 0.500 mm along the radius. It then feeds along the axis."
+            },
+            "exampleSetting": 500
+          },
+          {
+            "question": {
+              "zh": "径向切深为 0.520 mm，外径还在限内吗？",
+              "en": "With a radial cut of 0.520 mm, is the diameter within limits?"
+            },
+            "answer": {
+              "zh": "直径减少量是径向切深的两倍。从 33 mm 减去 1.040 mm，得到 31.960 mm，低于图纸下限 31.980 mm。",
+              "en": "The diameter drops by twice the radial depth. Subtract 1.040 mm from 33 mm. The result is 31.960 mm, below the lower limit of 31.980 mm."
+            },
+            "exampleSetting": 520
+          },
+          {
+            "question": {
+              "zh": "仿真结果在限内，还要检验吗？",
+              "en": "Why measure the part if the simulation looks right?"
+            },
+            "answer": {
+              "zh": "刀具磨损、装夹变形和温度都可能改变实际尺寸。按相同版本的图纸复测外径，查清偏差原因后再调整工艺。",
+              "en": "Tool wear, clamping and temperature can change the real size. Check the diameter against the same drawing revision. Find the cause of any error before changing the process."
+            },
+            "exampleSetting": 500
+          }
+        ],
+        "terms": [
+          "simulation",
+          "allowance",
+          "radial-depth"
+        ]
+      }
+    ],
+    "terms": [
+      {
+        "id": "stock",
+        "name": {
+          "zh": "毛坯",
+          "en": "Stock"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "加工开始前用来制成零件的材料或初始工件。",
+          "en": "The starting material or workpiece before machining."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "外圆毛坯为什么通常更大？",
+              "en": "Why is the starting diameter usually larger?"
+            },
+            "answer": {
+              "zh": "需要预留材料，供后续切削达到目标尺寸。",
+              "en": "Extra material allows later cuts to reach the target size."
+            }
+          },
+          {
+            "question": {
+              "zh": "留得太少呢？",
+              "en": "What if there is too little stock?"
+            },
+            "answer": {
+              "zh": "可能无法去除原表面的缺陷或纠正形状误差。",
+              "en": "A cut may not remove defects or correct the shape."
+            }
+          }
+        ]
+      },
+      {
+        "id": "profile",
+        "name": {
+          "zh": "草图轮廓",
+          "en": "Sketch profile"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "用于生成几何特征的一组相连线段或曲线。",
+          "en": "Connected lines or curves used to create a feature."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么这里需要闭合？",
+              "en": "Why close this profile?"
+            },
+            "answer": {
+              "zh": "闭合边界围出要旋转的材料区域。",
+              "en": "The closed boundary defines the material area to revolve."
+            }
+          },
+          {
+            "question": {
+              "zh": "有缺口会怎样？",
+              "en": "What if there is a gap?"
+            },
+            "answer": {
+              "zh": "软件可能无法识别要生成实体的区域。",
+              "en": "The software may not find a region for the solid."
+            }
+          }
+        ]
+      },
+      {
+        "id": "constraint",
+        "name": {
+          "zh": "几何约束",
+          "en": "Constraint"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "限制草图元素之间几何关系的规则。",
+          "en": "A rule controlling the geometric relationship between sketch elements."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "平行约束固定两线距离吗？",
+              "en": "Does parallelism fix the distance between lines?"
+            },
+            "answer": {
+              "zh": "它只限制方向，距离还可改变。",
+              "en": "It sets direction only. Spacing can still change."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样固定距离？",
+              "en": "How do we fix the spacing?"
+            },
+            "answer": {
+              "zh": "增加距离尺寸，避免与已有条件重复或冲突。",
+              "en": "Add a distance dimension without duplicating or conflicting with existing rules."
+            }
+          }
+        ]
+      },
+      {
+        "id": "volume",
+        "name": {
+          "zh": "体积",
+          "en": "Volume"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "实体材料占据的三维空间大小。",
+          "en": "The amount of space occupied by solid material."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "均匀空心圆筒怎样求材料体积？",
+              "en": "How do we find the volume of a uniform hollow cylinder?"
+            },
+            "answer": {
+              "zh": "用外圆面积减内圆面积，再乘长度。",
+              "en": "Subtract the inner area from the outer area and multiply by length."
+            }
+          },
+          {
+            "question": {
+              "zh": "带法兰时呢？",
+              "en": "What about the flange?"
+            },
+            "answer": {
+              "zh": "分段计算各段的环形面积乘长度，再相加，避免重复计算。",
+              "en": "Calculate each annular section times its length and add without overlap."
+            }
+          }
+        ]
+      },
+      {
+        "id": "allowance",
+        "name": {
+          "zh": "加工余量",
+          "en": "Machining allowance"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "为后续加工有意保留的材料厚度。",
+          "en": "Material deliberately left for a later cut."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "外径还大两毫米时，单边余量是多少？",
+              "en": "What if the outside diameter is two millimetres oversize?"
+            },
+            "answer": {
+              "zh": "同轴时单边径向余量为一毫米。",
+              "en": "With the same axis, one millimetre remains radially."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样减少误读？",
+              "en": "How can we avoid confusion?"
+            },
+            "answer": {
+              "zh": "说明给的是直径差还是单边径向余量。",
+              "en": "State whether the value is a diameter difference or a radial allowance."
+            }
+          }
+        ]
+      },
+      {
+        "id": "simulation",
+        "name": {
+          "zh": "加工仿真",
+          "en": "Simulation"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "用数字模型预演加工运动或材料去除过程。",
+          "en": "A digital preview of machining motion or material removal."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "它能发现哪些问题？",
+              "en": "What can it reveal?"
+            },
+            "answer": {
+              "zh": "在模型包含相关部件时，可发现潜在碰撞或过切。",
+              "en": "With the relevant parts modelled, it may show collisions or excess cuts."
+            }
+          },
+          {
+            "question": {
+              "zh": "缺少夹具模型时呢？",
+              "en": "What if the fixture is missing?"
+            },
+            "answer": {
+              "zh": "仿真不能排除刀具与该夹具碰撞的可能。",
+              "en": "It cannot rule out contact with that fixture."
+            }
+          }
+        ]
+      },
+      {
+        "id": "radial-depth",
+        "name": {
+          "zh": "径向切深",
+          "en": "Radial depth of cut"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "外圆车削时，加工前后两个圆柱面之间沿半径量取的距离。",
+          "en": "In external turning, this is the radial distance between the old and new cylindrical surfaces."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "切深增加 0.010 毫米，直径怎样变化？",
+              "en": "What if the cut is 0.010 mm deeper?"
+            },
+            "answer": {
+              "zh": "半径再减小 0.010 毫米，直径就再减小 0.020 毫米。",
+              "en": "The radius drops by another 0.010 mm. The diameter drops by another 0.020 mm."
+            }
+          },
+          {
+            "question": {
+              "zh": "外径已经偏小，再车一刀能补回来吗？",
+              "en": "Can another turning pass fix an undersized outside diameter?"
+            },
+            "answer": {
+              "zh": "不能。车削只能去除材料。先复核测量和图纸，再按检验要求处理。",
+              "en": "No. Turning only removes material. Check the measurement and drawing again, then follow the inspection rules."
+            }
+          }
+        ]
+      },
+      {
+        "id": "post-processor",
+        "name": {
+          "zh": "后置处理器",
+          "en": "Post-processor"
+        },
+        "definition": {
+          "zh": "后置处理器把加工刀路等信息转换为特定机床控制器能读的程序。",
+          "en": "A post-processor turns toolpaths and other machining data into a program for a particular machine control."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "同一条刀路，换一台机床能直接用原程序吗？",
+              "en": "Can we use the same program on another machine for the same path?"
+            },
+            "answer": {
+              "zh": "不一定。两台机床的轴配置和控制器接受的指令格式可能不同。",
+              "en": "Not always. The machines may have different axes or use different command formats."
+            }
+          },
+          {
+            "question": {
+              "zh": "指令格式正确，刀具就一定不会碰到夹具吗？",
+              "en": "Does the right format rule out a collision with a fixture?"
+            },
+            "answer": {
+              "zh": "不能。格式只说明指令怎样写。还要结合实际装夹检查刀具和刀柄的运动空间。",
+              "en": "No. Format only tells us how to write commands. Check the space for the tool and its holder against the actual setup."
+            }
+          }
+        ],
+        "core": 5
+      }
+    ],
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "lab": "integration"
+  }
+}

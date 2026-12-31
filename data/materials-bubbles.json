@@ -1,0 +1,1802 @@
+{
+  "topics": [
+    {
+      "id": "internal-loads",
+      "name": {
+        "en": "Internal loads",
+        "zh": "载荷与内力"
+      },
+      "core": 1,
+      "questions": [
+        {
+          "question": {
+            "zh": "这根梁的两个支座各承担多少力？",
+            "en": "How much load does each support carry?"
+          },
+          "answer": {
+            "zh": "忽略梁自重。跨中有 500 牛的向下载荷，两个支座各向上托 250 牛。",
+            "en": "Ignore the beam’s weight. A 500 N load acts down at the centre. Each support pushes up with 250 N."
+          }
+        },
+        {
+          "question": {
+            "zh": "切开后，左段靠什么保持平衡？",
+            "en": "What keeps the left part in balance?"
+          },
+          "answer": {
+            "zh": "右段在切口处施加横向的剪力和使梁弯曲的弯矩。它们平衡左段上的外力和外力矩。",
+            "en": "The right part applies a shear force across the beam and a bending moment at the cut. These balance the forces and moments on the left part."
+          }
+        },
+        {
+          "question": {
+            "zh": "切口越过跨中时，剪力为什么反向？",
+            "en": "Why does the shear force reverse past the centre?"
+          },
+          "answer": {
+            "zh": "切口刚到载荷左侧时，剪力向下抵消支座反力。越过载荷后，左段多了 500 牛向下的力，剪力变为向上 250 牛。",
+            "en": "Just before the load, shear acts down to balance the support force. Past the load, the left part also carries 500 N down. Shear now acts up with 250 N."
+          }
+        }
+      ],
+      "terms": [
+        7,
+        28,
+        19
+      ]
+    },
+    {
+      "id": "axial-loads",
+      "name": {
+        "en": "Axial loads",
+        "zh": "拉伸与压缩"
+      },
+      "core": 4,
+      "questions": [
+        {
+          "question": {
+            "en": "What does a pull do?",
+            "zh": "向外拉杆件会怎样？"
+          },
+          "answer": {
+            "en": "An axial pull stretches the bar.",
+            "zh": "轴向拉力使杆件伸长。"
+          }
+        },
+        {
+          "question": {
+            "en": "What about a push?",
+            "zh": "推压时呢？"
+          },
+          "answer": {
+            "en": "Axial compression shortens a straight bar before it buckles.",
+            "zh": "直杆失稳前，轴向压力使它缩短。"
+          }
+        },
+        {
+          "question": {
+            "en": "What else can a slender bar do?",
+            "zh": "细长杆还可能怎样？"
+          },
+          "answer": {
+            "en": "It may bend sideways and buckle.",
+            "zh": "它可能突然侧弯而失稳。"
+          }
+        }
+      ],
+      "terms": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "stress-strain",
+      "name": {
+        "en": "Stress & strain",
+        "zh": "应力与应变"
+      },
+      "core": 2,
+      "questions": [
+        {
+          "question": {
+            "en": "How do we compare two ties?",
+            "zh": "怎样比较粗细不同的拉杆？"
+          },
+          "answer": {
+            "en": "Divide the axial force by the area to get average normal stress.",
+            "zh": "轴力除以截面积，得到平均正应力。"
+          }
+        },
+        {
+          "question": {
+            "en": "How do we compare extension?",
+            "zh": "怎样比较伸长？"
+          },
+          "answer": {
+            "en": "Divide extension by the original length to get average strain.",
+            "zh": "伸长量除以原长，得到平均应变。"
+          }
+        },
+        {
+          "question": {
+            "en": "Does twice the strain mean twice the stress?",
+            "zh": "应变翻倍，应力也翻倍吗？"
+          },
+          "answer": {
+            "en": "Yes, in uniaxial loading within the linear elastic range.",
+            "zh": "单轴加载且在线弹性范围内时，两者成正比。"
+          }
+        }
+      ],
+      "terms": [
+        9,
+        10,
+        11,
+        25
+      ]
+    },
+    {
+      "id": "properties",
+      "name": {
+        "en": "Properties",
+        "zh": "材料性能"
+      },
+      "core": 6,
+      "questions": [
+        {
+          "question": {
+            "en": "Will the bar return to its original length after unloading?",
+            "zh": "拉伸后卸载，杆会恢复原长吗？"
+          },
+          "answer": {
+            "en": "It returns to its original length if the strain is entirely elastic.",
+            "zh": "只要变形仍是弹性的，卸载后就会恢复原长。"
+          }
+        },
+        {
+          "question": {
+            "en": "How can we find the elastic modulus on this graph?",
+            "zh": "怎样从图中读出弹性模量？"
+          },
+          "answer": {
+            "en": "Use the initial slope. A stress rise of 200 MPa gives a strain of 0.001. The modulus is 200 GPa.",
+            "zh": "取起始直线的斜率。应力增加 200 兆帕时，应变增加千分之一，模量就是 200 吉帕。"
+          }
+        },
+        {
+          "question": {
+            "en": "Why does the unloading line miss the origin after yielding?",
+            "zh": "越过屈服点后，卸载线为什么回不到原点？"
+          },
+          "answer": {
+            "en": "Only elastic strain recovers. Where the unloading line meets the horizontal axis, we read the remaining plastic strain.",
+            "zh": "卸载只能恢复弹性部分。图中卸载线与横轴的交点给出保留下来的塑性应变。"
+          }
+        }
+      ],
+      "terms": [
+        11,
+        12,
+        24
+      ]
+    },
+    {
+      "id": "stress-state",
+      "name": {
+        "en": "Stress state",
+        "zh": "应力状态"
+      },
+      "core": 3,
+      "questions": [
+        {
+          "question": {
+            "zh": "橙色和蓝色箭头分别表示什么？",
+            "en": "What do the orange and blue arrows show?"
+          },
+          "answer": {
+            "zh": "橙色表示垂直截面的正应力，蓝色表示沿截面的剪应力。箭头长度表示大小，为零时不画。",
+            "en": "Orange shows normal stress across the cut. Blue shows shear stress along it. Longer arrows mean more stress. Zero has no arrow."
+          }
+        },
+        {
+          "question": {
+            "zh": "转动截面，剪应力怎样变化？",
+            "en": "How does shear stress change as the cut turns?"
+          },
+          "answer": {
+            "zh": "图中只有水平拉伸。截面的垂线叫法线。它与拉伸方向成 45° 时，剪应力大小达到最大，为 50 兆帕。",
+            "en": "Here the pull is horizontal. The normal is a line at right angles to the cut. At 45° to the pull, shear stress reaches its peak of 50 MPa."
+          }
+        },
+        {
+          "question": {
+            "zh": "夹角为 0° 和 90° 时呢？",
+            "en": "What happens at 0° and 90°?"
+          },
+          "answer": {
+            "zh": "两处剪应力都为零，都是主平面。正应力分别是 100 兆帕和零。",
+            "en": "Both cuts have zero shear stress. They are principal planes. Normal stress is 100 MPa at 0° and zero at 90°."
+          }
+        }
+      ],
+      "terms": [
+        13,
+        1,
+        9
+      ]
+    },
+    {
+      "id": "shear-bearing",
+      "name": {
+        "en": "Shear & bearing",
+        "zh": "剪切与挤压"
+      },
+      "core": 7,
+      "questions": [
+        {
+          "question": {
+            "en": "Where is the pin sheared as the plates pull apart?",
+            "zh": "两块板向相反方向拉，销在哪里受剪？"
+          },
+          "answer": {
+            "en": "There is one shear plane where the plates meet. The two parts of the pin tend to slide past each other there.",
+            "zh": "两块板交界处有一个剪切面，销的两端有沿这个面相对滑动的趋势。"
+          }
+        },
+        {
+          "question": {
+            "en": "What happens to average shear stress if the pin diameter doubles?",
+            "zh": "销径加倍，平均剪应力怎样变？"
+          },
+          "answer": {
+            "en": "At the same load, the circular shear area becomes four times as large. Average shear stress falls to one quarter.",
+            "zh": "载荷不变时，圆形剪切面面积变成四倍，平均剪应力降至四分之一。"
+          }
+        },
+        {
+          "question": {
+            "en": "Does the nominal bearing stress also fall to one quarter?",
+            "zh": "孔壁的名义挤压应力也降至四分之一吗？"
+          },
+          "answer": {
+            "en": "It falls to one half. With the same plate thickness, doubling the diameter only doubles the projected area.",
+            "zh": "只降至一半。板厚不变时，销径加倍只让投影面积加倍。"
+          }
+        }
+      ],
+      "terms": [
+        14,
+        26,
+        27
+      ]
+    },
+    {
+      "id": "torsion",
+      "name": {
+        "en": "Torsion",
+        "zh": "圆轴扭转"
+      },
+      "core": 7,
+      "questions": [
+        {
+          "question": {
+            "en": "Why does the shaft twist?",
+            "zh": "为什么轴会扭转？"
+          },
+          "answer": {
+            "en": "A torque turns one end relative to the fixed end.",
+            "zh": "扭矩使轴的一端相对固定端转动。"
+          },
+          "exampleSetting": 10
+        },
+        {
+          "question": {
+            "en": "Where is shear stress highest on one cross section?",
+            "zh": "同一圆轴截面上，哪里剪应力最大？"
+          },
+          "answer": {
+            "en": "On one cross section, shear stress is zero at the centre and highest at the rim. In linear elastic torsion, it rises in proportion to the distance from the axis.",
+            "zh": "在同一截面上，轴心处剪应力为零，外缘最大。在线弹性范围内，剪应力随到轴线的距离成正比。"
+          },
+          "exampleSetting": 10
+        },
+        {
+          "question": {
+            "en": "What happens to peak shear stress if we double the radius?",
+            "zh": "半径翻倍，最大剪应力呢？"
+          },
+          "answer": {
+            "en": "Compare two solid shafts under the same torque of 100 N·m. Double the radius from 10 to 20 mm. Peak shear stress drops from about 63.66 to 7.96 MPa. That is one eighth of the original value.",
+            "zh": "比较两根实心圆轴，扭矩都为 100 N·m。半径从 10 mm 增至 20 mm，最大剪应力从约 63.66 MPa 降至 7.96 MPa，只有原来的八分之一。"
+          },
+          "exampleSetting": 20
+        }
+      ],
+      "terms": [
+        0,
+        1,
+        2
+      ],
+      "follow": {
+        "course": "mechanical-design",
+        "topic": "shaft-layout",
+        "label": {
+          "zh": "检查轴肩",
+          "en": "Check the shoulder"
+        }
+      }
+    },
+    {
+      "id": "section-shape",
+      "name": {
+        "en": "Section shape",
+        "zh": "截面几何"
+      },
+      "core": 8,
+      "questions": [
+        {
+          "question": {
+            "en": "Where is most of the material?",
+            "zh": "工字梁的材料集中在哪里？"
+          },
+          "answer": {
+            "en": "Much of it is in the two flanges.",
+            "zh": "大量材料分布在上下翼缘。"
+          }
+        },
+        {
+          "question": {
+            "en": "Why far from the neutral axis?",
+            "zh": "为什么远离中性轴？"
+          },
+          "answer": {
+            "en": "That increases the second moment of area for this bending direction.",
+            "zh": "这样能增大截面对该中性轴的惯性矩。"
+          }
+        },
+        {
+          "question": {
+            "zh": "同一弯矩下，截面惯性矩加倍，曲率怎样变？",
+            "en": "At the same bending moment, what if the second moment of area doubles?"
+          },
+          "answer": {
+            "zh": "材料不变、线弹性弯曲时，曲率减半。曲率衡量梁弯得有多急，曲率越小，弯曲越平缓。",
+            "en": "For the same material in linear elastic bending, the curvature halves. Curvature tells us how sharply the beam bends."
+          }
+        }
+      ],
+      "terms": [
+        15,
+        16
+      ]
+    },
+    {
+      "id": "bending",
+      "name": {
+        "en": "Bending",
+        "zh": "梁的弯曲"
+      },
+      "core": 8,
+      "questions": [
+        {
+          "question": {
+            "zh": "增大跨中向下的力，梁会怎样？",
+            "en": "What changes as the centre load grows?"
+          },
+          "answer": {
+            "zh": "简支梁两端可以转动。忽略自重，只在跨中向下加载，梁向下弯，跨中弯矩随载荷成比例增大。",
+            "en": "The ends can rotate. Ignore the beam’s weight. With just a downward centre load, the beam bends down. Double the load and the centre moment doubles."
+          }
+        },
+        {
+          "question": {
+            "zh": "梁弯曲时，哪一侧伸长？",
+            "en": "Which side gets longer as the beam bends?"
+          },
+          "answer": {
+            "zh": "这根梁下侧受拉而伸长，上侧受压而缩短。",
+            "en": "The bottom stretches in tension. The top shortens in compression."
+          }
+        },
+        {
+          "question": {
+            "zh": "图中虚线处也会伸长吗？",
+            "en": "Does the dashed line stretch too?"
+          },
+          "answer": {
+            "zh": "图中是均质、等截面的矩形梁。小变形线弹性弯曲时，中间的中性层随梁弯曲，纵向弯曲应变为零。",
+            "en": "This beam has one material and a constant rectangular section. For small, linear elastic bending, the middle layer curves but does not stretch."
+          }
+        }
+      ],
+      "terms": [
+        16,
+        19,
+        10
+      ]
+    },
+    {
+      "id": "deflection",
+      "name": {
+        "en": "Deflection",
+        "zh": "弯曲变形"
+      },
+      "core": 9,
+      "questions": [
+        {
+          "question": {
+            "zh": "图中的挠度从哪里量起？",
+            "en": "Where do we measure deflection from?"
+          },
+          "answer": {
+            "zh": "从未变形的虚线量到弯曲后的梁轴线。两端支座处挠度为零，图中跨中下挠最大。",
+            "en": "Measure from the dashed original line to the bent beam axis. Deflection is zero at both supports and greatest at the centre."
+          }
+        },
+        {
+          "question": {
+            "zh": "怎样减小跨中下挠？",
+            "en": "How can we reduce the centre deflection?"
+          },
+          "answer": {
+            "zh": "保持跨中载荷、跨度和支座不变，增大抗弯刚度。材料越难拉伸，或截面惯性矩越大，梁就越难弯。",
+            "en": "Keep the load, span and supports fixed. Increase bending stiffness. A higher elastic modulus or a larger second moment of area makes the beam harder to bend."
+          }
+        },
+        {
+          "question": {
+            "zh": "截面高度从 30 毫米增到 60 毫米呢？",
+            "en": "What if the height rises from 30 to 60 mm?"
+          },
+          "answer": {
+            "zh": "材料和宽度不变，截面惯性矩增至八倍。细长梁在线弹性小变形下，跨中挠度约减至原来的八分之一。",
+            "en": "Keep the width and material fixed. Doubling the height gives eight times the second moment of area. For small elastic bends in this slender beam, the drop falls to about one eighth."
+          }
+        }
+      ],
+      "terms": [
+        17,
+        15,
+        11
+      ]
+    },
+    {
+      "id": "failure",
+      "name": {
+        "en": "Failure criteria",
+        "zh": "强度理论"
+      },
+      "core": 9,
+      "questions": [
+        {
+          "question": {
+            "en": "How do we check combined stresses?",
+            "zh": "怎样判断复杂受力是否危险？"
+          },
+          "answer": {
+            "en": "Use a failure criterion suited to the material and failure mode.",
+            "zh": "按材料和失效形式选择强度理论。"
+          }
+        },
+        {
+          "question": {
+            "en": "What is often used for ductile metals?",
+            "zh": "延性金属屈服常用什么？"
+          },
+          "answer": {
+            "en": "We often use the von Mises equivalent stress.",
+            "zh": "常用米塞斯等效应力判断屈服。"
+          }
+        },
+        {
+          "question": {
+            "zh": "等效应力小于屈服强度，就能排除疲劳吗？",
+            "en": "If the equivalent stress is below the yield strength, can we rule out fatigue?"
+          },
+          "answer": {
+            "zh": "不能。两者比较是为了判断材料是否开始屈服。反复加载仍可能让裂纹逐渐扩大。",
+            "en": "No. We compare them to check for yielding. Repeated loading can still make a crack grow."
+          }
+        }
+      ],
+      "terms": [
+        18,
+        12
+      ]
+    },
+    {
+      "id": "combined",
+      "name": {
+        "en": "Combined loads",
+        "zh": "组合变形"
+      },
+      "core": 10,
+      "questions": [
+        {
+          "question": {
+            "en": "What loads can act together?",
+            "zh": "传动轴可能同时受什么作用？"
+          },
+          "answer": {
+            "en": "A shaft can bend and twist at the same time.",
+            "zh": "传动轴可能同时弯曲和扭转。"
+          }
+        },
+        {
+          "question": {
+            "en": "Which stresses result?",
+            "zh": "会产生哪些应力？"
+          },
+          "answer": {
+            "en": "Bending causes normal stress. Torsion causes shear stress.",
+            "zh": "弯曲产生正应力，扭转产生剪应力。"
+          }
+        },
+        {
+          "question": {
+            "en": "Can we simply add them?",
+            "zh": "可以直接相加吗？"
+          },
+          "answer": {
+            "en": "No. We check their combined effect at the same point.",
+            "zh": "不能直接相加，要检查同一点上两种应力的共同作用。"
+          }
+        }
+      ],
+      "terms": [
+        19,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "cyclic",
+      "name": {
+        "en": "Cyclic loads",
+        "zh": "动载与疲劳"
+      },
+      "core": 9,
+      "questions": [
+        {
+          "question": {
+            "en": "What can repeated loads cause?",
+            "zh": "反复受力有什么风险？"
+          },
+          "answer": {
+            "en": "Small cracks may form under repeated loads.",
+            "zh": "反复加载可能产生细小裂纹。"
+          }
+        },
+        {
+          "question": {
+            "en": "What happens to a crack?",
+            "zh": "裂纹会怎样变化？"
+          },
+          "answer": {
+            "en": "It can grow with each load cycle.",
+            "zh": "裂纹可能随载荷循环逐渐扩展。"
+          }
+        },
+        {
+          "question": {
+            "en": "Can it fail below yield?",
+            "zh": "低于屈服强度也会断吗？"
+          },
+          "answer": {
+            "en": "Yes. Repeated loads can cause fatigue fracture even below the nominal yield stress.",
+            "zh": "会。即使名义应力低于屈服强度，多次循环后仍可能发生疲劳断裂。"
+          }
+        }
+      ],
+      "terms": [
+        20,
+        12
+      ]
+    },
+    {
+      "id": "energy",
+      "name": {
+        "en": "Energy",
+        "zh": "能量法"
+      },
+      "core": null,
+      "questions": [
+        {
+          "question": {
+            "en": "What does elastic deformation store?",
+            "zh": "弹性变形储存什么？"
+          },
+          "answer": {
+            "en": "A deformed elastic part stores strain energy.",
+            "zh": "弹性变形的零件储存应变能。"
+          }
+        },
+        {
+          "question": {
+            "en": "What is the shaded area?",
+            "zh": "图上的面积表示什么？"
+          },
+          "answer": {
+            "en": "It is the work done as the force slowly increases with displacement.",
+            "zh": "力与位移曲线下的面积是逐渐加载时外力做的功。"
+          }
+        },
+        {
+          "question": {
+            "zh": "末力和位移都加倍，储能也加倍吗？",
+            "en": "If force and displacement both double, does the stored energy double?"
+          },
+          "answer": {
+            "zh": "图中力从零开始，随位移线性增大。缓慢加载且没有损失时，三角形面积就是储能。底和高都加倍，储能变为四倍。",
+            "en": "Here force rises linearly from zero. With slow loading and no losses, the triangle gives the stored energy. Double its base and height and the energy becomes four times as large."
+          }
+        }
+      ],
+      "terms": [
+        21,
+        29
+      ]
+    },
+    {
+      "id": "redundancy",
+      "name": {
+        "en": "Redundancy",
+        "zh": "超静定"
+      },
+      "core": null,
+      "questions": [
+        {
+          "question": {
+            "en": "How do we find the reactions?",
+            "zh": "两端固支的梁怎么求反力？"
+          },
+          "answer": {
+            "en": "Equilibrium alone is not enough here.",
+            "zh": "只靠平衡方程求不出全部支座反力。"
+          }
+        },
+        {
+          "question": {
+            "en": "What else do we need?",
+            "zh": "还缺什么条件？"
+          },
+          "answer": {
+            "en": "Deformation must match the support constraints.",
+            "zh": "还需要满足支座约束的变形协调条件。"
+          }
+        },
+        {
+          "question": {
+            "en": "What is fixed at each end?",
+            "zh": "固定端有什么约束？"
+          },
+          "answer": {
+            "en": "In this model the ends cannot move or rotate.",
+            "zh": "这个模型中，梁端不能移动，也不能转动。"
+          }
+        }
+      ],
+      "terms": [
+        22,
+        19
+      ]
+    },
+    {
+      "id": "buckling",
+      "name": {
+        "en": "Buckling",
+        "zh": "压杆稳定"
+      },
+      "core": 11,
+      "questions": [
+        {
+          "question": {
+            "en": "Why does a slender column bow?",
+            "zh": "细长杆受压为什么会侧弯？"
+          },
+          "answer": {
+            "en": "It can lose stability under compression.",
+            "zh": "细长杆受压可能失去稳定。"
+          }
+        },
+        {
+          "question": {
+            "en": "When can buckling start?",
+            "zh": "何时开始失稳？"
+          },
+          "answer": {
+            "en": "An ideal straight column can buckle at its critical load.",
+            "zh": "理想直杆达到临界载荷时可能屈曲。"
+          }
+        },
+        {
+          "question": {
+            "en": "What if the length doubles?",
+            "zh": "长度翻倍呢？"
+          },
+          "answer": {
+            "en": "With the same end conditions and stiffness, the Euler load falls to one quarter.",
+            "zh": "端部条件和抗弯刚度不变时，欧拉临界载荷降为四分之一。"
+          }
+        }
+      ],
+      "terms": [
+        23,
+        17
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "id": "torque",
+      "name": {
+        "en": "Torque",
+        "zh": "扭矩"
+      },
+      "definition": {
+        "en": "A turning moment about the shaft axis.",
+        "zh": "绕轴线使轴扭转的力矩。"
+      },
+      "questions": [
+        {
+          "question": {
+            "en": "How do we apply torque?",
+            "zh": "怎么施加扭矩？"
+          },
+          "answer": {
+            "en": "Push tangentially on a wheel fixed to the shaft.",
+            "zh": "沿切向推与轴固连的轮子。"
+          }
+        },
+        {
+          "question": {
+            "en": "What if we push twice as hard?",
+            "zh": "推力翻倍呢？"
+          },
+          "answer": {
+            "en": "At the same radius, the torque doubles.",
+            "zh": "半径不变时，扭矩翻倍。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shear-stress",
+      "name": {
+        "en": "Shear stress",
+        "zh": "剪应力"
+      },
+      "definition": {
+        "en": "Tangential force per unit area at a point.",
+        "zh": "截面上一点处，沿截面方向的单位面积内力。"
+      },
+      "questions": [
+        {
+          "question": {
+            "en": "Why is it zero at the centre?",
+            "zh": "为什么圆心处为零？"
+          },
+          "answer": {
+            "en": "At the axis there is no sliding due to twist.",
+            "zh": "轴线上没有由扭转引起的相对滑移。"
+          }
+        },
+        {
+          "question": {
+            "en": "What about halfway to the surface?",
+            "zh": "从圆心到表面的中点呢？"
+          },
+          "answer": {
+            "en": "Here the shear stress is half its surface value.",
+            "zh": "在线弹性圆轴扭转中，这里的剪应力是表面的一半。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "radius",
+      "name": {
+        "en": "Radius",
+        "zh": "半径"
+      },
+      "definition": {
+        "en": "The distance from the centre to the edge of a circle.",
+        "zh": "从圆心到圆周的距离。"
+      },
+      "questions": [
+        {
+          "question": {
+            "en": "How is radius related to diameter?",
+            "zh": "半径和直径有什么关系？"
+          },
+          "answer": {
+            "en": "The radius is half the diameter.",
+            "zh": "半径是直径的一半。"
+          }
+        },
+        {
+          "question": {
+            "en": "What if the radius doubles?",
+            "zh": "半径翻倍，面积呢？"
+          },
+          "answer": {
+            "en": "The solid cross-section has four times the area.",
+            "zh": "实心圆截面面积变为四倍。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lever-arm",
+      "name": {
+        "en": "Lever arm",
+        "zh": "力臂"
+      },
+      "definition": {
+        "en": "The shortest distance from the pivot to the line of force.",
+        "zh": "在平面内，力臂是转动中心到力的作用线的垂直距离。"
+      },
+      "questions": [
+        {
+          "question": {
+            "en": "Does a longer arm help?",
+            "zh": "力臂长有什么用？"
+          },
+          "answer": {
+            "en": "The same force produces a larger moment.",
+            "zh": "同样的力可以产生更大的力矩。"
+          }
+        },
+        {
+          "question": {
+            "en": "What if the force goes through the pivot?",
+            "zh": "力的作用线穿过支点呢？"
+          },
+          "answer": {
+            "en": "The arm and the moment about the pivot are zero.",
+            "zh": "力臂为零，力对支点的力矩也为零。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "moment",
+      "name": {
+        "en": "Moment",
+        "zh": "力矩"
+      },
+      "definition": {
+        "en": "A measure of how a force tends to turn a body.",
+        "zh": "力矩衡量力使物体转动的作用。"
+      },
+      "questions": [
+        {
+          "question": {
+            "en": "What sets its size?",
+            "zh": "力矩大小取决于什么？"
+          },
+          "answer": {
+            "en": "Multiply the force by its lever arm.",
+            "zh": "在平面内，力矩大小等于力的大小乘以力臂。"
+          }
+        },
+        {
+          "question": {
+            "en": "What if we reverse the force?",
+            "zh": "把力反向呢？"
+          },
+          "answer": {
+            "en": "Its moment reverses too.",
+            "zh": "相对同一支点，力矩也反向。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shoulder",
+      "name": {
+        "en": "Shoulder",
+        "zh": "轴肩"
+      },
+      "definition": {
+        "en": "The step between two shaft diameters.",
+        "zh": "轴肩是轴上两段不同直径之间的台阶。"
+      },
+      "questions": [
+        {
+          "question": {
+            "en": "Why add a shoulder?",
+            "zh": "轴肩有什么用？"
+          },
+          "answer": {
+            "en": "It can locate a bearing along the shaft.",
+            "zh": "轴肩可用于轴承的轴向定位。"
+          }
+        },
+        {
+          "question": {
+            "en": "Why round the corner?",
+            "zh": "台阶根部为何做圆角？"
+          },
+          "answer": {
+            "en": "A smooth transition reduces stress concentration.",
+            "zh": "平滑过渡可减小应力集中。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "diameter",
+      "name": {
+        "en": "Diameter",
+        "zh": "轴径"
+      },
+      "definition": {
+        "en": "The shaft diameter is the distance across its circular section through the centre.",
+        "zh": "轴径是圆轴横截面上穿过圆心、连接圆周两点的线段长度。"
+      },
+      "questions": [
+        {
+          "question": {
+            "en": "Does a larger diameter reduce stress?",
+            "zh": "加粗能减小应力吗？"
+          },
+          "answer": {
+            "en": "Yes, for a solid round shaft under the same torque.",
+            "zh": "实心圆轴在相同扭矩下，加粗能减小最大剪应力。"
+          }
+        },
+        {
+          "question": {
+            "en": "Is a stress check enough?",
+            "zh": "只检查应力就够了吗？"
+          },
+          "answer": {
+            "en": "No. We may also need to limit twist and check fatigue.",
+            "zh": "还可能需要限制扭转角并校核疲劳强度。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "internal-force",
+      "name": {
+        "en": "Internal force",
+        "zh": "内力"
+      },
+      "definition": {
+        "en": "One part of a body exerts a force on the rest.",
+        "zh": "物体的一部分对其余部分施加的力。"
+      },
+      "picture": 0,
+      "questions": [
+        {
+          "question": {
+            "en": "How can we show it?",
+            "zh": "怎样把内力画出来？"
+          },
+          "answer": {
+            "en": "Imagine a cut and draw the forces on one side.",
+            "zh": "假想把物体切开，画出一侧所受的力。"
+          }
+        },
+        {
+          "question": {
+            "en": "What acts on the other side?",
+            "zh": "另一侧受什么力？"
+          },
+          "answer": {
+            "en": "The force is equal in size and opposite in direction.",
+            "zh": "另一侧受大小相等、方向相反的力。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "axial-force",
+      "name": {
+        "en": "Axial force",
+        "zh": "轴力"
+      },
+      "definition": {
+        "en": "It is the internal force along a straight bar.",
+        "zh": "沿直杆轴线方向的内力分量。"
+      },
+      "picture": 1,
+      "questions": [
+        {
+          "question": {
+            "en": "What does tension do?",
+            "zh": "受拉时会怎样？"
+          },
+          "answer": {
+            "en": "It makes the bar longer.",
+            "zh": "杆件会伸长。"
+          }
+        },
+        {
+          "question": {
+            "en": "What if we double the area?",
+            "zh": "截面积翻倍呢？"
+          },
+          "answer": {
+            "en": "For the same axial force, the average stress halves.",
+            "zh": "轴力相同时，平均正应力减半。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "normal-stress",
+      "name": {
+        "en": "Normal stress",
+        "zh": "正应力"
+      },
+      "definition": {
+        "en": "It measures force per unit area normal to a section.",
+        "zh": "截面上垂直于截面的单位面积内力。"
+      },
+      "picture": 2,
+      "questions": [
+        {
+          "question": {
+            "en": "Can it be negative?",
+            "zh": "它可以是负值吗？"
+          },
+          "answer": {
+            "en": "Yes. We usually take compression as negative.",
+            "zh": "可以。通常把压应力记为负。"
+          }
+        },
+        {
+          "question": {
+            "en": "Does zero average mean zero everywhere?",
+            "zh": "平均为零，处处为零吗？"
+          },
+          "answer": {
+            "en": "No. In pure bending one side stretches and the other shortens.",
+            "zh": "不一定。纯弯曲时一侧受拉，另一侧受压。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "strain",
+      "name": {
+        "en": "Strain",
+        "zh": "应变"
+      },
+      "definition": {
+        "en": "Axial strain measures the change in length relative to the original length.",
+        "zh": "轴向应变描述长度相对原长的变化。"
+      },
+      "picture": 2,
+      "questions": [
+        {
+          "question": {
+            "en": "What unit does it have?",
+            "zh": "它的单位是什么？"
+          },
+          "answer": {
+            "en": "It is a ratio of two lengths, so it has no unit.",
+            "zh": "两段长度相除，单位相消。"
+          }
+        },
+        {
+          "question": {
+            "en": "What if a 100 mm bar stretches by 1 mm?",
+            "zh": "100 毫米长的杆伸长 1 毫米呢？"
+          },
+          "answer": {
+            "en": "Its average axial strain is one percent.",
+            "zh": "平均轴向应变为百分之一。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "elastic-modulus",
+      "name": {
+        "en": "Elastic modulus",
+        "zh": "弹性模量"
+      },
+      "definition": {
+        "en": "In linear tension it is the slope of the stress–strain curve.",
+        "zh": "单轴拉伸时，应力应变曲线线弹性阶段的斜率。"
+      },
+      "picture": 3,
+      "questions": [
+        {
+          "question": {
+            "en": "What does a steeper slope mean?",
+            "zh": "斜率越大意味着什么？"
+          },
+          "answer": {
+            "en": "The same stress causes less elastic strain.",
+            "zh": "同样应力下，弹性应变更小。"
+          }
+        },
+        {
+          "question": {
+            "en": "Does that mean higher strength?",
+            "zh": "强度也一定更高吗？"
+          },
+          "answer": {
+            "en": "No. The slope does not tell us when the material yields.",
+            "zh": "不一定。斜率不能告诉我们材料何时屈服。"
+          }
+        }
+      ],
+      "core": 5
+    },
+    {
+      "id": "yield-strength",
+      "name": {
+        "en": "Yield strength",
+        "zh": "屈服强度"
+      },
+      "definition": {
+        "en": "It marks the stress at which plastic deformation starts or reaches a specified amount.",
+        "zh": "材料开始出现塑性变形或达到规定塑性变形量时的应力。"
+      },
+      "picture": 3,
+      "questions": [
+        {
+          "question": {
+            "en": "What is plastic deformation?",
+            "zh": "什么是塑性变形？"
+          },
+          "answer": {
+            "en": "It remains after the load is removed.",
+            "zh": "卸载后仍然保留的变形。"
+          }
+        },
+        {
+          "question": {
+            "en": "Does a yielded bar always break?",
+            "zh": "杆件屈服就会断吗？"
+          },
+          "answer": {
+            "en": "No. A ductile bar can stretch further before fracture.",
+            "zh": "不一定。延性杆件断裂前还可以继续伸长。"
+          }
+        }
+      ],
+      "core": 6
+    },
+    {
+      "id": "principal-plane",
+      "name": {
+        "en": "Principal plane",
+        "zh": "主平面"
+      },
+      "definition": {
+        "en": "It is a plane through a point with zero shear stress.",
+        "zh": "通过某点且剪应力为零的截面。"
+      },
+      "picture": 4,
+      "questions": [
+        {
+          "question": {
+            "en": "What stress can act there?",
+            "zh": "上面可能有什么应力？"
+          },
+          "answer": {
+            "en": "Only normal stress can act there.",
+            "zh": "只可能有正应力。"
+          }
+        },
+        {
+          "question": {
+            "en": "What is it called on that plane?",
+            "zh": "该面上的正应力叫什么？"
+          },
+          "answer": {
+            "en": "It is a principal stress.",
+            "zh": "它叫主应力。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bearing-stress",
+      "name": {
+        "en": "Bearing stress",
+        "zh": "挤压应力"
+      },
+      "definition": {
+        "en": "It describes local compression where a pin presses on the hole wall.",
+        "zh": "销压在孔壁上时，接触处产生的局部压应力。"
+      },
+      "picture": 5,
+      "questions": [
+        {
+          "question": {
+            "en": "How do we find the projected area here?",
+            "zh": "这里的投影面积怎样求？"
+          },
+          "answer": {
+            "en": "Project the curved contact surface along the load direction. The rectangle has area equal to pin diameter times plate thickness.",
+            "zh": "把受压的半圆柱面沿载荷方向投影成矩形，面积等于销径乘板厚。"
+          }
+        },
+        {
+          "question": {
+            "en": "How does plate thickness matter?",
+            "zh": "板厚有什么影响？"
+          },
+          "answer": {
+            "en": "For the same force and pin diameter, a thicker plate lowers the nominal stress.",
+            "zh": "力和销径不变时，板越厚，名义挤压应力越低。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "second-moment",
+      "name": {
+        "en": "Second moment of area",
+        "zh": "截面惯性矩"
+      },
+      "definition": {
+        "en": "It measures how area is distributed about an axis. Distance is squared.",
+        "zh": "描述面积相对某轴的分布，面积微元按到轴距离的平方加权。"
+      },
+      "picture": 7,
+      "questions": [
+        {
+          "question": {
+            "en": "Why do flanges help?",
+            "zh": "翼缘为什么有效？"
+          },
+          "answer": {
+            "en": "They put material far from the neutral axis.",
+            "zh": "它们让材料分布在远离中性轴的位置。"
+          }
+        },
+        {
+          "question": {
+            "en": "What if we rotate the beam?",
+            "zh": "梁绕自身长轴转动后呢？"
+          },
+          "answer": {
+            "en": "The second moment about the bending axis can change.",
+            "zh": "相对弯曲轴的截面惯性矩可能改变。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "neutral-axis",
+      "name": {
+        "en": "Neutral axis",
+        "zh": "中性轴"
+      },
+      "definition": {
+        "en": "It is the line of zero longitudinal bending strain on a section.",
+        "zh": "梁横截面上纵向弯曲应变为零的线。"
+      },
+      "picture": 8,
+      "questions": [
+        {
+          "question": {
+            "en": "What happens across this line?",
+            "zh": "线两侧有什么不同？"
+          },
+          "answer": {
+            "en": "In pure bending, tension changes to compression.",
+            "zh": "纯弯曲时，一侧受拉，另一侧受压。"
+          }
+        },
+        {
+          "question": {
+            "en": "Where is bending stress greatest?",
+            "zh": "弯曲正应力在哪里最大？"
+          },
+          "answer": {
+            "en": "For a uniform elastic beam in simple bending, at the farthest fibres.",
+            "zh": "均质线弹性梁平面弯曲时，离中性轴最远处的弯曲正应力绝对值最大。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bending-stiffness",
+      "name": {
+        "en": "Bending stiffness",
+        "zh": "抗弯刚度"
+      },
+      "definition": {
+        "en": "It measures how strongly a beam resists a change in curvature.",
+        "zh": "衡量梁抵抗弯曲变形的能力。"
+      },
+      "picture": 9,
+      "questions": [
+        {
+          "question": {
+            "en": "What controls it?",
+            "zh": "由什么决定？"
+          },
+          "answer": {
+            "en": "It depends on the elastic modulus and the second moment of area.",
+            "zh": "取决于弹性模量和截面惯性矩。"
+          }
+        },
+        {
+          "question": {
+            "en": "Can two steel beams differ?",
+            "zh": "同种钢材的两根梁会不同吗？"
+          },
+          "answer": {
+            "en": "Yes. Their cross-sections may differ.",
+            "zh": "会。它们的截面形状或尺寸可能不同。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "equivalent-stress",
+      "name": {
+        "en": "Equivalent stress",
+        "zh": "等效应力"
+      },
+      "definition": {
+        "en": "It combines stress components into one value for a chosen strength criterion.",
+        "zh": "根据选定的强度理论，把多个应力分量换算为一个用于比较的量。"
+      },
+      "picture": 10,
+      "questions": [
+        {
+          "question": {
+            "en": "Why use a single value?",
+            "zh": "为什么换算成一个值？"
+          },
+          "answer": {
+            "en": "We can compare it with a measured strength.",
+            "zh": "这样可以与试验测得的强度比较。"
+          }
+        },
+        {
+          "question": {
+            "en": "Does one criterion fit every material?",
+            "zh": "同一种理论适合所有材料吗？"
+          },
+          "answer": {
+            "en": "No. The material and failure mode matter.",
+            "zh": "不适合。要考虑材料和失效形式。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bending-moment",
+      "name": {
+        "en": "Bending moment",
+        "zh": "弯矩"
+      },
+      "definition": {
+        "en": "It is the internal moment that bends a member.",
+        "zh": "使构件弯曲的内力矩。"
+      },
+      "picture": 11,
+      "questions": [
+        {
+          "question": {
+            "en": "How does it differ from torque?",
+            "zh": "它和扭矩有什么不同？"
+          },
+          "answer": {
+            "en": "It bends the shaft. Torque twists it about its axis.",
+            "zh": "弯矩使轴弯曲，扭矩使轴绕轴线扭转。"
+          }
+        },
+        {
+          "question": {
+            "en": "Can a gear cause both?",
+            "zh": "一个齿轮能同时引起两者吗？"
+          },
+          "answer": {
+            "en": "Yes. A tooth force can turn the shaft and load it sideways.",
+            "zh": "可以。轮齿上的力既能使轴转动，也能使轴受到横向载荷。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stress-concentration",
+      "name": {
+        "en": "Stress concentration",
+        "zh": "应力集中"
+      },
+      "definition": {
+        "en": "Stress rises locally near a hole, notch or sharp change in shape.",
+        "zh": "孔、缺口或形状突变处的局部应力升高。"
+      },
+      "picture": 12,
+      "questions": [
+        {
+          "question": {
+            "en": "Why does it matter under repeated loads?",
+            "zh": "反复加载时为什么值得注意？"
+          },
+          "answer": {
+            "en": "A small crack may start there.",
+            "zh": "这些位置可能萌生细小裂纹。"
+          }
+        },
+        {
+          "question": {
+            "en": "What can reduce the peak stress at a step?",
+            "zh": "怎样降低台阶处的峰值应力？"
+          },
+          "answer": {
+            "en": "A smooth fillet can reduce it.",
+            "zh": "用圆角平滑过渡可以降低峰值应力。"
+          }
+        }
+      ],
+      "core": 10
+    },
+    {
+      "id": "strain-energy",
+      "name": {
+        "en": "Strain energy",
+        "zh": "应变能"
+      },
+      "definition": {
+        "en": "Energy stored in a part as it deforms.",
+        "zh": "构件因变形而储存的能量。"
+      },
+      "picture": 13,
+      "questions": [
+        {
+          "question": {
+            "en": "Can we recover it?",
+            "zh": "能释放出来吗？"
+          },
+          "answer": {
+            "en": "Yes, for ideal elastic deformation.",
+            "zh": "理想弹性变形储存的能量可以释放。"
+          }
+        },
+        {
+          "question": {
+            "en": "What happens when a spring unloads?",
+            "zh": "弹簧卸载时呢？"
+          },
+          "answer": {
+            "en": "It can do work as it returns to its original shape.",
+            "zh": "弹簧恢复原形时可以对外做功。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "compatibility",
+      "name": {
+        "en": "Compatibility",
+        "zh": "变形协调"
+      },
+      "definition": {
+        "en": "Connected parts must move in a way that respects their joints and supports.",
+        "zh": "各部分的变形要符合连接和支承的约束。"
+      },
+      "picture": 14,
+      "questions": [
+        {
+          "question": {
+            "en": "Can a fixed end move?",
+            "zh": "固定端可以移动吗？"
+          },
+          "answer": {
+            "en": "An ideal fixed end has zero displacement and rotation.",
+            "zh": "理想固定端的位移和转角均为零。"
+          }
+        },
+        {
+          "question": {
+            "en": "Why does that help?",
+            "zh": "知道这些条件有什么用？"
+          },
+          "answer": {
+            "en": "They give extra equations for the support reactions.",
+            "zh": "它们提供求支座反力所需的补充方程。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "critical-load",
+      "name": {
+        "en": "Critical load",
+        "zh": "临界载荷"
+      },
+      "definition": {
+        "en": "It is the load at which a straight column can lose stability.",
+        "zh": "直杆可能失去原有稳定状态时的压力。"
+      },
+      "picture": 15,
+      "questions": [
+        {
+          "question": {
+            "en": "Does end support matter?",
+            "zh": "端部支承有影响吗？"
+          },
+          "answer": {
+            "en": "Yes. It changes the effective length for buckling.",
+            "zh": "有。端部约束改变屈曲的计算长度。"
+          }
+        },
+        {
+          "question": {
+            "en": "What if the effective length is halved?",
+            "zh": "计算长度减半呢？"
+          },
+          "answer": {
+            "en": "With the same bending stiffness, the Euler load is four times as large.",
+            "zh": "抗弯刚度不变时，欧拉临界载荷变为四倍。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "plastic-strain",
+      "name": {
+        "en": "Plastic strain",
+        "zh": "塑性应变"
+      },
+      "definition": {
+        "en": "Plastic strain is the permanent strain left when the stress returns to zero.",
+        "zh": "卸载至零应力后，材料仍保留的永久应变。"
+      },
+      "picture": 3,
+      "core": 5,
+      "localOnly": true,
+      "questions": [
+        {
+          "question": {
+            "en": "Which part of the strain can recover?",
+            "zh": "图中哪一段应变可以恢复？"
+          },
+          "answer": {
+            "en": "Follow the unloading line to zero stress. The drop in strain is the elastic strain that recovers.",
+            "zh": "沿卸载线回到零应力时减少的应变就是恢复的弹性应变。"
+          }
+        },
+        {
+          "question": {
+            "en": "The strain is 0.002 and 0.001 recovers. How much remains?",
+            "zh": "总应变为千分之二，恢复千分之一，还剩多少？"
+          },
+          "answer": {
+            "en": "The difference is 0.001. A bar that was one metre long stays one millimetre longer.",
+            "zh": "相减得到千分之一。原长一米的杆卸载后还长一毫米。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hookes-law",
+      "name": {
+        "en": "Hooke’s law",
+        "zh": "胡克定律"
+      },
+      "definition": {
+        "en": "For a linear elastic bar under axial load, normal stress equals the elastic modulus times axial strain.",
+        "zh": "在单轴线弹性范围内，正应力等于弹性模量乘以轴向应变。"
+      },
+      "picture": 2,
+      "core": 5,
+      "localOnly": true,
+      "questions": [
+        {
+          "question": {
+            "en": "At the same tensile stress, what if the modulus doubles?",
+            "zh": "同样的拉应力下，弹性模量加倍会怎样？"
+          },
+          "answer": {
+            "en": "The axial strain halves. We divide stress by the elastic modulus to get strain.",
+            "zh": "轴向应变减半。因为应变等于应力除以弹性模量。"
+          }
+        },
+        {
+          "question": {
+            "en": "If the strain halves, must the extension also halve?",
+            "zh": "应变减半，伸长量也一定减半吗？"
+          },
+          "answer": {
+            "en": "Only if the original length is the same. For uniform strain, multiply strain by the original length to get extension.",
+            "zh": "原长相同时才是这样。均匀应变下，伸长量等于应变乘原长。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shear-plane",
+      "name": {
+        "en": "Shear plane",
+        "zh": "剪切面"
+      },
+      "definition": {
+        "en": "The two sides tend to slide along this section. Here it is the round section of the pin between the plates.",
+        "zh": "连接件两侧有沿面相对滑动趋势的截面。图中是销在两板交界处的圆截面。"
+      },
+      "picture": 5,
+      "core": 7,
+      "localOnly": true,
+      "questions": [
+        {
+          "question": {
+            "en": "Why is this single shear?",
+            "zh": "为什么这里是单剪？"
+          },
+          "answer": {
+            "en": "Only one section of the pin carries the full shear force between the plates.",
+            "zh": "销只有一个截面传递两板之间的全部剪力。"
+          }
+        },
+        {
+          "question": {
+            "en": "What if two identical outer plates hold a central plate symmetrically?",
+            "zh": "中间板换成两侧对称夹持，会有什么不同？"
+          },
+          "answer": {
+            "en": "The pin has two shear planes. With equal load sharing, each plane carries half the force.",
+            "zh": "销有两个剪切面。理想均分时，每个面承担一半剪力。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "average-shear",
+      "name": {
+        "en": "Average shear stress",
+        "zh": "平均剪应力"
+      },
+      "definition": {
+        "en": "Divide the shear force by the area that carries it. The result is the average shear stress.",
+        "zh": "剪力除以承受它的剪切面面积，得到面上的平均剪应力。"
+      },
+      "picture": 5,
+      "core": 7,
+      "localOnly": true,
+      "questions": [
+        {
+          "question": {
+            "en": "Do we need plate thickness for this shear area?",
+            "zh": "图中计算面积要用板厚吗？"
+          },
+          "answer": {
+            "en": "The pin is in shear. Use its circular area, which is pi times the radius squared.",
+            "zh": "这里剪的是销。用销的圆截面积，也就是圆周率乘半径的平方。"
+          }
+        },
+        {
+          "question": {
+            "en": "Does the average give the stress at every point?",
+            "zh": "用平均值能知道每一点的应力吗？"
+          },
+          "answer": {
+            "en": "No. Stress can vary across the section. The average describes the section as a whole.",
+            "zh": "不能。截面上各点受力可以不同，平均值只描述整个面的受力水平。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shear-force",
+      "name": {
+        "zh": "剪力",
+        "en": "Shear force"
+      },
+      "definition": {
+        "zh": "剪力是截面内力中沿截面的分量。图中只画左段所受的力。",
+        "en": "Shear force is the part of the internal force parallel to the cut. The lower drawing shows the left part only."
+      },
+      "picture": 0,
+      "core": 1,
+      "localOnly": true,
+      "questions": [
+        {
+          "question": {
+            "zh": "同一切口的右段受力呢？",
+            "en": "What acts on the right part at the same cut?"
+          },
+          "answer": {
+            "zh": "两段在切口处受到的剪力大小相等、方向相反。",
+            "en": "The shear forces on the two sides are equal and opposite."
+          }
+        },
+        {
+          "question": {
+            "zh": "正好在集中载荷处怎么读图？",
+            "en": "How do we read the cut at the point load?"
+          },
+          "answer": {
+            "zh": "要区分载荷两侧。滑到 50 厘米时图中取载荷紧左侧，左段还不包含该载荷。",
+            "en": "Check the two sides separately. At 50 cm the drawing uses the cut just to the left, so the load is still outside the left part."
+          }
+        }
+      ]
+    },
+    {
+      "id": "external-work",
+      "name": {
+        "zh": "外力功",
+        "en": "Work done by a force"
+      },
+      "definition": {
+        "zh": "在图示缓慢拉伸中，力沿位移方向做功。力与位移曲线下的面积就是这部分功。",
+        "en": "Here the pull acts along the motion. The area under the force–displacement curve gives the work done by the pull."
+      },
+      "questions": [
+        {
+          "question": {
+            "zh": "为什么不能直接用末力乘总位移？",
+            "en": "Why not multiply the final force by the full displacement?"
+          },
+          "answer": {
+            "zh": "拉力从零开始，随位移线性增大。用末力会把三角形面积算成矩形面积。",
+            "en": "The pull rises linearly from zero. Using the final force gives a rectangle instead of the triangle."
+          }
+        },
+        {
+          "question": {
+            "zh": "末力为 100 牛，位移为 2 毫米，做了多少功？",
+            "en": "What if the final force is 100 N after 2 mm?"
+          },
+          "answer": {
+            "zh": "平均拉力是 50 牛。乘以 0.002 米，外力做功 0.1 焦耳。",
+            "en": "The average pull is 50 N. Multiply by 0.002 m to get 0.1 J."
+          }
+        }
+      ],
+      "picture": 13,
+      "localOnly": true
+    }
+  ],
+  "bridge": [
+    {
+      "term": 3,
+      "question": {
+        "en": "How far is the line of action from the axis?",
+        "zh": "作用线离轴心有多远？"
+      }
+    },
+    {
+      "term": 4,
+      "question": {
+        "en": "How does a tooth force turn the shaft?",
+        "zh": "齿面上的力怎样让轴转动？"
+      }
+    },
+    {
+      "term": 0,
+      "question": {
+        "en": "How do we apply torque to the shaft?",
+        "zh": "怎样给轴施加扭矩？"
+      }
+    },
+    {
+      "term": 1,
+      "question": {
+        "en": "Where is shear stress highest on a circular section?",
+        "zh": "圆轴截面上哪里剪应力最大？"
+      }
+    },
+    {
+      "term": 5,
+      "question": {
+        "en": "Why round the shoulder?",
+        "zh": "轴肩处为什么要留圆角？"
+      }
+    },
+    {
+      "term": 6,
+      "question": {
+        "en": "What diameter can safely carry the torque?",
+        "zh": "轴要多粗才能安全传递扭矩？"
+      }
+    }
+  ]
+}

@@ -1,0 +1,3502 @@
+{
+  "theory-of-machines-and-mechanisms": {
+    "part": "gears",
+    "topics": [
+      {
+        "id": "links",
+        "name": {
+          "zh": "构件与机架",
+          "en": "Links"
+        },
+        "core": 1,
+        "questions": [
+          {
+            "question": {
+              "zh": "图里哪一部分固定？",
+              "en": "Which part stays fixed?"
+            },
+            "answer": {
+              "zh": "底座是机架，其他构件相对它运动。",
+              "en": "The base is the frame. Other links move relative to it."
+            }
+          },
+          {
+            "question": {
+              "zh": "构件一定是一个零件吗？",
+              "en": "Is a link always one part?"
+            },
+            "answer": {
+              "zh": "不是。几个零件固定在一起也可作为一个构件。",
+              "en": "No. Several parts fixed together can act as one link."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样判断要不要拆成两个构件？",
+              "en": "When do we count two links?"
+            },
+            "answer": {
+              "zh": "若两部分之间存在需要研究的相对运动，就分开建模。",
+              "en": "Model them separately if their relative motion matters."
+            }
+          }
+        ],
+        "terms": [
+          "frame",
+          "pair"
+        ]
+      },
+      {
+        "id": "joints",
+        "name": {
+          "zh": "运动副",
+          "en": "Joints"
+        },
+        "core": 2,
+        "questions": [
+          {
+            "question": {
+              "zh": "销钉连接允许怎样的运动？",
+              "en": "What motion does a pin joint allow?"
+            },
+            "answer": {
+              "zh": "两构件绕销轴相对转动。",
+              "en": "The two links rotate relative to each other about the pin."
+            }
+          },
+          {
+            "question": {
+              "zh": "换成直线导轨呢？",
+              "en": "What does a straight guide allow?"
+            },
+            "answer": {
+              "zh": "理想移动副只允许沿导轨相对移动。",
+              "en": "An ideal sliding joint allows translation along the guide."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么不能只数运动副的数量？",
+              "en": "Why is counting joints alone insufficient?"
+            },
+            "answer": {
+              "zh": "不同运动副限制的运动不同，重复的限制也不能重复计数。",
+              "en": "Joint types restrict different motions. Some restrictions can repeat."
+            }
+          }
+        ],
+        "terms": [
+          "pair",
+          "dof"
+        ]
+      },
+      {
+        "id": "mobility",
+        "name": {
+          "zh": "自由度",
+          "en": "Mobility"
+        },
+        "core": 3,
+        "questions": [
+          {
+            "question": {
+              "zh": "图中滑块的位置由几个量确定？",
+              "en": "How many values locate this slider?"
+            },
+            "answer": {
+              "zh": "沿直线导轨的一个位置量就够了。",
+              "en": "One position along the straight guide is enough."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么不能再独立指定滑块的转角？",
+              "en": "Why can we not set its angle separately?"
+            },
+            "answer": {
+              "zh": "导轨已限制它的转动。",
+              "en": "The guide prevents rotation."
+            }
+          },
+          {
+            "question": {
+              "zh": "加一台电机就能增加自由度吗？",
+              "en": "Does another motor add mobility?"
+            },
+            "answer": {
+              "zh": "不能。机构几何约束不变时，独立运动数不变。",
+              "en": "No. The same geometric constraints leave the same mobility."
+            }
+          }
+        ],
+        "terms": [
+          "dof",
+          "pair"
+        ]
+      },
+      {
+        "id": "four-bar",
+        "name": {
+          "zh": "四杆机构",
+          "en": "Four-bar"
+        },
+        "core": 4,
+        "questions": [
+          {
+            "question": {
+              "zh": "四根杆里哪一根不动？",
+              "en": "Which of the four links stays still?"
+            },
+            "answer": {
+              "zh": "连接两个固定铰点的杆是机架。",
+              "en": "The link between the fixed pivots is the frame."
+            }
+          },
+          {
+            "question": {
+              "zh": "曲柄和摇杆有什么区别？",
+              "en": "How do a crank and a rocker differ?"
+            },
+            "answer": {
+              "zh": "曲柄可以整周转动，摇杆在两端位置之间摆动。",
+              "en": "A crank can turn fully. A rocker swings between limits."
+            }
+          },
+          {
+            "question": {
+              "zh": "换一根杆作机架会怎样？",
+              "en": "What if we fix a different link?"
+            },
+            "answer": {
+              "zh": "各杆相对机架的运动可能改变，需重新判断机构类型。",
+              "en": "Motion relative to the frame can change. Check the mechanism type again."
+            }
+          }
+        ],
+        "terms": [
+          "rocker",
+          "frame"
+        ]
+      },
+      {
+        "id": "dead-center",
+        "name": {
+          "zh": "死点位置",
+          "en": "Dead center"
+        },
+        "core": 5,
+        "questions": [
+          {
+            "question": {
+              "zh": "滑块向左推，何时无法起动曲柄？",
+              "en": "When can a push to the left fail to start the crank?"
+            },
+            "answer": {
+              "zh": "偏角为零时，曲柄和连杆在同一直线上。连杆力通过转轴，不能使静止的曲柄转动，这就是死点。",
+              "en": "At zero offset the crank and rod line up. The rod force passes through the crank axis, so it cannot start the crank. This is a dead centre."
+            }
+          },
+          {
+            "question": {
+              "zh": "偏离死点后为什么又能转动？",
+              "en": "Why can the crank turn away from dead centre?"
+            },
+            "answer": {
+              "zh": "转轴中心到连杆力作用线的垂直距离叫力臂。死点处力臂为零。偏离后力臂增大，连杆力就能产生力矩。",
+              "en": "The moment arm is the shortest distance from the pivot to the force line. It is zero at dead centre. Away from that point the force can turn the crank."
+            }
+          },
+          {
+            "question": {
+              "zh": "正在运行的机构怎么越过死点？",
+              "en": "How can a running mechanism pass this point?"
+            },
+            "answer": {
+              "zh": "飞轮储存的动能可以帮助曲柄继续转动。",
+              "en": "Energy stored in a spinning flywheel can keep the crank moving."
+            }
+          }
+        ],
+        "terms": [
+          "dead-point",
+          "stroke"
+        ]
+      },
+      {
+        "id": "slider-crank",
+        "name": {
+          "zh": "曲柄滑块",
+          "en": "Slider crank"
+        },
+        "core": 6,
+        "questions": [
+          {
+            "question": {
+              "zh": "曲柄逆时针转，滑块一直向左吗？",
+              "en": "Does the slider always move left as the crank turns counterclockwise?"
+            },
+            "answer": {
+              "zh": "导轨只允许水平运动。从右端起，前半圈滑块向左，后半圈向右。在两端换向的瞬间，滑块速度为零。",
+              "en": "The guide allows only horizontal motion. From the right end, the slider moves left for half a turn and right for the rest. Its speed is zero at each end."
+            }
+          },
+          {
+            "question": {
+              "zh": "两个换向点之间有多远？",
+              "en": "How far apart are the two turning points?"
+            },
+            "answer": {
+              "zh": "滑块两个极限位置的距离叫行程。图中导轨中心线经过曲柄转轴，行程等于两个曲柄半径，即 28 毫米。",
+              "en": "The distance between the end positions is the stroke. Here the slider axis passes through the crank centre. The stroke is twice the crank radius, or 28 mm."
+            }
+          },
+          {
+            "question": {
+              "zh": "半径不变，只加长连杆呢？",
+              "en": "What if we lengthen only the rod?"
+            },
+            "answer": {
+              "zh": "对心且曲柄能整转时，行程不变，位置随转角的变化会改变。",
+              "en": "For full rotation in line, the stroke stays the same. Position versus angle changes."
+            }
+          }
+        ],
+        "terms": [
+          "stroke",
+          "dead-point"
+        ]
+      },
+      {
+        "id": "cam",
+        "name": {
+          "zh": "凸轮机构",
+          "en": "Cam"
+        },
+        "core": 7,
+        "questions": [
+          {
+            "question": {
+              "zh": "凸轮转动时谁上下移动？",
+              "en": "What moves up and down as the cam turns?"
+            },
+            "answer": {
+              "zh": "从动件沿导轨升降。",
+              "en": "The follower moves along its guide."
+            }
+          },
+          {
+            "question": {
+              "zh": "如何让从动件暂时停住？",
+              "en": "How can it pause while the cam turns?"
+            },
+            "answer": {
+              "zh": "设计一段使从动件位移不变的轮廓。",
+              "en": "Use a profile segment that keeps its position constant."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么不能让速度突然跳变？",
+              "en": "Why avoid a sudden velocity change?"
+            },
+            "answer": {
+              "zh": "急剧加速会增大惯性载荷，引起冲击。",
+              "en": "Rapid acceleration increases inertial loads and can cause impact."
+            }
+          }
+        ],
+        "terms": [
+          "follower",
+          "pair",
+          "dwell"
+        ]
+      },
+      {
+        "id": "gear-mesh",
+        "name": {
+          "zh": "齿轮啮合",
+          "en": "Gear mesh"
+        },
+        "core": 8,
+        "questions": [
+          {
+            "question": {
+              "zh": "主动轮逆时针转，从动轮怎样转？",
+              "en": "The driver turns counterclockwise. Which way does the other gear turn?"
+            },
+            "answer": {
+              "zh": "两个外齿轮啮合，接触处的轮齿推动对方，从动轮顺时针转。",
+              "en": "The teeth of the two external gears push against each other. The driven gear turns clockwise."
+            },
+            "exampleSetting": 28
+          },
+          {
+            "question": {
+              "zh": "为什么 28 齿轮的转速只有 14 齿轮的一半？",
+              "en": "Why does the 28-tooth gear turn at half speed?"
+            },
+            "answer": {
+              "zh": "小轮有 14 齿。小轮转一圈，带动大轮走过 14 齿，正好是 28 齿的一半。",
+              "en": "The small gear has 14 teeth. One full turn moves the larger gear by 14 teeth. That is half of its 28 teeth."
+            },
+            "exampleSetting": 28
+          },
+          {
+            "question": {
+              "zh": "滚筒随 28 齿从动轮转动。不打滑时带速是多少？",
+              "en": "The roller turns with the 28-tooth gear. What is the belt speed without slip?"
+            },
+            "answer": {
+              "zh": "从动轮与滚筒每分钟转 480 圈，即每秒 8 圈。滚筒周长为 125 mm。不打滑时，带速为 1 m/s。",
+              "en": "The driven gear and roller turn at 480 rpm, or eight turns per second. The roller circumference is 125 mm. Without slip, the belt moves at 1 m/s."
+            },
+            "exampleSetting": 28
+          }
+        ],
+        "terms": [
+          "involute",
+          "pitch-speed"
+        ],
+        "follow": {
+          "course": "sensing-and-intelligent-testing-technology",
+          "topic": "principles",
+          "label": {
+            "zh": "用脉冲测转速",
+            "en": "Measure speed with pulses"
+          }
+        }
+      },
+      {
+        "id": "gear-trains",
+        "name": {
+          "zh": "轮系",
+          "en": "Gear trains"
+        },
+        "core": 9,
+        "questions": [
+          {
+            "question": {
+              "zh": "小轮的中心为什么也在移动？",
+              "en": "Why does the small gear’s centre move?"
+            },
+            "answer": {
+              "zh": "中心的大轮叫太阳轮，小轮叫行星轮。橙色行星架带着小轮的中心绕太阳轮公转。",
+              "en": "The big central gear is the sun. The small gear is the planet. The orange carrier moves the planet’s centre around the sun."
+            }
+          },
+          {
+            "question": {
+              "zh": "行星轮公转时，自转能为零吗？",
+              "en": "Can the planet orbit without spinning?"
+            },
+            "answer": {
+              "zh": "能。把行星架调到每分钟 40 转。相对行星架，小轮每分钟反向转 40 圈。两者抵消，所以从机架看，轮上的标记始终朝同一方向。",
+              "en": "Yes. Set the carrier to 40 rpm. The planet turns back at 40 rpm relative to the carrier. These cancel. From the fixed frame its mark keeps pointing the same way."
+            }
+          },
+          {
+            "question": {
+              "zh": "把行星架固定后呢？",
+              "en": "What changes when the carrier is locked?"
+            },
+            "answer": {
+              "zh": "把行星架调到零，两轮的轴线就都固定了。24 齿太阳轮顺时针转一圈，12 齿行星轮逆时针转两圈。",
+              "en": "Set the carrier to zero. Both axes stay fixed. One clockwise turn of the 24-tooth sun gives two counterclockwise turns of the 12-tooth planet."
+            }
+          }
+        ],
+        "terms": [
+          "carrier",
+          "pitch-speed"
+        ]
+      },
+      {
+        "id": "analysis",
+        "name": {
+          "zh": "机构与设计",
+          "en": "Design checks"
+        },
+        "core": 10,
+        "questions": [
+          {
+            "question": {
+              "zh": "只看连杆轨迹能回答什么？",
+              "en": "What can a link path tell us?"
+            },
+            "answer": {
+              "zh": "能检查运动范围和是否到达目标位置。",
+              "en": "It shows the motion range and whether the target is reached."
+            }
+          },
+          {
+            "question": {
+              "zh": "满足轨迹就能确定轴径吗？",
+              "en": "Does the path determine shaft diameter?"
+            },
+            "answer": {
+              "zh": "不能，还需知道轴上的力与转矩。",
+              "en": "No. We also need forces and torque on the shaft."
+            }
+          },
+          {
+            "question": {
+              "zh": "载荷已知后检查什么？",
+              "en": "What do we check with those loads?"
+            },
+            "answer": {
+              "zh": "检查强度、变形和反复受载时的疲劳。",
+              "en": "Check strength, deflection and fatigue under repeated loads."
+            }
+          }
+        ],
+        "terms": [
+          "trajectory",
+          "dof"
+        ]
+      }
+    ],
+    "terms": [
+      {
+        "id": "frame",
+        "name": {
+          "zh": "机架",
+          "en": "Frame"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "选作运动参考的固定构件。",
+          "en": "The link used as a fixed reference."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "机架一定固定在地面上吗？",
+              "en": "Must it be fixed to the ground?"
+            },
+            "answer": {
+              "zh": "不一定，可以把车身作为参考。",
+              "en": "No. A vehicle body can be the reference."
+            }
+          },
+          {
+            "question": {
+              "zh": "此时车轮相对谁转动？",
+              "en": "What does the wheel turn relative to?"
+            },
+            "answer": {
+              "zh": "相对车身转动，即使车身也在前进。",
+              "en": "It turns relative to the body even as the vehicle moves."
+            }
+          }
+        ]
+      },
+      {
+        "id": "pair",
+        "name": {
+          "zh": "运动副",
+          "en": "Kinematic pair"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "直接接触并限制相对运动的两个构件形成的连接。",
+          "en": "A connection between two links in contact that limits relative motion."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "转动副限制什么？",
+              "en": "What does a planar pin joint prevent?"
+            },
+            "answer": {
+              "zh": "它限制两个方向的相对平移。",
+              "en": "It prevents relative translation in both directions."
+            }
+          },
+          {
+            "question": {
+              "zh": "还剩多少独立运动？",
+              "en": "How many independent motions remain?"
+            },
+            "answer": {
+              "zh": "一个，即绕销轴的相对转动。",
+              "en": "One, rotation about the pin."
+            }
+          }
+        ]
+      },
+      {
+        "id": "dof",
+        "name": {
+          "zh": "自由度",
+          "en": "Degree of freedom"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "确定机构构型所需的一个独立坐标。",
+          "en": "One independent coordinate needed to specify a configuration."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "坐标只能是长度吗？",
+              "en": "Must it be a length?"
+            },
+            "answer": {
+              "zh": "也可以是曲柄转角。",
+              "en": "It can also be a crank angle."
+            }
+          },
+          {
+            "question": {
+              "zh": "长度随角度唯一变化时呢？",
+              "en": "What if that length depends on the angle?"
+            },
+            "answer": {
+              "zh": "它是从属量，不再额外计数。",
+              "en": "It is dependent and adds no extra degree of freedom."
+            }
+          }
+        ]
+      },
+      {
+        "id": "rocker",
+        "name": {
+          "zh": "摇杆",
+          "en": "Rocker"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "相对机架只能在一定角度内摆动的连架杆。",
+          "en": "A link pivoted to the frame that swings over a limited angle."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "雨刷臂像什么构件？",
+              "en": "What does a wiper arm act like?"
+            },
+            "answer": {
+              "zh": "它往复摆动，像摇杆。",
+              "en": "It swings back and forth like a rocker."
+            }
+          },
+          {
+            "question": {
+              "zh": "它在端点如何换向？",
+              "en": "How does it reverse at an end?"
+            },
+            "answer": {
+              "zh": "平滑运动时角速度先降到零再反向。",
+              "en": "In smooth motion its angular velocity reaches zero and reverses."
+            }
+          }
+        ]
+      },
+      {
+        "id": "dead-point",
+        "name": {
+          "zh": "死点",
+          "en": "Dead center"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "给定驱动方式下，输入力对输出转轴的力矩为零的位置。",
+          "en": "A position where the input force produces no moment about the output pivot."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "它和驱动方向有关吗？",
+              "en": "Does it depend on which link drives?"
+            },
+            "answer": {
+              "zh": "有关。这里讨论滑块驱动曲柄。",
+              "en": "Yes. Here the slider drives the crank."
+            }
+          },
+          {
+            "question": {
+              "zh": "反过来由曲柄驱动呢？",
+              "en": "What if the crank drives instead?"
+            },
+            "answer": {
+              "zh": "曲柄可以转过该位置，滑块到达行程端点。",
+              "en": "The crank can pass through while the slider reaches a stroke end."
+            }
+          }
+        ]
+      },
+      {
+        "id": "stroke",
+        "name": {
+          "zh": "行程",
+          "en": "Stroke"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "滑块两个极限位置之间的距离。",
+          "en": "The distance between the two end positions."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "图中曲柄半径为十四毫米，行程多长？",
+              "en": "What is the stroke for this 14 mm crank?"
+            },
+            "answer": {
+              "zh": "对心时为二十八毫米。",
+              "en": "It is 28 mm for this in-line slider."
+            }
+          },
+          {
+            "question": {
+              "zh": "曲柄转一整圈，滑块总路程呢？",
+              "en": "How far does it travel in a full turn?"
+            },
+            "answer": {
+              "zh": "往返各走一次行程，共五十六毫米。",
+              "en": "It travels two strokes, or 56 mm."
+            }
+          }
+        ]
+      },
+      {
+        "id": "follower",
+        "name": {
+          "zh": "从动件",
+          "en": "Follower"
+        },
+        "core": 7,
+        "definition": {
+          "zh": "由凸轮轮廓驱动的构件。",
+          "en": "A link moved by the cam profile."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "如何保持轮廓接触？",
+              "en": "How can contact be maintained?"
+            },
+            "answer": {
+              "zh": "一种方法是用弹簧压紧从动件。",
+              "en": "A spring can press the follower against the cam."
+            }
+          },
+          {
+            "question": {
+              "zh": "高速下为什么可能脱离？",
+              "en": "Why might it separate at high speed?"
+            },
+            "answer": {
+              "zh": "弹簧力可能不足以让它跟随轮廓回落。",
+              "en": "The spring may not pull it back fast enough."
+            }
+          }
+        ]
+      },
+      {
+        "id": "involute",
+        "name": {
+          "zh": "渐开线",
+          "en": "Involute"
+        },
+        "core": 8,
+        "definition": {
+          "zh": "绷紧的线从圆上展开时，线端描出的曲线。",
+          "en": "The curve traced by the end of a taut string unwinding from a circle."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "这个圆叫什么？",
+              "en": "What is that circle called?"
+            },
+            "answer": {
+              "zh": "它是生成渐开线的基圆。",
+              "en": "It is the base circle."
+            }
+          },
+          {
+            "question": {
+              "zh": "展开的直线段与基圆有什么关系？",
+              "en": "How does the string meet the base circle?"
+            },
+            "answer": {
+              "zh": "它与基圆相切，也是渐开线在该点的法线。",
+              "en": "It is tangent to the base circle and normal to the involute."
+            }
+          }
+        ]
+      },
+      {
+        "id": "carrier",
+        "name": {
+          "zh": "行星架",
+          "en": "Planet carrier"
+        },
+        "core": 9,
+        "definition": {
+          "zh": "支承行星轮轴的构件。",
+          "en": "A link that supports the planet shafts."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "行星轮有哪两种运动？",
+              "en": "What two motions can a planet have?"
+            },
+            "answer": {
+              "zh": "绕自身轴线自转，随行星架绕中心轴公转。",
+              "en": "It spins on its axis and travels around the central axis."
+            }
+          },
+          {
+            "question": {
+              "zh": "看相对运动时可选谁作参考？",
+              "en": "Which reference helps us study relative motion?"
+            },
+            "answer": {
+              "zh": "选行星架，此时行星轮中心相对它固定。",
+              "en": "Use the carrier. The planet center is fixed in that frame."
+            }
+          }
+        ]
+      },
+      {
+        "id": "trajectory",
+        "name": {
+          "zh": "轨迹",
+          "en": "Trajectory"
+        },
+        "core": 10,
+        "definition": {
+          "zh": "运动点依次经过的位置形成的路径。",
+          "en": "The path of a moving point."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "相同轨迹意味着相同速度吗？",
+              "en": "Does the same path mean the same speed?"
+            },
+            "answer": {
+              "zh": "不一定，经过各位置的时刻可能不同。",
+              "en": "No. The point may reach each position at a different time."
+            }
+          },
+          {
+            "question": {
+              "zh": "为何时间也影响设计？",
+              "en": "Why does timing affect design?"
+            },
+            "answer": {
+              "zh": "加速度可能改变，从而改变所需的驱动力。",
+              "en": "Acceleration can change, so the required driving force can change."
+            }
+          }
+        ]
+      },
+      {
+        "id": "pitch-speed",
+        "name": {
+          "zh": "节圆线速度",
+          "en": "Pitch speed"
+        },
+        "definition": {
+          "zh": "节圆是用来描述两轮滚动关系的假想圆。节圆线速度是圆周上点的切向速度大小。",
+          "en": "The pitch circles are imaginary circles that roll together. Pitch speed is the speed of a point on a pitch circle."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "两轮的节圆线速度有什么关系？",
+              "en": "How do the two pitch speeds compare?"
+            },
+            "answer": {
+              "zh": "在节点处，两节圆纯滚动，线速度相同。",
+              "en": "At the pitch point the circles roll without slipping. Their speeds there are equal."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么大轮反而转得慢？",
+              "en": "Why does the larger gear turn more slowly?"
+            },
+            "answer": {
+              "zh": "线速度等于角速度大小乘半径。半径越大，达到相同线速度所需的角速度越小。",
+              "en": "Speed is angular speed times radius. A larger radius needs a lower angular speed for the same pitch speed."
+            }
+          }
+        ],
+        "core": 8
+      },
+      {
+        "id": "dwell",
+        "name": {
+          "zh": "停歇",
+          "en": "Dwell"
+        },
+        "definition": {
+          "zh": "凸轮转过一段角度，从动件的位置保持不变，这段过程叫停歇。",
+          "en": "During a dwell, the cam turns through an angle while the follower stays in place."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "停歇时，哪个零件的速度为零？",
+              "en": "Which part has zero speed during a dwell?"
+            },
+            "answer": {
+              "zh": "图中直线运动的从动件暂时静止，凸轮仍在转动。",
+              "en": "The sliding follower is at rest. The cam is still turning."
+            }
+          },
+          {
+            "question": {
+              "zh": "停歇角不变，凸轮匀速转动的转速加倍，会怎样？",
+              "en": "What if the cam runs twice as fast through the same dwell angle?"
+            },
+            "answer": {
+              "zh": "转过相同角度只需要一半时间，所以停歇时间减半。",
+              "en": "It takes half the time to turn through that angle. The dwell time is halved."
+            }
+          }
+        ],
+        "core": 7
+      }
+    ],
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ]
+    ]
+  },
+  "fundamentals-of-electrical-engineering": {
+    "part": "motor",
+    "topics": [
+      {
+        "id": "circuit",
+        "name": {
+          "zh": "电压与电流",
+          "en": "Circuits"
+        },
+        "core": 1,
+        "questions": [
+          {
+            "question": {
+              "zh": "导线上的箭头表示什么？",
+              "en": "What does the arrow show?"
+            },
+            "answer": {
+              "zh": "表示约定的电流方向。电流是单位时间通过截面的电荷量。",
+              "en": "It shows conventional current. Current is charge passing a section per second."
+            }
+          },
+          {
+            "question": {
+              "zh": "什么推动电流？",
+              "en": "What drives current?"
+            },
+            "answer": {
+              "zh": "电源提供电压，即两点间的电势差。电阻阻碍电流。",
+              "en": "The source supplies voltage, a difference in electric potential. Resistance limits current."
+            }
+          },
+          {
+            "question": {
+              "zh": "断开开关会怎样？",
+              "en": "What if the switch opens?"
+            },
+            "answer": {
+              "zh": "稳定后电流为零，但开关两端仍可有电压。",
+              "en": "Current stops after the transient. Voltage can remain across the switch."
+            }
+          }
+        ],
+        "terms": [
+          "voltage",
+          "resistance"
+        ]
+      },
+      {
+        "id": "ohm",
+        "name": {
+          "zh": "欧姆定律",
+          "en": "Ohm’s law"
+        },
+        "core": 2,
+        "questions": [
+          {
+            "question": {
+              "zh": "电压不变，电阻增大时电流如何变化？",
+              "en": "What happens if resistance rises at fixed voltage?"
+            },
+            "answer": {
+              "zh": "电流减小。欧姆电阻的电流等于电压除以电阻。",
+              "en": "Current falls. For an ohmic resistor, divide voltage by resistance."
+            }
+          },
+          {
+            "question": {
+              "zh": "电流减半需要怎么调？",
+              "en": "How can we halve the current?"
+            },
+            "answer": {
+              "zh": "保持电压不变，把电阻调到两倍。",
+              "en": "Double the resistance at the same voltage."
+            }
+          },
+          {
+            "question": {
+              "zh": "灯丝能一直用同一个电阻值吗？",
+              "en": "Can we use one resistance for a hot and a cold filament?"
+            },
+            "answer": {
+              "zh": "不能。金属灯丝升温时电阻通常增大。",
+              "en": "No. A metal filament usually has higher resistance when hot."
+            }
+          }
+        ],
+        "terms": [
+          "resistance",
+          "voltage"
+        ]
+      },
+      {
+        "id": "branches",
+        "name": {
+          "zh": "串联与并联",
+          "en": "Branches"
+        },
+        "core": 3,
+        "questions": [
+          {
+            "question": {
+              "zh": "两条支路共用什么？",
+              "en": "What do the branches share?"
+            },
+            "answer": {
+              "zh": "并联支路接在相同两点间，因此电压相同。",
+              "en": "Parallel branches share two nodes and have the same voltage."
+            }
+          },
+          {
+            "question": {
+              "zh": "串联有何不同？",
+              "en": "How is a series connection different?"
+            },
+            "answer": {
+              "zh": "串联没有分支，各元件通过相同电流。",
+              "en": "There is no branch. The same current flows through each part."
+            }
+          },
+          {
+            "question": {
+              "zh": "一盏灯断路，另一盏还能亮吗？",
+              "en": "If one lamp fails open, can the other stay on?"
+            },
+            "answer": {
+              "zh": "并联且电源正常时可以。串联时整条回路断开。",
+              "en": "Yes in parallel with a working supply. A series circuit would open."
+            }
+          }
+        ],
+        "terms": [
+          "branch",
+          "node"
+        ]
+      },
+      {
+        "id": "kirchhoff",
+        "name": {
+          "zh": "节点与回路",
+          "en": "Circuit laws"
+        },
+        "core": 4,
+        "questions": [
+          {
+            "question": {
+              "zh": "流入节点的电流去了哪里？",
+              "en": "Where does incoming current go?"
+            },
+            "answer": {
+              "zh": "在集总电路中，流入节点的电流之和等于流出之和。",
+              "en": "In a lumped circuit, total current in equals total current out."
+            }
+          },
+          {
+            "question": {
+              "zh": "环绕闭合回路时电压如何相加？",
+              "en": "How do voltages add around a loop?"
+            },
+            "answer": {
+              "zh": "沿同一方向计正负，电压升高量和降低量相抵。",
+              "en": "Follow one direction. Voltage rises balance drops."
+            }
+          },
+          {
+            "question": {
+              "zh": "算出负电流意味着什么？",
+              "en": "What does negative current mean?"
+            },
+            "answer": {
+              "zh": "实际电流方向与假设的箭头相反。",
+              "en": "Actual current goes against the chosen arrow."
+            }
+          }
+        ],
+        "terms": [
+          "node",
+          "branch"
+        ]
+      },
+      {
+        "id": "storage",
+        "name": {
+          "zh": "电容与电感",
+          "en": "Storage"
+        },
+        "core": 5,
+        "questions": [
+          {
+            "question": {
+              "zh": "极板和线圈分别如何储能？",
+              "en": "Where do plates and coils store energy?"
+            },
+            "answer": {
+              "zh": "电容器靠电场储能，电感器靠磁场储能。",
+              "en": "A capacitor stores energy in an electric field. An inductor uses a magnetic field."
+            }
+          },
+          {
+            "question": {
+              "zh": "哪些量不能突然改变？",
+              "en": "Which quantities stay continuous?"
+            },
+            "answer": {
+              "zh": "电流有限时电容电压不能突变，电压有限时电感电流不能突变。",
+              "en": "With finite current, capacitor voltage cannot jump. With finite voltage, inductor current cannot jump."
+            }
+          },
+          {
+            "question": {
+              "zh": "直流稳态下可如何简化？",
+              "en": "How do we model steady DC?"
+            },
+            "answer": {
+              "zh": "理想电容相当于开路，理想电感相当于短路。",
+              "en": "An ideal capacitor acts as an open circuit. An ideal inductor acts as a short circuit."
+            }
+          }
+        ],
+        "terms": [
+          "capacitor",
+          "inductor"
+        ]
+      },
+      {
+        "id": "ac",
+        "name": {
+          "zh": "交直流",
+          "en": "AC and DC"
+        },
+        "core": 6,
+        "questions": [
+          {
+            "question": {
+              "zh": "哪条线代表交流电流？",
+              "en": "Which line shows alternating current?"
+            },
+            "answer": {
+              "zh": "周期性换向的曲线代表交流。直流的方向不变。",
+              "en": "The curve that reverses direction periodically is AC. DC keeps one direction."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样看出周期？",
+              "en": "How do we find the period?"
+            },
+            "answer": {
+              "zh": "取相邻两个同向过零点的时间间隔。",
+              "en": "Measure the time between successive zero crossings in the same direction for this sine wave."
+            }
+          },
+          {
+            "question": {
+              "zh": "周期减半会怎样？",
+              "en": "What if the period halves?"
+            },
+            "answer": {
+              "zh": "频率是周期的倒数，因此变为两倍。",
+              "en": "Frequency is one divided by period, so it doubles."
+            }
+          }
+        ],
+        "terms": [
+          "frequency",
+          "phase"
+        ]
+      },
+      {
+        "id": "energy",
+        "name": {
+          "zh": "功率与电能",
+          "en": "Power"
+        },
+        "core": 7,
+        "questions": [
+          {
+            "question": {
+              "zh": "恒功率图中的面积表示什么？",
+              "en": "What does area under constant power show?"
+            },
+            "answer": {
+              "zh": "电能等于功率乘时间。",
+              "en": "Energy is power times time."
+            }
+          },
+          {
+            "question": {
+              "zh": "直流功率怎样求？",
+              "en": "How do we find DC power?"
+            },
+            "answer": {
+              "zh": "负载吸收的功率等于端电压乘流入正端的电流。",
+              "en": "Multiply voltage by current entering the positive terminal."
+            }
+          },
+          {
+            "question": {
+              "zh": "电机输入功率全用来输送吗？",
+              "en": "Does all motor input power move the belt?"
+            },
+            "answer": {
+              "zh": "不会，绕组发热和摩擦会消耗一部分。",
+              "en": "No. Winding heat and friction take some power."
+            }
+          }
+        ],
+        "terms": [
+          "power",
+          "voltage"
+        ]
+      },
+      {
+        "id": "induction",
+        "name": {
+          "zh": "电磁感应",
+          "en": "Induction"
+        },
+        "core": 8,
+        "questions": [
+          {
+            "question": {
+              "zh": "磁铁靠近线圈时为何出现电压？",
+              "en": "Why does a moving magnet produce voltage here?"
+            },
+            "answer": {
+              "zh": "穿过线圈的磁通发生变化，产生感应电动势。",
+              "en": "Magnetic flux through the coil changes and induces a voltage."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样增强感应电压？",
+              "en": "How can we increase the voltage?"
+            },
+            "answer": {
+              "zh": "使同样的磁通变化在更短时间内完成。",
+              "en": "Make the same flux change in less time."
+            }
+          },
+          {
+            "question": {
+              "zh": "磁铁改为远离呢？",
+              "en": "What if the magnet moves away?"
+            },
+            "answer": {
+              "zh": "磁通变化方向反转，感应电压极性也反转。",
+              "en": "The flux change reverses, so voltage polarity reverses."
+            }
+          }
+        ],
+        "terms": [
+          "flux",
+          "turns"
+        ]
+      },
+      {
+        "id": "transformer",
+        "name": {
+          "zh": "变压器",
+          "en": "Transformer"
+        },
+        "core": 9,
+        "questions": [
+          {
+            "question": {
+              "zh": "副边匝数增加时电压怎样变化？",
+              "en": "What happens with more secondary turns?"
+            },
+            "answer": {
+              "zh": "理想变压器原边电压和匝数不变时，副边电压与副边匝数成正比。",
+              "en": "For an ideal transformer with fixed primary turns and voltage, secondary voltage rises in proportion to turns."
+            }
+          },
+          {
+            "question": {
+              "zh": "电能如何跨过两个绕组？",
+              "en": "How does energy pass between windings?"
+            },
+            "answer": {
+              "zh": "原边交流建立交变磁通，在副边感应电压。",
+              "en": "AC on the primary creates changing flux. It induces secondary voltage."
+            }
+          },
+          {
+            "question": {
+              "zh": "理想变压器升压后能同时增大电流吗？",
+              "en": "Can an ideal transformer step up both voltage and current?"
+            },
+            "answer": {
+              "zh": "不能。相同功率和功率因数下，电压越高电流越小。",
+              "en": "No. At the same power and power factor, higher voltage means less current."
+            }
+          }
+        ],
+        "terms": [
+          "turns",
+          "flux"
+        ]
+      },
+      {
+        "id": "phases",
+        "name": {
+          "zh": "三相交流",
+          "en": "Three phases"
+        },
+        "core": 10,
+        "questions": [
+          {
+            "question": {
+              "zh": "三条曲线为什么错开？",
+              "en": "Why are the waves shifted?"
+            },
+            "answer": {
+              "zh": "对称三相电压频率和幅值相同，相位依次相差一百二十度。",
+              "en": "Balanced three-phase voltages have equal frequency and amplitude. They are 120 degrees apart."
+            }
+          },
+          {
+            "question": {
+              "zh": "这种错开对电机有什么用？",
+              "en": "How does this help a motor?"
+            },
+            "answer": {
+              "zh": "空间错开的三相绕组通入对称三相电流可产生旋转磁场。",
+              "en": "Balanced currents in spaced windings produce a rotating magnetic field."
+            }
+          },
+          {
+            "question": {
+              "zh": "相序反转呢？",
+              "en": "What if phase order reverses?"
+            },
+            "answer": {
+              "zh": "磁场旋转方向反转。",
+              "en": "The field turns in the opposite direction."
+            }
+          }
+        ],
+        "terms": [
+          "phase",
+          "frequency"
+        ]
+      },
+      {
+        "id": "motor",
+        "name": {
+          "zh": "电动机",
+          "en": "Motor"
+        },
+        "core": 11,
+        "questions": [
+          {
+            "question": {
+              "zh": "图中的两种转速分别属于谁？",
+              "en": "What do the two speeds represent?"
+            },
+            "answer": {
+              "zh": "一条表示旋转磁场的同步转速，另一条表示转子转速。转子带动输出轴。",
+              "en": "One is the speed of the rotating magnetic field. The other is the speed of the rotor that drives the shaft."
+            },
+            "exampleSetting": 4
+          },
+          {
+            "question": {
+              "zh": "转差率为 4% 时，转子每分钟转几圈？",
+              "en": "At 4% slip, how fast does the rotor turn?"
+            },
+            "answer": {
+              "zh": "转差率是磁场与转子的转速差除以同步转速。同步转速为每分钟 1,000 转，4% 对应每分钟相差 40 转，转子每分钟转 960 转。",
+              "en": "Slip is the speed difference divided by synchronous speed. Here 4% of 1,000 rpm is 40 rpm. The rotor turns at 960 rpm."
+            },
+            "exampleSetting": 4
+          },
+          {
+            "question": {
+              "zh": "转子追上旋转磁场后还能持续带动负载吗？",
+              "en": "Can the induction motor keep driving a load at synchronous speed?"
+            },
+            "answer": {
+              "zh": "不能。同步时转差率为零。稳态下，转子与旋转磁场没有相对运动，转子中没有感应电流，也就没有感应转矩。",
+              "en": "No. At synchronous speed, slip is zero. The rotating field no longer moves relative to the rotor. In steady operation there is no induced rotor current and no induction torque."
+            },
+            "exampleSetting": 0
+          }
+        ],
+        "terms": [
+          "slip",
+          "phase",
+          "synchronous-speed"
+        ],
+        "follow": {
+          "course": "theory-of-machines-and-mechanisms",
+          "topic": "gear-mesh",
+          "label": {
+            "zh": "看齿轮怎样减速",
+            "en": "Check the gear speed"
+          }
+        }
+      },
+      {
+        "id": "relay",
+        "name": {
+          "zh": "继电器",
+          "en": "Relay"
+        },
+        "core": 12,
+        "questions": [
+          {
+            "question": {
+              "zh": "线圈如何控制另一个回路？",
+              "en": "How does a coil control another circuit?"
+            },
+            "answer": {
+              "zh": "电磁继电器的线圈通电产生吸力，带动触点动作。",
+              "en": "The energised coil attracts an armature and moves the contacts."
+            }
+          },
+          {
+            "question": {
+              "zh": "图中常开触点何时闭合？",
+              "en": "When does the normally open contact close?"
+            },
+            "answer": {
+              "zh": "线圈励磁足以吸合衔铁时闭合。",
+              "en": "It closes when the coil pulls the armature in."
+            }
+          },
+          {
+            "question": {
+              "zh": "线圈失电后呢？",
+              "en": "What if the coil loses power?"
+            },
+            "answer": {
+              "zh": "普通非保持型继电器靠弹簧复位，常开触点重新断开。",
+              "en": "In a non-latching relay a spring returns the contact to open."
+            }
+          }
+        ],
+        "terms": [
+          "contact",
+          "branch"
+        ]
+      }
+    ],
+    "terms": [
+      {
+        "id": "voltage",
+        "name": {
+          "zh": "电压",
+          "en": "Voltage"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "两点间每单位电荷的电势能差。",
+          "en": "The difference in potential energy per unit charge."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "用什么测量？",
+              "en": "How do we measure it?"
+            },
+            "answer": {
+              "zh": "用电压表并联在两点间。",
+              "en": "Connect a voltmeter across the two points."
+            }
+          },
+          {
+            "question": {
+              "zh": "为何内阻要大？",
+              "en": "Why use high internal resistance?"
+            },
+            "answer": {
+              "zh": "减少仪表分流对电路的影响。",
+              "en": "It draws less current and disturbs the circuit less."
+            }
+          }
+        ]
+      },
+      {
+        "id": "resistance",
+        "name": {
+          "zh": "电阻",
+          "en": "Resistance"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "电阻表示导电时对电流的阻碍，单位是欧姆。",
+          "en": "Resistance limits current and is measured in ohms."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "一欧姆表示什么？",
+              "en": "What does one ohm mean?"
+            },
+            "answer": {
+              "zh": "一伏电压下通过一安电流。",
+              "en": "One volt produces one ampere."
+            }
+          },
+          {
+            "question": {
+              "zh": "相同材料和截面下，导线加长呢？",
+              "en": "What if we use a longer wire of the same material and area?"
+            },
+            "answer": {
+              "zh": "温度相同的均匀导线越长，电阻越大。",
+              "en": "At the same temperature, a longer uniform wire has more resistance."
+            }
+          }
+        ]
+      },
+      {
+        "id": "branch",
+        "name": {
+          "zh": "支路",
+          "en": "Branch"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "连接两个节点的一段电流路径。",
+          "en": "A current path between two nodes."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "电流一定平分吗？",
+              "en": "Does current split equally?"
+            },
+            "answer": {
+              "zh": "不一定，并联电阻越小，支路电流越大。",
+              "en": "No. A smaller parallel resistance takes more current."
+            }
+          },
+          {
+            "question": {
+              "zh": "再并一只电阻呢？",
+              "en": "What if we add another parallel resistor?"
+            },
+            "answer": {
+              "zh": "理想恒压源提供的总电流增大。",
+              "en": "Total current from an ideal voltage source rises."
+            }
+          }
+        ]
+      },
+      {
+        "id": "node",
+        "name": {
+          "zh": "节点",
+          "en": "Node"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "由理想导线连在一起、具有相同电势的连接点。",
+          "en": "A connection at one potential, joined by ideal wire."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "两点间有电阻还是同一节点吗？",
+              "en": "Does a resistor join two points into one node?"
+            },
+            "answer": {
+              "zh": "不会，电阻两端可以有电压差。",
+              "en": "No. There may be a voltage across it."
+            }
+          },
+          {
+            "question": {
+              "zh": "两端电势恰好相同呢？",
+              "en": "What if the potentials happen to match?"
+            },
+            "answer": {
+              "zh": "此时有限的正电阻中电流为零，但节点仍可不同。",
+              "en": "A finite positive resistor then carries no current. The nodes can still be distinct."
+            }
+          }
+        ]
+      },
+      {
+        "id": "capacitor",
+        "name": {
+          "zh": "电容器",
+          "en": "Capacitor"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "用绝缘层分开导体来储存电荷的元件。",
+          "en": "A device that stores charge on conductors separated by insulation."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "电容值表示什么？",
+              "en": "What does capacitance measure?"
+            },
+            "answer": {
+              "zh": "线性电容器每伏电压对应的极板电荷量。",
+              "en": "Charge on one plate per volt for a linear capacitor."
+            }
+          },
+          {
+            "question": {
+              "zh": "同一电流下，电容更大呢？",
+              "en": "What if capacitance is larger at the same current?"
+            },
+            "answer": {
+              "zh": "电压变化更慢。",
+              "en": "Voltage changes more slowly."
+            }
+          }
+        ]
+      },
+      {
+        "id": "frequency",
+        "name": {
+          "zh": "频率",
+          "en": "Frequency"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "每秒完成的周期数，单位是赫兹。",
+          "en": "Cycles per second, measured in hertz."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "五十赫兹对应多长周期？",
+              "en": "What is the period at fifty hertz?"
+            },
+            "answer": {
+              "zh": "二十毫秒。",
+              "en": "Twenty milliseconds."
+            }
+          },
+          {
+            "question": {
+              "zh": "正弦波半个周期后呢？",
+              "en": "What happens half a sine cycle later?"
+            },
+            "answer": {
+              "zh": "瞬时值大小相同，符号相反。",
+              "en": "The value has the same magnitude and opposite sign."
+            }
+          }
+        ]
+      },
+      {
+        "id": "power",
+        "name": {
+          "zh": "功率",
+          "en": "Power"
+        },
+        "core": 7,
+        "definition": {
+          "zh": "单位时间传递或转换的能量。",
+          "en": "Energy transferred or converted per unit time."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "一瓦有多大？",
+              "en": "How much is one watt?"
+            },
+            "answer": {
+              "zh": "每秒一焦耳。",
+              "en": "One joule per second."
+            }
+          },
+          {
+            "question": {
+              "zh": "一千瓦时是功率吗？",
+              "en": "Is a kilowatt-hour power?"
+            },
+            "answer": {
+              "zh": "它是能量，等于一千瓦持续一小时传递的能量。",
+              "en": "It is energy delivered at one kilowatt for one hour."
+            }
+          }
+        ]
+      },
+      {
+        "id": "flux",
+        "name": {
+          "zh": "磁通",
+          "en": "Magnetic flux"
+        },
+        "core": 8,
+        "definition": {
+          "zh": "描述磁场穿过某一表面的程度。",
+          "en": "A measure of magnetic field passing through a surface."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "均匀磁场怎样穿过平面时磁通量最大？",
+              "en": "When is the flux magnitude greatest for a flat loop in a uniform field?"
+            },
+            "answer": {
+              "zh": "磁场垂直于平面时。",
+              "en": "When the field is normal to the plane."
+            }
+          },
+          {
+            "question": {
+              "zh": "磁场平行于平面呢？",
+              "en": "What if the field is parallel to the plane?"
+            },
+            "answer": {
+              "zh": "穿过平面的磁通为零。",
+              "en": "Flux through the plane is zero."
+            }
+          }
+        ]
+      },
+      {
+        "id": "turns",
+        "name": {
+          "zh": "匝数",
+          "en": "Turns"
+        },
+        "core": 9,
+        "definition": {
+          "zh": "导线绕过磁芯的圈数。",
+          "en": "The number of wire loops around a core."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么圈数重要？",
+              "en": "Why do turns matter?"
+            },
+            "answer": {
+              "zh": "各匝链接同一磁通且绕向一致时，感应电压相加。",
+              "en": "Voltages add for turns with the same flux and winding direction."
+            }
+          },
+          {
+            "question": {
+              "zh": "两边匝数一样呢？",
+              "en": "What if the turn counts match?"
+            },
+            "answer": {
+              "zh": "理想情况下两边电压有效值相等。",
+              "en": "The two RMS voltages are equal in the ideal case."
+            }
+          }
+        ]
+      },
+      {
+        "id": "phase",
+        "name": {
+          "zh": "相位",
+          "en": "Phase"
+        },
+        "core": 10,
+        "definition": {
+          "zh": "表示波形处于一个周期中的哪个位置。",
+          "en": "Position within a wave cycle."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "一周是多少度？",
+              "en": "How many degrees make one cycle?"
+            },
+            "answer": {
+              "zh": "三百六十度。",
+              "en": "Three hundred and sixty degrees."
+            }
+          },
+          {
+            "question": {
+              "zh": "一百二十度对应多少时间？",
+              "en": "What time shift is 120 degrees?"
+            },
+            "answer": {
+              "zh": "一个周期的三分之一。",
+              "en": "One third of a period."
+            }
+          }
+        ]
+      },
+      {
+        "id": "slip",
+        "name": {
+          "zh": "转差率",
+          "en": "Slip"
+        },
+        "core": 11,
+        "definition": {
+          "zh": "磁场转速与转子转速之差除以磁场转速。",
+          "en": "Field speed minus rotor speed, divided by field speed."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "转子静止而磁场在转呢？",
+              "en": "What if the rotor is still and the field turns?"
+            },
+            "answer": {
+              "zh": "转差率为一。",
+              "en": "Slip is one."
+            }
+          },
+          {
+            "question": {
+              "zh": "转子跟上磁场呢？",
+              "en": "What if the rotor matches field speed?"
+            },
+            "answer": {
+              "zh": "转差率为零，稳态感应转矩为零。",
+              "en": "Slip is zero and steady induction torque is zero."
+            }
+          }
+        ]
+      },
+      {
+        "id": "contact",
+        "name": {
+          "zh": "触点",
+          "en": "Contact"
+        },
+        "core": 12,
+        "definition": {
+          "zh": "通过接触或分离来接通或断开电路的导电部件。",
+          "en": "A conducting part that makes or breaks a circuit."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "常闭指什么状态？",
+              "en": "What does normally closed mean?"
+            },
+            "answer": {
+              "zh": "继电器未动作时接通。",
+              "en": "It conducts when the relay is at rest."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么要标明初始状态？",
+              "en": "Why show the rest state?"
+            },
+            "answer": {
+              "zh": "才能判断控制信号消失后哪条支路仍接通。",
+              "en": "It tells us which path stays connected without the signal."
+            }
+          }
+        ]
+      },
+      {
+        "id": "synchronous-speed",
+        "name": {
+          "zh": "同步转速",
+          "en": "Synchronous speed"
+        },
+        "definition": {
+          "zh": "定子旋转磁场的转速。电源频率和电机极对数决定这个转速。",
+          "en": "This is the speed of the rotating field in the stator. It depends on supply frequency and the number of pole pairs."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "六极电机有几对磁极？",
+              "en": "How many pole pairs does a six-pole motor have?"
+            },
+            "answer": {
+              "zh": "一个北极和一个南极组成一对。六极对应三对。",
+              "en": "One north pole and one south pole form a pair. Six poles give three pairs."
+            }
+          },
+          {
+            "question": {
+              "zh": "接入 50 赫兹电源时，磁场转多快？",
+              "en": "How fast does the field turn at 50 Hz?"
+            },
+            "answer": {
+              "zh": "三对磁极时，电源经过三个周期，磁场转一圈。每分钟转数是 50 乘 60 再除以 3，得到 1,000。",
+              "en": "With three pairs the field makes one turn in three electrical cycles. Multiply 50 by 60 and divide by three to get 1,000 rpm."
+            }
+          }
+        ],
+        "core": 11
+      },
+      {
+        "id": "inductor",
+        "name": {
+          "zh": "电感器",
+          "en": "Inductor"
+        },
+        "definition": {
+          "zh": "电感器常由线圈制成。电流通过时，能量储存在磁场中。",
+          "en": "An inductor is often a coil. When current flows, it stores energy in a magnetic field."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "电流变化时，线圈两端会怎样？",
+              "en": "What happens when the current changes?"
+            },
+            "answer": {
+              "zh": "电感器两端出现电压。同一理想电感中，电流变化越快，电压的绝对值越大。",
+              "en": "A voltage appears across the inductor. For the same ideal inductor, a faster change gives a larger voltage magnitude."
+            }
+          },
+          {
+            "question": {
+              "zh": "直流稳定后，零电压意味着零电流吗？",
+              "en": "In steady DC, does zero voltage mean zero current here?"
+            },
+            "answer": {
+              "zh": "不一定。理想电感中的电流可以恒定且不为零，此时两端电压为零。",
+              "en": "No. A constant current can flow through an ideal inductor with zero voltage across it."
+            }
+          }
+        ],
+        "core": 5
+      }
+    ],
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        11
+      ]
+    ]
+  },
+  "fundamentals-of-control-engineering-in-mechanical-engineering": {
+    "part": "control",
+    "topics": [
+      {
+        "id": "feedback",
+        "name": {
+          "zh": "负反馈",
+          "en": "Feedback"
+        },
+        "core": 1,
+        "questions": [
+          {
+            "question": {
+              "zh": "将读数调到目标以下，偏差是什么符号？",
+              "en": "Set the reading below the target. What is the sign of the error?"
+            },
+            "answer": {
+              "zh": "偏差等于目标减去测量值。目标更大，所以偏差为正。",
+              "en": "Subtract the reading from the target. The target is higher, so the error is positive."
+            },
+            "exampleSetting": 88
+          },
+          {
+            "question": {
+              "zh": "把测量值调到目标上方，驱动指令怎样变？",
+              "en": "Move the reading above target. What happens to the drive command?"
+            },
+            "answer": {
+              "zh": "偏差变负。图中控制器把两倍偏差加到原指令上，因此会调低指令。",
+              "en": "The error becomes negative. Here the controller adds twice the error to the original command, so it reduces the command."
+            },
+            "exampleSetting": 112
+          },
+          {
+            "question": {
+              "zh": "读数为 1.04 m/s，皮带偏慢，为什么还要调低指令？",
+              "en": "The belt is slow, but the sensor reads 1.04 m/s. Why does the command fall?"
+            },
+            "answer": {
+              "zh": "传感器读数偏高 0.10 m/s，实际带速是 0.94 m/s。控制器用目标减读数，得到 −0.04 m/s，指令降到 0.92 m/s。指令和实际带速可以不同。",
+              "en": "The sensor reads 0.10 m/s too high. The belt moves at 0.94 m/s. The controller subtracts 1.04 from 1.00. The error is −0.04 m/s, so the command falls to 0.92 m/s. The command and actual speed can differ."
+            },
+            "exampleSetting": 104
+          }
+        ],
+        "terms": [
+          "error",
+          "disturbance",
+          "drive-command"
+        ]
+      },
+      {
+        "id": "loops",
+        "name": {
+          "zh": "开环与闭环",
+          "en": "Loops"
+        },
+        "core": 2,
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么同一负载下，闭环的带速更接近目标？",
+              "en": "Why is the closed-loop speed closer to the target under the same load?"
+            },
+            "answer": {
+              "zh": "开环保持原来的指令。闭环把测速读数送回控制器，速度低于目标时就提高驱动指令。",
+              "en": "The open loop keeps the same command. The closed loop sends the speed reading back to the controller. It raises the command when the reading is low."
+            },
+            "exampleSetting": 25
+          },
+          {
+            "question": {
+              "zh": "把开环降速调到 0.25 m/s，闭环还差多少？",
+              "en": "Set the open-loop speed loss to 0.25 m/s. What error remains in the closed loop?"
+            },
+            "answer": {
+              "zh": "还差 0.05 m/s。图中比例增益为 4，指令增加了偏差的四倍，即 0.20 m/s。带速稳定在 0.95 m/s。",
+              "en": "The error is 0.05 m/s. With a gain of 4, the command rises by four times this error, or 0.20 m/s. The belt settles at 0.95 m/s."
+            },
+            "exampleSetting": 25
+          },
+          {
+            "question": {
+              "zh": "闭环一定更好吗？",
+              "en": "Is closed loop always better?"
+            },
+            "answer": {
+              "zh": "不一定，测量噪声或延迟可能使输出波动。",
+              "en": "No. Noise or delay may cause fluctuations."
+            }
+          }
+        ],
+        "terms": [
+          "disturbance",
+          "error",
+          "gain"
+        ]
+      },
+      {
+        "id": "model",
+        "name": {
+          "zh": "系统建模",
+          "en": "Model"
+        },
+        "core": 3,
+        "questions": [
+          {
+            "question": {
+              "zh": "滚筒为何加速？",
+              "en": "Why does the drum speed up?"
+            },
+            "answer": {
+              "zh": "定轴滚筒的驱动力矩大于阻力矩时，合力矩使它加速。",
+              "en": "On a fixed axis, drive torque above resisting torque speeds up the drum."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样把力矩转换为角加速度？",
+              "en": "How do we get angular acceleration?"
+            },
+            "answer": {
+              "zh": "转动惯量恒定时，把合力矩除以转动惯量。",
+              "en": "Divide net torque by the constant moment of inertia."
+            }
+          },
+          {
+            "question": {
+              "zh": "相同合力矩下惯量加倍呢？",
+              "en": "What if inertia doubles for the same net torque?"
+            },
+            "answer": {
+              "zh": "角加速度减半，达到相同速度变化所需时间加倍。",
+              "en": "Angular acceleration halves. The same speed change takes twice as long."
+            }
+          }
+        ],
+        "terms": [
+          "inertia",
+          "disturbance"
+        ]
+      },
+      {
+        "id": "transfer",
+        "name": {
+          "zh": "传递函数",
+          "en": "Transfer"
+        },
+        "core": 4,
+        "questions": [
+          {
+            "question": {
+              "zh": "方框描述什么关系？",
+              "en": "What does this block describe?"
+            },
+            "answer": {
+              "zh": "在线性时不变系统、零初始条件下，传递函数是输出与输入的拉普拉斯变换之比。",
+              "en": "Assume a linear time-invariant system with zero initial conditions. Take the Laplace transforms of the output and input. Divide the first by the second."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么要作变换？",
+              "en": "Why use this transform?"
+            },
+            "answer": {
+              "zh": "它把时间函数变为复变量的函数，便于用代数式处理微分关系。",
+              "en": "It maps time signals to functions of a complex variable. We can use algebra for differential equations."
+            }
+          },
+          {
+            "question": {
+              "zh": "两个独立单向方框串联呢？",
+              "en": "What if two independent blocks are in series?"
+            },
+            "answer": {
+              "zh": "前级输出是后级输入，总传递函数等于两者的乘积。",
+              "en": "The first output feeds the second input. Multiply their transfer functions."
+            }
+          }
+        ],
+        "terms": [
+          "gain",
+          "tau"
+        ]
+      },
+      {
+        "id": "response",
+        "name": {
+          "zh": "阶跃响应",
+          "en": "Step response"
+        },
+        "core": 5,
+        "questions": [
+          {
+            "question": {
+              "zh": "输入突然升高，输出如何变化？",
+              "en": "How does the output react to a sudden step?"
+            },
+            "answer": {
+              "zh": "图中一阶系统从零逐渐接近最终值。变化过程叫暂态。",
+              "en": "This first-order output rises from zero towards its final value. The change is the transient."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样比较快慢？",
+              "en": "How do we compare speed?"
+            },
+            "answer": {
+              "zh": "从零起经过一个时间常数，输出达到最终值约百分之六十三。",
+              "en": "After one time constant, this output reaches about 63 percent of its final value."
+            }
+          },
+          {
+            "question": {
+              "zh": "增大时间常数会改变最终值吗？",
+              "en": "Does a longer time constant change the final value?"
+            },
+            "answer": {
+              "zh": "图中静态增益不变，最终值不变，只是上升更慢。",
+              "en": "Here static gain stays fixed. The output rises more slowly to the same value."
+            }
+          }
+        ],
+        "terms": [
+          "tau",
+          "gain"
+        ]
+      },
+      {
+        "id": "stability",
+        "name": {
+          "zh": "稳定与误差",
+          "en": "Stability"
+        },
+        "core": 6,
+        "questions": [
+          {
+            "question": {
+              "zh": "振幅逐渐变小表示什么？",
+              "en": "What does shrinking amplitude suggest?"
+            },
+            "answer": {
+              "zh": "图中的扰动响应逐渐衰减，输出回到平衡附近。",
+              "en": "Here the disturbance response decays. The output returns towards equilibrium."
+            }
+          },
+          {
+            "question": {
+              "zh": "稳定就能准确跟踪吗？",
+              "en": "Does stability mean perfect tracking?"
+            },
+            "answer": {
+              "zh": "不能保证。输出稳定后仍可能与目标不同。",
+              "en": "No. The settled value can differ from the target."
+            }
+          },
+          {
+            "question": {
+              "zh": "振幅不断变大呢？",
+              "en": "What if the amplitude keeps growing?"
+            },
+            "answer": {
+              "zh": "这种发散响应表明模型不稳定，此时不能用固定稳态误差评价。",
+              "en": "This growing response shows instability. There is no fixed final error here."
+            }
+          }
+        ],
+        "terms": [
+          "offset",
+          "error"
+        ]
+      },
+      {
+        "id": "pid",
+        "name": {
+          "zh": "控制器",
+          "en": "PID"
+        },
+        "core": 7,
+        "questions": [
+          {
+            "question": {
+              "zh": "图中比例控制如何修正偏差？",
+              "en": "How does proportional control act here?"
+            },
+            "answer": {
+              "zh": "控制量等于比例增益乘当前偏差。图中对象增益和反馈增益均为一。",
+              "en": "Control equals gain times current error. Plant and feedback gains are both one here."
+            }
+          },
+          {
+            "question": {
+              "zh": "增大比例增益有什么效果？",
+              "en": "What if proportional gain rises?"
+            },
+            "answer": {
+              "zh": "当目标为一时，稳态偏差等于一除以（一加比例增益）。增益越大，偏差越小。",
+              "en": "Here the target is one. Divide one by one plus the gain to get the steady error. A higher gain gives a smaller error."
+            }
+          },
+          {
+            "question": {
+              "zh": "积分和微分各看什么？",
+              "en": "What do integral and derivative actions use?"
+            },
+            "answer": {
+              "zh": "积分累积过去的偏差，微分看变化速度。实际系统增益过高也可能引起振荡。",
+              "en": "Integral action sums past error. Derivative action uses its rate of change. Excess gain can cause oscillation in real systems."
+            }
+          }
+        ],
+        "terms": [
+          "integral",
+          "offset",
+          "proportional-gain"
+        ]
+      },
+      {
+        "id": "frequency-response",
+        "name": {
+          "zh": "频率响应",
+          "en": "Frequency"
+        },
+        "core": 8,
+        "questions": [
+          {
+            "question": {
+              "zh": "两条正弦波哪里不同？",
+              "en": "How do these sine waves differ?"
+            },
+            "answer": {
+              "zh": "图中稳定线性系统的稳态输出与输入同频，但幅值变小，相位滞后。",
+              "en": "The steady output here has the input frequency but smaller amplitude and a phase lag."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样得到频率响应？",
+              "en": "How do we find the frequency response?"
+            },
+            "answer": {
+              "zh": "逐步换输入频率，记录稳态幅值比和相位差。",
+              "en": "Change input frequency and record steady amplitude ratio and phase shift."
+            }
+          },
+          {
+            "question": {
+              "zh": "这对调速有什么用？",
+              "en": "Why does this matter for speed control?"
+            },
+            "answer": {
+              "zh": "它能显示哪些速度变化跟得上，哪些会明显衰减或延迟。",
+              "en": "It shows which changes the drive can follow and which it delays or reduces."
+            }
+          }
+        ],
+        "terms": [
+          "lag",
+          "tau"
+        ]
+      }
+    ],
+    "terms": [
+      {
+        "id": "error",
+        "name": {
+          "zh": "控制偏差",
+          "en": "Control error"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "给定值与反馈测量值之差。",
+          "en": "The reference minus the measured output."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "偏差为零一定达到目标吗？",
+              "en": "Does zero error prove we reached the target?"
+            },
+            "answer": {
+              "zh": "不一定，测量可能有偏差。",
+              "en": "No. The sensor may be biased."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样验证？",
+              "en": "How can we check?"
+            },
+            "answer": {
+              "zh": "用独立校准的仪器测实际带速。",
+              "en": "Check speed with a separate calibrated instrument."
+            }
+          }
+        ]
+      },
+      {
+        "id": "disturbance",
+        "name": {
+          "zh": "扰动",
+          "en": "Disturbance"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "目标以外使输出发生变化的影响。",
+          "en": "An influence other than the reference that changes the output."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "输送机有什么扰动？",
+              "en": "What disturbs a conveyor?"
+            },
+            "answer": {
+              "zh": "增加的货物可能增大阻力矩。",
+              "en": "Extra goods can increase resisting torque."
+            }
+          },
+          {
+            "question": {
+              "zh": "反馈何时能发现它？",
+              "en": "When can feedback detect this?"
+            },
+            "answer": {
+              "zh": "它影响测量值后，偏差才会反映出来。",
+              "en": "Only after it affects the measurement."
+            }
+          }
+        ]
+      },
+      {
+        "id": "inertia",
+        "name": {
+          "zh": "转动惯量",
+          "en": "Moment of inertia"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "物体抵抗绕指定轴改变转速的程度。",
+          "en": "Resistance to a change in rotation about a given axis."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "它只取决于质量吗？",
+              "en": "Does it depend only on mass?"
+            },
+            "answer": {
+              "zh": "还取决于质量离转轴多远。",
+              "en": "It also depends on distance from the axis."
+            }
+          },
+          {
+            "question": {
+              "zh": "质量移向外缘呢？",
+              "en": "What if mass moves outward?"
+            },
+            "answer": {
+              "zh": "对同一轴的转动惯量增大。",
+              "en": "Inertia about that axis increases."
+            }
+          }
+        ]
+      },
+      {
+        "id": "gain",
+        "name": {
+          "zh": "静态增益",
+          "en": "Static gain"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "稳定线性系统稳态输出变化与恒定输入变化的比值。",
+          "en": "For a stable linear system, the steady output change per constant input change."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "增益为二表示什么？",
+              "en": "What does a gain of two mean?"
+            },
+            "answer": {
+              "zh": "输入增加一单位，稳定后输出增加两单位。",
+              "en": "One extra input unit gives two extra output units at steady state."
+            }
+          },
+          {
+            "question": {
+              "zh": "能看出响应快慢吗？",
+              "en": "Does that show response speed?"
+            },
+            "answer": {
+              "zh": "不能，还要看随时间的变化。",
+              "en": "No. We need the time response too."
+            }
+          }
+        ]
+      },
+      {
+        "id": "tau",
+        "name": {
+          "zh": "时间常数",
+          "en": "Time constant"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "描述一阶系统响应快慢的时间尺度。",
+          "en": "A time scale for a first-order response."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "一个时间常数后还差多少？",
+              "en": "How far is it from the target after one time constant?"
+            },
+            "answer": {
+              "zh": "还剩起始差值的约百分之三十七。",
+              "en": "About 37 percent of the initial gap remains."
+            }
+          },
+          {
+            "question": {
+              "zh": "再过一个呢？",
+              "en": "And after one more?"
+            },
+            "answer": {
+              "zh": "剩余差值再乘约零点三七，约为初始差值的百分之十四。",
+              "en": "Multiply the gap by about 0.37 again. About 14 percent remains."
+            }
+          }
+        ]
+      },
+      {
+        "id": "offset",
+        "name": {
+          "zh": "稳态误差",
+          "en": "Steady error"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "目标恒定时，系统稳定下来后仍存在的偏差。",
+          "en": "Error left after the system settles at a constant target."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "输出低于目标时符号如何？",
+              "en": "What is its sign below target?"
+            },
+            "answer": {
+              "zh": "准确测量且按目标减输出时为正。",
+              "en": "Positive for target minus correctly measured output."
+            }
+          },
+          {
+            "question": {
+              "zh": "如何减小它？",
+              "en": "How can we reduce it?"
+            },
+            "answer": {
+              "zh": "适当加入积分，使持续偏差不断累积为修正量。",
+              "en": "Add suitable integral action to build a correction from persistent error."
+            }
+          }
+        ]
+      },
+      {
+        "id": "integral",
+        "name": {
+          "zh": "积分作用",
+          "en": "Integral action"
+        },
+        "core": 7,
+        "definition": {
+          "zh": "按偏差对时间的累积值调整输出。",
+          "en": "It acts on error accumulated over time."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "小偏差一直为正会怎样？",
+              "en": "What if a small error stays positive?"
+            },
+            "answer": {
+              "zh": "正积分增益下，积分项持续增大。",
+              "en": "With positive integral gain, the integral term grows."
+            }
+          },
+          {
+            "question": {
+              "zh": "执行器达到上限呢？",
+              "en": "What if the actuator reaches its limit?"
+            },
+            "answer": {
+              "zh": "积分项可能继续累积，使恢复变慢，可限制积分累积。",
+              "en": "The integral may keep growing and slow recovery. We can limit this buildup."
+            }
+          }
+        ]
+      },
+      {
+        "id": "lag",
+        "name": {
+          "zh": "相位滞后",
+          "en": "Phase lag"
+        },
+        "core": 8,
+        "definition": {
+          "zh": "输出波形比同频输入更晚到达相同周期位置。",
+          "en": "The output reaches the same point of a cycle later than the input."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "怎样从图上估计？",
+              "en": "How can we estimate it?"
+            },
+            "answer": {
+              "zh": "用峰值间时间差除以周期，再乘三百六十度。",
+              "en": "Divide the peak delay by period and multiply by 360 degrees."
+            }
+          },
+          {
+            "question": {
+              "zh": "延迟四分之一周期呢？",
+              "en": "What about a quarter-cycle delay?"
+            },
+            "answer": {
+              "zh": "对应九十度滞后。",
+              "en": "It gives a 90-degree lag."
+            }
+          }
+        ]
+      },
+      {
+        "id": "drive-command",
+        "name": {
+          "zh": "驱动指令",
+          "en": "Drive command"
+        },
+        "definition": {
+          "zh": "控制器发给驱动器的信号。图中把它换算成速度单位，实际带速还受负载影响。",
+          "en": "This is the signal sent to the drive. Here it is in speed units. The actual speed also depends on the load."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "偏差为零时为什么指令还在？",
+              "en": "Why is the command still present at zero error?"
+            },
+            "answer": {
+              "zh": "图中有维持运行的基础指令。偏差为零只表示修正量为零。",
+              "en": "A base command keeps the drive running. Zero error means that the correction is zero."
+            }
+          },
+          {
+            "question": {
+              "zh": "基础指令为每秒 1 米，偏差为每秒 0.1 米，增益为 2 呢？",
+              "en": "The base command is 1 m/s. What if the error is 0.1 m/s and the gain is two?"
+            },
+            "answer": {
+              "zh": "修正量为每秒 0.2 米。加上基础指令，得到每秒 1.2 米。",
+              "en": "The correction is 0.2 m/s. Add it to the base command to get 1.2 m/s."
+            }
+          }
+        ],
+        "core": 1
+      },
+      {
+        "id": "proportional-gain",
+        "name": {
+          "zh": "比例增益",
+          "en": "Proportional gain"
+        },
+        "definition": {
+          "zh": "比例增益是乘在当前偏差上的系数，乘积就是控制器的比例输出。",
+          "en": "The controller multiplies the current error by the proportional gain to get its proportional output."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "偏差为 0.1，比例增益为 4，比例输出是多少？",
+              "en": "What is the proportional output for an error of 0.1 and a gain of 4?"
+            },
+            "answer": {
+              "zh": "两数相乘，得到 0.4。若偏差变为 −0.1，输出就变为 −0.4。",
+              "en": "Multiply them to get 0.4. If the error changes to −0.1, the output becomes −0.4."
+            }
+          },
+          {
+            "question": {
+              "zh": "保持增益为 4，偏差回到零，还能靠比例项维持 0.4 吗？",
+              "en": "With the same gain, can this term keep giving 0.4 at zero error?"
+            },
+            "answer": {
+              "zh": "不能。比例项只看当前偏差。要维持非零输出，可以由积分项保留先前累积的作用。",
+              "en": "No. The proportional term gives zero. An integral term can keep the effect of earlier errors."
+            }
+          }
+        ],
+        "core": 7
+      }
+    ],
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ]
+    ]
+  },
+  "sensing-and-intelligent-testing-technology": {
+    "part": "sensor",
+    "topics": [
+      {
+        "id": "detection",
+        "name": {
+          "zh": "检测链",
+          "en": "Detection"
+        },
+        "core": 1,
+        "questions": [
+          {
+            "question": {
+              "zh": "工件经过时，什么先发生变化？",
+              "en": "What changes first as a part passes?"
+            },
+            "answer": {
+              "zh": "工件挡住光束，接收器收到的光变弱，传感器输出随之改变。",
+              "en": "The part blocks light. Less light reaches the receiver and the sensor output changes."
+            },
+            "exampleSetting": 4
+          },
+          {
+            "question": {
+              "zh": "有间距时，为什么能数到两件？",
+              "en": "Why does a gap give two counts?"
+            },
+            "answer": {
+              "zh": "每次开始挡光，信号由低变高，形成一个上升沿。间隙让光束恢复，所以能数到两个上升沿。",
+              "en": "The signal goes from low to high when a part blocks the beam. This is a rising edge. The gap lets light through again, so we get two rising edges."
+            },
+            "exampleSetting": 4
+          },
+          {
+            "question": {
+              "zh": "把间距调到零，还能分出两件吗？",
+              "en": "Can we tell the parts apart at zero gap?"
+            },
+            "answer": {
+              "zh": "不能。两件连续挡光，信号只上升一次。实际还要让间隙通过的时间足够长，使传感器能响应。",
+              "en": "No. The beam stays blocked. We get only one rising edge. In practice, the gap must also last long enough for the sensor to respond."
+            },
+            "exampleSetting": 0
+          }
+        ],
+        "terms": [
+          "sensor",
+          "encoder"
+        ]
+      },
+      {
+        "id": "principles",
+        "name": {
+          "zh": "传感原理",
+          "en": "Principles"
+        },
+        "core": 2,
+        "questions": [
+          {
+            "question": {
+              "zh": "槽盘每转一圈，接收器会看到几次透光？",
+              "en": "How many light pulses does one turn produce?"
+            },
+            "answer": {
+              "zh": "槽盘有 12 个槽，每个槽经过光路透光一次。这里每次只计一个脉冲。",
+              "en": "The disc has 12 slots. Each slot lets light through once. We count one pulse per slot."
+            },
+            "exampleSetting": 24
+          },
+          {
+            "question": {
+              "zh": "四分之一秒内数到 24 个脉冲，滚筒转多快？",
+              "en": "What speed gives 24 pulses in a quarter of a second?"
+            },
+            "answer": {
+              "zh": "每转 12 个脉冲，24 个脉冲就是四分之一秒转两圈，等于每秒 8 转，也就是每分钟 480 转。",
+              "en": "Two turns in a quarter of a second. That is eight turns per second, or 480 revolutions per minute."
+            },
+            "exampleSetting": 24
+          },
+          {
+            "question": {
+              "zh": "如果输送带打滑，滚筒转速还能代表实际带速吗？",
+              "en": "If the belt slips, can we still infer its actual speed from the roller?"
+            },
+            "answer": {
+              "zh": "不能。每四分之一秒数到 24 个脉冲，说明滚筒表面速度为 1.00 m/s。图中皮带慢 10%，实际带速为 0.90 m/s。要另测带速才能判断打滑程度。",
+              "en": "No. The encoder measures roller speed. Here 24 pulses in a quarter of a second give a surface speed of 1.00 m/s. The belt runs 10% slower at 0.90 m/s. Measure the belt separately to check slip."
+            },
+            "exampleSetting": 24
+          }
+        ],
+        "terms": [
+          "encoder",
+          "sensor",
+          "count-window",
+          "belt-slip"
+        ],
+        "follow": {
+          "course": "fundamentals-of-control-engineering-in-mechanical-engineering",
+          "topic": "feedback",
+          "label": {
+            "zh": "用读数调速",
+            "en": "Control the belt speed"
+          }
+        }
+      },
+      {
+        "id": "sensitivity",
+        "name": {
+          "zh": "灵敏度",
+          "en": "Sensitivity"
+        },
+        "core": 3,
+        "questions": [
+          {
+            "question": {
+              "zh": "直线越陡意味着什么？",
+              "en": "What does a steeper line mean?"
+            },
+            "answer": {
+              "zh": "同样的输入变化引起更大输出变化，灵敏度更高。",
+              "en": "The same input change gives a larger output change. Sensitivity is higher."
+            },
+            "exampleSetting": 8
+          },
+          {
+            "question": {
+              "zh": "灵敏度等于分辨率吗？",
+              "en": "Is sensitivity the same as resolution?"
+            },
+            "answer": {
+              "zh": "灵敏度是输出变化除以输入变化，分辨率是能分辨的最小输入变化。",
+              "en": "Sensitivity is output change divided by input change. Resolution is the smallest detectable input change."
+            },
+            "exampleSetting": 8
+          },
+          {
+            "question": {
+              "zh": "把灵敏度调到 10 mV/mm，超过 6 mm 后还能测出位移变化吗？",
+              "en": "Set the sensitivity to 10 mV/mm. Can we track changes above 6 mm?"
+            },
+            "answer": {
+              "zh": "不能。6 mm 时输出已达到 60 mV 的上限。继续增大位移，输出不再增加，这叫饱和。",
+              "en": "No. At 6 mm the output reaches its limit of 60 mV. It cannot rise any further. This is called saturation."
+            },
+            "exampleSetting": 10
+          }
+        ],
+        "terms": [
+          "range",
+          "resolution",
+          "saturation"
+        ]
+      },
+      {
+        "id": "calibration",
+        "name": {
+          "zh": "校准与误差",
+          "en": "Calibration"
+        },
+        "core": 4,
+        "questions": [
+          {
+            "question": {
+              "zh": "调节固定偏差，实测点与虚线有什么关系？",
+              "en": "Change the bias. Where are the dots relative to the dashed line?"
+            },
+            "answer": {
+              "zh": "虚线表示读数等于参考值。偏差为正时各点都在上方，为负时都在下方，为零时落在虚线上。",
+              "en": "On the dashed line the reading equals the reference. A positive bias puts all points above it. A negative bias puts them below it. With zero bias they lie on the line."
+            },
+            "exampleSetting": 10
+          },
+          {
+            "question": {
+              "zh": "怎样确认读数固定偏高 0.10 m/s？",
+              "en": "How can we check for a fixed bias of +0.10 m/s?"
+            },
+            "answer": {
+              "zh": "在几个已知速度下重复测量。若各点平均读数都比参考值高 0.10 m/s，就支持固定偏差的判断。",
+              "en": "Repeat the test at several known speeds. If each mean reading is 0.10 m/s too high, this suggests a fixed bias."
+            },
+            "exampleSetting": 10
+          },
+          {
+            "question": {
+              "zh": "偏差为 −0.10 m/s 时，怎样修正读数？",
+              "en": "How do we correct a bias of −0.10 m/s?"
+            },
+            "answer": {
+              "zh": "从读数中减去偏差。读数为 0.90 m/s 时，加上 0.10 m/s 得到 1.00 m/s。若各点偏差不同，就不能只加一个固定值。",
+              "en": "Subtract the bias. For a reading of 0.90 m/s, add 0.10 m/s to get 1.00 m/s. One fixed correction will not work if the bias changes with speed."
+            },
+            "exampleSetting": -10
+          }
+        ],
+        "terms": [
+          "bias",
+          "range"
+        ]
+      },
+      {
+        "id": "sampling",
+        "name": {
+          "zh": "信号采集",
+          "en": "Sampling"
+        },
+        "core": 5,
+        "questions": [
+          {
+            "question": {
+              "zh": "把采样率调到 3 Hz，为什么图上有四个圆点？",
+              "en": "Set the rate to 3 Hz. Why are there four dots?"
+            },
+            "answer": {
+              "zh": "每隔三分之一秒采一次。图中包含 0 秒和 1 秒两个端点，四个点之间有三个间隔。",
+              "en": "We take a sample every third of a second. We show both 0 and 1 second. Four dots mark three intervals."
+            },
+            "exampleSetting": 3
+          },
+          {
+            "question": {
+              "zh": "只看这四个点，能认出原来的 2 Hz 波形吗？",
+              "en": "Can we identify the 2 Hz wave from these four dots?"
+            },
+            "answer": {
+              "zh": "不能。图中的 1 Hz 虚线也穿过所有采样点。不同频率留下相同的样本，这就是混叠。",
+              "en": "No. The dashed 1 Hz wave also fits every dot. Different frequencies give the same samples. This is aliasing."
+            },
+            "exampleSetting": 3
+          },
+          {
+            "question": {
+              "zh": "调到 4 Hz，为什么仍可能漏掉振动？",
+              "en": "Why can we still miss the vibration at 4 Hz?"
+            },
+            "answer": {
+              "zh": "这里每次恰好采在过零点。先用模拟滤波器削弱高频成分，再让采样率高于保留的最高频率的两倍，并留出余量。",
+              "en": "Here every sample falls at a zero crossing. Use an analog filter to reduce high frequencies first. Sample at more than twice the highest frequency we keep. Leave a margin."
+            },
+            "exampleSetting": 4
+          }
+        ],
+        "terms": [
+          "rate",
+          "aliasing"
+        ]
+      },
+      {
+        "id": "monitoring",
+        "name": {
+          "zh": "状态监测",
+          "en": "Monitoring"
+        },
+        "core": 6,
+        "questions": [
+          {
+            "question": {
+              "zh": "振动趋势越过水平线表示什么？",
+              "en": "What does crossing the horizontal line mean?"
+            },
+            "answer": {
+              "zh": "振动指标超过设定阈值，系统提示检查。",
+              "en": "A vibration measure exceeds a threshold. The system flags it for inspection."
+            }
+          },
+          {
+            "question": {
+              "zh": "能立即判定轴承损坏吗？",
+              "en": "Does it prove bearing damage?"
+            },
+            "answer": {
+              "zh": "不能。转速、载荷和传感器安装也会影响振动。",
+              "en": "No. Speed, load and sensor mounting also affect vibration."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样减少误报？",
+              "en": "How can we reduce false alarms?"
+            },
+            "answer": {
+              "zh": "对照相似工况下的正常记录，结合温度和持续时间再判断。",
+              "en": "Compare normal records under similar conditions. Check temperature and duration too."
+            }
+          }
+        ],
+        "terms": [
+          "threshold",
+          "sensor"
+        ]
+      }
+    ],
+    "terms": [
+      {
+        "id": "sensor",
+        "name": {
+          "zh": "传感器",
+          "en": "Sensor"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "把被测量转换为可用信号的器件。",
+          "en": "A device that converts a measured quantity into a useful signal."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "光电传感器直接检测带速吗？",
+              "en": "Does this light sensor measure belt speed directly?"
+            },
+            "answer": {
+              "zh": "图中只检测光束是否被挡住。",
+              "en": "Here it only detects a blocked beam."
+            }
+          },
+          {
+            "question": {
+              "zh": "如何另测带速？",
+              "en": "How else can we measure speed?"
+            },
+            "answer": {
+              "zh": "用编码器计滚筒转角，已知半径且无打滑时可换算带速。",
+              "en": "An encoder measures drum rotation. With known radius and no slip we can find belt speed."
+            }
+          }
+        ]
+      },
+      {
+        "id": "encoder",
+        "name": {
+          "zh": "编码器",
+          "en": "Encoder"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "把位置或位移变成编码信号的器件。",
+          "en": "A device that converts position or movement into coded signals."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "增量式编码器测什么？",
+              "en": "What does an incremental encoder measure?"
+            },
+            "answer": {
+              "zh": "通过脉冲累计位置变化。",
+              "en": "It counts pulses to track changes in position."
+            }
+          },
+          {
+            "question": {
+              "zh": "断电后怎样恢复基准？",
+              "en": "How can it recover its reference after power loss?"
+            },
+            "answer": {
+              "zh": "可重新寻找已知的参考位置。",
+              "en": "It can seek a known reference position again."
+            }
+          }
+        ]
+      },
+      {
+        "id": "range",
+        "name": {
+          "zh": "测量范围",
+          "en": "Measuring range"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "仪器能在规定条件下正常测量的输入区间。",
+          "en": "The input interval a device can measure under stated conditions."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "超出上限会怎样？",
+              "en": "What may happen above the range?"
+            },
+            "answer": {
+              "zh": "输出可能达到极限，不再随输入上升。",
+              "en": "Output may reach a limit and stop rising."
+            }
+          },
+          {
+            "question": {
+              "zh": "还能按原直线反推吗？",
+              "en": "Can we still use the line to find input?"
+            },
+            "answer": {
+              "zh": "不能，多个输入可能对应同一个输出。",
+              "en": "No. Different inputs may give the same output."
+            }
+          }
+        ]
+      },
+      {
+        "id": "bias",
+        "name": {
+          "zh": "系统偏差",
+          "en": "Bias"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "重复测量平均值与参考值之间的系统性差异。",
+          "en": "A systematic difference between the mean reading and a reference."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "多测几次能消除吗？",
+              "en": "Will repeated readings remove it?"
+            },
+            "answer": {
+              "zh": "取平均可减小独立随机波动的影响，固定偏差仍在。",
+              "en": "Averaging reduces independent random variation. A constant bias remains."
+            }
+          },
+          {
+            "question": {
+              "zh": "如何处理固定偏差？",
+              "en": "How can we correct a constant bias?"
+            },
+            "answer": {
+              "zh": "减去估计偏差，再用独立参考点核查。",
+              "en": "Subtract the estimated bias and check other reference points."
+            }
+          }
+        ]
+      },
+      {
+        "id": "rate",
+        "name": {
+          "zh": "采样率",
+          "en": "Sample rate"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "每秒获取的样本数。",
+          "en": "The number of samples taken per second."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "它和采样间隔有什么关系？",
+              "en": "How is it related to sample spacing?"
+            },
+            "answer": {
+              "zh": "等间隔采样时，两者互为倒数。",
+              "en": "For uniform sampling, one is the reciprocal of the other."
+            }
+          },
+          {
+            "question": {
+              "zh": "采样率加倍，时间不变呢？",
+              "en": "What if we double the rate for the same duration?"
+            },
+            "answer": {
+              "zh": "单位时间的样本数加倍，存储需求也随之增加。",
+              "en": "We get twice as many samples per second and need more storage."
+            }
+          }
+        ]
+      },
+      {
+        "id": "threshold",
+        "name": {
+          "zh": "阈值",
+          "en": "Threshold"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "用于触发判断的界限值。",
+          "en": "A limit used to trigger a decision."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "阈值过低会怎样？",
+              "en": "What if the limit is too low?"
+            },
+            "answer": {
+              "zh": "正常波动也可能触发报警。",
+              "en": "Normal variation may trigger alarms."
+            }
+          },
+          {
+            "question": {
+              "zh": "设得过高呢？",
+              "en": "What if it is too high?"
+            },
+            "answer": {
+              "zh": "早期异常可能被漏掉。",
+              "en": "Early signs of a problem may be missed."
+            }
+          }
+        ]
+      },
+      {
+        "id": "count-window",
+        "name": {
+          "zh": "计数时间窗",
+          "en": "Counting window"
+        },
+        "definition": {
+          "zh": "计数时间窗是统计脉冲的固定时间段。图中每次统计四分之一秒。",
+          "en": "A counting window is the time interval used to count pulses. Here it lasts a quarter of a second."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "转速不变，时间窗加倍，平均脉冲数呢？",
+              "en": "At the same speed, what if we double the window length?"
+            },
+            "answer": {
+              "zh": "平均会数到两倍的脉冲。每秒脉冲数不变。",
+              "en": "On average we count twice as many pulses. The number per second stays the same."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么不一直延长时间窗？",
+              "en": "Why not use a very long window?"
+            },
+            "answer": {
+              "zh": "计数会更细，但要等更久才能得到新结果，短时间的速度变化也可能被平均掉。",
+              "en": "One count then means a smaller speed change. But we wait longer and may miss brief changes."
+            }
+          }
+        ],
+        "core": 2
+      },
+      {
+        "id": "belt-slip",
+        "name": {
+          "zh": "带与滚筒打滑",
+          "en": "Belt slip"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "接触处输送带和滚筒表面沿运动方向有相对滑动。",
+          "en": "The belt slides along the roller surface at the contact."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "编码器测的是谁的转速？",
+              "en": "Whose speed does the encoder measure?"
+            },
+            "answer": {
+              "zh": "它跟滚筒一起转，直接测得的是滚筒转速。",
+              "en": "It turns with the roller and measures roller speed."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样检查打滑？",
+              "en": "How do we check for slip?"
+            },
+            "answer": {
+              "zh": "单独测量带速，与同一时刻滚筒表面速度比较，还要考虑测量误差。",
+              "en": "Measure belt speed separately. Compare it with roller surface speed at the same time. Allow for measurement error."
+            }
+          }
+        ]
+      },
+      {
+        "id": "aliasing",
+        "name": {
+          "zh": "混叠",
+          "en": "Aliasing"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "采样后，不同频率的信号可能给出完全相同的一串数值。",
+          "en": "Signals at different frequencies can give exactly the same sequence of samples."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "把这串数值连起来就能还原原信号吗？",
+              "en": "Can we recover the original signal by joining these dots?"
+            },
+            "answer": {
+              "zh": "不能保证。采样点没有记录两点之间的变化，图中两条不同的波形都符合这些点。",
+              "en": "Not always. The dots do not show what happened between samples. Two different waves can fit them."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么要在采样前滤波？",
+              "en": "Why filter before sampling?"
+            },
+            "answer": {
+              "zh": "先削弱可能引起混叠的高频信号。一旦它和低频信号产生了相同的样本，仅靠这些样本就无法分开它们。",
+              "en": "We reduce high frequencies that could cause aliasing. Once two signals give identical samples, we cannot tell them apart from the samples alone."
+            }
+          }
+        ]
+      },
+      {
+        "id": "resolution",
+        "name": {
+          "zh": "分辨率",
+          "en": "Resolution"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "在给定条件下，测量系统能分辨的最小输入变化。",
+          "en": "The smallest input change a measurement system can distinguish under given conditions."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "怎样把电压变化换成位移变化？",
+              "en": "How do we convert a voltage change to a change in position?"
+            },
+            "answer": {
+              "zh": "在线性段，用电压变化除以灵敏度。若灵敏度为 10 mV/mm，电压变化 1 mV 对应 0.1 mm。",
+              "en": "In the linear range, divide the voltage change by the sensitivity. At 10 mV/mm, a change of 1 mV means 0.1 mm."
+            }
+          },
+          {
+            "question": {
+              "zh": "能看清 1 mV 的变化，就一定能分辨 0.1 mm 吗？",
+              "en": "If we can see a change of 1 mV, can we always detect 0.1 mm?"
+            },
+            "answer": {
+              "zh": "不能。若输出已经饱和，位移再增加也不会改变电压。噪声也可能掩盖微小变化。",
+              "en": "No. At saturation, moving further does not change the voltage. Noise can also hide small changes."
+            }
+          }
+        ]
+      },
+      {
+        "id": "saturation",
+        "name": {
+          "zh": "饱和",
+          "en": "Saturation"
+        },
+        "definition": {
+          "zh": "输入继续增大，输出却停在上限，称为上限饱和。",
+          "en": "The output reaches its upper limit and stays there as the input increases."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "每毫米输出增加 10 毫伏，上限为 60 毫伏，何时到顶？",
+              "en": "The output rises by 10 mV per mm up to 60 mV. When does it reach the limit?"
+            },
+            "answer": {
+              "zh": "本例从零开始。60 除以 10，位移为 6 毫米时就达到上限。",
+              "en": "We start at zero. Divide 60 by 10. The output reaches its limit at 6 mm."
+            }
+          },
+          {
+            "question": {
+              "zh": "此时能从输出区分 7 毫米和 8 毫米吗？",
+              "en": "Can we tell 7 mm from 8 mm at that setting?"
+            },
+            "answer": {
+              "zh": "不能。两次都读到 60 毫伏。增加显示位数也找不回这段信息。",
+              "en": "No. Both give 60 mV. More digits on the display cannot recover that information."
+            }
+          }
+        ],
+        "core": 3
+      }
+    ],
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ]
+  }
+}

@@ -22,8 +22,8 @@
               "zh": "如何识别截面上的内力？"
             },
             "a": {
-              "en": "We cut the member in thought and draw one side. The forces and moments at the cut must balance the external loads on that side.",
-              "zh": "在思维中将构件截开并取其中一侧。截面上的力和力矩必须与这一侧的外载荷保持平衡。"
+              "en": "Imagine cutting the member at the section. Keep one side and draw all the loads and support reactions on it. For a member in static equilibrium, the force and moment at the cut must balance those actions.",
+              "zh": "在所选截面假想切开构件，取一侧，画出这一侧的外载荷和支座反力。构件静力平衡时，截面上的内力和内力矩要与这些外部作用平衡。"
             }
           }
         ],
@@ -38,8 +38,8 @@
           "zh": "应力和应变有何区别？"
         },
         "a": {
-          "en": "**Stress** (应力) describes internal force per unit area on a chosen section. Normal stress acts across the section. Shear stress acts along it. **Strain** (应变) measures relative deformation, such as extension divided by the original length.",
-          "zh": "**应力**描述选定截面上单位面积所承受的内力。正应力垂直于截面，剪应力沿截面切向作用。**应变**描述相对变形，例如伸长量与原长之比。"
+          "en": "**Stress** is force per unit area at a point on a section. Normal stress acts perpendicular to the section. Shear stress acts along it. **Strain** measures relative deformation. For example, average axial strain is the change in length divided by the original length.",
+          "zh": "**应力**表示截面上某点单位面积承受的内力。正应力垂直于截面，剪应力沿截面切向作用。**应变**衡量相对变形。例如，平均轴向应变等于长度变化量除以原长。"
         },
         "articleId": "stress-strain",
         "followUps": [
@@ -49,8 +49,8 @@
               "zh": "何时可使用 σ = F/A？"
             },
             "a": {
-              "en": "For a straight bar under axial load, σ = F/A gives the average normal stress. F is the axial force and A is the cross-sectional area. With a uniform bar and centered load, local stress approaches this average away from holes and load points.",
-              "zh": "直杆承受轴向载荷时，σ = F/A 给出平均正应力。F 是轴力，A 是截面积。对均匀等截面直杆，在中心轴向载荷下，远离孔和载荷作用点处的局部应力接近这个平均值。"
+              "en": "For a bar under axial load, σ = F/A gives the average normal stress. F is the axial force at the section and A is its area. In a straight, uniform bar with a centered load, this also estimates local stress away from holes, changes in section and load points.",
+              "zh": "杆受轴向载荷时，σ = F/A 给出平均正应力。F 是该截面的轴力，A 是截面积。均匀等截面直杆受中心轴向载荷时，在远离孔、截面突变和加载点的区域，还可用它估算局部正应力。"
             }
           }
         ],
@@ -103,8 +103,8 @@
               "zh": "轴为何会同时承受弯曲和扭转？"
             },
             "a": {
-              "en": "The transmitted torque twists it. Forces from a gear or pulley also load it sideways and cause bending.",
-              "zh": "传递的扭矩使轴扭转；齿轮或带轮的作用力还会横向加载轴，导致弯曲。"
+              "en": "A gear tooth pushes on the gear away from the shaft axis. The tangential force gives a torque about the axis. It also loads the shaft sideways, so the shaft can bend between its supports.",
+              "zh": "以齿轮轴为例，轮齿接触处离轴线有一段距离。切向力对轴线产生扭矩，同时也给轴施加横向载荷，所以支承之间的轴段还可能发生弯曲。"
             }
           }
         ],
@@ -119,8 +119,8 @@
           "zh": "强度、刚度和稳定性有何区别？"
         },
         "a": {
-          "en": "Strength concerns resistance to failure, stiffness limits deformation, and stability concerns whether an equilibrium shape can be maintained. A slender compression member can buckle before its material reaches yield strength.",
-          "zh": "强度关注抵抗失效，刚度限制变形，稳定性关注平衡形态能否保持。细长受压杆可能在材料达到屈服强度前发生屈曲。"
+          "en": "Strength tells us how much load a part can carry before it yields or breaks. Stiffness tells us how much it deforms under load. Stability tells us whether it can keep its equilibrium after a small disturbance. A slender column can buckle before it yields.",
+          "zh": "看强度，问零件承受多大载荷会屈服或断裂。看刚度，问受载后变形有多大。看稳定性，问受到小扰动后能否保持原来的平衡状态。例如，细长压杆可能在屈服前就发生屈曲。"
         },
         "articleId": "strength-stiffness-stability",
         "followUps": [
@@ -1970,8 +1970,8 @@
               "zh": "如何在装配图中读懂螺栓连接？"
             },
             "a": {
-              "en": "A bolt passes through clearance holes, which leave space around it, and engages the internal thread of a nut. The bolt head and nut clamp the parts. Check the contact faces and access for assembly.",
-              "zh": "螺栓穿过留有周边空隙的通孔，并与螺母内螺纹连接。螺栓头与螺母夹紧零件。应检查接触面和装配操作空间。"
+              "en": "Follow the bolt from its head to the nut. It passes through clearance holes in the parts. The holes leave a gap around the bolt. Its external thread engages the internal thread of the nut. When tightened, the head and nut clamp the parts together.",
+              "zh": "从螺栓头沿螺杆看到螺母。螺栓穿过零件上的间隙孔，孔壁与螺杆之间留有空隙。螺栓的外螺纹与螺母的内螺纹旋合，拧紧后螺栓头和螺母将零件夹紧。"
             }
           }
         ],
@@ -2494,8 +2494,8 @@
               "zh": "车削的切削速度、进给量和切削深度分别是什么？"
             },
             "a": {
-              "en": "Cutting speed is the workpiece surface speed at the edge. Feed per revolution is tool travel in one workpiece turn. Depth of cut is the radial thickness removed in one pass. They are different quantities with different units.",
-              "zh": "切削速度是刀刃处工件表面线速度；每转进给量是工件一转时刀具移动的距离；切削深度是一次走刀去掉的径向厚度。三者是不同物理量，单位也不同。"
+              "en": "In straight turning, cutting speed is the surface speed of the workpiece at the cutting edge, often in m/min. Feed per revolution is the distance the tool moves along the axis in one turn, in mm/rev. Depth of cut is the radial thickness removed in one pass, in mm.",
+              "zh": "以外圆纵车为例，切削速度是切削刃处工件表面的线速度，常用米每分钟表示。每转进给量是工件转一圈时刀具沿轴向移动的距离，常用毫米每转表示。切削深度是一次走刀切去的径向厚度，常用毫米表示。"
             }
           },
           {
@@ -3065,8 +3065,8 @@
           "zh": "压力与流量怎样影响液压缸？"
         },
         "a": {
-          "en": "**Pressure** (压力) is normal force per unit area. Each chamber acts on a different area in a single-rod cylinder. For extension, subtract the rod-side pressure force from the cap-side pressure force. Friction also resists motion. **Flow rate** (流量) is volume per unit time. For steady extension with incompressible oil and no leakage, speed v = QA/AA. QA is inlet flow and AA is full piston area.",
-          "zh": "**压力**是单位面积上的法向力。单出杆缸两腔的作用面积不同。伸出时，无杆腔压力产生的力减去有杆腔压力产生的力，得到液压力的合力。摩擦还会阻碍运动。**流量**是单位时间通过的体积。油液视为不可压缩、无泄漏且稳定伸出时，速度 v = QA/AA。QA 是进油流量，AA 是活塞完整截面积。"
+          "en": "**Pressure** is normal force per unit area. In a single-rod cylinder, the rod reduces the area on one side. For extension, subtract the rod-side pressure force from the cap-side pressure force. Friction also resists motion. **Flow rate** is volume per unit time. With incompressible oil and no leakage, extension speed v = Q/A. Q is the inlet flow rate and A is the full piston area.",
+          "zh": "**压力**是单位面积上的法向力。单出杆缸的活塞杆占去了一部分受压面积。伸出时，无杆腔压力产生的力减去有杆腔压力产生的力，就是液压力的合力。摩擦还会阻碍运动。**流量**是单位时间通过的体积。忽略泄漏并把油液视为不可压缩时，伸出速度 v = Q/A。Q 是无杆腔进油流量，A 是活塞完整截面积。"
         },
         "articleId": "hydraulic-components",
         "followUps": [
@@ -4585,8 +4585,8 @@
               "zh": "什么是随动误差？"
             },
             "a": {
-              "en": "Here it is commanded position minus measured position. A 10.0 mm command and 9.8 mm measurement give 0.2 mm error. The control law uses the difference within drive and stability limits.",
-              "zh": "此处为指令位置减测量位置。指令10.0毫米、测量9.8毫米时，误差0.2毫米；控制规律在驱动与稳定性限值内使用该差值。"
+              "en": "Compare two positions at the same instant. Here, following error is the commanded position minus the measured position. If the command is 10.0 mm and the reading is 9.8 mm, the error is +0.2 mm. The controller uses this difference to adjust the drive.",
+              "zh": "比较同一时刻的两个位置。这里的随动误差等于指令位置减去测量位置。指令为 10.0 毫米，测量值为 9.8 毫米，误差就是 +0.2 毫米。控制器根据这个差值调节驱动。"
             }
           },
           {

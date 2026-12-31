@@ -1,0 +1,2959 @@
+{
+  "fluid-mechanics-and-fundamentals-of-thermal-engineering": {
+    "path": "drive",
+    "station": "flow",
+    "quiz": {
+      "question": {
+        "zh": "流量为每分钟 6 升，截面为 1 平方厘米，平均流速是多少？",
+        "en": "At 6 litres per minute through one square centimetre, what is the mean speed?"
+      },
+      "choices": [
+        {
+          "zh": "每秒 0.1 米",
+          "en": "0.1 metres per second"
+        },
+        {
+          "zh": "每秒 1 米",
+          "en": "1 metre per second"
+        },
+        {
+          "zh": "每秒 6 米",
+          "en": "6 metres per second"
+        }
+      ],
+      "correct": 1,
+      "reason": {
+        "zh": "每秒通过 100 立方厘米。除以 1 平方厘米，得到每秒 100 厘米。",
+        "en": "100 cubic centimetres pass each second. Divide by one square centimetre to get 100 centimetres per second."
+      }
+    },
+    "topics": [
+      {
+        "id": "pressure",
+        "name": {
+          "zh": "压力",
+          "en": "Pressure"
+        },
+        "core": 1,
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么深处的箭头更长？",
+              "en": "Why are the arrows longer deeper down?"
+            },
+            "answer": {
+              "zh": "静水中，越深的位置承受的水柱越高，压力越大。",
+              "en": "In still water, a deeper point has more water above it. Pressure rises with depth."
+            }
+          },
+          {
+            "question": {
+              "zh": "同一深度换成油呢？",
+              "en": "What if we use oil at the same depth?"
+            },
+            "answer": {
+              "zh": "液面压力相同时，密度较小的油产生的压力增量较小。",
+              "en": "With equal surface pressure, a less dense oil adds less pressure."
+            }
+          },
+          {
+            "question": {
+              "zh": "油流动慢就说明密度大吗？",
+              "en": "Does slow flow mean high density?"
+            },
+            "answer": {
+              "zh": "还要看压差、管道和黏度。黏度描述流体抵抗相邻层相对滑动的能力。",
+              "en": "No. Pressure drop, pipe size and viscosity matter. Viscosity measures resistance to sliding between layers."
+            }
+          }
+        ],
+        "terms": [
+          "density"
+        ],
+        "follow": {
+          "course": "mechanical-electrical-and-hydraulic-transmission-and-control",
+          "topic": "cylinder",
+          "label": {
+            "zh": "看压力如何产生推力",
+            "en": "From pressure to thrust"
+          }
+        }
+      },
+      {
+        "id": "flow",
+        "name": {
+          "zh": "流量与流态",
+          "en": "Flow"
+        },
+        "core": 2,
+        "questions": [
+          {
+            "question": {
+              "zh": "管中每分钟流过多少油？",
+              "en": "How much oil passes each minute?"
+            },
+            "answer": {
+              "zh": "体积流量是单位时间通过截面的体积。每分钟 6 升就是每秒 100 立方厘米。除以 1 平方厘米，平均流速为每秒 1 米。",
+              "en": "Flow rate is volume per unit time. At 6 litres per minute, 100 cubic centimetres pass each second. Through one square centimetre, the mean speed is 1 metre per second."
+            },
+            "exampleSetting": 6
+          },
+          {
+            "question": {
+              "zh": "截面不变，流量加倍会怎样？",
+              "en": "What if flow doubles at the same area?"
+            },
+            "answer": {
+              "zh": "平均流速等于体积流量除以截面积。把流量从每分钟 5 升调到 10 升，平均流速也加倍。",
+              "en": "Divide the flow rate by the area to get the mean speed. Raise the flow from 5 to 10 litres per minute. The mean speed doubles."
+            },
+            "exampleSetting": 10
+          },
+          {
+            "question": {
+              "zh": "怎样区分层流和湍流？",
+              "en": "How do laminar and turbulent flows differ?"
+            },
+            "answer": {
+              "zh": "层流较有序，湍流有不规则速度波动。圆管中可用雷诺数辅助判断。",
+              "en": "Laminar flow has orderly layers. Turbulent flow has irregular velocity changes. The Reynolds number helps us tell them apart."
+            },
+            "exampleSetting": 6
+          }
+        ],
+        "terms": [
+          "flowrate",
+          "reynolds",
+          "mean-speed"
+        ],
+        "follow": {
+          "course": "mechanical-electrical-and-hydraulic-transmission-and-control",
+          "topic": "supply",
+          "label": {
+            "zh": "看流量怎样推动活塞",
+            "en": "Follow the oil flow"
+          }
+        }
+      },
+      {
+        "id": "throat",
+        "name": {
+          "zh": "缩口与损失",
+          "en": "Narrowing"
+        },
+        "core": 3,
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么缩口处平均流速更大？",
+              "en": "Why is the mean speed higher at the throat?"
+            },
+            "answer": {
+              "zh": "油液稳定流动，忽略压缩、分支和泄漏，两处每秒通过的体积相同。面积减半，平均流速就加倍。",
+              "en": "The oil flows steadily. Assume no compression, branches or leaks. The same volume passes each section per second. Half the area gives twice the mean speed."
+            },
+            "exampleSetting": 6
+          },
+          {
+            "question": {
+              "zh": "流速增加一定会降压吗？",
+              "en": "Does higher speed always mean lower pressure?"
+            },
+            "answer": {
+              "zh": "不一定。沿等高流线，稳定不可压缩、忽略黏性且无泵或涡轮做功时，伯努利关系才给出这个结论。",
+              "en": "No. Consider a level streamline with steady incompressible flow. With negligible friction and no pump or turbine work, Bernoulli’s equation gives this result."
+            },
+            "exampleSetting": 6
+          },
+          {
+            "question": {
+              "zh": "降压都算损失吗？",
+              "en": "Is the whole pressure drop a loss?"
+            },
+            "answer": {
+              "zh": "部分压力能转为动能，减速时可恢复。摩擦耗散的机械能转为内能。",
+              "en": "Some pressure energy becomes kinetic energy and can return as the flow slows. Friction turns mechanical energy into internal energy."
+            },
+            "exampleSetting": 6
+          }
+        ],
+        "terms": [
+          "reynolds",
+          "flowrate",
+          "continuity"
+        ],
+        "follow": {
+          "course": "mechanical-electrical-and-hydraulic-transmission-and-control",
+          "topic": "valves",
+          "label": {
+            "zh": "比较三种阀",
+            "en": "Compare three valves"
+          }
+        }
+      },
+      {
+        "id": "energy",
+        "name": {
+          "zh": "热与功",
+          "en": "Heat & work"
+        },
+        "core": 4,
+        "questions": [
+          {
+            "question": {
+              "zh": "加热气体时，活塞为什么能移动？",
+              "en": "How can heated gas move a piston?"
+            },
+            "answer": {
+              "zh": "气体膨胀时能够推动活塞，对外做功。热和功都能跨边界传递能量。",
+              "en": "Expanding gas can push the piston and do work. Heat and work both transfer energy across the boundary."
+            },
+            "exampleSetting": 40
+          },
+          {
+            "question": {
+              "zh": "吸收的热量都变成了功吗？",
+              "en": "Does all the heat become work?"
+            },
+            "answer": {
+              "zh": "对于封闭气体，忽略整体动能和势能变化，吸热减去对外做功等于内能变化。",
+              "en": "For a closed gas, heat in minus work out gives the change in internal energy. We neglect changes in bulk motion and height."
+            },
+            "exampleSetting": 40
+          },
+          {
+            "question": {
+              "zh": "固定活塞会怎样？",
+              "en": "What if the piston is locked?"
+            },
+            "answer": {
+              "zh": "体积不变，气体不做膨胀功。没有其他功时，吸收的热量全部增加内能。",
+              "en": "Volume stays fixed, so there is no expansion work. With no other work, heat input raises internal energy by the same amount."
+            }
+          }
+        ],
+        "terms": [
+          "internal",
+          "boundary-work"
+        ]
+      },
+      {
+        "id": "transfer",
+        "name": {
+          "zh": "传热方式",
+          "en": "Heat transfer"
+        },
+        "core": 5,
+        "questions": [
+          {
+            "question": {
+              "zh": "热量怎样从缸体传到空气？",
+              "en": "How does heat pass from a cylinder to air?"
+            },
+            "answer": {
+              "zh": "热量通过金属壁传导，再通过表面对流传给较冷的空气。",
+              "en": "Heat conducts through the metal wall. Convection then carries heat to cooler air."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "加风扇有什么作用？",
+              "en": "How does a fan help?"
+            },
+            "answer": {
+              "zh": "风扇加快空气流动，相同温差下通常能增强对流换热。",
+              "en": "A fan moves air faster. It usually increases convection at the same temperature difference."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "真空中还能散热吗？",
+              "en": "Can a surface lose heat in a vacuum?"
+            },
+            "answer": {
+              "zh": "能。热辐射通过电磁波传递能量，不需要空气。",
+              "en": "Yes. Thermal radiation carries energy by electromagnetic waves. It needs no air."
+            },
+            "exampleSetting": 2
+          }
+        ],
+        "terms": [
+          "convection",
+          "internal"
+        ]
+      },
+      {
+        "id": "engine",
+        "name": {
+          "zh": "热机与冷却",
+          "en": "Heat engine"
+        },
+        "core": 6,
+        "questions": [
+          {
+            "question": {
+              "zh": "热机吸收的热量去了哪里？",
+              "en": "Where does the heat entering an engine go?"
+            },
+            "answer": {
+              "zh": "每个循环结束时，热机回到初始状态。图中吸热 100 焦耳。如果对外输出的净功为 40 焦耳，就有 60 焦耳的热量排向低温热源。",
+              "en": "The engine returns to its starting state after each cycle. It takes in 100 joules. If the net work is 40 joules, it releases 60 joules of heat to a colder body."
+            },
+            "exampleSetting": 40
+          },
+          {
+            "question": {
+              "zh": "怎样从两条色带读出热效率？",
+              "en": "How do the two bands show efficiency?"
+            },
+            "answer": {
+              "zh": "橙带表示净功，蓝带表示排热。用净功除以吸热量就是热效率。橙带占入口宽度的四成时，热效率是 40%。",
+              "en": "Orange shows net work. Blue shows heat out. Divide net work by heat in to get thermal efficiency. If orange takes up four tenths of the inlet width, the efficiency is 40%."
+            },
+            "exampleSetting": 40
+          },
+          {
+            "question": {
+              "zh": "没有摩擦，排热就能为零吗？",
+              "en": "Can we avoid rejecting heat by removing friction?"
+            },
+            "answer": {
+              "zh": "不能。设想循环热机只从一个热源吸热。如果它能把热量全部变成功而没有其他变化，就违反了热力学第二定律。图中只演示能量分配。",
+              "en": "No. Imagine a cyclic engine that takes heat from just one source. Turning all that heat into work with no other change would violate the second law. The diagram only shows the energy balance."
+            },
+            "exampleSetting": 40
+          }
+        ],
+        "terms": [
+          "efficiency",
+          "convection",
+          "net-work"
+        ]
+      }
+    ],
+    "terms": [
+      {
+        "id": "density",
+        "name": {
+          "zh": "密度",
+          "en": "Density"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "单位体积内的质量。",
+          "en": "Mass per unit volume."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "怎样比较两种液体的密度？",
+              "en": "How can we compare liquid densities?"
+            },
+            "answer": {
+              "zh": "取相同体积，质量大的密度高。",
+              "en": "Take equal volumes. The heavier sample is denser."
+            }
+          },
+          {
+            "question": {
+              "zh": "加深一倍，压力也加倍吗？",
+              "en": "Does twice the depth mean twice the pressure?"
+            },
+            "answer": {
+              "zh": "密度恒定时，相对液面的静压增量加倍，绝对压力还包含液面压力。",
+              "en": "At constant density the pressure rise doubles. Absolute pressure also includes surface pressure."
+            }
+          }
+        ]
+      },
+      {
+        "id": "flowrate",
+        "name": {
+          "zh": "体积流量",
+          "en": "Volume flow rate"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "每单位时间通过一个截面的流体体积。",
+          "en": "The volume passing a section per unit time."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "6 升每分钟等于每秒多少？",
+              "en": "How much is six litres per minute per second?"
+            },
+            "answer": {
+              "zh": "每秒 0.1 升，也就是每秒 100 立方厘米。",
+              "en": "It is 0.1 litres or 100 cubic centimetres per second."
+            }
+          },
+          {
+            "question": {
+              "zh": "流经一平方厘米的截面时有多快？",
+              "en": "How fast is that through one square centimetre?"
+            },
+            "answer": {
+              "zh": "平均流速为每秒 100 厘米，也就是每秒 1 米。",
+              "en": "The mean speed is 100 centimetres per second, or one metre per second."
+            }
+          }
+        ]
+      },
+      {
+        "id": "reynolds",
+        "name": {
+          "zh": "雷诺数",
+          "en": "Reynolds number"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "衡量惯性作用和黏性作用相对大小的无量纲数。",
+          "en": "A number comparing inertia with viscous effects. It has no unit."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "圆管中用哪些量计算？",
+              "en": "What do we use for a round pipe?"
+            },
+            "answer": {
+              "zh": "密度、平均流速和管内径三者相乘，再除以动力黏度。",
+              "en": "Multiply density, mean speed and inside diameter. Divide by dynamic viscosity."
+            }
+          },
+          {
+            "question": {
+              "zh": "数值较小就没有损失吗？",
+              "en": "Does a low value mean no loss?"
+            },
+            "answer": {
+              "zh": "仍有损失。即使是层流，黏性作用也会耗散机械能。",
+              "en": "No. Viscosity dissipates mechanical energy even in laminar flow."
+            }
+          }
+        ]
+      },
+      {
+        "id": "internal",
+        "name": {
+          "zh": "内能",
+          "en": "Internal energy"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "物质内部微观运动和相互作用所具有的能量。",
+          "en": "Energy of microscopic motion and interactions within matter."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "内能与热量一样吗？",
+              "en": "Is internal energy the same as heat?"
+            },
+            "answer": {
+              "zh": "内能描述状态。热量是因温差而跨边界传递的能量。",
+              "en": "Internal energy describes a state. Heat is energy crossing a boundary due to a temperature difference."
+            }
+          },
+          {
+            "question": {
+              "zh": "不加热也能增加内能吗？",
+              "en": "Can internal energy rise without heat input?"
+            },
+            "answer": {
+              "zh": "可以。绝热压缩时，外界对气体做功，内能可以增加。",
+              "en": "Yes. In insulated compression, work on the gas can raise its internal energy."
+            }
+          }
+        ]
+      },
+      {
+        "id": "convection",
+        "name": {
+          "zh": "对流",
+          "en": "Convection"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "表面与流体之间由近壁传导和流体运动共同形成的换热。",
+          "en": "Heat transfer between a surface and a fluid by conduction near the wall and fluid motion."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "没有风扇还有对流吗？",
+              "en": "Can convection occur without a fan?"
+            },
+            "answer": {
+              "zh": "可以。温度引起的密度差能在重力作用下驱动自然对流。",
+              "en": "Yes. Under gravity, density differences due to temperature can drive natural convection."
+            }
+          },
+          {
+            "question": {
+              "zh": "竖直热壁附近的空气怎样运动？",
+              "en": "How does air move near a hot vertical wall?"
+            },
+            "answer": {
+              "zh": "空气受热后通常密度减小并上升，较冷的空气补入。",
+              "en": "Warm air usually becomes less dense and rises. Cooler air takes its place."
+            }
+          }
+        ]
+      },
+      {
+        "id": "efficiency",
+        "name": {
+          "zh": "热效率",
+          "en": "Thermal efficiency"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "循环热机净输出功与吸热量之比。",
+          "en": "Net work out divided by heat in over a cycle."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "每循环吸热 100 焦、排热 60 焦，净功是多少？",
+              "en": "With 100 joules in and 60 rejected per cycle, what is the net work?"
+            },
+            "answer": {
+              "zh": "一圈后内能回到原值，净功是 40 焦。",
+              "en": "Internal energy returns to its starting value. Net work is 40 joules."
+            }
+          },
+          {
+            "question": {
+              "zh": "这个例子的效率是多少？",
+              "en": "What is the efficiency here?"
+            },
+            "answer": {
+              "zh": "40 除以 100，热效率为 40%。",
+              "en": "Divide 40 by 100. The thermal efficiency is 40 percent."
+            }
+          }
+        ]
+      },
+      {
+        "id": "net-work",
+        "name": {
+          "zh": "净功",
+          "en": "Net work"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "一个循环中对外做的功减去外界对热机做的功。",
+          "en": "Work done by the engine minus work done on it in one cycle."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "膨胀做功就等于净功吗？",
+              "en": "Is expansion work the same as net work?"
+            },
+            "answer": {
+              "zh": "不一定。活塞膨胀行程可以输出功，压缩气体又需要输入功。要把整个循环的功合起来看。",
+              "en": "Not always. Expanding gas can push a piston. Compressing gas takes work. Count both over the full cycle."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么完成循环后不能把差额留作内能？",
+              "en": "Why is no extra internal energy stored after a cycle?"
+            },
+            "answer": {
+              "zh": "循环结束时工质回到原状态。工质是参与循环的流体，同一状态下它的内能也相同。",
+              "en": "The working fluid returns to its original state. This is the fluid that goes through the cycle. In the same state it has the same internal energy."
+            }
+          }
+        ]
+      },
+      {
+        "id": "mean-speed",
+        "name": {
+          "zh": "截面平均流速",
+          "en": "Mean flow speed"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "这里指垂直穿过截面的平均速度，等于体积流量除以截面面积。",
+          "en": "Here it is the average velocity normal to the section. Divide volume flow rate by area."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "截面上每一点都以这个速度流动吗？",
+              "en": "Does every point have this speed?"
+            },
+            "answer": {
+              "zh": "通常不同。以管中流动为例，近壁处的流速通常比中心低。",
+              "en": "Usually not. In a pipe the fluid usually moves more slowly near the wall."
+            }
+          },
+          {
+            "question": {
+              "zh": "流量不变，截面面积减半呢？",
+              "en": "What if the area halves at the same flow rate?"
+            },
+            "answer": {
+              "zh": "平均流速加倍，相同时间内同样体积的流体要通过更小的截面。",
+              "en": "Mean speed doubles. The same volume passes through a smaller area in the same time."
+            }
+          }
+        ]
+      },
+      {
+        "id": "continuity",
+        "name": {
+          "zh": "连续性",
+          "en": "Continuity"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "连续性表示质量守恒。稳定流动时，一段管内每秒流入与流出的质量相等。",
+          "en": "Continuity means mass is conserved. In steady flow, the same mass enters and leaves a pipe section each second."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "什么时候体积流量也相同？",
+              "en": "When is volume flow also the same?"
+            },
+            "answer": {
+              "zh": "密度不变、没有分支和泄漏时，同样的质量占同样的体积。",
+              "en": "With constant density and no branches or leaks, equal masses occupy equal volumes."
+            }
+          },
+          {
+            "question": {
+              "zh": "管道分成两支呢？",
+              "en": "What if the pipe splits in two?"
+            },
+            "answer": {
+              "zh": "在这些流动条件下，两支的体积流量之和等于入口流量。",
+              "en": "Assume steady flow, constant density and no leaks. The two outlet flows add up to the inlet flow."
+            }
+          }
+        ]
+      },
+      {
+        "id": "boundary-work",
+        "name": {
+          "zh": "膨胀功",
+          "en": "Expansion work"
+        },
+        "definition": {
+          "zh": "气体推动活塞向外移动，气体通过移动的边界对外做功。",
+          "en": "Gas does expansion work when it pushes a piston out. Energy crosses the moving boundary."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "活塞受到力，就一定有膨胀功吗？",
+              "en": "Is a force on the piston enough for expansion work?"
+            },
+            "answer": {
+              "zh": "不够。若活塞锁住不动，气体体积不变，膨胀功就是零。",
+              "en": "No. If the piston is locked, the volume stays fixed and the expansion work is zero."
+            }
+          },
+          {
+            "question": {
+              "zh": "若活塞向外移动，气体以恒定的 100 牛推力推动它走 2 厘米呢？",
+              "en": "What if the gas pushes with a constant 100 N over 2 cm?"
+            },
+            "answer": {
+              "zh": "沿推力方向移动了 0.02 米。力乘位移，气体对活塞做功 2 焦耳。",
+              "en": "The piston moves 0.02 m along the force. Multiply by 100 N. The gas does 2 J of work on the piston."
+            }
+          }
+        ],
+        "core": 4
+      }
+    ],
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "lab": "engine"
+  },
+  "mechanical-electrical-and-hydraulic-transmission-and-control": {
+    "path": "drive",
+    "station": "reverse",
+    "workshop": "hydraulic",
+    "quiz": {
+      "question": {
+        "zh": "同样的进油流量下，单杆缸哪个行程更快？",
+        "en": "At equal inlet flow, which stroke is faster for a single-rod cylinder?"
+      },
+      "choices": [
+        {
+          "zh": "伸出",
+          "en": "Extension"
+        },
+        {
+          "zh": "两者一样",
+          "en": "Both are equal"
+        },
+        {
+          "zh": "缩回",
+          "en": "Retraction"
+        }
+      ],
+      "correct": 2,
+      "reason": {
+        "zh": "忽略泄漏和压缩时，缩回使用较小的环形面积，速度更高。",
+        "en": "Ignoring leakage and compression, the smaller annular area gives a higher retraction speed."
+      }
+    },
+    "topics": [
+      {
+        "id": "screw",
+        "name": {
+          "zh": "丝杠传动",
+          "en": "Screw drive"
+        },
+        "core": 1,
+        "questions": [
+          {
+            "question": {
+              "zh": "丝杠怎样移动工作台？",
+              "en": "How does a screw move a table?"
+            },
+            "answer": {
+              "zh": "丝杠旋转，不能转动的螺母沿轴线移动，带动工作台。",
+              "en": "The screw turns. The nut cannot turn, so it travels along the axis and moves the table."
+            }
+          },
+          {
+            "question": {
+              "zh": "每转移动多远？",
+              "en": "How far does it move per turn?"
+            },
+            "answer": {
+              "zh": "理想情况下，每转移动一个导程。",
+              "en": "Ideally, it moves by one lead per turn."
+            }
+          },
+          {
+            "question": {
+              "zh": "丝杠反转时，工作台为什么可能稍后才反向？",
+              "en": "Why might the table wait briefly when the screw reverses?"
+            },
+            "answer": {
+              "zh": "丝杠和螺母之间可能有换向间隙。反转后要先消除间隙，工作台才开始反向移动。",
+              "en": "There may be backlash between the screw and nut. The screw must first take up the gap before the table moves back."
+            }
+          }
+        ],
+        "terms": [
+          "lead",
+          "backlash"
+        ]
+      },
+      {
+        "id": "relay",
+        "name": {
+          "zh": "电机控制",
+          "en": "Motor switch"
+        },
+        "core": 2,
+        "questions": [
+          {
+            "question": {
+              "zh": "小信号怎样控制电机电源？",
+              "en": "How can a small signal switch motor power?"
+            },
+            "answer": {
+              "zh": "控制回路使接触器线圈通电，磁力带动主触点闭合，接通电机回路。",
+              "en": "The control circuit energizes a contactor coil. Magnetic force closes the main contacts to supply the motor."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "线圈直接给电机供电吗？",
+              "en": "Does the coil supply the motor?"
+            },
+            "answer": {
+              "zh": "不。电机从独立的功率回路获得能量。",
+              "en": "No. The motor draws energy from a separate power circuit."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "继电器与接触器用途有何不同？",
+              "en": "How do relays and contactors differ in use?"
+            },
+            "answer": {
+              "zh": "继电器常切换控制信号，接触器常切换电机等功率负载。",
+              "en": "Relays often switch control signals. Contactors commonly switch power loads such as motors."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "coil",
+          "slip"
+        ]
+      },
+      {
+        "id": "frequency",
+        "name": {
+          "zh": "变频驱动",
+          "en": "AC drive"
+        },
+        "core": 3,
+        "questions": [
+          {
+            "question": {
+              "zh": "改变频率会改变什么？",
+              "en": "What changes with supply frequency?"
+            },
+            "answer": {
+              "zh": "磁极数不变时，频率越高，旋转磁场的同步转速越高。",
+              "en": "For a fixed number of poles, a higher frequency makes the magnetic field rotate faster."
+            },
+            "exampleSetting": 50
+          },
+          {
+            "question": {
+              "zh": "四极电机在 50 赫兹时呢？",
+              "en": "What about a four-pole motor at 50 hertz?"
+            },
+            "answer": {
+              "zh": "同步转速为每分钟 1500 转。四极对应两对磁极。",
+              "en": "Synchronous speed is 1500 revolutions per minute. Four poles form two pole pairs."
+            },
+            "exampleSetting": 50
+          },
+          {
+            "question": {
+              "zh": "转子一定跟磁场一样快吗？",
+              "en": "Must the rotor match the field speed?"
+            },
+            "answer": {
+              "zh": "不一定。异步电机正常带载驱动时，转子略慢于磁场。",
+              "en": "No. In normal motoring operation under load, an induction motor turns slightly slower than the field."
+            },
+            "exampleSetting": 50
+          }
+        ],
+        "terms": [
+          "slip"
+        ]
+      },
+      {
+        "id": "cylinder",
+        "name": {
+          "zh": "液压缸力",
+          "en": "Cylinder force"
+        },
+        "core": 4,
+        "questions": [
+          {
+            "question": {
+              "zh": "增大进油压力，推力怎样变？",
+              "en": "How does inlet pressure affect thrust?"
+            },
+            "answer": {
+              "zh": "伸出时油压作用在整个活塞端面上。忽略摩擦和回油背压，推力等于进油表压乘端面面积。表压从 2 升到 4 兆帕，推力也加倍。",
+              "en": "Oil pushes on the full piston face. With no friction or return pressure, thrust is gauge pressure times area. Raise the pressure from 2 to 4 MPa and the thrust doubles."
+            },
+            "exampleSetting": 4
+          },
+          {
+            "question": {
+              "zh": "提高压力就一定更快吗？",
+              "en": "Does more pressure always mean more speed?"
+            },
+            "answer": {
+              "zh": "不一定。忽略压缩和泄漏，活塞速度等于进油流量除以有效面积。保持压力不变，把流量从每分钟 3 升调到 6 升，速度加倍。",
+              "en": "Not always. With no leaks or compression, speed is inlet flow divided by the working area. At the same pressure, raising flow from 3 to 6 litres per minute doubles the speed."
+            },
+            "exampleSetting": 6
+          },
+          {
+            "question": {
+              "zh": "回油也有压力会怎样？",
+              "en": "What if the return line has pressure?"
+            },
+            "answer": {
+              "zh": "回油背压作用在有杆侧的环形面积上，产生反力。进油表压 4 兆帕、背压 1 兆帕时，扣除反力后净推力约为 6.60 千牛，忽略摩擦。",
+              "en": "Return pressure pushes back on the ring around the rod. The inlet is at 4 MPa and the outlet at 1 MPa. Without friction, net thrust is about 6.60 kN."
+            },
+            "exampleSetting": 10
+          }
+        ],
+        "terms": [
+          "pascal",
+          "annulus",
+          "back-pressure"
+        ],
+        "follow": {
+          "course": "fluid-mechanics-and-fundamentals-of-thermal-engineering",
+          "topic": "throat",
+          "label": {
+            "zh": "看回油经过缩口",
+            "en": "Follow oil through a restriction"
+          }
+        }
+      },
+      {
+        "id": "supply",
+        "name": {
+          "zh": "液压系统",
+          "en": "Oil circuit"
+        },
+        "core": 5,
+        "questions": [
+          {
+            "question": {
+              "zh": "液压缸伸出时，油流向哪里？",
+              "en": "Where does the oil go as the cylinder extends?"
+            },
+            "answer": {
+              "zh": "橙色是进油。泵从油箱吸油，油从阀的 P 口经 A 口进入无杆腔，推动活塞向右。蓝色是回油。有杆腔的油从 B 口经 T 口回油箱。",
+              "en": "Orange shows the supply. The pump draws oil from the tank. Oil flows from P to A into the cap end and pushes the piston right. Blue shows oil returning from the rod end through B and T to the tank."
+            },
+            "exampleSetting": 6
+          },
+          {
+            "question": {
+              "zh": "压力不变，提高流量会增大推力吗？",
+              "en": "Does more flow give more force at the same pressure?"
+            },
+            "answer": {
+              "zh": "不会。进油表压保持 4 MPa，忽略回油背压和摩擦，推力仍约 7.85 kN。流量从每分钟 6 升增至 9 升，伸出速度从约 50.9 增至 76.4 mm/s。",
+              "en": "No. The inlet pressure stays at 4 MPa above atmospheric pressure. Ignore friction and return pressure. The force stays at about 7.85 kN. Raising flow from 6 to 9 litres per minute raises speed from 50.9 to 76.4 mm/s."
+            },
+            "exampleSetting": 9
+          },
+          {
+            "question": {
+              "zh": "推力没变，为什么需要更多功率？",
+              "en": "Why does power rise if the force stays the same?"
+            },
+            "answer": {
+              "zh": "活塞每秒走得更远，同样的力做功更快。忽略损失，回油表压为零时，进油表压乘进油流量就是液压功率。4 兆帕、每分钟 6 升对应 400 瓦。",
+              "en": "The same force moves the piston farther each second. With no losses and zero return gauge pressure, multiply inlet gauge pressure by inlet flow. At 4 MPa and 6 litres per minute, this gives 400 watts."
+            },
+            "exampleSetting": 6
+          }
+        ],
+        "terms": [
+          "tank",
+          "relief",
+          "hydraulic-power",
+          "return-flow"
+        ],
+        "follow": {
+          "course": "microcomputer-control-technology-for-electromechanical-systems",
+          "topic": "io",
+          "label": {
+            "zh": "检查到位信号",
+            "en": "Check the input pulse"
+          }
+        }
+      },
+      {
+        "id": "actuator",
+        "name": {
+          "zh": "泵与执行器",
+          "en": "Actuators"
+        },
+        "core": 6,
+        "questions": [
+          {
+            "question": {
+              "zh": "液压缸和液压马达输出什么？",
+              "en": "What do cylinders and hydraulic motors deliver?"
+            },
+            "answer": {
+              "zh": "液压缸输出直线力和位移，液压马达输出转矩和转动。",
+              "en": "A cylinder produces linear force and travel. A hydraulic motor produces torque and rotation."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "泵和液压马达有什么区别？",
+              "en": "How does a pump differ from a hydraulic motor?"
+            },
+            "answer": {
+              "zh": "泵把轴功率转为液压功率，液压马达的能量转换方向相反。",
+              "en": "A pump converts shaft power into fluid power. A hydraulic motor does the reverse."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "马达转速受什么影响？",
+              "en": "What affects hydraulic motor speed?"
+            },
+            "answer": {
+              "zh": "排量固定时，进入马达的有效流量越大，转速越高。",
+              "en": "At fixed displacement, more useful flow gives a higher speed."
+            },
+            "exampleSetting": 0
+          }
+        ],
+        "terms": [
+          "displacement",
+          "pascal"
+        ]
+      },
+      {
+        "id": "valves",
+        "name": {
+          "zh": "控制阀",
+          "en": "Valves"
+        },
+        "core": 7,
+        "questions": [
+          {
+            "question": {
+              "zh": "哪种阀改变缸运动方向？",
+              "en": "Which valve changes cylinder direction?"
+            },
+            "answer": {
+              "zh": "换向阀让泵口 P 接通 A 或 B，另一腔接油箱口 T。图中 A 接无杆腔，B 接有杆腔。",
+              "en": "A directional valve connects pump port P to A or B. The other side connects to tank port T. Here A leads to the cap end and B to the rod end."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "怎样限制压力？",
+              "en": "How can we limit pressure?"
+            },
+            "answer": {
+              "zh": "溢流阀在压力达到开启条件时打开通向油箱的支路。",
+              "en": "A relief valve opens a branch to the tank when pressure reaches its opening level."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "调速度用哪种阀？",
+              "en": "Which valve adjusts speed?"
+            },
+            "answer": {
+              "zh": "节流阀用开口控制流量。压差和油液条件相同时，开口越大，通过的流量越大。若这些油都进入同一缸腔，活塞就更快。",
+              "en": "A throttle controls flow through an opening. For the same oil and pressure drop, a larger opening lets more oil through. If all of it feeds the same chamber, the piston moves faster."
+            },
+            "exampleSetting": 2
+          }
+        ],
+        "terms": [
+          "relief",
+          "tank",
+          "directional-valve"
+        ],
+        "follow": {
+          "course": "microcomputer-control-technology-for-electromechanical-systems",
+          "topic": "timer",
+          "label": {
+            "zh": "怎样定时发出指令？",
+            "en": "Time a command"
+          }
+        }
+      },
+      {
+        "id": "reverse",
+        "name": {
+          "zh": "油路换向",
+          "en": "Reversal"
+        },
+        "core": 8,
+        "questions": [
+          {
+            "question": {
+              "zh": "换向时哪两条油路同时改变？",
+              "en": "Which two paths change on reversal?"
+            },
+            "answer": {
+              "zh": "伸出时泵口 P 通 A，油进入无杆腔。有杆腔经 B 和 T 回油箱。缩回时 P 通 B，A 通 T。橙色表示进油，蓝色表示回油。",
+              "en": "To extend, pump port P feeds the cap end through A. Oil leaves the rod end through B and returns to the tank at T. To retract, P feeds B and A drains to T. Orange is supply and blue is return."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "同样进油流量，为什么缩回更快？",
+              "en": "Why is retraction faster with equal inlet flow?"
+            },
+            "answer": {
+              "zh": "缸径 50 毫米，杆径 30 毫米。扣除杆的截面后，缩回时的有效面积只有伸出时的 64%。忽略泄漏与压缩，同样的油量能让活塞走得更远。",
+              "en": "The bore is 50 mm and the rod is 30 mm across. The rod leaves only 64% of the full area for retraction. With no leaks or compression, the same volume moves the piston farther."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "进油和回油流量相等吗？",
+              "en": "Are inlet and return flows equal?"
+            },
+            "answer": {
+              "zh": "不相等。两侧活塞面的移动速度相同，但无杆侧面积更大。缩回时，有杆腔每分钟进油 6 升，无杆腔每分钟约排出 9.38 升。",
+              "en": "No. Both piston faces move at the same speed. The cap end has a larger area. During retraction, 6 litres per minute enter the rod end. About 9.38 litres per minute leave the cap end."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "annulus",
+          "pascal",
+          "directional-valve"
+        ],
+        "follow": {
+          "course": "fluid-mechanics-and-fundamentals-of-thermal-engineering",
+          "topic": "flow",
+          "label": {
+            "zh": "区分流量和流速",
+            "en": "Compare flow and speed"
+          }
+        }
+      }
+    ],
+    "terms": [
+      {
+        "id": "lead",
+        "name": {
+          "zh": "导程",
+          "en": "Lead"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "螺纹副相对旋转一圈的轴向位移。",
+          "en": "Axial travel per relative turn of the screw and nut."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "导程等于螺距吗？",
+              "en": "Is lead equal to pitch?"
+            },
+            "answer": {
+              "zh": "单线螺纹相等。螺距是相邻对应牙型间的轴向距离。",
+              "en": "Yes for a single start. Pitch is the axial distance between matching points on adjacent threads."
+            }
+          },
+          {
+            "question": {
+              "zh": "同一转速下导程加倍呢？",
+              "en": "What if lead doubles at the same speed?"
+            },
+            "answer": {
+              "zh": "理想直线速度加倍，因为每圈走得更远。",
+              "en": "Ideal linear speed doubles because each turn moves the nut twice as far."
+            }
+          }
+        ]
+      },
+      {
+        "id": "coil",
+        "name": {
+          "zh": "线圈",
+          "en": "Coil"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "绕成多圈的导线，通电时产生磁场。",
+          "en": "Turns of wire that create a magnetic field when current flows."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "磁场怎样使触点动作？",
+              "en": "How does the field move a contact?"
+            },
+            "answer": {
+              "zh": "电磁铁吸引可移动的铁件，铁件带动触点。",
+              "en": "An electromagnet pulls a moving iron part linked to the contact."
+            }
+          },
+          {
+            "question": {
+              "zh": "图中断电后呢？",
+              "en": "What happens here when coil current stops?"
+            },
+            "answer": {
+              "zh": "弹簧使机构复位，常开触点断开。",
+              "en": "A spring returns the mechanism and the normally open contacts open again."
+            }
+          }
+        ]
+      },
+      {
+        "id": "slip",
+        "name": {
+          "zh": "转差率",
+          "en": "Slip"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "同步转速与转子转速之差除以同步转速。",
+          "en": "The difference between synchronous and rotor speed divided by synchronous speed."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么需要转差？",
+              "en": "Why is slip needed?"
+            },
+            "answer": {
+              "zh": "磁场相对转子运动，才能在转子导体中感应电流。",
+              "en": "The field must move relative to the rotor to induce current in it."
+            }
+          },
+          {
+            "question": {
+              "zh": "感应电流有什么作用？",
+              "en": "What does that current do?"
+            },
+            "answer": {
+              "zh": "它与磁场相互作用，产生驱动转子的转矩。",
+              "en": "It interacts with the magnetic field to produce torque on the rotor."
+            }
+          }
+        ]
+      },
+      {
+        "id": "pascal",
+        "name": {
+          "zh": "帕斯卡原理",
+          "en": "Pascal’s law"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "密闭静止液体中的外加压力增量可传到各处。",
+          "en": "An applied pressure change passes throughout a confined liquid at rest."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "相同压力增量意味着相同力增量吗？",
+              "en": "Does the same pressure change give the same force change?"
+            },
+            "answer": {
+              "zh": "面积越大，力的增量越大。",
+              "en": "No. A larger area gives a larger force change."
+            }
+          },
+          {
+            "question": {
+              "zh": "工作回路处处等压吗？",
+              "en": "Is pressure equal everywhere during flow?"
+            },
+            "answer": {
+              "zh": "不是。高度差、负载和流动阻力都可能造成压差。",
+              "en": "No. Height, load and flow resistance can cause pressure differences."
+            }
+          }
+        ]
+      },
+      {
+        "id": "tank",
+        "name": {
+          "zh": "油箱",
+          "en": "Reservoir"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "储存工作液并接收回油的容器。",
+          "en": "A container that stores fluid and collects return oil."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么油中会有气泡？",
+              "en": "Why might there be bubbles in the oil?"
+            },
+            "answer": {
+              "zh": "回油搅动液面或吸油侧漏气都可能带入空气。",
+              "en": "Return flow can stir in air. Air may also enter through a suction leak."
+            }
+          },
+          {
+            "question": {
+              "zh": "混入空气会怎样？",
+              "en": "What changes when air is mixed in?"
+            },
+            "answer": {
+              "zh": "空气容易压缩，使执行器响应变软或延迟。",
+              "en": "Air compresses easily. The actuator can feel less stiff or respond late."
+            }
+          }
+        ]
+      },
+      {
+        "id": "displacement",
+        "name": {
+          "zh": "排量",
+          "en": "Displacement"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "容积式泵或马达每转理论排送的液体体积。",
+          "en": "The ideal volume moved per revolution of a positive displacement pump or motor."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "定量泵转速加倍呢？",
+              "en": "What if a fixed pump turns twice as fast?"
+            },
+            "answer": {
+              "zh": "理论流量加倍，因为每圈排出的体积不变。",
+              "en": "Ideal flow doubles because volume per turn stays the same."
+            }
+          },
+          {
+            "question": {
+              "zh": "实际输出为何偏小？",
+              "en": "Why can actual pump flow be lower?"
+            },
+            "answer": {
+              "zh": "一部分油可能从内部间隙泄漏回低压侧。",
+              "en": "Some oil can leak through gaps to the low-pressure side."
+            }
+          }
+        ]
+      },
+      {
+        "id": "relief",
+        "name": {
+          "zh": "溢流阀",
+          "en": "Relief valve"
+        },
+        "core": 7,
+        "definition": {
+          "zh": "压力升高时打开旁路以限制压力的阀。",
+          "en": "A valve that limits pressure by opening a bypass as pressure rises."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "它通常串在执行器前面吗？",
+              "en": "Is it normally in series with the actuator?"
+            },
+            "answer": {
+              "zh": "图示回路中它接在压力管与油箱之间，形成并联支路。",
+              "en": "Here it connects the pressure line to the tank as a parallel branch."
+            }
+          },
+          {
+            "question": {
+              "zh": "持续溢流有什么影响？",
+              "en": "What does continuous relief flow cause?"
+            },
+            "answer": {
+              "zh": "油流通过较大压降，功率耗散，油液可能升温。",
+              "en": "A large pressure drop dissipates power and may heat the oil."
+            }
+          }
+        ]
+      },
+      {
+        "id": "annulus",
+        "name": {
+          "zh": "环形面积",
+          "en": "Annular area"
+        },
+        "core": 8,
+        "definition": {
+          "zh": "活塞全面积减去活塞杆截面积。",
+          "en": "Full piston area minus the rod cross-sectional area."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "杆加粗会改变哪侧？",
+              "en": "Which side changes with a thicker rod?"
+            },
+            "answer": {
+              "zh": "有杆侧有效面积减小，无杆侧面积不变。",
+              "en": "The rod-side area falls. The cap area stays the same."
+            }
+          },
+          {
+            "question": {
+              "zh": "相同供油压力下缩回力如何变化？",
+              "en": "How does this affect retraction force at equal supply pressure?"
+            },
+            "answer": {
+              "zh": "忽略回压和摩擦，较小的面积产生较小的缩回力。",
+              "en": "Ignoring return pressure and friction, less area gives less retraction force."
+            }
+          }
+        ]
+      },
+      {
+        "id": "hydraulic-power",
+        "name": {
+          "zh": "液压功率",
+          "en": "Hydraulic power"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "液流通过压差每秒传递的能量。压差用帕、流量用立方米每秒时，乘积的单位是瓦。",
+          "en": "Energy transferred per second by flow across a pressure difference. Pascals times cubic metres per second give watts."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "每分钟 6 升怎样换算？",
+              "en": "How do we convert 6 litres per minute?"
+            },
+            "answer": {
+              "zh": "一升是千分之一立方米。把 0.006 立方米除以 60 秒，得到每秒 0.0001 立方米。",
+              "en": "One litre is 0.001 cubic metres. Divide 0.006 cubic metres by 60 seconds. The result is 0.0001 cubic metres per second."
+            }
+          },
+          {
+            "question": {
+              "zh": "泵轴只要输入 400 瓦就够了吗？",
+              "en": "Is 400 watts at the pump shaft enough?"
+            },
+            "answer": {
+              "zh": "实际泵有摩擦和泄漏，管路也会损失压力。要在缸口得到 400 瓦液压功率，泵轴通常需要更多输入功率。",
+              "en": "A real pump has friction and leakage. The lines also lose pressure. To deliver 400 watts at the cylinder, the pump shaft usually needs more power."
+            }
+          }
+        ]
+      },
+      {
+        "id": "return-flow",
+        "name": {
+          "zh": "回油流量",
+          "en": "Return flow"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "每单位时间从执行器流回油箱的油液体积。",
+          "en": "The volume of oil returning from the actuator to the tank per unit time."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "伸出时，为什么回油少于进油？",
+              "en": "Why does less oil return during extension?"
+            },
+            "answer": {
+              "zh": "活塞杆占了部分面积。活塞移动同样的距离时，有杆腔排出的体积更小。",
+              "en": "The rod takes up part of the area. For the same piston travel, the rod side pushes out less oil."
+            }
+          },
+          {
+            "question": {
+              "zh": "少回去的油在哪里？",
+              "en": "Where is the extra oil?"
+            },
+            "answer": {
+              "zh": "忽略泄漏和压缩时，缸内两腔的油液总体积增加了。增加量等于伸出缸外的那段活塞杆的体积。",
+              "en": "Ignore leakage and compression. The two chambers now hold more oil in total. The increase equals the volume of the rod section that moved out."
+            }
+          }
+        ]
+      },
+      {
+        "id": "back-pressure",
+        "name": {
+          "zh": "背压",
+          "en": "Back pressure"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "这里指液压缸回油腔相对于大气的压力。",
+          "en": "Here it is the pressure in the outlet chamber above atmospheric pressure."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "回油通向油箱，为什么还有背压？",
+              "en": "Why is there pressure on the way to the tank?"
+            },
+            "answer": {
+              "zh": "油流过管道和阀会遇到阻力，需要压差才能流动。",
+              "en": "Pipes and valves resist flow. Oil needs a pressure difference to pass through them."
+            }
+          },
+          {
+            "question": {
+              "zh": "能用两侧压差乘整个活塞面积吗？",
+              "en": "Can I multiply the pressure difference by the full piston area?"
+            },
+            "answer": {
+              "zh": "单杆缸两侧有效面积不同。要分别算两侧的力再相减。",
+              "en": "A single rod gives two different working areas. Find the force on each side, then subtract."
+            }
+          }
+        ]
+      },
+      {
+        "id": "directional-valve",
+        "name": {
+          "zh": "换向阀",
+          "en": "Directional valve"
+        },
+        "core": 7,
+        "definition": {
+          "zh": "换向阀通过改变内部通路，决定油流向液压缸的哪一腔。",
+          "en": "A directional valve changes its internal paths to feed one cylinder chamber or the other."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "换向时泵也要倒转吗？",
+              "en": "Must the pump turn backwards?"
+            },
+            "answer": {
+              "zh": "图中的泵仍向 P 口供油。阀把进油从 A 口改到 B 口。",
+              "en": "No. The pump still feeds P. The valve switches the supply from A to B."
+            }
+          },
+          {
+            "question": {
+              "zh": "如果另一腔的油排不出呢？",
+              "en": "What if oil cannot leave the other chamber?"
+            },
+            "answer": {
+              "zh": "被困住的油很难压缩。若没有泄漏，活塞几乎不能继续移动。",
+              "en": "Trapped oil is hard to compress. With no leaks the piston can hardly move."
+            }
+          }
+        ]
+      },
+      {
+        "id": "backlash",
+        "name": {
+          "zh": "换向间隙",
+          "en": "Backlash"
+        },
+        "definition": {
+          "zh": "丝杠与螺母配合面之间有间隙时，反转后丝杠可能先转过一小段，工作台才开始反向移动。",
+          "en": "With clearance between the screw and nut, the screw may turn a little after reversal before the table moves back."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "反转时，这一小段转动用来做什么？",
+              "en": "What happens during this small turn?"
+            },
+            "answer": {
+              "zh": "原来接触的牙侧分开，另一侧的间隙逐渐消除。新的牙侧接触后才能反向传力。",
+              "en": "The loaded faces separate. The gap on the other side closes. The opposite faces can then carry the load."
+            }
+          },
+          {
+            "question": {
+              "zh": "只看电机转角，能确认工作台已经反向移动吗？",
+              "en": "Does the motor angle alone prove that the table has moved back?"
+            },
+            "answer": {
+              "zh": "不能。转角可能只用来消除间隙。直接测量工作台的位置才能看出这段滞后。",
+              "en": "No. The turn may only take up the gap. Measure the table position directly to see the delay."
+            }
+          }
+        ],
+        "core": 1
+      }
+    ],
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "lab": "supply"
+  },
+  "microcomputer-control-technology-for-electromechanical-systems": {
+    "path": "drive",
+    "station": "sampling",
+    "quiz": {
+      "question": {
+        "zh": "脉冲从 13 到 18 毫秒。自零开始每 10 毫秒采一次，会读到高电平吗？",
+        "en": "A pulse is high from 13 to 18 ms. We sample every 10 ms from zero. Do we see it?"
+      },
+      "choices": [
+        {
+          "zh": "完全漏掉",
+          "en": "We miss it"
+        },
+        {
+          "zh": "读到一次",
+          "en": "Once"
+        },
+        {
+          "zh": "读到两次",
+          "en": "Twice"
+        }
+      ],
+      "correct": 0,
+      "reason": {
+        "zh": "相邻两次采样在 10 和 20 毫秒。改为每 5 毫秒一次，可在 15 毫秒读到。",
+        "en": "Samples at 10 and 20 ms miss it. A 5 ms interval adds a sample at 15 ms."
+      }
+    },
+    "topics": [
+      {
+        "id": "chip",
+        "name": {
+          "zh": "微控制器",
+          "en": "Controller"
+        },
+        "core": 1,
+        "questions": [
+          {
+            "question": {
+              "zh": "谁在执行控制程序？",
+              "en": "What runs the control program?"
+            },
+            "answer": {
+              "zh": "微控制器中的处理器读取指令，计算并更新输出。",
+              "en": "The processor in a microcontroller reads instructions, calculates and updates outputs."
+            }
+          },
+          {
+            "question": {
+              "zh": "程序和读数放在哪里？",
+              "en": "Where are programs and readings kept?"
+            },
+            "answer": {
+              "zh": "程序通常存在断电后仍保留内容的存储器中。运行时的读数通常放在工作存储器中。",
+              "en": "Program memory usually keeps its contents without power. Working memory holds readings during operation."
+            }
+          },
+          {
+            "question": {
+              "zh": "芯片怎样连接外部机器？",
+              "en": "How does the chip connect to a machine?"
+            },
+            "answer": {
+              "zh": "输入输出接口接收传感信号，向驱动器发送指令。",
+              "en": "Input and output interfaces receive sensor signals and send commands to a drive."
+            }
+          }
+        ],
+        "terms": [
+          "cpu",
+          "driver"
+        ]
+      },
+      {
+        "id": "io",
+        "name": {
+          "zh": "输入与输出",
+          "en": "I/O"
+        },
+        "core": 2,
+        "questions": [
+          {
+            "question": {
+              "zh": "输入有脉冲，为什么输出没有指令？",
+              "en": "Why can a pulse produce no output command?"
+            },
+            "answer": {
+              "zh": "每隔 10 ms 读取一次，从 0 ms 开始，三次读取在 0、10、20 ms。脉冲从 13 ms 开始，到 18 ms 结束。三次都没读到高电平，所以没有指令。",
+              "en": "We read the input at 0, 10 and 20 ms. The pulse starts at 13 ms and ends at 18 ms. All three readings miss it, so there is no command."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "读取间隔不变，怎样让同一脉冲被读到？",
+              "en": "Can the same interval give a different result?"
+            },
+            "answer": {
+              "zh": "读取间隔仍是 10 ms，把首次读取推迟到 5 ms。第二次读取在 15 ms，落在脉冲内。这里三次中只要一次为高电平就发出指令。",
+              "en": "Keep the 10 ms interval. Start at 5 ms. The second reading, at 15 ms, catches the pulse. Here one high reading is enough to send a command."
+            },
+            "exampleSetting": 5
+          },
+          {
+            "question": {
+              "zh": "每次都从第 5 毫秒读就可靠吗？",
+              "en": "Will starting at 5 ms always work?"
+            },
+            "answer": {
+              "zh": "脉冲到达时刻可能改变。可缩短读取间隔，或用硬件在信号变化时记录事件。输出端只发控制信号，电机所需功率由驱动器提供。",
+              "en": "Pulse timing may change. Read more often or use hardware that records an input change. The output sends a control signal. A drive supplies power to the motor."
+            },
+            "exampleSetting": 5
+          }
+        ],
+        "terms": [
+          "driver",
+          "cpu",
+          "pulse-width"
+        ],
+        "follow": {
+          "course": "numerical-control-technology-and-systems",
+          "topic": "chain",
+          "label": {
+            "zh": "看位置怎样纠偏",
+            "en": "Correct a position error"
+          }
+        }
+      },
+      {
+        "id": "signal",
+        "name": {
+          "zh": "模拟与数字",
+          "en": "Signals"
+        },
+        "core": 3,
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么数字读数呈台阶状？",
+              "en": "Why do digital readings form steps?"
+            },
+            "answer": {
+              "zh": "模拟电压可以连续变化，数字编码只能表示有限个等级。",
+              "en": "An analog voltage can vary continuously. A digital code represents a limited set of levels."
+            },
+            "exampleSetting": 2400
+          },
+          {
+            "question": {
+              "zh": "三位能表示几个等级？",
+              "en": "How many levels can three bits represent?"
+            },
+            "answer": {
+              "zh": "每位有两种状态，三位共八种组合。",
+              "en": "Each bit has two states. Three bits give eight combinations."
+            },
+            "exampleSetting": 2400
+          },
+          {
+            "question": {
+              "zh": "两个电压会得到同一编码吗？",
+              "en": "Can two voltages have the same code?"
+            },
+            "answer": {
+              "zh": "会。这个模型每 0.5 伏分一档，落在同一档就得到相同编码。",
+              "en": "Yes. This model uses half-volt intervals. Values in one interval get the same code."
+            },
+            "exampleSetting": 2000
+          }
+        ],
+        "terms": [
+          "quantization",
+          "interval"
+        ]
+      },
+      {
+        "id": "sampling",
+        "name": {
+          "zh": "采样与转换",
+          "en": "Sampling"
+        },
+        "core": 4,
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么控制器会漏掉短脉冲？",
+              "en": "Why can a controller miss a short pulse?"
+            },
+            "answer": {
+              "zh": "采样只在指定时刻读取信号。整个脉冲可能落在两个采样时刻之间。",
+              "en": "Sampling reads a signal at chosen times. A whole pulse may fall between two samples."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "模数转换器还做什么？",
+              "en": "What else does an analog-to-digital converter do?"
+            },
+            "answer": {
+              "zh": "它把采到的电压量化并转为数字编码。",
+              "en": "It assigns the sampled voltage to a level and returns a digital code."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "数模转换能找回漏掉的脉冲吗？",
+              "en": "Can digital-to-analog conversion recover a missed pulse?"
+            },
+            "answer": {
+              "zh": "不能。数模转换器按已有编码输出模拟电平，漏掉的信息不在编码里。",
+              "en": "No. A digital-to-analog converter outputs levels from stored codes. The missing information is absent."
+            },
+            "exampleSetting": 0
+          }
+        ],
+        "terms": [
+          "interval",
+          "quantization",
+          "adc"
+        ]
+      },
+      {
+        "id": "timer",
+        "name": {
+          "zh": "定时与中断",
+          "en": "Timer"
+        },
+        "core": 5,
+        "questions": [
+          {
+            "question": {
+              "zh": "怎样每隔一段时间发出请求？",
+              "en": "How can a chip request work at regular intervals?"
+            },
+            "answer": {
+              "zh": "定时器对时钟脉冲计数，到达设定值时可以发出中断请求。",
+              "en": "A timer counts clock pulses. At a set count it can request an interrupt."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "请求一到就能执行吗？",
+              "en": "Does the task run immediately?"
+            },
+            "answer": {
+              "zh": "未必。处理器可能在完成当前指令或处理更高优先级的任务。",
+              "en": "Not always. The processor may finish an instruction or handle a higher priority task first."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "延迟每次不同会怎样？",
+              "en": "What if the delay varies?"
+            },
+            "answer": {
+              "zh": "若由程序触发采样，实际采样间隔可能波动，这叫时间抖动。",
+              "en": "For software-triggered sampling, actual intervals may vary. This is timing jitter."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "interrupt",
+          "interval"
+        ],
+        "follow": {
+          "course": "mechanical-electrical-and-hydraulic-transmission-and-control",
+          "topic": "reverse",
+          "label": {
+            "zh": "看换向后的油路",
+            "en": "Trace the reversed flow"
+          }
+        }
+      },
+      {
+        "id": "pwm",
+        "name": {
+          "zh": "脉宽调制",
+          "en": "PWM"
+        },
+        "core": 6,
+        "questions": [
+          {
+            "question": {
+              "zh": "脉宽改变时什么量在变？",
+              "en": "What changes when pulse width changes?"
+            },
+            "answer": {
+              "zh": "周期固定时，高电平持续越久，占空比越大。",
+              "en": "At a fixed period, a longer high pulse gives a higher duty cycle."
+            },
+            "exampleSetting": 40
+          },
+          {
+            "question": {
+              "zh": "怎样估算平均电压？",
+              "en": "How do we estimate average voltage?"
+            },
+            "answer": {
+              "zh": "理想输出在零伏和五伏之间切换时，平均电压为五伏乘占空比。",
+              "en": "For ideal switching between zero and five volts, multiply five volts by the duty cycle."
+            },
+            "exampleSetting": 40
+          },
+          {
+            "question": {
+              "zh": "平均电压能直接给出电机转速吗？",
+              "en": "Does average voltage tell us motor speed?"
+            },
+            "answer": {
+              "zh": "不能。还与驱动方式、电机特性和负载有关。",
+              "en": "No. The drive, motor and load all matter."
+            },
+            "exampleSetting": 40
+          }
+        ],
+        "terms": [
+          "duty",
+          "pulse-width"
+        ]
+      }
+    ],
+    "terms": [
+      {
+        "id": "cpu",
+        "name": {
+          "zh": "处理器",
+          "en": "Processor"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "读取并执行程序指令的部件。",
+          "en": "The part that reads and executes program instructions."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "它怎样决定是否动作？",
+              "en": "How can it decide when to act?"
+            },
+            "answer": {
+              "zh": "例如，把位置读数与目标值比较，再根据偏差计算指令。",
+              "en": "For example, it compares position with a target and calculates a command from the error."
+            }
+          },
+          {
+            "question": {
+              "zh": "算得快就能立刻到位吗？",
+              "en": "Does fast calculation give instant motion?"
+            },
+            "answer": {
+              "zh": "不能。传感、驱动和机械运动也需要时间。",
+              "en": "No. Sensing, driving and mechanical motion also take time."
+            }
+          }
+        ]
+      },
+      {
+        "id": "driver",
+        "name": {
+          "zh": "驱动器",
+          "en": "Drive"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "按指令调节送往执行器的功率的装置。",
+          "en": "A unit that controls power to an actuator using a command."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "它的输入只有指令吗？",
+              "en": "Does it only need a command?"
+            },
+            "answer": {
+              "zh": "还需要功率电源，部分驱动器还接收反馈。",
+              "en": "It also needs power. Some drives receive feedback too."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么需要反馈？",
+              "en": "Why use feedback?"
+            },
+            "answer": {
+              "zh": "将测得的运动与目标比较，才能根据偏差调整驱动。",
+              "en": "It compares measured motion with the target so the drive can correct the error."
+            }
+          }
+        ]
+      },
+      {
+        "id": "quantization",
+        "name": {
+          "zh": "量化",
+          "en": "Quantization"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "把幅值归入有限等级的过程。",
+          "en": "Assigning an amplitude to one of a limited set of levels."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "2.3 伏分到哪一档？",
+              "en": "Which interval contains 2.3 volts?"
+            },
+            "answer": {
+              "zh": "图中从零开始向下分档，2 至不足 2.5 伏对应编码 4。",
+              "en": "Here we round down from zero. Values from 2 up to but below 2.5 volts get code 4."
+            }
+          },
+          {
+            "question": {
+              "zh": "多加一位有何影响？",
+              "en": "What does one extra bit change?"
+            },
+            "answer": {
+              "zh": "量程不变时，等级数加倍，理想分档宽度减半。",
+              "en": "With the same range, the number of levels doubles. Each ideal interval is half as wide."
+            }
+          }
+        ]
+      },
+      {
+        "id": "interval",
+        "name": {
+          "zh": "采样周期",
+          "en": "Sampling period"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "相邻两次等间隔采样之间的时间。",
+          "en": "The time between successive regular samples."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "周期减半时频率怎样变？",
+              "en": "What if we halve the period?"
+            },
+            "answer": {
+              "zh": "采样频率加倍，因为每秒采样次数加倍。",
+              "en": "The sampling frequency doubles. We take twice as many samples per second."
+            }
+          },
+          {
+            "question": {
+              "zh": "提高采样频率能消除所有误差吗？",
+              "en": "Can faster sampling remove all errors?"
+            },
+            "answer": {
+              "zh": "不能。传感误差和量化误差仍可能存在。",
+              "en": "No. Sensor and quantization errors can remain."
+            }
+          }
+        ]
+      },
+      {
+        "id": "interrupt",
+        "name": {
+          "zh": "中断",
+          "en": "Interrupt"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "让处理器响应事件并转去执行处理程序的机制。",
+          "en": "A mechanism that lets the processor respond to an event by running a handler."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "处理完怎样继续？",
+              "en": "How does normal work resume?"
+            },
+            "answer": {
+              "zh": "通常先保存必要状态，处理结束后恢复状态并返回。",
+              "en": "The processor saves key state, then restores it and returns after handling the event."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么处理程序要简短？",
+              "en": "Why keep the handler short?"
+            },
+            "answer": {
+              "zh": "长时间占用处理器可能推迟其他任务。",
+              "en": "A long handler can delay other work."
+            }
+          }
+        ]
+      },
+      {
+        "id": "duty",
+        "name": {
+          "zh": "占空比",
+          "en": "Duty cycle"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "每个周期内高电平时间占整个周期的比例。",
+          "en": "The fraction of a period spent at the high level."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "周期十毫秒，高电平四毫秒呢？",
+              "en": "What if the pulse is high for four of ten milliseconds?"
+            },
+            "answer": {
+              "zh": "占空比是百分之四十。",
+              "en": "The duty cycle is forty percent."
+            }
+          },
+          {
+            "question": {
+              "zh": "只改变占空比，频率会改变吗？",
+              "en": "Does changing duty alone change frequency?"
+            },
+            "answer": {
+              "zh": "保持周期十毫秒时，频率仍为一百赫兹。",
+              "en": "With a ten-millisecond period, frequency stays at one hundred hertz."
+            }
+          }
+        ]
+      },
+      {
+        "id": "pulse-width",
+        "name": {
+          "zh": "脉冲宽度",
+          "en": "Pulse width"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "本例中信号连续保持高电平的时间。",
+          "en": "Here it is the time the signal stays high."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "图中高电平持续多久？",
+              "en": "How long is the pulse high?"
+            },
+            "answer": {
+              "zh": "在第 13 毫秒变高，在第 18 毫秒变低。脉冲宽度为 5 毫秒。",
+              "en": "It goes high at 13 ms and low at 18 ms. Its width is 5 ms."
+            }
+          },
+          {
+            "question": {
+              "zh": "恰好在第 18 毫秒读，算高还是低？",
+              "en": "Is a reading at exactly 18 ms high or low?"
+            },
+            "answer": {
+              "zh": "本图约定上升时刻算高，下降时刻算低。实际信号在变化边缘需要留出时间余量。",
+              "en": "Here the rising edge counts as high and the falling edge counts as low. Real circuits need a timing margin near an edge."
+            }
+          }
+        ]
+      },
+      {
+        "id": "adc",
+        "name": {
+          "zh": "模数转换器",
+          "en": "Analogue-to-digital converter"
+        },
+        "definition": {
+          "zh": "模数转换器把采到的模拟量转换成有限位数的数字编码，这里输入的是电压。",
+          "en": "An analogue-to-digital converter turns a sample into a digital code with a limited number of bits. Here the input is a voltage."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "位数增加一位，能表示的编码数怎么变？",
+              "en": "What does one extra bit do to the number of codes?"
+            },
+            "answer": {
+              "zh": "每个原编码多了零或一两种选择，所以编码总数加倍。",
+              "en": "Each old code now has two choices for the new bit. The number of codes doubles."
+            }
+          },
+          {
+            "question": {
+              "zh": "更多编码能补回两次采样之间错过的脉冲吗？",
+              "en": "Can more codes recover a pulse missed between samples?"
+            },
+            "answer": {
+              "zh": "不能。位数影响电压分档的粗细。只有在脉冲出现时采到它，编码里才有这段信息。",
+              "en": "No. More bits give finer voltage steps. The converter needs a sample during the pulse to record it."
+            }
+          }
+        ],
+        "core": 4
+      }
+    ],
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "lab": "io"
+  },
+  "numerical-control-technology-and-systems": {
+    "path": "drive",
+    "station": "feedback",
+    "quiz": {
+      "question": {
+        "zh": "指令 50 毫米，测量 48 毫米。指令减测量得到多少？",
+        "en": "The target is 50 mm and the reading is 48 mm. What is target minus reading?"
+      },
+      "choices": [
+        {
+          "zh": "负 2 毫米",
+          "en": "Minus 2 mm"
+        },
+        {
+          "zh": "正 2 毫米",
+          "en": "Plus 2 mm"
+        },
+        {
+          "zh": "零",
+          "en": "Zero"
+        }
+      ],
+      "correct": 1,
+      "reason": {
+        "zh": "指令位置比测量位置大 2 毫米，按这个约定误差为正。",
+        "en": "The command is 2 mm above the reading. The error is positive by this convention."
+      }
+    },
+    "topics": [
+      {
+        "id": "cnc",
+        "name": {
+          "zh": "数控机床",
+          "en": "CNC"
+        },
+        "core": 1,
+        "questions": [
+          {
+            "question": {
+              "zh": "图中刀具相对谁移动？",
+              "en": "What is the tool moving relative to?"
+            },
+            "answer": {
+              "zh": "数控系统按程序控制刀具与工件之间的相对运动。",
+              "en": "The CNC system uses a program to control motion between the tool and the workpiece."
+            }
+          },
+          {
+            "question": {
+              "zh": "刀具旋转和进给相同吗？",
+              "en": "Are tool rotation and feed the same?"
+            },
+            "answer": {
+              "zh": "立铣时主轴带动刀具旋转，进给轴改变刀具相对工件的位置。",
+              "en": "In vertical milling, the spindle turns the cutter. Feed axes change its position relative to the work."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么几个轴要配合？",
+              "en": "Why coordinate several axes?"
+            },
+            "answer": {
+              "zh": "加工斜线或圆弧时，各轴必须按同一时间安排改变位置。",
+              "en": "For a sloping line or arc, the axes must change position on a common schedule."
+            }
+          }
+        ],
+        "terms": [
+          "axis",
+          "setpoint"
+        ]
+      },
+      {
+        "id": "chain",
+        "name": {
+          "zh": "系统组成",
+          "en": "CNC chain"
+        },
+        "core": 2,
+        "questions": [
+          {
+            "question": {
+              "zh": "工作台偏离目标，控制器怎样纠正？",
+              "en": "How does the controller correct a position error?"
+            },
+            "answer": {
+              "zh": "图中正方向向右。控制器用目标位置减去编码器读数。若工作台在目标左侧，误差为正，控制器给驱动器正的速度指令。",
+              "en": "Right is positive here. The controller subtracts the encoder reading from the target position. If the table is left of the target, the error is positive. The controller sends a positive speed command to the drive."
+            },
+            "exampleSetting": 48
+          },
+          {
+            "question": {
+              "zh": "离目标越远，速度指令就越大吗？",
+              "en": "Does a larger error always mean a faster command?"
+            },
+            "answer": {
+              "zh": "不一定。本例误差为 5 mm，每毫米误差请求 20 mm/s，所以请求值是 100 mm/s。但指令限幅为 ±60 mm/s，实际发出的指令为 60 mm/s。",
+              "en": "No. Here the error is 5 mm. Each millimetre calls for 20 mm/s, so the request is 100 mm/s. The controller limits the command to 60 mm/s in either direction."
+            },
+            "exampleSetting": 45
+          },
+          {
+            "question": {
+              "zh": "指令变了，工作台会立刻跟上吗？",
+              "en": "Does the table respond instantly?"
+            },
+            "answer": {
+              "zh": "不会。驱动器控制电机，电机通过丝杠带动工作台。加速需要时间，测量也有延迟。编码器不断更新读数，控制器再计算误差。",
+              "en": "No. The drive controls the motor. The motor turns a screw to move the table. Acceleration takes time and measurements can be delayed. The encoder updates the reading and the controller checks the error again."
+            },
+            "exampleSetting": 48
+          }
+        ],
+        "terms": [
+          "setpoint",
+          "encoder",
+          "gain",
+          "saturation"
+        ]
+      },
+      {
+        "id": "origin",
+        "name": {
+          "zh": "坐标系",
+          "en": "Origins"
+        },
+        "core": 3,
+        "questions": [
+          {
+            "question": {
+              "zh": "同一点为什么有两组坐标？",
+              "en": "Why can one point have two coordinate pairs?"
+            },
+            "answer": {
+              "zh": "机床坐标以机床原点为基准，工件坐标以选定的工件原点为基准。",
+              "en": "Machine coordinates use the machine origin. Work coordinates use a chosen work origin."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "两轴方向一致时怎样换算？",
+              "en": "How do we convert with aligned axes?"
+            },
+            "answer": {
+              "zh": "在只有平移且无其他补偿时，机床坐标减去工件原点的机床坐标就得到工件坐标。",
+              "en": "Assume only a shift, with no other offsets. Start with the machine reading. Subtract the machine coordinates of the work origin."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "原点设错会影响什么？",
+              "en": "What if the origin is wrong?"
+            },
+            "answer": {
+              "zh": "整条路径相对工件可能发生偏移，即使形状仍正确。",
+              "en": "The entire path may shift on the workpiece even if its shape is correct."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "offset",
+          "increment"
+        ]
+      },
+      {
+        "id": "mode",
+        "name": {
+          "zh": "编程模式",
+          "en": "Modes"
+        },
+        "core": 4,
+        "questions": [
+          {
+            "question": {
+              "zh": "同样的数值为什么会指向不同终点？",
+              "en": "Why can the same number give different endpoints?"
+            },
+            "answer": {
+              "zh": "绝对模式从坐标原点读目标位置，增量模式从当前位置读位移。",
+              "en": "Absolute mode gives a target from the origin. Incremental mode gives travel from the current point."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "怎样识别这两种模式？",
+              "en": "How can we tell these modes apart?"
+            },
+            "answer": {
+              "zh": "在常见的数控约定中，G90 表示绝对模式，G91 表示增量模式。",
+              "en": "In a common CNC convention, G90 selects absolute mode and G91 selects incremental mode."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "只知道终点能确定路径吗？",
+              "en": "Does the endpoint define the path?"
+            },
+            "answer": {
+              "zh": "还需要运动类型。直线和圆弧可以连接相同的两点。",
+              "en": "No. We need the motion type. A line and an arc can join the same two points."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "increment",
+          "offset"
+        ]
+      },
+      {
+        "id": "path",
+        "name": {
+          "zh": "插补",
+          "en": "Tool path"
+        },
+        "core": 5,
+        "questions": [
+          {
+            "question": {
+              "zh": "两点之间的参考位置怎样产生？",
+              "en": "How are intermediate references generated?"
+            },
+            "answer": {
+              "zh": "插补根据给定几何路径和运动进度，计算各轴协调的参考位置。",
+              "en": "Interpolation uses path geometry and motion progress to calculate coordinated axis references."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "直线插补怎样保持方向？",
+              "en": "How does linear interpolation keep direction?"
+            },
+            "answer": {
+              "zh": "各轴按同一进度比例完成各自的位移。",
+              "en": "Each axis completes the same fraction of its own travel."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "圆弧上的点也要逐个停住吗？",
+              "en": "Must the tool stop at every point on an arc?"
+            },
+            "answer": {
+              "zh": "不需要。这些点表示离散的参考位置，实际运动可以连续。",
+              "en": "No. They are discrete reference positions. Actual motion can be continuous."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "arc",
+          "setpoint"
+        ]
+      },
+      {
+        "id": "feedback",
+        "name": {
+          "zh": "位置反馈",
+          "en": "Feedback"
+        },
+        "core": 6,
+        "questions": [
+          {
+            "question": {
+              "zh": "工作台有没有跟上指令？",
+              "en": "Is the table following the command?"
+            },
+            "answer": {
+              "zh": "把指令位置减去同一时刻的测量位置，得到这里的跟随误差。",
+              "en": "Subtract the measured position from the command at the same instant. This gives the following error here."
+            },
+            "exampleSetting": 47
+          },
+          {
+            "question": {
+              "zh": "负误差表示什么？",
+              "en": "What does a negative error mean?"
+            },
+            "answer": {
+              "zh": "按这里的定义，测得的位置坐标大于指令坐标。",
+              "en": "Here the measured coordinate is greater than the commanded one."
+            },
+            "exampleSetting": 52
+          },
+          {
+            "question": {
+              "zh": "为什么有反馈仍有误差？",
+              "en": "Why can error remain with feedback?"
+            },
+            "answer": {
+              "zh": "驱动能力有限，采样和计算有延迟，机械部件也会变形。",
+              "en": "The drive has limits. Sampling and calculation take time. Mechanical parts can also deform."
+            },
+            "exampleSetting": 48
+          }
+        ],
+        "terms": [
+          "encoder",
+          "setpoint",
+          "following-error"
+        ]
+      }
+    ],
+    "terms": [
+      {
+        "id": "axis",
+        "name": {
+          "zh": "进给轴",
+          "en": "Feed axis"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "控制刀具与工件相对进给运动的轴。",
+          "en": "An axis that controls feed motion between tool and work."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "立铣床的三个直线轴是什么？",
+              "en": "What are the three linear axes on a vertical mill?"
+            },
+            "answer": {
+              "zh": "这里用水平的两个轴和竖直的主轴方向，分别记为 X、Y、Z。",
+              "en": "Here X and Y are horizontal. Z is vertical along the spindle."
+            }
+          },
+          {
+            "question": {
+              "zh": "工作台移动与刀具相对运动方向相同吗？",
+              "en": "Does table motion always match relative tool motion?"
+            },
+            "answer": {
+              "zh": "若刀具位置固定，工作台向左移动相当于刀具相对工件向右移动。",
+              "en": "No. With a fixed tool, moving the table left makes the tool move right relative to the work."
+            }
+          }
+        ]
+      },
+      {
+        "id": "setpoint",
+        "name": {
+          "zh": "参考位置",
+          "en": "Reference position"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "控制系统在某一时刻希望轴达到的位置。",
+          "en": "The desired axis position at a given instant."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "参考位置总是终点吗？",
+              "en": "Is the reference always the endpoint?"
+            },
+            "answer": {
+              "zh": "不是。运动途中它通常是路径上的中间位置。",
+              "en": "No. During motion it is often an intermediate point."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么要有时间信息？",
+              "en": "Why include time?"
+            },
+            "answer": {
+              "zh": "相同路径可以有不同速度，时间决定此刻应到哪里。",
+              "en": "The same path can have different speeds. Timing tells us where to be now."
+            }
+          }
+        ]
+      },
+      {
+        "id": "offset",
+        "name": {
+          "zh": "原点偏置",
+          "en": "Origin offset"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "这里指从机床原点指向工件原点的位移。",
+          "en": "Here it is the displacement from the machine origin to the work origin."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "工件原点右移，固定点的横坐标怎样变？",
+              "en": "If the work origin moves right, what happens to a fixed point’s X reading?"
+            },
+            "answer": {
+              "zh": "正方向向右时，工件横坐标减小。",
+              "en": "With positive X to the right, its work X reading decreases."
+            }
+          },
+          {
+            "question": {
+              "zh": "机床坐标也改变吗？",
+              "en": "Does its machine reading change too?"
+            },
+            "answer": {
+              "zh": "固定点和机床原点都没动，机床坐标保持不变。",
+              "en": "No. Neither the fixed point nor the machine origin has moved."
+            }
+          }
+        ]
+      },
+      {
+        "id": "increment",
+        "name": {
+          "zh": "增量",
+          "en": "Increment"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "相对于当前参考点的位置变化量。",
+          "en": "A change in position from the current reference point."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "从 10 毫米开始增加 20 毫米呢？",
+              "en": "What if we add 20 millimetres at 10 millimetres?"
+            },
+            "answer": {
+              "zh": "沿正方向到达 30 毫米。",
+              "en": "We reach 30 millimetres in the positive direction."
+            }
+          },
+          {
+            "question": {
+              "zh": "再给相同增量呢？",
+              "en": "What if we repeat the increment?"
+            },
+            "answer": {
+              "zh": "从新的起点继续移动，到达 50 毫米。",
+              "en": "We move from the new starting point and reach 50 millimetres."
+            }
+          }
+        ]
+      },
+      {
+        "id": "arc",
+        "name": {
+          "zh": "圆心",
+          "en": "Centre of arc"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "圆弧上各点到它的距离都相同的点。",
+          "en": "A point at the same distance from every point on the arc."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "这个距离叫什么？",
+              "en": "What is this distance called?"
+            },
+            "answer": {
+              "zh": "它叫半径。图中虚线从圆心指向圆弧端点。",
+              "en": "It is the radius. The dashed lines run from the centre to the ends of the arc."
+            }
+          },
+          {
+            "question": {
+              "zh": "给出圆心和两端点就够了吗？",
+              "en": "Are the centre and endpoints enough?"
+            },
+            "answer": {
+              "zh": "还要明确平面、起点和运动方向，才能选对弧段。",
+              "en": "We also need the plane, start point and direction to choose the arc."
+            }
+          }
+        ]
+      },
+      {
+        "id": "encoder",
+        "name": {
+          "zh": "编码器",
+          "en": "Encoder"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "把直线位置或转角转换成可读取信号的装置。",
+          "en": "A device that converts linear position or angle into a readable signal."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "图中的编码器测哪里？",
+              "en": "Where does the encoder measure here?"
+            },
+            "answer": {
+              "zh": "图中直线编码器直接测工作台相对床身的位置。",
+              "en": "Here a linear encoder measures table position relative to the bed."
+            }
+          },
+          {
+            "question": {
+              "zh": "只测电机角度有何不同？",
+              "en": "How is measuring only motor angle different?"
+            },
+            "answer": {
+              "zh": "需要借助传动关系推算工作台位置，可能看不到传动间隙带来的误差。",
+              "en": "We infer table position through the transmission. We may miss errors caused by clearance."
+            }
+          }
+        ]
+      },
+      {
+        "id": "gain",
+        "name": {
+          "zh": "比例增益",
+          "en": "Proportional gain"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "把误差换算为修正请求的系数。本例每毫米误差对应每秒 20 毫米的速度请求。",
+          "en": "The factor that turns error into a correction request. Here one millimetre of error requests 20 mm/s."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "测量位置是 48 毫米时，请求多少？",
+              "en": "What is the request at 48 mm?"
+            },
+            "answer": {
+              "zh": "目标为 50 毫米，误差为正 2 毫米。乘以增益，得到向右每秒 40 毫米。",
+              "en": "The target is 50 mm. The error is +2 mm. Multiply by the gain to get 40 mm/s to the right."
+            }
+          },
+          {
+            "question": {
+              "zh": "读数变为 52 毫米时呢？",
+              "en": "What changes at 52 mm?"
+            },
+            "answer": {
+              "zh": "误差变为负 2 毫米。请求大小不变，方向改为向左。",
+              "en": "The error is now −2 mm. The request has the same magnitude but points left."
+            }
+          }
+        ]
+      },
+      {
+        "id": "saturation",
+        "name": {
+          "zh": "输出限幅",
+          "en": "Output limit"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "把超过允许范围的请求限制在上限或下限。",
+          "en": "A bound on the command. A request beyond the range is held at the nearest limit."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "图中空心点和实心点分别是什么？",
+              "en": "What do the open and solid dots mean?"
+            },
+            "answer": {
+              "zh": "空心点表示超限的速度请求，实心点是实际发出的指令。两者都不是测得的工作台速度。",
+              "en": "The open dot marks a request beyond the limit. The solid dot shows the command sent. Neither dot is a measured speed."
+            }
+          },
+          {
+            "question": {
+              "zh": "何时两个值重新相等？",
+              "en": "When do the two values agree again?"
+            },
+            "answer": {
+              "zh": "误差大小回到 3 毫米以内，含 3 毫米时，请求落在允许范围内。图中只保留实心点。",
+              "en": "At an error of 3 mm or less in either direction the request is within range. Only the solid dot remains."
+            }
+          }
+        ]
+      },
+      {
+        "id": "following-error",
+        "name": {
+          "zh": "跟随误差",
+          "en": "Following error"
+        },
+        "definition": {
+          "zh": "本图把同一时刻的指令位置减去测量位置，结果就是跟随误差。",
+          "en": "Here the following error is the commanded position minus the measured position at the same instant."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "指令为 10 毫米，测量为 9.8 毫米，误差是多少？",
+              "en": "The command is 10 mm and the reading is 9.8 mm. What is the error?"
+            },
+            "answer": {
+              "zh": "按图中符号约定，误差为正 0.2 毫米，测量坐标小于指令坐标。",
+              "en": "The error is plus 0.2 mm. The measured coordinate is below the command."
+            }
+          },
+          {
+            "question": {
+              "zh": "误差为正，一定代表运动落后吗？",
+              "en": "Does a positive error always mean the axis is behind?"
+            },
+            "answer": {
+              "zh": "要看方向。若指令位置正在减小，测量坐标更小也可能表示工作台已经走在前面。",
+              "en": "Check the direction. If the command is moving towards smaller coordinates, a smaller reading can mean the table is ahead."
+            }
+          }
+        ],
+        "core": 6
+      }
+    ],
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "lab": "chain"
+  }
+}

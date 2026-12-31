@@ -91,8 +91,14 @@
 .machine-explorer a:focus-visible,.machine-explorer button:focus-visible{outline:2px solid var(--focus);outline-offset:3px;z-index:2}.mx-chapter-directory{margin-top:36px}.mx-chapter-directory>summary::after{content:"+";float:right;color:var(--accent)}.mx-chapter-directory[open]>summary::after{content:"−"}.mx-chapter-directory>summary{font-size:16px;font-weight:600;cursor:pointer;padding:16px 0}.mx-home{padding-top:clamp(16px,2vw,28px)}.mx-home .machine-explorer{margin-top:0}.mx-atlas{padding-top:28px}.mx-atlas .machine-explorer{margin-top:0}.mx-compact .mx-canvas{max-height:440px}
 @media(prefers-reduced-motion:reduce){.machine-explorer *{transition:none!important}.machine-explorer{scroll-behavior:auto}}
 
-.mx-region{cursor:pointer}.mx-preview{display:none;border:0;border-left:1px solid var(--line);background:var(--surface);color:var(--link);min-width:44px;min-height:44px;font-size:12px;cursor:pointer}.mx-preview[aria-pressed=true]{color:var(--accent);background:var(--surface-raised)}
-@media(hover:none),(pointer:coarse){.mx-preview{display:block}.mx-tab{padding-right:3px}}
+.mx-region{cursor:pointer}
+/* The preview glyph and its label open the same view. Use one keyboard stop. */
+.mx-preview{display:none;pointer-events:none}
+@media(hover:none),(pointer:coarse){
+  .mx-preview{display:block;position:absolute;top:13px;left:39px;color:var(--link);font-size:12px}
+  .mx-tab[aria-selected=true] .mx-preview{color:var(--accent)}
+}
+
 
 
 [data-active=gears] .mx-gears polygon{stroke:var(--accent);fill:#37576a}[data-active=belt] .mx-belt-track{stroke:var(--accent)}[data-active=assembly] .mx-assembly rect{stroke:var(--accent)}
@@ -100,6 +106,8 @@
 /* Integrated reading paths: ten machine modules, with the original ten themes retained in data. */
 .machine-explorer [hidden]{display:none!important}
 .mx-learning{--mx-reading-bg:var(--paper);--mx-reading-muted:var(--muted);--mx-reading-subtle:var(--muted);--mx-reading-link:var(--link);--mx-reading-accent:var(--accent);--mx-reading-surface:var(--surface-raised);--mx-reading-line:var(--line);--mx-reading-focus:var(--focus);background:var(--mx-reading-bg);color:var(--ink);margin:48px 0 0;padding:0 0 32px}
+.mx-stage + .mx-learning {margin-top:clamp(24px, 2.4vw, 36px)}
+.mx-stage + .mx-learning .mx-module-title {margin-top:0}
 .mx-module-panel{outline:none}
 .mx-module-panel:focus-visible{outline:2px solid var(--mx-reading-focus);outline-offset:8px}
 .mx-module-lead>div{max-width:820px}
@@ -194,6 +202,7 @@ body[data-page=atlas] .site-footer{margin-top:0}
   border-radius:0 10px 10px 0;
   padding:0 20px
 }
+.mx-illustration {position:relative}
 .mx-stage-art {position:relative;display:block;aspect-ratio:440/280}
 .mx-stage-art img {display:block;width:100%;height:auto;transition:none}
 .mx-stage-art.is-live img {opacity:0}
@@ -223,3 +232,25 @@ body[data-page=atlas] .site-footer{margin-top:0}
 .mx-reading-step>.mx-pair {max-width:820px}
 .mx-chapter-link:hover {color:var(--accent)}
 .mx-next-module {border-radius:var(--radius)}
+
+@media (max-width:800px) {
+  .mx-topics {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mx-tab {gap:6px;min-height:66px;padding:11px 12px}
+  .mx-tab::after {top:9px;right:12px;width:19px;height:19px}
+  .mx-preview {top:10px;left:34px}
+  .mx-next-module {flex-direction:column;align-items:start;gap:10px;padding:16px}
+  .mx-next-module>span {max-width:100%;overflow-wrap:anywhere}
+}
+@media (max-width:640px) {
+  .mx-stage {grid-template-columns:minmax(0,1fr);margin-bottom:14px}
+  .mx-stage-context {padding:12px 16px;display:grid;grid-template-columns:minmax(0,1fr) 42%;align-items:center}
+  .mx-stage-title {font-size:clamp(20px,5.6vw,28px);hyphens:auto}
+  .mx-stage-index {margin:0 0 4px}
+  .mx-stage-visual .mx-module-figure {padding-inline:12px;border-radius:0 0 10px 10px}
+  .mx-illustration {width:min(100%,400px);margin-inline:auto}
+  .mx-stage .mx-module-figure figcaption {min-height:56px;padding-left:6px}
+  .mx-lesson-links {grid-template-columns:minmax(0,1fr)}
+  .mx-reading-path {padding-left:21px;margin-top:22px}
+  .mx-step-index {left:-33px}
+  .mx-reading-step :is(h3,h4) {font-size:20px}
+}

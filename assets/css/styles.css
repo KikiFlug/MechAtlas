@@ -340,7 +340,7 @@ img {
   color:var(--link);
   font:13px var(--font-index)
 }
-.course-row:is(:hover,:focus-visible),.article-row:is(:hover,:focus-visible) {
+a.course-row:is(:hover,:focus-visible),.article-row:is(:hover,:focus-visible) {
   background:var(--surface-raised);
   box-shadow:inset 3px 0 var(--accent)
 }
@@ -381,20 +381,6 @@ img {
   font-size:21px;
   color:var(--accent)
 }
-.badge {
-  display:inline-flex;
-  align-items:center;
-  gap:7px;
-  border-radius:4px;
-  font-size:12px;
-  padding:3px 10px;
-  white-space:nowrap;
-  font-weight:550
-}
-.badge::before {content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
-.badge.complete {background:var(--complete-bg);color:var(--complete)}
-.badge.pending {background:var(--surface-raised);color:var(--muted)}
-.badge.practice {background:var(--practice-bg);color:var(--practice)}
 .page-wrap {padding-top:32px}
 .page-wrap.narrow {
   max-width:860px
@@ -729,20 +715,14 @@ summary::-webkit-details-marker {
   font-size:21px;
   color:var(--accent)
 }
-.practice-note,.pending-note {
+.pending-note {
   margin-top:46px;
   padding:28px 31px;
   background:var(--mist);
   border-left:3px solid var(--accent)
 }
-.practice-note .pair,.pending-note .pair {
+.pending-note .pair {
   margin:0
-}
-.practice-note .en {
-  font-size:21px
-}
-.practice-note .zh {
-  font-size:17px
 }
 .topic-grid {
   display:grid;
@@ -852,6 +832,7 @@ summary::-webkit-details-marker {
 .story-next .pair {margin:0 0 12px}
 .story-next strong {color:var(--accent)}
 .animation-stage {overflow-x:auto;overscroll-behavior-inline:contain}
+.animation-stage:focus-visible {outline:3px solid var(--diagram-ink);outline-offset:-4px}
 .animation-stage svg {display:block;width:100%;height:auto;min-width:620px}
 .svg-label {font:16px Arial,sans-serif;fill:var(--diagram-ink)}
 .svg-zh {font:13px Arial,sans-serif;fill:#647584}
@@ -1006,8 +987,8 @@ input::placeholder {color:var(--muted);opacity:1}
 .mx-heading .case-entry,#cases a,.course-cases a,.study-case a {color:var(--link);text-underline-offset:4px}
 .mx-heading .case-entry {font-weight:600;font-size:14px}
 #cases {margin:54px 0 28px;border-top:1px solid var(--line);padding-top:30px}
-#cases h2 {margin:0;font-size:30px}
-#cases h2+p {color:var(--muted);margin:8px 0 22px}
+#cases>h2 {margin:0;font-size:30px}
+#cases>h2+p {color:var(--muted);margin:8px 0 22px}
 #cases,.case-card a,.course-cases a {scroll-margin-top:24px}
 .case-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
 .case-grid:not(:has(details[open])) {align-items:stretch}
@@ -1020,8 +1001,8 @@ input::placeholder {color:var(--muted);opacity:1}
 }
 #cases .case-launch:hover {background:var(--surface-raised)}
 .case-no {font:500 15px var(--font-index);color:var(--accent)}
-.case-launch h3 {font:500 22px/1.28 var(--font-display);margin:0;color:var(--ink)}
-.case-launch h3 [lang=zh-CN] {display:block;margin-top:4px;color:var(--link);font:600 16px/1.5 var(--font-body)}
+.case-launch :is(h2,h3) {font:500 22px/1.28 var(--font-display);margin:0;color:var(--ink)}
+.case-launch :is(h2,h3) [lang=zh-CN] {display:block;margin-top:4px;color:var(--link);font:600 16px/1.5 var(--font-body)}
 .case-launch p {grid-column:2/-1;margin:10px 0 0;font-size:15px;color:var(--ink)}
 .case-launch p [lang=zh-CN],.case-card li [lang=zh-CN],.case-bridge [lang=zh-CN] {display:block;margin-top:3px;color:var(--muted)}
 .case-card details {border-top:1px solid var(--line);font-size:14px}

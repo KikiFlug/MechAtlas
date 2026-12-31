@@ -1,0 +1,2426 @@
+{
+  "numerical-methods-and-optimization-design": {
+    "path": "arm",
+    "station": "error",
+    "quiz": {
+      "question": {
+        "zh": "肩固定，肘角偏差不变。前臂长度加倍，末端位置误差怎样变？",
+        "en": "The shoulder is fixed. With the same elbow angle error, what if forearm length doubles?"
+      },
+      "choices": [
+        {
+          "zh": "不变",
+          "en": "No change"
+        },
+        {
+          "zh": "减半",
+          "en": "It halves"
+        },
+        {
+          "zh": "加倍",
+          "en": "It doubles"
+        }
+      ],
+      "correct": 2,
+      "reason": {
+        "zh": "两点之间的直线距离是圆的弦长。圆心角不变，弦长与半径成正比。",
+        "en": "The tip error is a chord. At a fixed angle its length is proportional to the radius."
+      }
+    },
+    "topics": [
+      {
+        "id": "approx",
+        "name": {
+          "zh": "近似解",
+          "en": "Estimates"
+        },
+        "core": 1,
+        "questions": [
+          {
+            "question": {
+              "zh": "怎样估算基座到目标的直线距离？",
+              "en": "How can we estimate the distance from the base to the target?"
+            },
+            "answer": {
+              "zh": "水平距离为 120 毫米，竖直距离为 80 毫米。用勾股定理求斜边，约为 144.22 毫米。",
+              "en": "The two offsets are 120 and 80 millimetres. The right triangle gives a distance of about 144.22 millimetres."
+            },
+            "exampleSetting": 2
+          },
+          {
+            "question": {
+              "zh": "为什么要写约等于？",
+              "en": "Why is this only an estimate?"
+            },
+            "answer": {
+              "zh": "两个距离的平方和为 20800 平方毫米。它的平方根不能用有限小数精确表示。",
+              "en": "The sum of the squares is 20800 square millimetres. Its square root has no exact finite decimal form."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "保留几位小数才够？",
+              "en": "How many decimal places do we need?"
+            },
+            "answer": {
+              "zh": "先看任务允许的误差。还要检查测量精度和模型假设。",
+              "en": "Start with the allowed error. Also check the measurements and the model assumptions."
+            },
+            "exampleSetting": 2
+          }
+        ],
+        "terms": [
+          "rounding",
+          "residual"
+        ],
+        "follow": {
+          "course": "robotics-technology",
+          "topic": "reach",
+          "label": {
+            "zh": "判断目标能否到达",
+            "en": "Check the reach"
+          }
+        }
+      },
+      {
+        "id": "error",
+        "name": {
+          "zh": "误差与收敛",
+          "en": "Error"
+        },
+        "core": 2,
+        "questions": [
+          {
+            "question": {
+              "zh": "肘关节角度只差一点，末端会偏多少？",
+              "en": "How far does a small elbow angle error move the tip?"
+            },
+            "answer": {
+              "zh": "固定肩关节，末端沿圆弧移动。位置误差取目标点到实际点的直线距离。图中肘角偏差 1° 时，末端约偏 1.40 毫米。",
+              "en": "With the shoulder fixed, the tip moves on an arc. Measure the straight gap from the target. A one-degree error here moves the tip about 1.40 mm."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "偏差从 1° 增到 2°，末端误差也正好翻倍吗？",
+              "en": "Does a two-degree error give exactly twice the gap?"
+            },
+            "answer": {
+              "zh": "只是近似翻倍，约为 2.79 毫米。两点间的直线叫弦。角度翻倍时弧长翻倍，弦长通常不会正好翻倍。",
+              "en": "Almost. The gap is about 2.79 mm. The straight line between the points is a chord. Doubling the angle doubles the arc length, but generally not the chord length."
+            },
+            "exampleSetting": 2
+          },
+          {
+            "question": {
+              "zh": "计算结果稳定，能证明机械臂抓得准吗？",
+              "en": "Do steady estimates prove the arm reaches the target?"
+            },
+            "answer": {
+              "zh": "不能。收敛只说明估计值趋于某个值。即使算对了目标角，肘关节少转 10°，末端仍会偏约 13.94 毫米。还要独立测量落点。",
+              "en": "No. Convergence means the estimates approach a limit. Even with a correct target, a 10° elbow error here moves the tip about 13.94 mm. Measure the actual tip position too."
+            },
+            "exampleSetting": 10
+          }
+        ],
+        "terms": [
+          "residual",
+          "rounding",
+          "chord"
+        ],
+        "follow": {
+          "course": "robotics-technology",
+          "topic": "scatter",
+          "label": {
+            "zh": "比较重复落点",
+            "en": "Compare repeated moves"
+          }
+        }
+      },
+      {
+        "id": "bisect",
+        "name": {
+          "zh": "迭代求根",
+          "en": "Bisection"
+        },
+        "core": 3,
+        "questions": [
+          {
+            "question": {
+              "zh": "怎样逐步算准基座到目标的距离？",
+              "en": "How can we refine the distance to the target?"
+            },
+            "answer": {
+              "zh": "目标距离的平方为 20800 平方毫米。先试区间中点 145 毫米，保留包含正根的一半。对半两次后，正根在 142.5 到 145 毫米之间。",
+              "en": "The squared distance is 20,800 square millimetres. Start at 145 mm and keep the half containing the positive root. After two steps, the root lies between 142.5 and 145 mm."
+            },
+            "exampleSetting": 2
+          },
+          {
+            "question": {
+              "zh": "为什么第一次对半后保留左边？",
+              "en": "Why keep the left half first?"
+            },
+            "answer": {
+              "zh": "145 的平方是 21025，偏大。140 的平方偏小。正根仍在 140 与 145 之间。每次用中点这样缩小区间，就是二分法。",
+              "en": "The square of 145 is 21,025, which is too high. The square of 140 is too low. The positive root lies between them. Repeating this step is called bisection."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "区间减半，实际误差也减半吗？",
+              "en": "Does halving the interval halve the actual error?"
+            },
+            "answer": {
+              "zh": "不一定。第一次对半后，中点离真值反而更远。每次减半的是误差上界，即当前区间长度的一半。",
+              "en": "No. After the first step the midpoint is farther from the root. What halves is the error bound. It is half the current interval length."
+            },
+            "exampleSetting": 6
+          }
+        ],
+        "terms": [
+          "bracket",
+          "residual",
+          "absolute-error",
+          "error-bound"
+        ],
+        "follow": {
+          "course": "robotics-technology",
+          "topic": "inverse",
+          "label": {
+            "zh": "由目标反求关节角",
+            "en": "Find the joint angles"
+          }
+        }
+      },
+      {
+        "id": "fit",
+        "name": {
+          "zh": "插值与拟合",
+          "en": "Data fit"
+        },
+        "core": 4,
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么两条线与数据点的关系不同？",
+              "en": "Why do the two lines meet the data differently?"
+            },
+            "answer": {
+              "zh": "这里的分段线性插值通过每个点。拟合直线描述整体趋势，可以偏离个别点。",
+              "en": "Piecewise linear interpolation joins every point. A fitted line shows a trend and may miss individual points."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "拟合直线怎样选？",
+              "en": "How do we choose the fitted line?"
+            },
+            "answer": {
+              "zh": "在这组示例中，用最小二乘法让竖直方向的残差平方和最小。",
+              "en": "Here least squares minimizes the sum of squared vertical residuals."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "哪条线适合估算中间值？",
+              "en": "Which line should we use between readings?"
+            },
+            "answer": {
+              "zh": "若数据可视为准确节点，可用插值。若读数有噪声且趋势接近直线，可考虑直线拟合。",
+              "en": "Use interpolation for reliable nodes. For noisy readings with a nearly straight trend, consider a line fit."
+            },
+            "exampleSetting": 0
+          }
+        ],
+        "terms": [
+          "least",
+          "residual"
+        ]
+      },
+      {
+        "id": "objective",
+        "name": {
+          "zh": "设计变量",
+          "en": "Variables"
+        },
+        "core": 5,
+        "questions": [
+          {
+            "question": {
+              "zh": "怎样让传动轴更轻？",
+              "en": "How could we make the drive shaft lighter?"
+            },
+            "answer": {
+              "zh": "固定材料和长度，减小实心轴直径会减小截面积和质量。",
+              "en": "For a fixed material and length, a smaller solid shaft has less area and mass."
+            },
+            "exampleSetting": 22
+          },
+          {
+            "question": {
+              "zh": "直径改变时质量怎样变？",
+              "en": "How does mass change with diameter?"
+            },
+            "answer": {
+              "zh": "质量与直径的平方成正比，因为圆截面积按直径的平方变化。",
+              "en": "Mass is proportional to diameter squared because the circular area follows that rule."
+            },
+            "exampleSetting": 24
+          },
+          {
+            "question": {
+              "zh": "为什么不能一直减小直径？",
+              "en": "Why not keep reducing the diameter?"
+            },
+            "answer": {
+              "zh": "相同转矩下，轴的剪应力和扭转角都会增大。",
+              "en": "At the same torque, both shear stress and twist increase."
+            },
+            "exampleSetting": 18
+          }
+        ],
+        "terms": [
+          "objectiveFn",
+          "feasible",
+          "variable"
+        ]
+      },
+      {
+        "id": "limits",
+        "name": {
+          "zh": "约束与最优",
+          "en": "Constraints"
+        },
+        "core": 6,
+        "questions": [
+          {
+            "question": {
+              "zh": "直径 22 毫米能通过两项检查吗？",
+              "en": "Does a 22 mm shaft pass both checks?"
+            },
+            "answer": {
+              "zh": "在图示纯扭转算例中，剪应力低于限值，但扭转角超过一度。",
+              "en": "In this pure torsion example the shear stress is below its limit, but twist exceeds one degree."
+            },
+            "exampleSetting": 22
+          },
+          {
+            "question": {
+              "zh": "哪项约束决定最小直径？",
+              "en": "Which limit sets the minimum diameter?"
+            },
+            "answer": {
+              "zh": "这里扭转角要求更大的直径。两项都满足才是可行设计。",
+              "en": "The twist limit needs a larger diameter here. A feasible design must meet both limits."
+            },
+            "exampleSetting": 24
+          },
+          {
+            "question": {
+              "zh": "怎样找最轻的可行轴？",
+              "en": "How do we find the lightest feasible shaft?"
+            },
+            "answer": {
+              "zh": "在这个固定材料和长度的模型中，质量随直径增大，所以取允许的最小直径。",
+              "en": "In this fixed material and length model, mass increases with diameter. Choose the smallest allowed diameter."
+            },
+            "exampleSetting": 25
+          }
+        ],
+        "terms": [
+          "feasible",
+          "variable",
+          "objectiveFn"
+        ]
+      }
+    ],
+    "terms": [
+      {
+        "id": "rounding",
+        "name": {
+          "zh": "舍入误差",
+          "en": "Rounding error"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "用有限位数表示一个数所引入的差异。",
+          "en": "The difference caused by keeping a limited number of digits."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "四舍五入到整毫米，最多差多少？",
+              "en": "What is the largest error when rounding to a whole millimetre?"
+            },
+            "answer": {
+              "zh": "对单次就近舍入，绝对误差不超过半毫米。",
+              "en": "For one rounding step, the absolute error is at most half a millimetre."
+            }
+          },
+          {
+            "question": {
+              "zh": "多保留几位能修正量具偏差吗？",
+              "en": "Can more digits correct a biased instrument?"
+            },
+            "answer": {
+              "zh": "不能。它只能减少这一步的舍入误差，量具仍需单独核查。",
+              "en": "No. More digits reduce rounding error here. We still need to check the instrument."
+            }
+          }
+        ]
+      },
+      {
+        "id": "residual",
+        "name": {
+          "zh": "残差",
+          "en": "Residual"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "把近似值代回方程后，等式两边剩下的差。",
+          "en": "The difference between the two sides of an equation at an approximate solution."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "残差与未知量的误差相同吗？",
+              "en": "Is a residual the error in the unknown?"
+            },
+            "answer": {
+              "zh": "通常不同。残差衡量方程失衡，未知量误差衡量估计值与真值的差。",
+              "en": "Usually not. A residual measures imbalance. Error compares the estimate with the true value."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样判断小残差是否可靠？",
+              "en": "How can we judge a small residual?"
+            },
+            "answer": {
+              "zh": "还要看方程的尺度和敏感性。两边同乘小数会缩小残差，却不改变根。",
+              "en": "Check scale and sensitivity. Multiplying both sides by a small factor reduces the residual but leaves the root unchanged."
+            }
+          }
+        ]
+      },
+      {
+        "id": "bracket",
+        "name": {
+          "zh": "包围区间",
+          "en": "Bracket"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "对于连续函数，两端函数值异号且内部至少有一个根的区间。",
+          "en": "An interval with opposite signs at the ends. A continuous function then has at least one root inside."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "只检查两端异号就够吗？",
+              "en": "Are opposite signs alone enough?"
+            },
+            "answer": {
+              "zh": "还必须保证函数在区间内连续。跳跃也可能改变符号。",
+              "en": "No. The function must be continuous on the interval. A jump can also change the sign."
+            }
+          },
+          {
+            "question": {
+              "zh": "两端同号就一定没有根吗？",
+              "en": "Do equal signs rule out roots?"
+            },
+            "answer": {
+              "zh": "不一定。曲线可能在两端之间穿过零线两次。",
+              "en": "No. A curve may cross zero twice between the ends."
+            }
+          }
+        ]
+      },
+      {
+        "id": "least",
+        "name": {
+          "zh": "最小二乘法",
+          "en": "Least squares"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "选择模型参数，使规定方向的残差平方和最小。",
+          "en": "A method that chooses model parameters to minimize the sum of squared residuals."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "这里怎样计算残差？",
+              "en": "How do we find one residual here?"
+            },
+            "answer": {
+              "zh": "在同一输入值处，用示例读数减去直线给出的预测值。",
+              "en": "At the same input, subtract the line prediction from the sample reading."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么先平方再相加？",
+              "en": "Why square before adding?"
+            },
+            "answer": {
+              "zh": "正负残差不会相互抵消，较大的偏差也会占更大权重。",
+              "en": "Opposite signs cannot cancel. Larger deviations also count more."
+            }
+          }
+        ]
+      },
+      {
+        "id": "objectiveFn",
+        "name": {
+          "zh": "目标函数",
+          "en": "Objective function"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "用设计变量计算要改进的量的函数。",
+          "en": "A function of design variables that measures what we want to improve."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "这里变量和目标分别是什么？",
+              "en": "What are the variable and goal here?"
+            },
+            "answer": {
+              "zh": "变量是轴径，目标是让质量尽可能小。",
+              "en": "The variable is shaft diameter. The goal is to minimize mass."
+            }
+          },
+          {
+            "question": {
+              "zh": "改变材料后还能只比较直径吗？",
+              "en": "Can we compare only diameters after changing material?"
+            },
+            "answer": {
+              "zh": "不能。密度影响质量，材料的刚度和强度也影响允许尺寸。",
+              "en": "No. Density affects mass. Stiffness and strength also affect allowed sizes."
+            }
+          }
+        ]
+      },
+      {
+        "id": "feasible",
+        "name": {
+          "zh": "可行域",
+          "en": "Feasible set"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "同时满足所有规定约束的设计集合。",
+          "en": "The set of designs meeting all stated constraints."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "可行设计都是最优设计吗？",
+              "en": "Is every feasible design optimal?"
+            },
+            "answer": {
+              "zh": "不一定。还要比较目标函数值。",
+              "en": "No. We still have to compare objective values."
+            }
+          },
+          {
+            "question": {
+              "zh": "局部最优和全局最优有何区别？",
+              "en": "How do local and global optima differ?"
+            },
+            "answer": {
+              "zh": "局部最优只和附近可行设计比较，全局最优和全部可行设计比较。",
+              "en": "A local optimum is best among nearby feasible designs. A global optimum is best across the full feasible set."
+            }
+          }
+        ]
+      },
+      {
+        "id": "absolute-error",
+        "name": {
+          "zh": "绝对误差",
+          "en": "Absolute error"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "近似值与真值之差的绝对值，单位和原量相同。",
+          "en": "The size of the difference between an estimate and the true value. It has the same unit as the value."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "中点在真值左边，误差会是负数吗？",
+              "en": "Can the absolute error be negative if the midpoint is too low?"
+            },
+            "answer": {
+              "zh": "不会。它只表示相差多远。",
+              "en": "No. It only tells us how far apart the values are."
+            }
+          },
+          {
+            "question": {
+              "zh": "不知道真值，图里的误差从哪里来？",
+              "en": "How does the diagram find the error?"
+            },
+            "answer": {
+              "zh": "这里用更精确的平方根作参考。一般求根时真值未知，可以看误差上界。",
+              "en": "Here we use a more precise square root as a reference. When the root is unknown, we can use a bound."
+            }
+          }
+        ]
+      },
+      {
+        "id": "error-bound",
+        "name": {
+          "zh": "误差上界",
+          "en": "Error bound"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "在给定条件下，绝对误差不会超过的数。",
+          "en": "A limit that the absolute error cannot exceed under the stated conditions."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "为何可以用半个区间的长度？",
+              "en": "Why use half the interval length?"
+            },
+            "answer": {
+              "zh": "根留在区间里。从中点到任一端都只有半个区间长。",
+              "en": "The root stays inside. Each end is half an interval away from the midpoint."
+            }
+          },
+          {
+            "question": {
+              "zh": "从 10 毫米宽的区间开始，要几次才能保证误差不超过 0.1 毫米？",
+              "en": "Starting with a 10 mm interval, how many steps guarantee an error of at most 0.1 mm?"
+            },
+            "answer": {
+              "zh": "六次。五次的上界是 0.15625 毫米，六次降到 0.078125 毫米。",
+              "en": "Six steps. The bound is 0.15625 mm after five steps and 0.078125 mm after six."
+            }
+          }
+        ]
+      },
+      {
+        "id": "chord",
+        "name": {
+          "zh": "弦长",
+          "en": "Chord length"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "弦长是圆上两点之间的直线距离。",
+          "en": "A chord joins two points on a circle. Its length is the straight distance between them."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "这里的两个点在哪里？",
+              "en": "Which two points do we use here?"
+            },
+            "answer": {
+              "zh": "固定肩部，一个点是目标末端位置，另一个是肘角偏小时的末端位置。",
+              "en": "Hold the shoulder still. Compare the target tip position with the tip position at the smaller elbow angle."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么不用弧长表示位置误差？",
+              "en": "Why not use arc length for position error?"
+            },
+            "answer": {
+              "zh": "弧长沿圆周量，表示走过的路程。这里只比较两个位置相隔多远。",
+              "en": "Arc length follows the curved path. We only want the straight gap between the positions."
+            }
+          }
+        ]
+      },
+      {
+        "id": "variable",
+        "name": {
+          "zh": "设计变量",
+          "en": "Design variable"
+        },
+        "definition": {
+          "zh": "设计变量是设计时允许调整的量。本例固定材料和长度，只改变实心轴直径。",
+          "en": "A design variable is a quantity we can change in a design. Here we vary the solid shaft diameter and keep the material and length fixed."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么轴的质量不作为另一个独立变量？",
+              "en": "Why is mass not a second independent variable here?"
+            },
+            "answer": {
+              "zh": "密度和长度固定，选定直径就确定了体积和质量。",
+              "en": "Density and length are fixed. Choosing the diameter sets the volume and the mass."
+            }
+          },
+          {
+            "question": {
+              "zh": "直径减小 10%，质量也减小 10% 吗？",
+              "en": "If the diameter falls by 10%, does mass also fall by 10%?"
+            },
+            "answer": {
+              "zh": "质量随直径的平方变化。0.9 乘 0.9 等于 0.81，质量减小 19%。",
+              "en": "Mass follows the square of the diameter. Multiply 0.9 by 0.9 to get 0.81. Mass falls by 19%."
+            }
+          }
+        ],
+        "core": 5
+      }
+    ],
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "lab": "bisect"
+  },
+  "robotics-technology": {
+    "path": "arm",
+    "station": "inverse",
+    "quiz": {
+      "question": {
+        "zh": "两种肘部构型到达同一位置，工具沿前臂。什么仍然不同？",
+        "en": "Two elbow configurations reach one point. The tool follows the forearm. What still differs?"
+      },
+      "choices": [
+        {
+          "zh": "工具方向",
+          "en": "Tool direction"
+        },
+        {
+          "zh": "目标坐标",
+          "en": "Target coordinates"
+        },
+        {
+          "zh": "连杆长度",
+          "en": "Link lengths"
+        }
+      ],
+      "correct": 0,
+      "reason": {
+        "zh": "肘部位置不同，前臂指向目标的方向不同。相同位置不保证相同位姿。",
+        "en": "Each elbow is in a different place. The forearms point in different directions, so the poses differ."
+      }
+    },
+    "topics": [
+      {
+        "id": "types",
+        "name": {
+          "zh": "机器人构型",
+          "en": "Robot types"
+        },
+        "core": 1,
+        "questions": [
+          {
+            "question": {
+              "zh": "机械臂从哪里获得运动？",
+              "en": "What makes a robot arm move?"
+            },
+            "answer": {
+              "zh": "驱动器控制电机，电机带动关节，连杆把运动传到工具。",
+              "en": "Drives control motors. Motors move joints. Links carry motion to the tool."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "直角坐标机器人也靠转动关节定位吗？",
+              "en": "Does a Cartesian robot use rotary joints for positioning?"
+            },
+            "answer": {
+              "zh": "它主要通过相互垂直的直线轴定位。关节式机械臂主要使用转动关节。",
+              "en": "It mainly uses linear axes at right angles. An articulated arm mainly uses rotary joints."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "选构型时要看什么？",
+              "en": "What matters when choosing a robot type?"
+            },
+            "answer": {
+              "zh": "先看任务需要的范围、负载、工具方向和可用空间。",
+              "en": "Check the required reach, load, tool direction and available space."
+            },
+            "exampleSetting": 0
+          }
+        ],
+        "terms": [
+          "link",
+          "dof",
+          "revolute-joint"
+        ]
+      },
+      {
+        "id": "joints",
+        "name": {
+          "zh": "关节与自由度",
+          "en": "Joints"
+        },
+        "core": 2,
+        "questions": [
+          {
+            "question": {
+              "zh": "固定肩关节，肘关节转动时哪里在动？",
+              "en": "What moves when the elbow turns with the shoulder fixed?"
+            },
+            "answer": {
+              "zh": "上臂不动，前臂绕肘转动，末端走圆弧。肩角为零、肘角为 90° 时，末端在基座右侧 120 毫米、上方 80 毫米。",
+              "en": "The upper arm stays still. The forearm turns about the elbow and the tip follows an arc. At 0° and 90°, the tip is 120 mm right and 80 mm up."
+            },
+            "exampleSetting": 90
+          },
+          {
+            "question": {
+              "zh": "肘角以什么为基准？",
+              "en": "What is the elbow angle measured from?"
+            },
+            "answer": {
+              "zh": "从上臂的延长方向量到前臂，逆时针为正。肩角 30°，相对肘角 60°，前臂就朝向水平线以上 90°。",
+              "en": "Measure from the upper arm’s forward direction. Counterclockwise is positive. Add a 30° shoulder angle and a 60° elbow angle. The forearm points straight up."
+            },
+            "exampleSetting": 60
+          },
+          {
+            "question": {
+              "zh": "如果肩关节也能独立转动呢？",
+              "en": "What if the shoulder also turns independently?"
+            },
+            "answer": {
+              "zh": "两个独立转角对应两个自由度。把相对肘角固定在 60°，只转肩部，肘和末端都会绕基座转动。",
+              "en": "Two independent angles give two degrees of freedom. Hold the elbow at 60° and turn the shoulder. Both the elbow and the tip move around the base."
+            },
+            "exampleSetting": 30
+          }
+        ],
+        "terms": [
+          "dof",
+          "link",
+          "relative-angle",
+          "revolute-joint"
+        ],
+        "follow": {
+          "course": "numerical-methods-and-optimization-design",
+          "topic": "bisect",
+          "label": {
+            "zh": "逐步求目标距离",
+            "en": "Estimate the distance"
+          }
+        }
+      },
+      {
+        "id": "reach",
+        "name": {
+          "zh": "工作空间",
+          "en": "Reach"
+        },
+        "core": 3,
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么可达区域像一个圆环？",
+              "en": "Why is the reachable region a ring?"
+            },
+            "answer": {
+              "zh": "两杆可整周转动且忽略碰撞时，伸直最远，折回最近。杆长 120 和 80 毫米，能到达距基座 40 至 200 毫米的位置。",
+              "en": "Assume full joint turns and no collisions. The arm reaches farthest when straight and closest when folded. With 120 and 80 mm links, the range is 40 to 200 mm."
+            },
+            "exampleSetting": 175
+          },
+          {
+            "question": {
+              "zh": "图中的两根杆能到基座中心吗？",
+              "en": "Can these two links reach the base centre?"
+            },
+            "answer": {
+              "zh": "不能。120 毫米和 80 毫米的两杆完全折回后仍相差 40 毫米。",
+              "en": "No. Even fully folded, the 120 and 80 millimetre links leave a 40 millimetre gap."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "目标在圆环内就能完成任务吗？",
+              "en": "Can it complete every task inside the ring?"
+            },
+            "answer": {
+              "zh": "还要检查关节限位、碰撞、工具方向和负载。",
+              "en": "We must also check joint limits, collisions, tool direction and load."
+            },
+            "exampleSetting": 200
+          }
+        ],
+        "terms": [
+          "tool",
+          "dof",
+          "workspace"
+        ],
+        "follow": {
+          "course": "design-of-mechatronic-mechanical-systems",
+          "topic": "scaling",
+          "label": {
+            "zh": "读取关节角",
+            "en": "Read a joint angle"
+          }
+        }
+      },
+      {
+        "id": "inverse",
+        "name": {
+          "zh": "正逆运动学",
+          "en": "Kinematics"
+        },
+        "core": 4,
+        "questions": [
+          {
+            "question": {
+              "zh": "同一个目标点能用几种姿势到达？",
+              "en": "Can the arm reach one point in different ways?"
+            },
+            "answer": {
+              "zh": "目标在右侧 120 毫米、上方 80 毫米。两组关节角都能到达这里。切换构型，肘的位置变了，末端位置没变。",
+              "en": "The target is 120 mm right and 80 mm up. Two pairs of angles reach it. Switch poses. The elbow moves, but the tip stays at the target."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "正运动学和逆运动学怎样区分？",
+              "en": "How do forward and inverse kinematics differ?"
+            },
+            "answer": {
+              "zh": "正运动学由关节角求末端位置和方向。逆运动学从目标反求关节角。目标距基座 220 毫米时，超过 200 毫米的最大臂展，无解。",
+              "en": "Forward kinematics gives tip position and direction from joint angles. Inverse kinematics finds angles for a target. A target 220 mm away is beyond the 200 mm reach."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "位置相同就能指定任意工具角吗？",
+              "en": "Can we also choose any tool angle at that point?"
+            },
+            "answer": {
+              "zh": "一般不能。工具沿前臂安装时，方向由两个关节角相加得到。两种构型分别指向 90° 和约 −22.62°。",
+              "en": "Generally no. The tool follows the forearm. Add the two joint angles to get its direction. Here the two directions are 90° and about −22.62°."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "pose",
+          "dof"
+        ],
+        "follow": {
+          "course": "design-of-mechatronic-mechanical-systems",
+          "topic": "architecture",
+          "label": {
+            "zh": "检查抓取时间",
+            "en": "Check pickup time"
+          }
+        }
+      },
+      {
+        "id": "motion",
+        "name": {
+          "zh": "路径与轨迹",
+          "en": "Trajectory"
+        },
+        "core": 5,
+        "questions": [
+          {
+            "question": {
+              "zh": "起点和终点相同，途中也会重合吗？",
+              "en": "Do the tips follow the same path between the same two points?"
+            },
+            "answer": {
+              "zh": "固定肩部时，前臂绕肘转，末端走圆弧。让肩和肘配合，末端可以沿直线到同一个目标。",
+              "en": "With the shoulder fixed, the forearm turns about the elbow. The tip traces an arc. Moving both joints together can guide the tip along a straight line."
+            },
+            "exampleSetting": 50
+          },
+          {
+            "question": {
+              "zh": "为什么走直线时肩部也要转？",
+              "en": "Why must the shoulder move for this straight path?"
+            },
+            "answer": {
+              "zh": "肩部不动，肘的位置就固定了，末端只能绕肘画圆。要走圆内的直线段，肘的位置也得变。",
+              "en": "With a fixed shoulder the elbow stays still. The tip must stay on a circle around it. To follow the line inside the circle, the elbow must move."
+            },
+            "exampleSetting": 30
+          },
+          {
+            "question": {
+              "zh": "进度都是一半，就代表用时相同吗？",
+              "en": "Does halfway mean the same time has passed?"
+            },
+            "answer": {
+              "zh": "不一定。两条路径都走到各自路程的一半，末端仍相距约 23.43 mm。路径描述经过的位置，轨迹还要说明何时到达这些位置。",
+              "en": "No. Each tip is halfway along its own path. The tips are still about 23.43 mm apart. A path tells us where to go. A trajectory also tells us when to reach each point."
+            },
+            "exampleSetting": 50
+          }
+        ],
+        "terms": [
+          "speed",
+          "pose",
+          "relative-angle",
+          "path-progress"
+        ],
+        "follow": {
+          "course": "numerical-methods-and-optimization-design",
+          "topic": "error",
+          "label": {
+            "zh": "检查末端偏差",
+            "en": "Check the tip error"
+          }
+        }
+      },
+      {
+        "id": "scatter",
+        "name": {
+          "zh": "定位与重复",
+          "en": "Accuracy"
+        },
+        "core": 6,
+        "questions": [
+          {
+            "question": {
+              "zh": "落点很集中，为什么仍没抓准？",
+              "en": "Why can a tight cluster still miss the part?"
+            },
+            "answer": {
+              "zh": "五次落点离各自的平均位置都很近，最远只差 0.45 mm。但平均位置偏离目标 1.50 mm。重复定位好，仍可能存在偏移。",
+              "en": "The five points form a tight group. Even the farthest point is only 0.45 mm from the centre. But the centre is 1.50 mm from the target. A repeatable move can still miss."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "如何比较两组重复定位结果？",
+              "en": "How should we compare repeated moves?"
+            },
+            "answer": {
+              "zh": "保持负载、目标位姿和接近方向相同。先看平均位置离目标多远，再看落点离平均位置多远。图中中心在目标上，但最远落点距中心 1.79 mm。",
+              "en": "Keep the load, target pose and approach direction the same. Check the centre and the spread separately. Here the centre is on target, but the farthest point is 1.79 mm away."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "这一组很集中，换方向接近还会一样吗？",
+              "en": "Will this tight group stay put if we approach from the other side?"
+            },
+            "answer": {
+              "zh": "不一定。传动反向时，间隙可能让输入先动、输出后动。应分方向重复测量，再检查中心是否移动。",
+              "en": "Not always. Backlash can delay the output when the drive reverses. Repeat the moves from each direction and compare the centres."
+            },
+            "exampleSetting": 2
+          }
+        ],
+        "terms": [
+          "backlash",
+          "pose",
+          "repeatability",
+          "centre-offset"
+        ],
+        "follow": {
+          "course": "design-of-mechatronic-mechanical-systems",
+          "topic": "verify",
+          "label": {
+            "zh": "核对验收条件",
+            "en": "Check both limits"
+          }
+        }
+      }
+    ],
+    "terms": [
+      {
+        "id": "link",
+        "name": {
+          "zh": "连杆",
+          "en": "Link"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "在运动模型中视为刚体的机械构件。",
+          "en": "A mechanical member treated as rigid in a motion model."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "关节改变时杆长也变吗？",
+              "en": "Does joint rotation change the link length?"
+            },
+            "answer": {
+              "zh": "理想刚性连杆长度固定，变化的是它的方向。",
+              "en": "A rigid link keeps its length. Its direction changes."
+            }
+          },
+          {
+            "question": {
+              "zh": "实际连杆为何会偏离模型？",
+              "en": "Why can a real link differ from this model?"
+            },
+            "answer": {
+              "zh": "负载会使连杆变形，装配也可能引入尺寸偏差。",
+              "en": "Load can bend a link. Assembly can also introduce dimensional errors."
+            }
+          }
+        ]
+      },
+      {
+        "id": "dof",
+        "name": {
+          "zh": "自由度",
+          "en": "Degrees of freedom"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "描述机构构型所需的独立坐标数。",
+          "en": "The number of independent coordinates needed to describe a configuration."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "一个移动关节提供什么运动？",
+              "en": "What does a prismatic joint allow?"
+            },
+            "answer": {
+              "zh": "它允许沿指定轴的相对平移，理想情况下提供一个自由度。",
+              "en": "It allows relative translation along one axis. Ideally that gives one degree of freedom."
+            }
+          },
+          {
+            "question": {
+              "zh": "两个关节一定有两个自由度吗？",
+              "en": "Do two joints always give two degrees of freedom?"
+            },
+            "answer": {
+              "zh": "不一定。若传动强制两个关节按固定关系运动，它们就不独立。",
+              "en": "No. If a transmission forces a fixed relation between them, they are not independent."
+            }
+          }
+        ]
+      },
+      {
+        "id": "tool",
+        "name": {
+          "zh": "末端执行器",
+          "en": "End effector"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "安装在机器人末端、直接完成任务的装置。",
+          "en": "A device at the robot tip that performs the task."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "夹爪和焊枪的作用有何不同？",
+              "en": "How do a gripper and a welding torch differ?"
+            },
+            "answer": {
+              "zh": "夹爪抓持工件，焊枪向接头提供焊接所需的能量。",
+              "en": "A gripper holds a part. A welding torch supplies energy at a joint."
+            }
+          },
+          {
+            "question": {
+              "zh": "换长工具后还用原来的工作点吗？",
+              "en": "Does a longer tool keep the same working point?"
+            },
+            "answer": {
+              "zh": "安装位置不变时，工具工作点相对安装面的偏移通常会变。",
+              "en": "Usually not. The working point can move relative to the mounting face."
+            }
+          }
+        ]
+      },
+      {
+        "id": "pose",
+        "name": {
+          "zh": "位姿",
+          "en": "Pose"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "物体相对给定坐标系的位置和方向。",
+          "en": "Position and orientation relative to a chosen frame."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "这里如何描述平面位姿？",
+              "en": "How do we describe a planar pose here?"
+            },
+            "answer": {
+              "zh": "用水平和竖直坐标描述位置，再用工具相对水平轴的角度描述方向。",
+              "en": "Use horizontal and vertical coordinates for position and an angle from the horizontal for direction."
+            }
+          },
+          {
+            "question": {
+              "zh": "两组逆解是否对应相同位姿？",
+              "en": "Do both solutions give the same pose?"
+            },
+            "answer": {
+              "zh": "本例只指定位置。工具沿前臂时，两组解的方向不同。",
+              "en": "Only position is specified here. A tool along the forearm points in different directions."
+            }
+          }
+        ]
+      },
+      {
+        "id": "speed",
+        "name": {
+          "zh": "速度",
+          "en": "Velocity"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "位置随时间变化的快慢和方向。",
+          "en": "The rate and direction of change of position."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "沿圆弧匀速运动，速度矢量不变吗？",
+              "en": "Is velocity constant at steady speed along an arc?"
+            },
+            "answer": {
+              "zh": "速率不变，但速度方向沿切线不断改变。",
+              "en": "Speed is constant, but the tangent direction keeps changing."
+            }
+          },
+          {
+            "question": {
+              "zh": "速度方向改变意味着什么？",
+              "en": "What does a change in direction imply?"
+            },
+            "answer": {
+              "zh": "速度矢量发生变化，因此存在加速度。",
+              "en": "The velocity vector changes, so there is acceleration."
+            }
+          }
+        ]
+      },
+      {
+        "id": "backlash",
+        "name": {
+          "zh": "回程间隙",
+          "en": "Backlash"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "传动反向时，输入已移动而输出尚未跟随的一段空行程。",
+          "en": "Lost motion when the input reverses before the output follows."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "齿轮间隙怎样产生空行程？",
+              "en": "How can gear clearance cause lost motion?"
+            },
+            "answer": {
+              "zh": "换向时要先越过齿侧间隙，另一侧齿面才接触。",
+              "en": "On reversal the gap closes before the opposite tooth flanks touch."
+            }
+          },
+          {
+            "question": {
+              "zh": "只看电机编码器能发现全部空行程吗？",
+              "en": "Can a motor encoder show all this lost motion?"
+            },
+            "answer": {
+              "zh": "不能。还要在输出端测量，比较输入和实际输出。",
+              "en": "No. Measure the output as well and compare it with the input."
+            }
+          }
+        ]
+      },
+      {
+        "id": "relative-angle",
+        "name": {
+          "zh": "相对肘角",
+          "en": "Relative elbow angle"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "从上臂方向转到前臂方向的角度，图中逆时针为正。",
+          "en": "The angle from the upper arm to the forearm. Here a counterclockwise turn is positive."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "两杆伸直时肘角是多少？",
+              "en": "What is the elbow angle when the arm is fully extended?"
+            },
+            "answer": {
+              "zh": "两杆指向相同方向，相对肘角为零。",
+              "en": "Both links point the same way, so the angle is zero."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样得到前臂相对水平线的方向？",
+              "en": "How do we find the forearm direction from the horizontal?"
+            },
+            "answer": {
+              "zh": "把肩角与相对肘角相加。肩角从水平向右的方向量起。",
+              "en": "Add the shoulder angle and the relative elbow angle. Measure the shoulder angle from the rightward horizontal."
+            }
+          }
+        ]
+      },
+      {
+        "id": "path-progress",
+        "name": {
+          "zh": "路径进度",
+          "en": "Path progress"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "图中用已走过的路径长度除以整条路径长度。",
+          "en": "Here it is the distance travelled along a path divided by the full path length."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "进度相同，走过的距离相同吗？",
+              "en": "Does equal progress mean equal distance?"
+            },
+            "answer": {
+              "zh": "未必。这里圆弧比直线段长，走到一半时圆弧上的末端走得更远。",
+              "en": "Not always. The arc is longer than the line. Halfway along the arc, the tip has travelled farther."
+            }
+          },
+          {
+            "question": {
+              "zh": "如果要求同时走完，哪条路径需要更大的平均速率？",
+              "en": "For the same travel time, which path needs a higher average speed?"
+            },
+            "answer": {
+              "zh": "圆弧。用总路程除以相同的时间，路程越长，平均速率越大。",
+              "en": "The arc. Divide each length by the same time. The longer path needs a higher average speed."
+            }
+          }
+        ]
+      },
+      {
+        "id": "repeatability",
+        "name": {
+          "zh": "重复定位精度",
+          "en": "Repeatability"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "在相同条件下反复到达同一目标时，实际落点彼此接近的程度。",
+          "en": "How closely the tip positions agree when repeating the same move under the same conditions."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "落点很集中，就代表位置准确吗？",
+              "en": "Does a tight group mean the position is accurate?"
+            },
+            "answer": {
+              "zh": "不一定。整组落点可以集中在目标的一侧。",
+              "en": "No. All points may lie close together on one side of the target."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样区分偏移和散布？",
+              "en": "How do we separate offset and spread?"
+            },
+            "answer": {
+              "zh": "先比较落点中心与目标，再看各点离这个中心多远。",
+              "en": "Compare the group centre with the target. Then check the distance of each point from that centre."
+            }
+          }
+        ]
+      },
+      {
+        "id": "workspace",
+        "name": {
+          "zh": "可达工作空间",
+          "en": "Reachable workspace"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "在给定的关节运动范围内，末端能够到达的所有位置组成可达工作空间。",
+          "en": "The reachable workspace contains all positions the tip can reach within the joint limits."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "圆环内圈为什么是空的？",
+              "en": "Why is there a hole in the middle?"
+            },
+            "answer": {
+              "zh": "上臂比前臂长 40 毫米。即使完全折回，末端也够不到内圈里面。",
+              "en": "The upper arm is 40 mm longer. Even fully folded, the tip cannot reach inside that circle."
+            }
+          },
+          {
+            "question": {
+              "zh": "两杆等长会怎样？",
+              "en": "What if the links are equally long?"
+            },
+            "answer": {
+              "zh": "若关节能整周转动且忽略碰撞，折回时末端可以回到基座中心。",
+              "en": "With full rotation and no collisions, the folded arm can bring the tip to the base."
+            }
+          }
+        ]
+      },
+      {
+        "id": "centre-offset",
+        "name": {
+          "zh": "中心偏移",
+          "en": "Centre offset"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "本例先对五次落点的横、纵坐标分别求平均，再量这个中心到目标的距离。",
+          "en": "Average the five horizontal coordinates and the five vertical coordinates separately. Measure from this centre to the target."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "中心偏移为零，每次都命中了吗？",
+              "en": "If the centre is on target, did every move hit it?"
+            },
+            "answer": {
+              "zh": "不一定。方向相反的偏差可能互相抵消。",
+              "en": "No. Errors in opposite directions can cancel out."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样看出这种抵消？",
+              "en": "How can we spot this effect?"
+            },
+            "answer": {
+              "zh": "查看每一个落点与中心的距离。距离很大时，即使中心对准了，单次仍可能偏得很远。",
+              "en": "Check how far each hit is from the centre. A single hit can miss badly even with the centre on target."
+            }
+          }
+        ]
+      },
+      {
+        "id": "revolute-joint",
+        "name": {
+          "zh": "转动关节",
+          "en": "Revolute joint"
+        },
+        "definition": {
+          "zh": "理想转动关节允许两根连杆绕一条共同的轴线相对转动。",
+          "en": "An ideal revolute joint lets two links turn relative to each other about a common axis."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "怎样描述这个关节的位置？",
+              "en": "How do we describe its position?"
+            },
+            "answer": {
+              "zh": "选定零位和正方向，再用一个角度描述相对转动。",
+              "en": "Choose a zero position and a positive direction. One angle then describes the relative rotation."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么一个角度能改变末端的两个坐标？",
+              "en": "How can one angle change both tip coordinates?"
+            },
+            "answer": {
+              "zh": "固定上臂时，前臂末端沿圆弧运动。两个坐标随同一个角度变化，不能独立指定。",
+              "en": "Hold the upper arm still. The tip follows an arc. Both coordinates depend on one angle, so we cannot set them independently."
+            }
+          }
+        ],
+        "core": 1
+      }
+    ],
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "lab": "motion"
+  },
+  "design-of-mechatronic-mechanical-systems": {
+    "path": "arm",
+    "station": "verify",
+    "quiz": {
+      "question": {
+        "zh": "限值为 2 毫米和 2 秒。偏差 1.40 毫米，用时 2.3 秒，哪项没有通过？",
+        "en": "Limits are 2 mm and 2 s. Error is 1.40 mm and time is 2.3 s. Which check fails?"
+      },
+      "choices": [
+        {
+          "zh": "只有位置",
+          "en": "Position only"
+        },
+        {
+          "zh": "只有时间",
+          "en": "Time only"
+        },
+        {
+          "zh": "两项都没有通过",
+          "en": "Both fail"
+        }
+      ],
+      "correct": 1,
+      "reason": {
+        "zh": "偏差小于 2 毫米，但用时超过 2 秒。两项必须同时满足。",
+        "en": "The error is below 2 mm, but the move takes more than 2 s. Both checks must pass."
+      }
+    },
+    "topics": [
+      {
+        "id": "architecture",
+        "name": {
+          "zh": "系统架构",
+          "en": "Architecture"
+        },
+        "core": 1,
+        "questions": [
+          {
+            "question": {
+              "zh": "从零件到位到抓取完成，时间花在哪里？",
+              "en": "Where does the time go from part arrival to pickup?"
+            },
+            "answer": {
+              "zh": "传感器检测零件，控制器发出指令，驱动器带动电机完成抓取。本例按顺序计时，控制用 100 毫秒，动作用 1700 毫秒。",
+              "en": "A sensor detects the part. The controller sends a command. The drive powers the motor for pickup. Here the stages run in order. Control takes 100 ms and motion takes 1,700 ms."
+            },
+            "exampleSetting": 200
+          },
+          {
+            "question": {
+              "zh": "要求两秒内完成，检测最多能用多久？",
+              "en": "How much detection time is available within two seconds?"
+            },
+            "answer": {
+              "zh": "总预算 2,000 ms，控制和动作共用 1,800 ms，检测最多可用 200 ms。图中检测用了 150 ms，还剩 50 ms。",
+              "en": "Control and motion take 1,800 of the 2,000 ms. Detection can take up to 200 ms. Here it takes 150 ms, leaving 50 ms."
+            },
+            "exampleSetting": 150
+          },
+          {
+            "question": {
+              "zh": "检测刚好用 200 毫秒，整机就合格了吗？",
+              "en": "If detection takes exactly 200 ms, does the system pass?"
+            },
+            "answer": {
+              "zh": "时间刚好达标，没有余量。还要测量末端位置。本例要求位置误差也不超过 2 毫米。",
+              "en": "The system meets the time limit with no time left. We must also check the tip position. Here the position error must be at most 2 mm."
+            },
+            "exampleSetting": 200
+          }
+        ],
+        "terms": [
+          "requirement",
+          "sensor",
+          "detection-delay",
+          "time-margin"
+        ],
+        "follow": {
+          "course": "robotics-technology",
+          "topic": "motion",
+          "label": {
+            "zh": "比较两条路径",
+            "en": "Compare two paths"
+          }
+        }
+      },
+      {
+        "id": "matching",
+        "name": {
+          "zh": "驱动匹配",
+          "en": "Gearing"
+        },
+        "core": 2,
+        "questions": [
+          {
+            "question": {
+              "zh": "减速器怎样改变输出？",
+              "en": "What does a reducer change?"
+            },
+            "answer": {
+              "zh": "减速器降低转速，并在传动效率允许的范围内放大转矩。",
+              "en": "A reducer lowers speed. It increases torque according to the ratio and efficiency."
+            },
+            "exampleSetting": 4
+          },
+          {
+            "question": {
+              "zh": "转矩增大代表功率增大吗？",
+              "en": "Does greater torque mean more power?"
+            },
+            "answer": {
+              "zh": "不代表。轴功率等于转矩乘角速度。存在损耗时，输出功率小于输入功率。",
+              "en": "No. Shaft power is torque times angular speed. Losses make output power lower than input power."
+            },
+            "exampleSetting": 6
+          },
+          {
+            "question": {
+              "zh": "只按最大转矩选减速比可以吗？",
+              "en": "Can we choose a ratio by maximum torque alone?"
+            },
+            "answer": {
+              "zh": "还要满足运动速度、加速和持续工作要求，并核对安装接口。",
+              "en": "Also check speed, acceleration, continuous operation and mounting."
+            },
+            "exampleSetting": 10
+          }
+        ],
+        "terms": [
+          "ratio",
+          "alignment"
+        ]
+      },
+      {
+        "id": "devices",
+        "name": {
+          "zh": "感知与执行",
+          "en": "Devices"
+        },
+        "core": 3,
+        "questions": [
+          {
+            "question": {
+              "zh": "哪一个元件知道零件到了？",
+              "en": "Which device detects the arriving part?"
+            },
+            "answer": {
+              "zh": "图中的光电传感器在零件遮挡光束时改变输出状态。",
+              "en": "The photoelectric sensor changes its output when the part blocks the beam."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "这个信号能给出关节角吗？",
+              "en": "Can this signal give the joint angle?"
+            },
+            "answer": {
+              "zh": "不能。它只表示光束状态。测量关节转角可用编码器。",
+              "en": "No. It only reports beam state. An encoder can measure joint angle."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "谁让夹爪合拢？",
+              "en": "What closes the gripper?"
+            },
+            "answer": {
+              "zh": "执行器把输入能量转为动作。例如电机可通过传动机构带动夹爪。",
+              "en": "An actuator converts energy into motion. A motor can move the jaws through a mechanism."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "sensor",
+          "actuator"
+        ]
+      },
+      {
+        "id": "scaling",
+        "name": {
+          "zh": "信号换算",
+          "en": "Scaling"
+        },
+        "core": 4,
+        "questions": [
+          {
+            "question": {
+              "zh": "编码器计数怎样变成关节角？",
+              "en": "How do encoder counts give a joint angle?"
+            },
+            "answer": {
+              "zh": "先确定零点和正方向。每转 3600 次计数，每次对应 0.1°。从零点正向转过 900 次计数，关节转了 90°。",
+              "en": "Set zero and the positive direction. With 3600 counts per turn, one count means 0.1°. From zero, 900 positive counts give 90°."
+            },
+            "exampleSetting": 900
+          },
+          {
+            "question": {
+              "zh": "计数越细，角度就越准吗？",
+              "en": "Do finer counts guarantee accuracy?"
+            },
+            "answer": {
+              "zh": "不保证。零点偏差和安装误差仍会影响读数。",
+              "en": "No. Zero offset and mounting errors can still affect the reading."
+            },
+            "exampleSetting": 180
+          },
+          {
+            "question": {
+              "zh": "读得太慢会怎样？",
+              "en": "What if we read too slowly?"
+            },
+            "answer": {
+              "zh": "可能漏掉快速变化。采样不足还可能把快速周期变化看成较慢的变化，这叫混叠。",
+              "en": "We can miss fast changes. Slow sampling can make a fast periodic signal look slower. This is aliasing."
+            },
+            "exampleSetting": 900
+          }
+        ],
+        "terms": [
+          "resolution",
+          "sensor"
+        ],
+        "follow": {
+          "course": "robotics-technology",
+          "topic": "joints",
+          "label": {
+            "zh": "用角度定位末端",
+            "en": "Locate the tip"
+          }
+        }
+      },
+      {
+        "id": "logic",
+        "name": {
+          "zh": "顺序与反馈",
+          "en": "Control"
+        },
+        "core": 5,
+        "questions": [
+          {
+            "question": {
+              "zh": "检测到零件后开始移动，这是调速吗？",
+              "en": "Does starting after detection regulate speed?"
+            },
+            "answer": {
+              "zh": "这里只是事件触发下一步。顺序逻辑决定何时从等待切换到移动。",
+              "en": "Here an event triggers the next step. Sequence logic decides when to change from waiting to moving."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "怎样才算速度反馈？",
+              "en": "What makes it speed feedback?"
+            },
+            "answer": {
+              "zh": "测量速度，与目标速度比较，再用偏差调整驱动指令。",
+              "en": "Measure speed, compare it with the target and use the difference to adjust the drive."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "两种控制能同时用吗？",
+              "en": "Can both types of control work together?"
+            },
+            "answer": {
+              "zh": "可以。主控制器决定动作顺序，驱动器内部可以单独调节电机速度。",
+              "en": "Yes. The main controller selects the step. A drive can regulate motor speed separately."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "feedbackLoop",
+          "sensor"
+        ]
+      },
+      {
+        "id": "interfaces",
+        "name": {
+          "zh": "接口匹配",
+          "en": "Interfaces"
+        },
+        "core": 6,
+        "questions": [
+          {
+            "question": {
+              "zh": "两个部件能装在一起就匹配了吗？",
+              "en": "Does a physical fit prove compatibility?"
+            },
+            "answer": {
+              "zh": "还要分别检查机械连接、电气条件和信息约定。",
+              "en": "We must also check mechanical connections, electrical conditions and signal conventions."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "为什么读数正确也可能控制错误？",
+              "en": "Why can a correct reading still lead to wrong control?"
+            },
+            "answer": {
+              "zh": "两端可能使用不同单位，或一端指电机轴，另一端指减速器输出轴。",
+              "en": "The units may differ. One side may refer to the motor and the other to the reducer output."
+            },
+            "exampleSetting": 2
+          },
+          {
+            "question": {
+              "zh": "怎样检查这种差异？",
+              "en": "How can we check the difference?"
+            },
+            "answer": {
+              "zh": "用已知输入核对两端的测量位置、单位、比例和方向。",
+              "en": "Use a known input. Compare the measurement points, units, scale and direction."
+            },
+            "exampleSetting": 2
+          }
+        ],
+        "terms": [
+          "alignment",
+          "ratio"
+        ]
+      },
+      {
+        "id": "verify",
+        "name": {
+          "zh": "集成验证",
+          "en": "Verification"
+        },
+        "core": 7,
+        "questions": [
+          {
+            "question": {
+              "zh": "机械臂碰到目标就算通过吗？",
+              "en": "Does reaching the target mean the arm passes?"
+            },
+            "answer": {
+              "zh": "本例位置误差和动作时间必须同时达标。第一次偏差约 1.40 毫米，满足 2 毫米的限值，但用时 2.30 秒，超过了 2 秒。",
+              "en": "Both limits must be met. The first move misses by about 1.40 mm, within 2 mm. It takes 2.30 seconds, over the 2-second limit."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "第二次动作更快，为什么仍没通过？",
+              "en": "The second move is faster. Why does it still fail?"
+            },
+            "answer": {
+              "zh": "用时 1.80 秒，时间达标。但肘角比目标少 2°，末端误差约 2.79 毫米，超过了 2 毫米。",
+              "en": "The move takes 1.80 seconds, within the time limit. But the elbow stops 2° short. The tip misses by about 2.79 mm, beyond the 2 mm limit."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "修改后为什么要重测？",
+              "en": "Why retest after a change?"
+            },
+            "answer": {
+              "zh": "第三次用时 1.80 秒，位置误差约为 1.40 mm，两项都达标。一次通过不能证明每次都稳定，还要在相同条件下重复测试。",
+              "en": "The third move takes 1.80 seconds and misses by about 1.40 mm. It meets both limits. One pass does not show repeatability. Run the same test several times."
+            },
+            "exampleSetting": 2
+          }
+        ],
+        "terms": [
+          "acceptance",
+          "requirement",
+          "position-limit"
+        ]
+      },
+      {
+        "id": "fault",
+        "name": {
+          "zh": "故障与维护",
+          "en": "Faults"
+        },
+        "core": 8,
+        "questions": [
+          {
+            "question": {
+              "zh": "没有检测信号就说明没有零件吗？",
+              "en": "Does no signal always mean no part?"
+            },
+            "answer": {
+              "zh": "也可能是传感器或连接失效。控制器需要区分正常等待和异常情况。",
+              "en": "The sensor or connection may have failed. The controller must distinguish waiting from a fault."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "系统可靠就一定安全吗？",
+              "en": "Does a reliable system have to be safe?"
+            },
+            "answer": {
+              "zh": "可靠性关注能否持续完成任务。安全性还要考虑正常运行和故障时对人的风险。",
+              "en": "Reliability concerns continued operation. Safety also considers risks to people during operation and faults."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "为什么要考虑维护空间？",
+              "en": "Why plan space for maintenance?"
+            },
+            "answer": {
+              "zh": "要让检查和更换部件可行。还要评估维护过程中的危险和意外重启风险。",
+              "en": "Parts must be accessible for checks and replacement. Maintenance hazards and unexpected restart also matter."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "reliability",
+          "acceptance"
+        ]
+      }
+    ],
+    "terms": [
+      {
+        "id": "requirement",
+        "name": {
+          "zh": "需求",
+          "en": "Requirement"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "系统在规定条件下应满足的功能或性能要求。",
+          "en": "A function or performance level the system must meet under stated conditions."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "抓得准算明确需求吗？",
+              "en": "Is accurate picking a clear requirement?"
+            },
+            "answer": {
+              "zh": "还不够。需要说明目标点、允许误差和测试条件。",
+              "en": "Not yet. Specify the target, allowed error and test conditions."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么还要规定负载？",
+              "en": "Why specify the load?"
+            },
+            "answer": {
+              "zh": "负载会改变所需转矩和结构变形，进而影响实际位置。",
+              "en": "Load changes the required torque and deformation. Both can affect position."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ratio",
+        "name": {
+          "zh": "减速比",
+          "en": "Reduction ratio"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "这里取输入转速与输出转速的比值。",
+          "en": "Here it is input speed divided by output speed."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "每分钟 1200 转，经四倍减速后呢？",
+              "en": "What output speed gives a four-to-one reduction from 1200 rpm?"
+            },
+            "answer": {
+              "zh": "输出轴每分钟转 300 圈。",
+              "en": "The output runs at 300 revolutions per minute."
+            }
+          },
+          {
+            "question": {
+              "zh": "效率为九成，输入转矩为 2 牛米呢？",
+              "en": "What if efficiency is 90 percent and input torque is 2 newton metres?"
+            },
+            "answer": {
+              "zh": "稳态下输出转矩为 2 乘 4 再乘 0.9，得到 7.2 牛米。",
+              "en": "At steady speed multiply 2 by 4 and by 0.9. That gives 7.2 newton metres."
+            }
+          }
+        ]
+      },
+      {
+        "id": "sensor",
+        "name": {
+          "zh": "传感器",
+          "en": "Sensor"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "把被测物理量转换成可读取信号的装置。",
+          "en": "A device that converts a physical quantity into a readable signal."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "开关信号和模拟信号有什么区别？",
+              "en": "How do switch and analog signals differ?"
+            },
+            "answer": {
+              "zh": "开关信号只有两种状态。模拟信号可在一定范围内连续变化。",
+              "en": "A switch has two states. An analog signal can change continuously within a range."
+            }
+          },
+          {
+            "question": {
+              "zh": "只测物体有无能知道抓取力吗？",
+              "en": "Can presence alone tell us the grip force?"
+            },
+            "answer": {
+              "zh": "不能。需要测力信息，或经过验证的间接估算。",
+              "en": "No. We need force data or a verified indirect estimate."
+            }
+          }
+        ]
+      },
+      {
+        "id": "resolution",
+        "name": {
+          "zh": "分辨率",
+          "en": "Resolution"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "在规定条件下能分辨的最小变化。",
+          "en": "The smallest change we can distinguish under stated conditions."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "每转计数翻倍会怎样？",
+              "en": "What if counts per turn double?"
+            },
+            "answer": {
+              "zh": "理想角度步距减半，变成每次 0.05 度。",
+              "en": "The ideal angle step halves to 0.05 degrees per count."
+            }
+          },
+          {
+            "question": {
+              "zh": "滤波能恢复漏掉的变化吗？",
+              "en": "Can a filter recover missed changes?"
+            },
+            "answer": {
+              "zh": "不能保证。采样前滤波能抑制过快成分，采样后平滑还可能带来延迟。",
+              "en": "Not reliably. Filtering before sampling can limit fast components. Smoothing later may add delay."
+            }
+          }
+        ]
+      },
+      {
+        "id": "feedbackLoop",
+        "name": {
+          "zh": "反馈环",
+          "en": "Feedback loop"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "把输出测量值送回控制器以调整输入的通路。",
+          "en": "A path that returns a measured output to adjust the input."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "位置环和速度环测什么？",
+              "en": "What do position and speed loops measure?"
+            },
+            "answer": {
+              "zh": "位置环比较位置，速度环比较速度。两者的目标和单位不同。",
+              "en": "One compares position and the other speed. They use different targets and units."
+            }
+          },
+          {
+            "question": {
+              "zh": "只显示测量值就构成反馈控制吗？",
+              "en": "Does displaying a reading make feedback control?"
+            },
+            "answer": {
+              "zh": "不构成。测量值还必须参与控制动作。",
+              "en": "No. The measurement must influence the control action."
+            }
+          }
+        ]
+      },
+      {
+        "id": "alignment",
+        "name": {
+          "zh": "对中",
+          "en": "Alignment"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "使连接轴的轴线位置和方向满足规定要求。",
+          "en": "Bringing shaft axes into their required positions and directions."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "轴径相同就对中吗？",
+              "en": "Do equal diameters ensure alignment?"
+            },
+            "answer": {
+              "zh": "不能保证。两根轴的中心线仍可能平行错开或形成夹角。",
+              "en": "No. Their axes can still be offset or at an angle."
+            }
+          },
+          {
+            "question": {
+              "zh": "错位会带来什么影响？",
+              "en": "What can misalignment cause?"
+            },
+            "answer": {
+              "zh": "可能增加轴承附加载荷和振动，加快磨损。",
+              "en": "It can add bearing loads and vibration and increase wear."
+            }
+          }
+        ]
+      },
+      {
+        "id": "acceptance",
+        "name": {
+          "zh": "验收标准",
+          "en": "Acceptance criteria"
+        },
+        "core": 7,
+        "definition": {
+          "zh": "测试前约定的条件、测量方法和合格界限。",
+          "en": "Conditions, measurement methods and limits agreed before the test."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "恰好达到上限算合格吗？",
+              "en": "Does a value at the limit pass?"
+            },
+            "answer": {
+              "zh": "本例用不超过，所以等于上限也满足这一项。",
+              "en": "Here the rule says no more than, so equality passes that check."
+            }
+          },
+          {
+            "question": {
+              "zh": "一次通过能证明长期可靠性吗？",
+              "en": "Does one pass prove long-term reliability?"
+            },
+            "answer": {
+              "zh": "不能。还要规定工况、持续时间和重复测试方案。",
+              "en": "No. Define operating conditions, duration and repeated tests as well."
+            }
+          }
+        ]
+      },
+      {
+        "id": "reliability",
+        "name": {
+          "zh": "可靠性",
+          "en": "Reliability"
+        },
+        "core": 8,
+        "definition": {
+          "zh": "在规定时间和条件下完成规定功能的能力。",
+          "en": "The ability to perform a required function for a stated time under stated conditions."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "两个故障次数能直接比较吗？",
+              "en": "Can we compare two failure counts directly?"
+            },
+            "answer": {
+              "zh": "需要先比较运行时间、负载和环境是否相当。",
+              "en": "First compare operating time, load and environment."
+            }
+          },
+          {
+            "question": {
+              "zh": "可维护性又关注什么？",
+              "en": "What does maintainability describe?"
+            },
+            "answer": {
+              "zh": "它关注发生故障后，检查、修复和恢复功能有多方便。",
+              "en": "It concerns how easily we can find a fault, repair it and restore function."
+            }
+          }
+        ]
+      },
+      {
+        "id": "detection-delay",
+        "name": {
+          "zh": "检测延迟",
+          "en": "Detection delay"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "从零件到达检测位置到控制器收到有效信号的时间。",
+          "en": "The time from part arrival at the sensor to a valid signal at the controller."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "怎样测这段时间？",
+              "en": "How can we measure this delay?"
+            },
+            "answer": {
+              "zh": "用同一时钟记录零件到位和信号到达的时刻，再相减。",
+              "en": "Use the same clock to record part arrival and signal arrival. Subtract the first time from the second."
+            }
+          },
+          {
+            "question": {
+              "zh": "只记录控制指令发出的时刻够吗？",
+              "en": "Is the command time alone enough?"
+            },
+            "answer": {
+              "zh": "不够。指令发出前还要处理信号，单看这一时刻无法分离检测延迟。",
+              "en": "No. The controller needs time to process the signal. The command time alone cannot isolate detection delay."
+            }
+          }
+        ]
+      },
+      {
+        "id": "time-margin",
+        "name": {
+          "zh": "时间余量",
+          "en": "Time margin"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "允许的总时间减去实际总用时，负数表示超时。",
+          "en": "The time limit minus the total time used. A negative value means the system is late."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "检测用 150 毫秒，还剩多少时间？",
+              "en": "What is the margin with a 150 ms delay?"
+            },
+            "answer": {
+              "zh": "总用时是 1950 毫秒，余量是 50 毫秒。",
+              "en": "The total is 1,950 ms. The margin is 50 ms."
+            }
+          },
+          {
+            "question": {
+              "zh": "如果动作再慢 80 毫秒呢？",
+              "en": "What if motion takes another 80 ms?"
+            },
+            "answer": {
+              "zh": "其他条件不变，原有的 50 毫秒不够，最终超时 30 毫秒。",
+              "en": "The other times stay the same. We have 50 ms left but need 80 ms more. We finish 30 ms late."
+            }
+          }
+        ]
+      },
+      {
+        "id": "position-limit",
+        "name": {
+          "zh": "位置误差限值",
+          "en": "Position error limit"
+        },
+        "core": 7,
+        "definition": {
+          "zh": "任务允许的最大位置误差。这里用末端到目标的直线距离与限值比较。",
+          "en": "It is the largest position error allowed for the task. Here we compare the straight tip error with the limit."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "误差恰好为 2 毫米算合格吗？",
+              "en": "Is exactly 2 mm acceptable here?"
+            },
+            "answer": {
+              "zh": "本例规定不超过 2 毫米，因此位置这一项合格。",
+              "en": "Yes for position. The example allows up to and including 2 mm."
+            }
+          },
+          {
+            "question": {
+              "zh": "刚好合格还应注意什么？",
+              "en": "What if the reading is right at the limit?"
+            },
+            "answer": {
+              "zh": "实际测量有不确定性。应核对测量方法和验收规则，不能只看四舍五入的读数。",
+              "en": "Real measurements have uncertainty. Check the method and the acceptance rule. A rounded value alone may hide a difference."
+            }
+          }
+        ]
+      },
+      {
+        "id": "actuator",
+        "name": {
+          "zh": "执行器",
+          "en": "Actuator"
+        },
+        "definition": {
+          "zh": "执行器把输入能量转成力或转矩，驱动机构运动。电机就是一种执行器。",
+          "en": "An actuator converts input energy into force or torque to drive a mechanism. A motor is one example."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "光电传感器也能直接夹紧零件吗？",
+              "en": "Can the light sensor itself grip the part?"
+            },
+            "answer": {
+              "zh": "不能。传感器报告光束状态。控制器根据这个信号发出指令，执行器提供夹紧所需的动力。",
+              "en": "No. The sensor reports the beam state. The controller uses that signal to send a command. The actuator supplies the force."
+            }
+          },
+          {
+            "question": {
+              "zh": "发出了夹紧指令，怎样判断夹爪确实夹住了零件？",
+              "en": "How can we check the grip after sending the command?"
+            },
+            "answer": {
+              "zh": "可以核对夹爪位置和夹紧力。只有指令记录，无法证明零件已被夹住。",
+              "en": "Check the jaw position and gripping force. A record of the command alone cannot confirm the grip."
+            }
+          }
+        ],
+        "core": 3
+      }
+    ],
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "lab": "architecture"
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "id":"force", "title":["齿轮受力","Gear force"],
+    "course":"theoretical-mechanics", "core":3, "terms":["lever-arm","moment","torque"],
+    "question":["How does a tooth force turn the shaft?","齿面上的力怎样使轴转动？"],
+    "answer":["The tangential force acts along the tangent to the pitch circle. Its turning effect is the torque T = Fₜ × r. Here Fₜ is the tangential force and r is the pitch radius, the distance from the axis to this force line.","切向力沿齿轮节圆的切线作用。它对轴产生扭矩 T = Fₜ × r。Fₜ 是切向力，节圆半径 r 是轴心到这条作用线的垂直距离。"],
+    "again":["Which part of the tooth force produces torque?","齿面力的哪个分量产生扭矩？"],
+    "starter":["The tangential force turns the gear because …","切向力使齿轮转动，因为……"]
+  },
+  {
+    "id":"radius", "title":["半径预测","Predict"],
+    "course":"mechanics-of-materials", "core":7, "terms":["radius","shear-stress","torque"],
+    "topic":"torsion", "level":2,
+    "again":["At the same torque, what changes when the shaft radius grows from 10 to 20 mm?","扭矩相同，轴半径从 10 mm 增至 20 mm 时会怎样？"],
+    "starter":["For the same torque, a thicker shaft …","扭矩相同时，更粗的轴……"]
+  },
+  {
+    "id":"draw", "title":["截面绘图","Sketch"],
+    "course":"mechanics-of-materials", "core":3, "terms":["shear-stress","radius"],
+    "topic":"torsion", "level":1,
+    "again":["Compare the centre and the rim. Where is the shear stress greater?","比较轴心和外缘，哪里的剪应力更大？"],
+    "starter":["At the centre the shear stress is …","在轴心处，剪应力……"]
+  },
+  {
+    "id":"shoulder", "title":["轴肩设计","Shoulder"],
+    "course":"mechanical-design", "core":5, "terms":["shoulder","stress-concentration","diameter"],
+    "question":["Why round the corner at a shaft shoulder?","为什么要在轴肩处留圆角？"],
+    "answer":["A shoulder is a step in shaft diameter. At a sharp corner, stress rises locally. A smooth curve called a fillet reduces this stress concentration. The uniform shaft formula alone cannot give the local peak.","轴肩是轴径变化形成的台阶。尖角附近的应力会局部升高，平滑过渡的圆角可减轻这种应力集中。只用等截面轴公式无法得到这里的局部峰值。"],
+    "again":["What happens to local stress if the corner is sharp?","如果转角很尖，局部应力会怎样？"],
+    "starter":["The diameter changes here, so …","这里的直径发生变化，因此……"]
+  },
+  {
+    "id":"speak", "title":["脱稿口述","Speak"],
+    "course":"mechanics-of-materials", "core":8, "terms":["torque","bending-moment","shear-stress"],
+    "again":["How can the same gear twist the shaft and push it sideways?","同一个齿轮怎样既使轴扭转又使轴横向受力？"],
+    "starter":["The gear transmits torque. It also …","齿轮传递扭矩。它还……"]
+  },
+  {
+    "id":"vary", "title":["变式追问","Follow-up"],
+    "course":"mechanics-of-materials", "core":7, "terms":["torque","bending-moment"],
+    "again":["With only a twisting moment, what happens to the shaft axis?","只有扭矩时，轴线会怎样？"],
+    "starter":["There is no bending moment, so …","没有弯矩，所以……"]
+  }
+]

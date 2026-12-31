@@ -1,0 +1,135 @@
+[data-reading-lang=en] :is(main, #site-footer, #site-header, .skip, .rehearsal) [lang=zh-CN]:not(.reader-language span),
+[data-reading-lang=zh-CN] :is(main, #site-footer, #site-header, .skip, .rehearsal) [lang=en]:not(.reader-language span),
+[data-reading-lang=en] .animation-stage .svg-zh,
+[data-reading-lang=zh-CN] .animation-stage .svg-label:has(+ .svg-zh),
+[data-reading-lang=en] .mx-live-diagram text.zh,
+[data-reading-lang=zh-CN] .mx-live-diagram text.en {display:none!important}
+
+[data-reading-lang] .rehearsal header .reader-language {
+  margin-left:auto;border:none;background:none;color:var(--ink);font:500 14px/1.4 var(--font-body)
+}
+[data-reading-lang] .rehearsal header .reader-language:hover {color:var(--accent-hover)}
+[data-reading-lang] .article-wrap .article-intro {padding-top:12px}
+[data-reading-lang] .article-wrap .story-courses:last-child {padding-bottom:0}
+[data-reading-lang] .core-section > .eyebrow,
+[data-reading-lang] #cases > .eyebrow {display:none}
+[data-reading-lang] .section-heading h2 [lang] {font:inherit;margin:0;color:inherit}
+[data-reading-lang] .article-row small [lang] {font:inherit;color:inherit}
+[data-reading-lang] .article-row small {display:block}
+[data-reading-lang] .course-name span[lang=en] {font-size:16px;color:var(--ink);font-weight:600;margin:0}
+[data-reading-lang] .pair .zh {margin:0;color:var(--ink);font-size:16px;line-height:1.9}
+[data-reading-lang] .article-body .pair .zh {font-size:18px}
+[data-reading-lang] .diagram figcaption .pair .zh {font-size:15px}
+[data-reading-lang] :is(.mx-heading h1,.mx-module-title,.mx-stage-title,.mx-reading-step h3,.mx-reading-step h4,.article-body h2,.case-launch :is(h2,h3),.rehearse-body h2) [lang=zh-CN] {
+  margin:0;color:inherit;font:inherit;font-family:var(--font-body);letter-spacing:0;line-height:1.4
+}
+[data-reading-lang] .mx-pair [lang=zh-CN] {font-size:16px;margin:0;color:var(--ink)}
+[data-reading-lang] .mx-lesson-link [lang=zh-CN],
+[data-reading-lang] .article-row [lang=zh-CN] {color:var(--ink);margin:0;font-size:15px}
+[data-reading-lang] .mx-stage .mx-module-figure figcaption .mx-pair [lang=zh-CN] {font-size:14px}
+[data-reading-lang] .question summary [lang=zh-CN] {font-size:17px;margin:0;color:var(--ink)}
+[data-reading-lang] .core-item h3 [lang=zh-CN] {font-size:20px;color:var(--ink)}
+@media (max-width:860px) {
+  [data-reading-lang] .nav-wrap {gap:10px}
+  [data-reading-lang] .site-header nav {gap:4px}
+  [data-reading-lang] .site-header nav a {padding-inline:8px}
+}
+@media (prefers-reduced-motion:reduce) {
+  [data-reading-lang] .reader-language {transition:none}
+}
+
+/* Single-language reading pages share a vertical rhythm below the sticky mast. */
+[data-reading-lang] .site-main .page-wrap:not(.course-explorer) {
+  --reading-gap:clamp(18px,3.5vh,36px);
+  --max:1000px;
+  padding-top:var(--reading-gap)
+}
+[data-reading-lang] .site-main .page-wrap:is(.narrow,.article-wrap) {
+  max-width:760px
+}
+/* Let technical figures use the whole column while keeping prose readable. */
+[data-reading-lang] .site-main .page-wrap :is(.pair,.mx-pair) p {
+  max-inline-size:38em;
+  text-wrap:pretty;
+  overflow-wrap:anywhere
+}
+[data-reading-lang] .site-main .page-wrap :is(.pair,.mx-pair) p:lang(en) {
+  max-inline-size:72ch
+}
+[data-reading-lang] .site-main .page-intro:is(.article-intro,.course-intro) {
+  padding-block:var(--reading-gap) calc(var(--reading-gap) * .7)
+}
+[data-reading-lang] .site-main .page-intro:is(.article-intro,.course-intro) h1 {
+  font-size:clamp(34px,min(3.6vw,5.6vh),50px);
+  line-height:1.22;overflow-wrap:anywhere
+}
+[data-reading-lang] .course-intro + .notice {margin-top:0}
+[data-reading-lang] .course-switch,
+[data-reading-lang] .course-switch > div {flex-wrap:wrap;row-gap:8px}
+[data-reading-lang] .article-intro + .article-body > section:first-child {padding-top:var(--reading-gap)}
+[data-reading-lang] .article-body :is(h2,h3),[data-reading-lang] .mx-module-title {text-wrap:balance}
+[data-reading-lang] .page-wrap .machine-explorer {margin-top:0}
+[data-reading-lang] .mx-stage .mx-module-figure {padding-block:clamp(8px,1.6vh,20px)}
+[data-reading-lang] .mx-stage .mx-module-figure figcaption {padding-bottom:4px}
+[data-reading-lang] [data-page=search] .page-intro {
+  min-height:clamp(154px,23vh,218px);
+  padding-block:clamp(12px,2vh,24px)
+}
+[data-reading-lang] [data-page=search] .search-bar {padding-top:var(--reading-gap)}
+/* Keep the footer below the viewport until the first result set is known. */
+[data-page=search] .site-main:has(.result-groups[aria-busy=true]) {min-height:100vh;min-height:100dvh}
+[data-page=search] #search-count {min-width:8em;text-align:end}
+[data-reading-lang] .rehearsal[open] {
+  display:flex;flex-direction:column;overflow:hidden
+}
+[data-reading-lang] .rehearsal[open] .rehearse-body {
+  min-height:0;overflow:auto;overscroll-behavior:contain
+}
+@media (max-height:720px) {
+  [data-reading-lang] .rehearsal :is(header,footer,.rehearse-body) {padding:12px 20px}
+  [data-reading-lang] .rehearsal nav {padding:12px 20px 0}
+}
+
+/* Reserve the original aspect ratio while the localized SVG is prepared. */
+[data-reading-lang] img[data-source]:not([src]) {visibility:hidden}
+.diagram-scroll img[data-source] {aspect-ratio:760 / 410}
+.diagram-scroll img[data-source][height="420"] {aspect-ratio:760 / 420}
+
+@media (max-width:640px) {
+  [data-reading-lang] .site-main .wrap.page-wrap:not(.course-explorer),
+  [data-reading-lang] .site-footer .wrap {width:calc(100% - 32px)}
+}
+
+/* Keep the five steps and both sets of dialog controls in reach. */
+@media (max-width:600px), (max-height:500px) {
+  [data-reading-lang] .rehearsal {
+    max-width:calc(100vw - 16px);width:min(760px,96vw);
+    max-height:calc(100dvh - 18px - env(safe-area-inset-bottom))
+  }
+  [data-reading-lang] .rehearsal :is(header,footer,.rehearse-body) {padding:9px 12px;gap:8px}
+  [data-reading-lang] .rehearsal header div {min-width:0;line-height:1.35;overflow-wrap:anywhere}
+  [data-reading-lang] .rehearsal header button.reader-language {padding-left:10px;padding-right:0}
+  [data-reading-lang] .rehearsal :is(header,footer) button {
+    min-height:40px;padding:6px 8px;font-size:13px;line-height:1.32
+  }
+  [data-reading-lang] .rehearsal nav {padding:10px 8px 0;gap:4px;grid-template-columns:repeat(5,minmax(0,1fr))}
+  [data-reading-lang=en] .rehearsal nav {grid-template-columns:1.25fr 1fr 1fr 1.6fr 1.15fr}
+  [data-reading-lang] .rehearsal nav button {min-width:0;padding:6px 1px;font-size:12px;line-height:1.32;overflow-wrap:anywhere}
+  [data-reading-lang] .rehearse-body h2 {font-size:21px;margin-bottom:14px}
+}
+@media (max-height:500px) {
+  [data-reading-lang] .rehearsal :is(header,footer) {padding-block:4px}
+  [data-reading-lang] .rehearsal nav {padding-top:6px}
+  [data-reading-lang] .rehearsal nav span {display:inline}
+  [data-reading-lang] .rehearsal nav button {min-height:38px}
+}
+/* Allow finger-sized controls on their own rows. In-line prose links
+   follow the paragraph's line height and keep their original wrapping. */
+@media (any-pointer:coarse) {
+  [data-reading-lang] :is(.course-switch,.speaking-progress,.mx-heading,.study-case,.cv-courses,.cv-related) a,
+  [data-reading-lang] :is(.course-return,.speaking-all,.knowledge-link,.case-entry),
+  #ma-bubbles .bubble-nav a {display:inline-flex;align-items:center;min-height:36px}
+  [data-reading-lang] :is(.speaking-directory,.oral-trial,.variation-check) summary,
+  #ma-bubbles :is(.term-links,.bubble-nav .path) button {min-height:36px}
+  [data-reading-lang] .question-body > .knowledge-link + .knowledge-link {margin-top:0}
+}

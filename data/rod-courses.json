@@ -1,0 +1,2970 @@
+{
+  "engineering-chemistry": {
+    "station": "corrosion",
+    "workshop": "material",
+    "quiz": {
+      "question": {
+        "zh": "钢杆的屏障涂层出现划痕，最先要核查什么？",
+        "en": "A barrier coating is scratched. What should we check first?"
+      },
+      "choices": [
+        {
+          "zh": "轴的总长",
+          "en": "Overall rod length"
+        },
+        {
+          "zh": "钢是否暴露在潮湿介质中",
+          "en": "Whether moisture reaches the steel"
+        },
+        {
+          "zh": "杆的弹性模量",
+          "en": "Elastic modulus"
+        }
+      ],
+      "correct": 1,
+      "reason": {
+        "zh": "划痕可能打开水和溶解盐到达钢表面的通道。",
+        "en": "A scratch may let water and dissolved salts reach the steel."
+      }
+    },
+    "topics": [
+      {
+        "id": "bonding",
+        "name": {
+          "zh": "原子与成键",
+          "en": "Bonding"
+        },
+        "core": 1,
+        "questions": [
+          {
+            "question": {
+              "zh": "图中两个原子之间的小点表示什么？",
+              "en": "What do the dots between the atoms represent?"
+            },
+            "answer": {
+              "zh": "它们代表两个原子共享的电子。共享电子形成共价键。",
+              "en": "They represent shared electrons. Sharing electrons forms a covalent bond."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "原子的电子在哪里？",
+              "en": "Where are the electrons in an atom?"
+            },
+            "answer": {
+              "zh": "电子分布在原子核周围。外层电子参与成键。",
+              "en": "Electrons surround the nucleus. Outer electrons take part in bonding."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "金属为什么能导电？",
+              "en": "Why can metals conduct electricity?"
+            },
+            "answer": {
+              "zh": "金属中的部分电子能在许多原子之间移动，在电场下形成电流。",
+              "en": "Some electrons move through the metal. An electric field makes them drift and carry current."
+            }
+          }
+        ],
+        "terms": [
+          "ion",
+          "electrolyte"
+        ]
+      },
+      {
+        "id": "kinetics",
+        "name": {
+          "zh": "反应速率",
+          "en": "Reaction rate"
+        },
+        "core": 2,
+        "questions": [
+          {
+            "question": {
+              "zh": "两条反应路径的峰顶为什么不同？",
+              "en": "Why do the paths have different peaks?"
+            },
+            "answer": {
+              "zh": "催化剂提供另一条路径，降低反应要跨过的能量障碍。",
+              "en": "A catalyst offers another path with a lower energy barrier."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "怎样知道反应变快了？",
+              "en": "How can we tell that a reaction is faster?"
+            },
+            "answer": {
+              "zh": "在可比条件下，单位时间消耗的反应物或产生的产物更多。",
+              "en": "Under comparable conditions more reactant is used or more product forms per second."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "催化剂能让平衡向产物移动吗？",
+              "en": "Can a catalyst shift equilibrium towards products?"
+            },
+            "answer": {
+              "zh": "条件不变时不能。它同时加快正逆反应，使体系更快到达平衡。",
+              "en": "No, at fixed conditions. It speeds up both directions and brings the system to equilibrium sooner."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "equilibrium",
+          "ion"
+        ]
+      },
+      {
+        "id": "acidity",
+        "name": {
+          "zh": "溶液与酸碱",
+          "en": "Acidity"
+        },
+        "core": 3,
+        "questions": [
+          {
+            "question": {
+              "zh": "标尺上的数值越小意味着什么？",
+              "en": "What does a lower pH mean?"
+            },
+            "answer": {
+              "zh": "水溶液中氢离子活度越高，酸性越强。活度表示有效浓度的相对大小。",
+              "en": "Hydrogen ion activity is higher. The solution is more acidic. Activity describes effective concentration on a relative scale."
+            },
+            "exampleSetting": 5
+          },
+          {
+            "question": {
+              "zh": "数值降低一，变化有多大？",
+              "en": "What changes when pH falls by one?"
+            },
+            "answer": {
+              "zh": "氢离子活度变为原来的十倍，因为这个标尺是对数标尺。",
+              "en": "Hydrogen ion activity rises tenfold. The scale is logarithmic."
+            },
+            "exampleSetting": 6
+          },
+          {
+            "question": {
+              "zh": "数值相同，金属腐蚀速度就一样吗？",
+              "en": "Does equal pH mean equal corrosion rates?"
+            },
+            "answer": {
+              "zh": "不一定。溶液中的盐、溶解氧、温度和金属表面状态也有影响。",
+              "en": "No. Salts, dissolved oxygen, temperature and surface condition also matter."
+            },
+            "exampleSetting": 7
+          }
+        ],
+        "terms": [
+          "solute",
+          "electrolyte"
+        ]
+      },
+      {
+        "id": "redox",
+        "name": {
+          "zh": "氧化还原",
+          "en": "Redox"
+        },
+        "core": 4,
+        "questions": [
+          {
+            "question": {
+              "zh": "钢杆在水膜下哪里先失去电子？",
+              "en": "Where does the steel lose electrons under a water film?"
+            },
+            "answer": {
+              "zh": "铁在阳极失去电子，这叫氧化。图中一个铁原子失去两个电子，成为带两个正电荷的亚铁离子，进入水膜。",
+              "en": "Iron loses electrons at the anode. This is oxidation. Here one iron atom loses two electrons. It enters the water film as an ion with two positive charges."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "电子怎样到达阴极？",
+              "en": "How do the electrons reach the cathode?"
+            },
+            "answer": {
+              "zh": "电子沿钢杆流向阴极，阴极处有物质得到电子，这叫还原。水膜中的离子移动也传递电荷。这些过程同时发生。",
+              "en": "Electrons move through the steel to the cathode. A substance gains electrons there. This is reduction. Ions carry charge in the water. These processes happen together."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "图中的氧气怎样得到电子？",
+              "en": "How does oxygen take up the electrons here?"
+            },
+            "answer": {
+              "zh": "在含氧的中性水中，一个氧分子和两个水分子得到四个电子，形成四个带负电的氢氧根离子。两个铁原子氧化就能提供这四个电子。",
+              "en": "In neutral water, one oxygen molecule and two water molecules take four electrons. They form four negatively charged hydroxide ions. Two iron atoms can supply these four electrons."
+            },
+            "exampleSetting": 2
+          }
+        ],
+        "terms": [
+          "electrolyte",
+          "ion",
+          "anode",
+          "cathode"
+        ]
+      },
+      {
+        "id": "corrosion",
+        "name": {
+          "zh": "腐蚀防护",
+          "en": "Corrosion"
+        },
+        "core": 5,
+        "questions": [
+          {
+            "question": {
+              "zh": "水膜下的钢杆为什么会出现锈点？",
+              "en": "Why can rust appear under a water film?"
+            },
+            "answer": {
+              "zh": "局部铁失去电子并溶出。溶出的铁离子继续反应，形成含铁的腐蚀产物。",
+              "en": "Iron loses electrons and dissolves locally. Iron ions react further to form corrosion products."
+            },
+            "exampleSetting": 2
+          },
+          {
+            "question": {
+              "zh": "完整涂层怎样保护表面？",
+              "en": "How does an intact coating protect the surface?"
+            },
+            "answer": {
+              "zh": "屏障涂层减少金属与水、氧和溶解盐的接触。",
+              "en": "A barrier coating limits contact with water, oxygen and dissolved salts."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "出现一道划痕就一定整根失效吗？",
+              "en": "Does one scratch mean total failure?"
+            },
+            "answer": {
+              "zh": "不一定。先检查暴露区和涂层边缘，结合介质和损伤范围判断。",
+              "en": "No. Inspect the exposed area and coating edges. Consider the environment and extent of damage."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "galvanic",
+          "electrolyte",
+          "barrier-coating"
+        ],
+        "follow": {
+          "course": "fundamentals-of-mechanical-manufacturing-technology",
+          "topic": "route",
+          "label": {
+            "zh": "安排加工工序",
+            "en": "Plan the process"
+          }
+        }
+      },
+      {
+        "id": "polymers",
+        "name": {
+          "zh": "高分子老化",
+          "en": "Polymers"
+        },
+        "core": 6,
+        "questions": [
+          {
+            "question": {
+              "zh": "密封圈里的长链代表什么？",
+              "en": "What do the long chains in the seal represent?"
+            },
+            "answer": {
+              "zh": "高分子由许多重复单元连接而成。链的活动能力影响柔性。",
+              "en": "A polymer contains many linked repeating units. Chain mobility affects flexibility."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "为什么密封圈会逐渐变硬？",
+              "en": "Why might a seal get harder?"
+            },
+            "answer": {
+              "zh": "老化可能让链之间形成更多连接，限制它们移动。",
+              "en": "Ageing may add links between chains and restrict movement."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "只比较新密封圈的硬度够吗？",
+              "en": "Is it enough to compare the hardness of new seals?"
+            },
+            "answer": {
+              "zh": "不够。密封圈吸收工作液后可能膨胀，这叫溶胀。还要看工作温度下的老化和受压后的恢复能力。",
+              "en": "No. The seal may absorb fluid and grow in volume. This is swelling. Also check ageing and recovery after compression at the working temperature."
+            }
+          }
+        ],
+        "terms": [
+          "crosslink",
+          "swelling"
+        ]
+      }
+    ],
+    "terms": [
+      {
+        "id": "ion",
+        "name": {
+          "zh": "离子",
+          "en": "Ion"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "原子或原子团得失电子后形成的带电粒子。",
+          "en": "An atom or group with a charge from gaining or losing electrons."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "失去电子后带什么电？",
+              "en": "What happens when an atom loses electrons?"
+            },
+            "answer": {
+              "zh": "电子带负电，失去后粒子带正电。",
+              "en": "Electrons are negative. Losing them leaves a positive ion."
+            }
+          },
+          {
+            "question": {
+              "zh": "正负离子为什么能结合？",
+              "en": "Why do opposite ions bind?"
+            },
+            "answer": {
+              "zh": "异号电荷之间的静电吸引形成离子键。",
+              "en": "Electric attraction between opposite charges gives ionic bonding."
+            }
+          }
+        ]
+      },
+      {
+        "id": "equilibrium",
+        "name": {
+          "zh": "动态平衡",
+          "en": "Dynamic equilibrium"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "在封闭体系和固定条件下，正逆反应速率相等，组成保持稳定。",
+          "en": "In a closed system at fixed conditions the two rates match. Composition stays steady."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "平衡时反应停止了吗？",
+              "en": "Does the reaction stop?"
+            },
+            "answer": {
+              "zh": "两个方向仍在进行，只是净变化为零。",
+              "en": "Both directions continue. The net change is zero."
+            }
+          },
+          {
+            "question": {
+              "zh": "反应物和产物浓度也相等吗？",
+              "en": "Are the two concentrations equal too?"
+            },
+            "answer": {
+              "zh": "不一定。相等的是正逆反应速率。",
+              "en": "Not necessarily. The forward and reverse rates are equal."
+            }
+          }
+        ]
+      },
+      {
+        "id": "solute",
+        "name": {
+          "zh": "溶质",
+          "en": "Solute"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "溶解在溶剂中形成均匀溶液的物质。",
+          "en": "A substance dissolved in a solvent to form a uniform solution."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "盐水中谁是溶剂？",
+              "en": "What is the solvent in salt water?"
+            },
+            "answer": {
+              "zh": "水是溶剂，盐是溶质。",
+              "en": "Water is the solvent. Salt is the solute."
+            }
+          },
+          {
+            "question": {
+              "zh": "加水稀释时质量浓度怎么变？",
+              "en": "What happens to mass concentration when we add water?"
+            },
+            "answer": {
+              "zh": "溶质质量不变而溶液体积增大，单位体积中的溶质质量下降。",
+              "en": "Solute mass stays fixed. The larger volume contains less solute per unit volume."
+            }
+          }
+        ]
+      },
+      {
+        "id": "electrolyte",
+        "name": {
+          "zh": "电解质",
+          "en": "Electrolyte"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "在溶液或熔融状态下能借助可移动离子导电的物质。",
+          "en": "A substance that conducts by moving ions when dissolved or molten."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "水膜也能导电吗？",
+              "en": "Can a thin water film conduct?"
+            },
+            "answer": {
+              "zh": "溶有盐等物质的水膜可提供离子通路。",
+              "en": "A film with dissolved salts can carry ions."
+            }
+          },
+          {
+            "question": {
+              "zh": "水膜干燥后呢？",
+              "en": "What if the film dries?"
+            },
+            "answer": {
+              "zh": "连续的离子通路可能中断，这种电化学腐蚀会受到抑制。",
+              "en": "The ion path may break. This can slow electrochemical corrosion."
+            }
+          }
+        ]
+      },
+      {
+        "id": "galvanic",
+        "name": {
+          "zh": "电偶腐蚀",
+          "en": "Galvanic corrosion"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "电位不同的导电材料在共同电解质中电连接时，较活泼一方的腐蚀可能加快。",
+          "en": "Materials at different potentials share an electrolyte and electrical contact. The more active one may corrode faster."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "一定要直接接触吗？",
+              "en": "Must the two materials touch directly?"
+            },
+            "answer": {
+              "zh": "不用直接接触，外部导电连接也能形成电子通路。",
+              "en": "No. An external conductor can also carry electrons."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样削弱这种作用？",
+              "en": "How could we reduce this effect?"
+            },
+            "answer": {
+              "zh": "可用合适的绝缘件隔开电连接，或阻断电解质通路。",
+              "en": "Use a suitable insulator to break electrical contact or interrupt the electrolyte path."
+            }
+          }
+        ]
+      },
+      {
+        "id": "crosslink",
+        "name": {
+          "zh": "交联",
+          "en": "Cross-linking"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "不同高分子链之间形成连接，构成网络。",
+          "en": "Links form between polymer chains to make a network."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "交联有什么作用？",
+              "en": "How do these links help?"
+            },
+            "answer": {
+              "zh": "适度交联限制链的永久滑移，有助于弹性恢复。",
+              "en": "Moderate linking limits permanent sliding and helps elastic recovery."
+            }
+          },
+          {
+            "question": {
+              "zh": "交联越多越好吗？",
+              "en": "Are more links always better?"
+            },
+            "answer": {
+              "zh": "过多交联可能降低伸长能力，密封件不易贴合。",
+              "en": "Too many links may reduce stretch and make sealing harder."
+            }
+          }
+        ]
+      },
+      {
+        "id": "anode",
+        "name": {
+          "zh": "阳极",
+          "en": "Anode"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "发生氧化的区域。这里铁失去电子，形成离子。",
+          "en": "The region where oxidation takes place. Here iron loses electrons and forms ions."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "同一根钢杆能同时有阳极和阴极吗？",
+              "en": "Can one rod have both an anode and a cathode?"
+            },
+            "answer": {
+              "zh": "可以。不同位置的含氧量或表面状态不同，可能形成不同的反应区。",
+              "en": "Yes. Oxygen levels or surface conditions can vary along the rod. Different reactions can occur in different areas."
+            }
+          },
+          {
+            "question": {
+              "zh": "水膜干掉以后，反应区还连通吗？",
+              "en": "What changes when the water film dries?"
+            },
+            "answer": {
+              "zh": "钢杆仍能传导电子。若两区间没有其他导电液体，离子通路就断开，这种湿腐蚀会受到抑制。",
+              "en": "Steel still carries electrons. Without another conducting liquid between the areas, ions lose their path. This slows wet corrosion."
+            }
+          }
+        ]
+      },
+      {
+        "id": "cathode",
+        "name": {
+          "zh": "阴极",
+          "en": "Cathode"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "发生还原的区域。这里溶解在水中的氧得到电子。",
+          "en": "The region where reduction takes place. Here oxygen in the water gains electrons."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "图中阴极为什么有氢氧根离子？",
+              "en": "Why are there hydroxide ions at the cathode?"
+            },
+            "answer": {
+              "zh": "氧气和水参与还原反应。一个氧分子和两个水分子接受四个电子，形成四个氢氧根离子。",
+              "en": "Oxygen and water take part in the reaction. One oxygen molecule and two water molecules take four electrons and form four hydroxide ions."
+            }
+          },
+          {
+            "question": {
+              "zh": "这四个电子从哪里来？",
+              "en": "Where do the four electrons come from?"
+            },
+            "answer": {
+              "zh": "每个铁原子在阳极失去两个电子。两个铁原子共提供四个电子，电子沿钢杆到达阴极。",
+              "en": "Each iron atom loses two electrons at the anode. Two atoms supply four electrons. The electrons travel through the rod to the cathode."
+            }
+          }
+        ]
+      },
+      {
+        "id": "barrier-coating",
+        "name": {
+          "zh": "屏障涂层",
+          "en": "Barrier coating"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "覆盖在金属上，阻碍水、氧等接触金属表面的保护层。",
+          "en": "A layer that slows the passage of water and oxygen to the metal."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "涂层划破后哪里最先需要检查？",
+              "en": "Where should we check after a scratch?"
+            },
+            "answer": {
+              "zh": "检查划痕处裸露的金属和周围的涂层边缘。",
+              "en": "Check the exposed metal and the coating edges."
+            }
+          },
+          {
+            "question": {
+              "zh": "划痕很小，为什么还要检查边缘？",
+              "en": "Why check the edges of a small scratch?"
+            },
+            "answer": {
+              "zh": "水可能从破损处进入涂层下方，使附近的金属也开始腐蚀。",
+              "en": "Water can get under the coating. Nearby metal may also start to corrode."
+            }
+          }
+        ]
+      },
+      {
+        "id": "swelling",
+        "name": {
+          "zh": "溶胀",
+          "en": "Swelling"
+        },
+        "definition": {
+          "zh": "橡胶吸收接触的液体后体积增大，这种现象叫溶胀。",
+          "en": "Rubber can absorb a liquid and grow in volume. This is called swelling."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么要用实际工作液做对比？",
+              "en": "Why compare seals in the actual working fluid?"
+            },
+            "answer": {
+              "zh": "同一种橡胶在不同液体中的吸收量可能不同。比较时要控制温度和浸泡时间。",
+              "en": "The same rubber may absorb different amounts of different liquids. Keep the temperature and test time the same."
+            }
+          },
+          {
+            "question": {
+              "zh": "密封圈体积增大，密封一定更好吗？",
+              "en": "Does a larger seal always work better?"
+            },
+            "answer": {
+              "zh": "不一定。沟槽空间有限，过度溶胀可能使密封圈受压过大，还可能改变材料性能。",
+              "en": "No. Space in the groove is limited. Too much swelling can squeeze the seal too hard and change its properties."
+            }
+          }
+        ],
+        "core": 6
+      }
+    ],
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "lab": "redox"
+  },
+  "engineering-materials-and-forming-technology": {
+    "station": "selection",
+    "workshop": "material",
+    "quiz": {
+      "question": {
+        "zh": "同尺寸、同拉力，铝杆的模量是钢杆的三分之一。弹性伸长是多少倍？",
+        "en": "The rods have equal size and load. Aluminium has one third the steel modulus. How much does it stretch in linear elasticity?"
+      },
+      "choices": [
+        {
+          "zh": "钢杆的三倍",
+          "en": "Three times as much"
+        },
+        {
+          "zh": "和钢杆相同",
+          "en": "The same amount"
+        },
+        {
+          "zh": "钢杆的三分之一",
+          "en": "One third as much"
+        }
+      ],
+      "correct": 0,
+      "reason": {
+        "zh": "拉力、长度和面积相同时，线弹性伸长与模量成反比。",
+        "en": "At equal load, length and area, linear elastic extension varies inversely with modulus."
+      }
+    },
+    "topics": [
+      {
+        "id": "families",
+        "name": {
+          "zh": "材料类别",
+          "en": "Materials"
+        },
+        "core": 1,
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么相同体积的铝杆比钢杆轻？",
+              "en": "Why is an aluminium rod lighter than a steel rod of equal volume?"
+            },
+            "answer": {
+              "zh": "铝的密度较低，单位体积的质量较小。",
+              "en": "Aluminium has a lower density. The same volume has less mass."
+            }
+          },
+          {
+            "question": {
+              "zh": "机械零件还可以用哪些材料？",
+              "en": "Which other materials can we use?"
+            },
+            "answer": {
+              "zh": "除金属外，还可选陶瓷、高分子和由多种材料组成的复合材料。",
+              "en": "We can use ceramics, polymers and composites that combine materials."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么不能只按材料类别选杆？",
+              "en": "Why is a material family not enough to select a rod?"
+            },
+            "answer": {
+              "zh": "具体合金成分和处理状态会改变强度、耐磨性和耐蚀性。",
+              "en": "Alloy composition and treatment affect strength, wear and corrosion resistance."
+            }
+          }
+        ],
+        "terms": [
+          "alloy",
+          "graphite"
+        ]
+      },
+      {
+        "id": "ferrous",
+        "name": {
+          "zh": "钢与铸铁",
+          "en": "Steel and iron"
+        },
+        "core": 2,
+        "questions": [
+          {
+            "question": {
+              "zh": "铸铁中的黑色片状物和球状物是什么？",
+              "en": "What are the flakes and nodules in these cast irons?"
+            },
+            "answer": {
+              "zh": "图中是石墨。灰铸铁常见片状石墨，球墨铸铁含球状石墨。",
+              "en": "They are graphite. Grey iron has flakes. Ductile iron has nodules."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "形状为什么影响承载？",
+              "en": "Why does shape matter under load?"
+            },
+            "answer": {
+              "zh": "片状石墨的尖端更容易集中应力，球状石墨的这种作用较小。",
+              "en": "Flake tips concentrate stress. Rounded nodules reduce this effect."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "用铸型成形的铁基零件一定是铸铁吗？",
+              "en": "Is every cast iron-based part cast iron?"
+            },
+            "answer": {
+              "zh": "也可能是铸钢。材料类别要根据成分和组织判断，铸造只是一种制造方法。",
+              "en": "It could be cast steel. Check composition and structure. Casting is a process."
+            },
+            "exampleSetting": 0
+          }
+        ],
+        "terms": [
+          "graphite",
+          "alloy"
+        ]
+      },
+      {
+        "id": "selection",
+        "name": {
+          "zh": "性能与选材",
+          "en": "Selection"
+        },
+        "core": 3,
+        "questions": [
+          {
+            "question": {
+              "zh": "相同拉力下哪根杆伸长更多？",
+              "en": "Which rod stretches more under the same pull?"
+            },
+            "answer": {
+              "zh": "同长、同截面且在线弹性范围内，图中的铝杆伸长更多，因为它的弹性模量较低。",
+              "en": "For equal length and area in linear elasticity, aluminium stretches more. Its elastic modulus is lower."
+            },
+            "exampleSetting": 15
+          },
+          {
+            "question": {
+              "zh": "变形更小就一定更强吗？",
+              "en": "Does less stretch mean higher strength?"
+            },
+            "answer": {
+              "zh": "不一定。刚度描述抵抗变形的能力，强度描述抵抗屈服或断裂的能力。相同拉力下伸长较少，只能说明这根杆的轴向刚度较大。",
+              "en": "Not necessarily. A rod that stretches less under the same pull is stiffer. Strength tells us how much stress it can take before it yields or breaks."
+            }
+          },
+          {
+            "question": {
+              "zh": "活塞杆还要考虑什么？",
+              "en": "What else matters for a piston rod?"
+            },
+            "answer": {
+              "zh": "还应考虑受压稳定性、表面耐磨性、耐蚀性和加工条件。",
+              "en": "Also consider buckling under compression, wear, corrosion and machining."
+            }
+          }
+        ],
+        "terms": [
+          "modulus",
+          "alloy"
+        ],
+        "follow": {
+          "course": "engineering-chemistry",
+          "topic": "corrosion",
+          "label": {
+            "zh": "看钢杆为何生锈",
+            "en": "Explain rust"
+          }
+        }
+      },
+      {
+        "id": "heat",
+        "name": {
+          "zh": "组织与热处理",
+          "en": "Heat treatment"
+        },
+        "core": 4,
+        "questions": [
+          {
+            "question": {
+              "zh": "怎样只硬化钢杆表层？",
+              "en": "How can we harden just the surface?"
+            },
+            "answer": {
+              "zh": "用线圈中的交变电流在钢杆内感应出电流，快速加热表层。控制加热深度，再快速冷却，能使适合淬硬的钢表面变硬，心部保留原有组织。",
+              "en": "A coil induces electric currents in the steel rod. They heat the surface quickly. We limit the heating depth and cool the surface rapidly. In a suitable steel, the surface hardens while the core keeps its original structure."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "表层快速冷却后为什么会变硬？",
+              "en": "Why does rapid cooling harden the surface?"
+            },
+            "answer": {
+              "zh": "加热使表层形成奥氏体，这是一种可以溶入碳的铁基组织。快速冷却叫淬火。冷却足够快时，奥氏体可转变成硬的马氏体。",
+              "en": "Heating forms austenite near the surface. It is a form of iron that can hold carbon. Rapid cooling is called quenching. Fast enough cooling can turn austenite into hard martensite."
+            },
+            "exampleSetting": 2
+          },
+          {
+            "question": {
+              "zh": "表层已经很硬，为什么还要回火？",
+              "en": "Why temper the hard surface?"
+            },
+            "answer": {
+              "zh": "回火是在低于重新形成奥氏体的温度下再次加热。适当回火可减小脆性和冷却后留在材料内的应力。硬度也可能下降。",
+              "en": "Tempering heats the steel again below the temperature where austenite starts to form. It can reduce brittleness and stress left inside the steel. Hardness may also drop."
+            },
+            "exampleSetting": 3
+          }
+        ],
+        "terms": [
+          "grain",
+          "martensite",
+          "austenite"
+        ],
+        "follow": {
+          "course": "numerical-control-machining-processes",
+          "topic": "sequence",
+          "label": {
+            "zh": "检查装夹偏心",
+            "en": "Check the offset"
+          }
+        }
+      },
+      {
+        "id": "casting",
+        "name": {
+          "zh": "铸造与锻造",
+          "en": "Casting"
+        },
+        "core": 5,
+        "questions": [
+          {
+            "question": {
+              "zh": "两种成形方法中金属状态有何不同？",
+              "en": "How does the metal state differ in these processes?"
+            },
+            "answer": {
+              "zh": "铸造让液态金属在型腔中凝固。锻造让固态金属在压力下永久变形。",
+              "en": "Casting lets liquid metal solidify in a mould. Forging permanently deforms solid metal under compression."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "为什么复杂空腔常考虑铸造？",
+              "en": "Why consider casting for a complex cavity?"
+            },
+            "answer": {
+              "zh": "可以用型芯占据所需空腔的位置，让金属在周围凝固。",
+              "en": "A core occupies the cavity while metal solidifies around it."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "承受反复载荷的杆件为什么可能考虑锻件？",
+              "en": "Why might we forge a rod under repeated load?"
+            },
+            "answer": {
+              "zh": "合适的锻造可改善内部致密性和材料流线，还要检查缺陷和最终性能。",
+              "en": "Suitable forging can improve soundness and grain flow. Check defects and final properties too."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "core",
+          "plastic-flow"
+        ]
+      },
+      {
+        "id": "rolling",
+        "name": {
+          "zh": "轧制与挤压",
+          "en": "Rolling"
+        },
+        "core": 6,
+        "questions": [
+          {
+            "question": {
+              "zh": "金属通过两个轧辊后为什么变薄？",
+              "en": "Why does metal get thinner between the rolls?"
+            },
+            "answer": {
+              "zh": "轧辊间隙小于入口厚度，金属受压并产生塑性变形。",
+              "en": "The gap is smaller than the incoming thickness. Pressure makes the metal deform permanently."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "宽度几乎不变时长度怎样变？",
+              "en": "What happens to length if the width hardly changes?"
+            },
+            "answer": {
+              "zh": "金属离开轧辊后仍然较薄，这叫塑性变形。若体积近似不变，宽度也不变，厚度减小就会使长度增加。",
+              "en": "The sheet stays thinner after rolling. This is plastic deformation. If volume and width stay about the same, the sheet gets longer."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "怎样得到固定而复杂的截面？",
+              "en": "How can we make a complex constant section?"
+            },
+            "answer": {
+              "zh": "可考虑挤压，让材料流过带有所需截面形状的模孔。",
+              "en": "Consider extrusion. Force material through a shaped die opening."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "die",
+          "plastic-flow"
+        ]
+      },
+      {
+        "id": "powder",
+        "name": {
+          "zh": "冲压与粉末",
+          "en": "Powder routes"
+        },
+        "core": 7,
+        "questions": [
+          {
+            "question": {
+              "zh": "压力机下的原料有什么不同？",
+              "en": "How do the starting materials differ?"
+            },
+            "answer": {
+              "zh": "冲压通常使用板料，粉末冶金可把金属粉末压成初坯。",
+              "en": "Stamping usually uses sheet. Powder metallurgy can press metal powder into a compact."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "为什么压好的粉末还要烧结？",
+              "en": "Why sinter a pressed compact?"
+            },
+            "answer": {
+              "zh": "加热促进颗粒接触处结合，通常能提高强度。",
+              "en": "Heating helps particles bond at contact points. This usually increases strength."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "孔隙一定是不良缺陷吗？",
+              "en": "Are pores always defects?"
+            },
+            "answer": {
+              "zh": "不一定。含油轴承可以利用连通孔隙储存润滑油。",
+              "en": "No. Connected pores can store oil in a self-lubricating bearing."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "porosity",
+          "die"
+        ]
+      },
+      {
+        "id": "welding",
+        "name": {
+          "zh": "焊接与连接",
+          "en": "Welding"
+        },
+        "core": 8,
+        "questions": [
+          {
+            "question": {
+              "zh": "焊缝两侧的区域为什么也要检查？",
+              "en": "Why inspect both sides of a weld?"
+            },
+            "answer": {
+              "zh": "焊接热量会改变附近未熔化材料的组织和性能。",
+              "en": "Welding heat can change nearby material even where it does not melt."
+            }
+          },
+          {
+            "question": {
+              "zh": "冷却时为什么会变形？",
+              "en": "Why can the part distort as it cools?"
+            },
+            "answer": {
+              "zh": "局部加热和收缩不均匀，相邻材料又会限制自由变形。",
+              "en": "Local heating and shrinkage are uneven. Nearby metal restricts free movement."
+            }
+          },
+          {
+            "question": {
+              "zh": "选连接方式还要考虑什么？",
+              "en": "What else guides joint selection?"
+            },
+            "answer": {
+              "zh": "考虑材料、载荷、能否拆卸和检验条件，需要常拆时可考虑螺栓连接。",
+              "en": "Consider material, load, inspection and removal. Bolts can help when frequent removal is needed."
+            }
+          }
+        ],
+        "terms": [
+          "haz",
+          "grain"
+        ]
+      }
+    ],
+    "terms": [
+      {
+        "id": "alloy",
+        "name": {
+          "zh": "合金",
+          "en": "Alloy"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "以金属为基础，含有其他元素并具有金属特性的材料。",
+          "en": "A metal-based material with other elements and metallic properties."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "合金一定含铁吗？",
+              "en": "Must an alloy contain iron?"
+            },
+            "answer": {
+              "zh": "不一定。铝合金以铝为主，属于有色合金。",
+              "en": "No. Aluminium alloys are based on aluminium and are non-ferrous."
+            }
+          },
+          {
+            "question": {
+              "zh": "钢是什么合金？",
+              "en": "What kind of alloy is steel?"
+            },
+            "answer": {
+              "zh": "钢是以铁为主、含碳并可含有其他元素的合金。",
+              "en": "Steel is iron with carbon and sometimes other elements."
+            }
+          }
+        ]
+      },
+      {
+        "id": "graphite",
+        "name": {
+          "zh": "石墨",
+          "en": "Graphite"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "碳的一种结构形态，在一些铸铁中作为独立的相存在。",
+          "en": "A form of carbon present as a separate phase in some cast irons."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "所有铸铁都有这种游离石墨吗？",
+              "en": "Do all cast irons contain free graphite?"
+            },
+            "answer": {
+              "zh": "不是。白口铸铁中的碳主要以碳化物形式存在。",
+              "en": "No. In white iron most carbon is bound in carbides."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么还要看周围的金属组织？",
+              "en": "Why check the surrounding metal too?"
+            },
+            "answer": {
+              "zh": "周围的基体也承担载荷，影响硬度和强度。",
+              "en": "The surrounding matrix carries load too. It affects hardness and strength."
+            }
+          }
+        ]
+      },
+      {
+        "id": "modulus",
+        "name": {
+          "zh": "弹性模量",
+          "en": "Elastic modulus"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "单轴线弹性段中，正应力与轴向应变的比值。",
+          "en": "Normal stress divided by axial strain in linear uniaxial loading."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "模量越大有何影响？",
+              "en": "What if the modulus is higher?"
+            },
+            "answer": {
+              "zh": "相同应力下弹性应变更小。",
+              "en": "The same stress gives less elastic strain."
+            }
+          },
+          {
+            "question": {
+              "zh": "把杆加粗会改变模量吗？",
+              "en": "Does a thicker rod change the modulus?"
+            },
+            "answer": {
+              "zh": "同一材料和状态下模量不变，增大的截面积提高了杆的轴向刚度。",
+              "en": "The material modulus stays the same. More area makes the rod stiffer."
+            }
+          }
+        ]
+      },
+      {
+        "id": "grain",
+        "name": {
+          "zh": "晶粒",
+          "en": "Grain"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "内部晶格取向基本一致的小晶体。",
+          "en": "A small crystal with nearly uniform lattice orientation."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "晶界指什么？",
+              "en": "What is a grain boundary?"
+            },
+            "answer": {
+              "zh": "相邻晶粒之间取向发生改变的界面。",
+              "en": "The interface where neighbouring grains change orientation."
+            }
+          },
+          {
+            "question": {
+              "zh": "晶粒和相是同一个概念吗？",
+              "en": "Is a grain the same as a phase?"
+            },
+            "answer": {
+              "zh": "同一相内可以有许多取向不同的晶粒。",
+              "en": "One phase can contain many grains of different orientations."
+            }
+          }
+        ]
+      },
+      {
+        "id": "core",
+        "name": {
+          "zh": "型芯",
+          "en": "Casting core"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "放在铸型内、用于形成孔或空腔的部件。",
+          "en": "An insert in a mould that forms a hole or cavity."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "型芯位置偏了会怎样？",
+              "en": "What if the core shifts?"
+            },
+            "answer": {
+              "zh": "空腔随之偏移，壁厚可能不均匀。",
+              "en": "The cavity moves and wall thickness may vary."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样发现壁厚问题？",
+              "en": "How can we detect a wall thickness problem?"
+            },
+            "answer": {
+              "zh": "比较多个位置的壁厚，对内部区域可选合适的无损检测。",
+              "en": "Compare thickness at several points. Use suitable non-destructive testing for hidden regions."
+            }
+          }
+        ]
+      },
+      {
+        "id": "die",
+        "name": {
+          "zh": "模孔",
+          "en": "Die opening"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "挤压模具中控制材料流出截面形状的开口。",
+          "en": "The opening that shapes the outgoing section in extrusion."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "出口为什么可以形成长型材？",
+              "en": "Why can it make a long profile?"
+            },
+            "answer": {
+              "zh": "材料持续穿过形状固定的开口。",
+              "en": "Material keeps flowing through the same opening."
+            }
+          },
+          {
+            "question": {
+              "zh": "成品尺寸一定等于模孔尺寸吗？",
+              "en": "Will the final size exactly match the opening?"
+            },
+            "answer": {
+              "zh": "弹性恢复和温度变化都可能改变最终尺寸。",
+              "en": "Elastic recovery and temperature changes may alter it."
+            }
+          }
+        ]
+      },
+      {
+        "id": "porosity",
+        "name": {
+          "zh": "孔隙率",
+          "en": "Porosity"
+        },
+        "core": 7,
+        "definition": {
+          "zh": "孔隙体积占总体积的比例。",
+          "en": "The fraction of total volume occupied by pores."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "孔隙多时密度怎样变化？",
+              "en": "How do more pores affect bulk density?"
+            },
+            "answer": {
+              "zh": "相同基体材料下，单位总体积中的质量减小。",
+              "en": "For the same solid material, mass per total volume falls."
+            }
+          },
+          {
+            "question": {
+              "zh": "储油只取决于孔隙率吗？",
+              "en": "Does oil storage depend only on porosity?"
+            },
+            "answer": {
+              "zh": "还要看孔隙是否连通并能与外部交换油液。",
+              "en": "Pores must also connect and let oil move in and out."
+            }
+          }
+        ]
+      },
+      {
+        "id": "haz",
+        "name": {
+          "zh": "热影响区",
+          "en": "Heat-affected zone"
+        },
+        "core": 8,
+        "definition": {
+          "zh": "焊缝附近受热改变但没有熔化的母材区域。",
+          "en": "Base material changed by heat near a weld without melting."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "它和焊缝金属如何区分？",
+              "en": "How does it differ from fusion weld metal?"
+            },
+            "answer": {
+              "zh": "熔焊焊缝金属曾熔化并凝固，热影响区没有熔化。",
+              "en": "Fusion weld metal melted and solidified. The heat-affected zone did not melt."
+            }
+          },
+          {
+            "question": {
+              "zh": "外观看得出性能变化吗？",
+              "en": "Can appearance show the property change?"
+            },
+            "answer": {
+              "zh": "仅看外观难以判断，必要时可比较硬度或观察组织。",
+              "en": "Appearance alone is not enough. Hardness or microstructure checks may help."
+            }
+          }
+        ]
+      },
+      {
+        "id": "martensite",
+        "name": {
+          "zh": "马氏体",
+          "en": "Martensite"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "钢中奥氏体快速冷却时可形成的一种组织，通常硬度较高。",
+          "en": "A structure that can form when austenite in steel cools quickly. It is usually hard."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "马氏体为什么硬？",
+              "en": "Why is martensite hard?"
+            },
+            "answer": {
+              "zh": "快速冷却时，碳来不及充分移动。留在铁原子排列中的碳使排列变形，材料更难发生永久变形。",
+              "en": "During rapid cooling, carbon has little time to move. Trapped carbon distorts the arrangement of iron atoms. This makes permanent deformation harder."
+            }
+          },
+          {
+            "question": {
+              "zh": "心部也一定形成马氏体吗？",
+              "en": "Does martensite always form in the core too?"
+            },
+            "answer": {
+              "zh": "不一定。图中只把表层加热到形成奥氏体的温度。心部没有先形成奥氏体，就不会在这次淬火中由它转变成马氏体。",
+              "en": "No. Here only the outer layer gets hot enough to form austenite. Without that change in the core, this quench cannot turn it into martensite."
+            }
+          }
+        ]
+      },
+      {
+        "id": "austenite",
+        "name": {
+          "zh": "奥氏体",
+          "en": "Austenite"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "钢中一种可以溶入碳的铁基相。相是结构和成分相对均匀的区域。",
+          "en": "A phase of steel in which iron can hold carbon. A phase is a region with a fairly uniform structure and composition."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "这根杆在哪里形成奥氏体？",
+              "en": "Where does austenite form in this rod?"
+            },
+            "answer": {
+              "zh": "示例中只有表层达到形成奥氏体所需的温度。心部保持原来的组织。",
+              "en": "In this example only the surface reaches the temperature needed to form austenite. The core keeps its original structure."
+            }
+          },
+          {
+            "question": {
+              "zh": "冷却后表层一定会变成马氏体吗？",
+              "en": "Will the surface always turn into martensite?"
+            },
+            "answer": {
+              "zh": "不一定。这取决于钢的成分和冷却速度。冷却较慢时，可能先形成其他组织。",
+              "en": "It depends on the steel composition and cooling rate. With slower cooling, other structures may form first."
+            }
+          }
+        ]
+      },
+      {
+        "id": "plastic-flow",
+        "name": {
+          "zh": "塑性变形",
+          "en": "Plastic deformation"
+        },
+        "definition": {
+          "zh": "卸载后仍保留的变形叫塑性变形。轧制利用它把板料压薄。",
+          "en": "Plastic deformation remains after the load is removed. Rolling uses it to make a sheet thinner."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "板料离开轧辊后为什么没有恢复原厚度？",
+              "en": "Why does the sheet stay thinner after leaving the rolls?"
+            },
+            "answer": {
+              "zh": "只有弹性部分恢复。轧辊造成的塑性变形保留下来。",
+              "en": "Only the elastic part recovers. The plastic change remains."
+            }
+          },
+          {
+            "question": {
+              "zh": "若厚度减半，长度一定加倍吗？",
+              "en": "If the thickness halves, must the length double?"
+            },
+            "answer": {
+              "zh": "只有在体积和宽度都近似不变时才近似加倍。板料如果变宽，长度增幅就会小些。",
+              "en": "Only if volume and width stay about the same. At constant volume, a wider sheet needs less increase in length."
+            }
+          }
+        ],
+        "core": 6
+      }
+    ],
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "lab": "heat"
+  },
+  "fundamentals-of-mechanical-manufacturing-technology": {
+    "station": "turning",
+    "workshop": "turning",
+    "quiz": {
+      "question": {
+        "zh": "每转进给 0.15 mm，主轴每分钟转 600 圈，刀具每分钟走多远？",
+        "en": "At 0.15 mm per turn and 600 revolutions per minute, how far does the tool advance in a minute?"
+      },
+      "choices": [
+        {
+          "zh": "四十五毫米",
+          "en": "45 mm"
+        },
+        {
+          "zh": "六百毫米",
+          "en": "600 mm"
+        },
+        {
+          "zh": "九十毫米",
+          "en": "90 mm"
+        }
+      ],
+      "correct": 2,
+      "reason": {
+        "zh": "将每转进给量乘以每分钟转数，得到每分钟进给距离。",
+        "en": "Multiply distance per turn by turns per minute to get 90 mm in one minute."
+      }
+    },
+    "topics": [
+      {
+        "id": "route",
+        "name": {
+          "zh": "制造路线",
+          "en": "Process route"
+        },
+        "core": 1,
+        "questions": [
+          {
+            "question": {
+              "zh": "从毛坯到成品，外径在哪两步变小？",
+              "en": "Which two steps reduce the diameter?"
+            },
+            "answer": {
+              "zh": "先粗车，把毛坯从 36 mm 车到 30.60 mm。表面硬化后再磨到 30.00 mm。检验本身不去除材料。",
+              "en": "Rough turning takes the diameter from 36 to 30.60 mm. After surface hardening, we grind it to 30.00 mm. Inspection removes no material."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "为什么粗车后还留 0.30 mm 的单边余量？",
+              "en": "Why leave 0.30 mm on each side?"
+            },
+            "answer": {
+              "zh": "余量是留给下一步加工的材料。直径还差 0.60 mm，同轴时每侧分到一半。留出这层材料，磨削才能修正外圆。",
+              "en": "Stock is material left for the next cut. The diameter difference is 0.60 mm. With a common axis, half is on each side. Grinding removes this layer."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "硬化后名义直径没变，为什么还要重新找正？",
+              "en": "Why realign the rod after hardening if the nominal size is unchanged?"
+            },
+            "answer": {
+              "zh": "名义直径是图中计划的尺寸。热处理可能使杆变形，重新装夹也可能让轴线偏移。磨削前要检查各处还有多少材料。",
+              "en": "The nominal diameter is the planned size. Heat treatment can bend the rod. Clamping it again may shift its axis. Check the stock around the rod before grinding."
+            },
+            "exampleSetting": 2
+          }
+        ],
+        "terms": [
+          "operation",
+          "datum",
+          "machining-stock"
+        ],
+        "follow": {
+          "course": "numerical-control-machining-processes",
+          "topic": "fixture",
+          "label": {
+            "zh": "定位与夹紧",
+            "en": "Locate the rod"
+          }
+        }
+      },
+      {
+        "id": "chip",
+        "name": {
+          "zh": "切屑形成",
+          "en": "Chip formation"
+        },
+        "core": 2,
+        "questions": [
+          {
+            "question": {
+              "zh": "刀刃前面的材料去了哪里？",
+              "en": "Where does the material ahead of the edge go?"
+            },
+            "answer": {
+              "zh": "切削层受挤压并发生强烈剪切变形，形成切屑，沿前刀面流出。",
+              "en": "The layer deforms strongly in shear. It forms a chip that moves along the rake face."
+            }
+          },
+          {
+            "question": {
+              "zh": "切削热从哪里来？",
+              "en": "Where does cutting heat come from?"
+            },
+            "answer": {
+              "zh": "材料的塑性变形和接触面的摩擦都会产生热量。",
+              "en": "Plastic deformation and friction at contact surfaces generate heat."
+            }
+          },
+          {
+            "question": {
+              "zh": "刀刃变钝后会怎样？",
+              "en": "What happens when the edge becomes blunt?"
+            },
+            "answer": {
+              "zh": "挤压和摩擦可能增大，切削力上升并影响表面质量。",
+              "en": "Rubbing and compression may rise. Cutting force can increase and harm the surface."
+            }
+          }
+        ],
+        "terms": [
+          "rake",
+          "feed"
+        ]
+      },
+      {
+        "id": "turning",
+        "name": {
+          "zh": "切削三要素",
+          "en": "Cutting data"
+        },
+        "core": 3,
+        "questions": [
+          {
+            "question": {
+              "zh": "直径为 36 mm 时，转速加倍会怎样？",
+              "en": "At a diameter of 36 mm, what happens if we double the speed of rotation?"
+            },
+            "answer": {
+              "zh": "从每分钟 300 转调到 600 转，切削速度从约 33.9 增至 67.9 m/min。它等于切削处的圆周长乘每分钟转数。",
+              "en": "At 300 rpm the surface travels about 33.9 m/min. At 600 rpm it travels 67.9 m/min. Multiply the circumference in metres by the number of turns per minute."
+            },
+            "exampleSetting": 600
+          },
+          {
+            "question": {
+              "zh": "保持每分钟 600 转，怎样改变刀具每分钟走的距离？",
+              "en": "At 600 rpm, how can we change the distance the tool travels per minute?"
+            },
+            "answer": {
+              "zh": "调节每转进给量，也就是工件每转一圈刀具前进的距离。每转进给 0.15 mm 时，刀具每分钟走 90 mm。",
+              "en": "Change the feed per turn. This is how far the tool moves in one turn of the workpiece. At 0.15 mm per turn it travels 90 mm per minute."
+            },
+            "exampleSetting": 15
+          },
+          {
+            "question": {
+              "zh": "从直径 36 mm 粗车到 30.60 mm，要切多深？",
+              "en": "What radial depth takes the diameter from 36 to 30.60 mm?"
+            },
+            "answer": {
+              "zh": "本例把粗车简化为一刀。径向切深等于直径减少量的一半，即 2.70 mm。再多切 0.30 mm，磨削余量就用完了。",
+              "en": "Here we show one ideal cut. The diameter drops by 5.40 mm. The radial depth is half of that, or 2.70 mm. Another 0.30 mm would use up all the grinding stock."
+            },
+            "exampleSetting": 27
+          }
+        ],
+        "terms": [
+          "feed",
+          "motion",
+          "radial-depth"
+        ],
+        "follow": {
+          "course": "engineering-materials-and-forming-technology",
+          "topic": "heat",
+          "label": {
+            "zh": "看表面怎样淬硬",
+            "en": "Harden the surface"
+          }
+        }
+      },
+      {
+        "id": "motions",
+        "name": {
+          "zh": "车削与铣削",
+          "en": "Turning or milling"
+        },
+        "core": 4,
+        "questions": [
+          {
+            "question": {
+              "zh": "两种加工中谁提供旋转主运动？",
+              "en": "What rotates in the main cutting motion?"
+            },
+            "answer": {
+              "zh": "车削时工件旋转，铣削时铣刀旋转。",
+              "en": "The workpiece rotates in turning. The cutter rotates in milling."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "活塞杆外圆为什么适合车削？",
+              "en": "Why turn the outside of a piston rod?"
+            },
+            "answer": {
+              "zh": "工件绕轴线转动，刀具沿轴向进给即可形成圆柱面。",
+              "en": "The rod turns about its axis. Axial tool feed generates a cylinder."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "如果端部需要一条直槽呢？",
+              "en": "What if the end needs a straight slot?"
+            },
+            "answer": {
+              "zh": "可以选铣削，让旋转铣刀与工件沿槽长相对移动。",
+              "en": "Use a rotating milling cutter and feed along the slot."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "motion",
+          "feed"
+        ]
+      },
+      {
+        "id": "holes",
+        "name": {
+          "zh": "孔加工",
+          "en": "Hole making"
+        },
+        "core": 5,
+        "questions": [
+          {
+            "question": {
+              "zh": "实心端部怎样形成孔？",
+              "en": "How can we make a hole in a solid end?"
+            },
+            "answer": {
+              "zh": "钻削利用刀具与工件的相对旋转及轴向进给去除材料。",
+              "en": "Drilling removes material by relative rotation and axial feed."
+            }
+          },
+          {
+            "question": {
+              "zh": "已有孔为什么还要镗削？",
+              "en": "Why bore an existing hole?"
+            },
+            "answer": {
+              "zh": "镗刀沿机床确定的轴线加工，可扩大孔并改善其几何精度。",
+              "en": "A boring tool follows a machine-defined axis. It can enlarge the hole and improve geometry."
+            }
+          },
+          {
+            "question": {
+              "zh": "铰削能纠正很大的孔位偏差吗？",
+              "en": "Can reaming fix a large position error?"
+            },
+            "answer": {
+              "zh": "通常不能。铰刀主要沿已有孔去除少量材料，改善尺寸和表面。",
+              "en": "Usually no. A reamer follows the hole and removes little stock to improve size and finish."
+            }
+          }
+        ],
+        "terms": [
+          "reamer",
+          "boring"
+        ]
+      },
+      {
+        "id": "grinding",
+        "name": {
+          "zh": "磨削",
+          "en": "Grinding"
+        },
+        "core": 6,
+        "questions": [
+          {
+            "question": {
+              "zh": "磨削怎样改变活塞杆的外径？",
+              "en": "How does grinding change the rod diameter?"
+            },
+            "answer": {
+              "zh": "砂轮上的硬磨粒像微小刀刃，逐步去除材料。均匀磨削外圆时，半径减小多少，直径就减小它的两倍。",
+              "en": "Hard grains on the wheel act like small cutting edges. They remove material. With even grinding, the diameter drops by twice the change in radius."
+            },
+            "exampleSetting": 300
+          },
+          {
+            "question": {
+              "zh": "磨到目标直径，硬化层还剩多厚？",
+              "en": "How much hard layer remains at the target size?"
+            },
+            "answer": {
+              "zh": "直径从 30.60 mm 减到 30.00 mm，每侧磨去 0.30 mm。原硬化层厚 1.20 mm，若磨削不改变组织，剩余厚度为 0.90 mm。",
+              "en": "The diameter drops by 0.60 mm, so we remove 0.30 mm on each side. The hard layer was 1.20 mm thick. If its structure stays the same, 0.90 mm remains."
+            },
+            "exampleSetting": 300
+          },
+          {
+            "question": {
+              "zh": "外径正确，表面就一定合格吗？",
+              "en": "Does the right diameter prove the surface is good?"
+            },
+            "answer": {
+              "zh": "还要检查表面粗糙度和硬化层。磨削时局部过热可能改变表层组织，造成磨削烧伤，尺寸检查未必能发现。",
+              "en": "Check the surface roughness and the hard layer too. Local heat can change the surface structure. This damage is called grinding burn. A size check may miss it."
+            },
+            "exampleSetting": 300
+          }
+        ],
+        "terms": [
+          "abrasive",
+          "roughness",
+          "hard-layer"
+        ],
+        "follow": {
+          "course": "numerical-control-machining-processes",
+          "topic": "quality",
+          "label": {
+            "zh": "检查三处外径",
+            "en": "Check the diameters"
+          }
+        }
+      },
+      {
+        "id": "finish",
+        "name": {
+          "zh": "精度与表面",
+          "en": "Surface finish"
+        },
+        "core": 7,
+        "questions": [
+          {
+            "question": {
+              "zh": "两根杆外径相同，表面为什么不同？",
+              "en": "Why can two rods of equal size look different?"
+            },
+            "answer": {
+              "zh": "直径表示尺寸，细小起伏反映表面纹理，二者描述不同要求。",
+              "en": "Diameter describes size. Fine irregularities describe surface texture. They are different requirements."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "纹理为什么会影响密封？",
+              "en": "Why does texture matter for a seal?"
+            },
+            "answer": {
+              "zh": "突出的峰可能磨损密封件，连续沟槽也可能形成泄漏通道。",
+              "en": "High peaks may wear the seal. Continuous grooves may form leakage paths."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "表面越光滑越好吗？",
+              "en": "Is a smoother surface always better?"
+            },
+            "answer": {
+              "zh": "要结合密封和润滑要求。有些表面需要合适的微小凹谷来保留润滑剂。",
+              "en": "It depends on sealing and lubrication. Small valleys can help retain lubricant."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "roughness",
+          "abrasive"
+        ]
+      },
+      {
+        "id": "planning",
+        "name": {
+          "zh": "工艺基准",
+          "en": "Datums"
+        },
+        "core": 8,
+        "questions": [
+          {
+            "question": {
+              "zh": "从右端定位，左段长度怎么算？",
+              "en": "If we locate from the right end, how long is the left section?"
+            },
+            "answer": {
+              "zh": "总长 100 mm，右端到台阶为 70 mm。相减得到左段长 30 mm。两段的分界面就是台阶面。",
+              "en": "The overall length is 100 mm. The shoulder is 70 mm from the right end. The difference gives 30 mm on the left."
+            },
+            "exampleSetting": 1000
+          },
+          {
+            "question": {
+              "zh": "右段不变，总长增加 0.20 mm，左段会怎样？",
+              "en": "The right length stays fixed. What if the total length increases by 0.20 mm?"
+            },
+            "answer": {
+              "zh": "左段也增加 0.20 mm，变成 30.20 mm。因为定位用右端，左端的位置随总长变化。",
+              "en": "The left section also grows by 0.20 mm to 30.20 mm. We use the right end as the reference, so the left end moves."
+            },
+            "exampleSetting": 1002
+          },
+          {
+            "question": {
+              "zh": "若图纸直接规定左段长，怎样减少总长波动的影响？",
+              "en": "How can we reduce the effect of overall length variation on the left section?"
+            },
+            "answer": {
+              "zh": "若装夹允许，可用左端面定位并直接加工台阶。定位和标注用同一基准，就不必用总长换算左段长度。",
+              "en": "If the setup allows it, locate from the left end. Use the same reference as the drawing. Then we do not need the overall length to set the shoulder."
+            },
+            "exampleSetting": 995
+          }
+        ],
+        "terms": [
+          "datum",
+          "operation"
+        ],
+        "follow": {
+          "course": "numerical-control-machining-processes",
+          "topic": "wear",
+          "label": {
+            "zh": "观察尺寸漂移",
+            "en": "Track size drift"
+          }
+        }
+      }
+    ],
+    "terms": [
+      {
+        "id": "operation",
+        "name": {
+          "zh": "工序",
+          "en": "Operation"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "在同一工作地点连续完成的一段工艺过程。",
+          "en": "A continuous part of the process at one workstation."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "一个工序只能切一刀吗？",
+              "en": "Is one operation limited to one cut?"
+            },
+            "answer": {
+              "zh": "一个工序可以包含多次走刀。",
+              "en": "An operation may include several passes."
+            }
+          },
+          {
+            "question": {
+              "zh": "转到另一台机床呢？",
+              "en": "What if the part goes to another machine?"
+            },
+            "answer": {
+              "zh": "工作地点改变，通常进入另一道工序。",
+              "en": "A different workstation usually means a new operation."
+            }
+          }
+        ]
+      },
+      {
+        "id": "rake",
+        "name": {
+          "zh": "前刀面",
+          "en": "Rake face"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "切屑形成后流过的刀具表面。",
+          "en": "The tool face along which the chip flows."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "后刀面朝向哪里？",
+              "en": "Where does the flank face?"
+            },
+            "answer": {
+              "zh": "后刀面朝向新加工的表面。",
+              "en": "It faces the newly machined surface."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么要留后角？",
+              "en": "Why provide a clearance angle?"
+            },
+            "answer": {
+              "zh": "减小后刀面与已加工表面的摩擦。",
+              "en": "It reduces rubbing against the finished surface."
+            }
+          }
+        ]
+      },
+      {
+        "id": "feed",
+        "name": {
+          "zh": "每转进给量",
+          "en": "Feed per turn"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "工件转一圈时刀具沿进给方向移动的距离。",
+          "en": "The distance a tool advances during one workpiece revolution."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "它和切深有什么不同？",
+              "en": "How does it differ from depth of cut?"
+            },
+            "answer": {
+              "zh": "纵向车削时进给沿轴线，切深沿半径。",
+              "en": "In longitudinal turning, feed is axial and cut depth is radial."
+            }
+          },
+          {
+            "question": {
+              "zh": "进给量过大会怎样？",
+              "en": "What if feed is too high?"
+            },
+            "answer": {
+              "zh": "刀尖形状不变时，残留刀痕通常更明显。",
+              "en": "With the same tool nose shape, feed marks usually become more pronounced."
+            }
+          }
+        ]
+      },
+      {
+        "id": "motion",
+        "name": {
+          "zh": "主运动",
+          "en": "Main motion"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "切削中提供主要切削速度的相对运动。",
+          "en": "The relative motion that supplies the main cutting speed."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "只有主运动能加工整段外圆吗？",
+              "en": "Can it machine a long cylinder on its own?"
+            },
+            "answer": {
+              "zh": "通常还要进给，让刃口接触新的材料。",
+              "en": "Feed is usually needed to bring new material to the edge."
+            }
+          },
+          {
+            "question": {
+              "zh": "进给反向会改变什么？",
+              "en": "What changes if feed reverses?"
+            },
+            "answer": {
+              "zh": "切削位置沿工件移动的方向改变。",
+              "en": "The cutting position travels in the opposite direction."
+            }
+          }
+        ]
+      },
+      {
+        "id": "reamer",
+        "name": {
+          "zh": "铰刀",
+          "en": "Reamer"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "用于已有孔精加工的多刃刀具。",
+          "en": "A multi-edge tool that finishes an existing hole."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "铰削前为什么要留余量？",
+              "en": "Why leave stock for reaming?"
+            },
+            "answer": {
+              "zh": "留少量材料供刀刃切除，以修整孔壁。",
+              "en": "A small amount lets the edges finish the bore wall."
+            }
+          },
+          {
+            "question": {
+              "zh": "孔已经过大怎么办？",
+              "en": "What if the hole is already too large?"
+            },
+            "answer": {
+              "zh": "铰削只能去除材料，不能直接把孔径变小。",
+              "en": "Reaming removes material. It cannot make the bore smaller."
+            }
+          }
+        ]
+      },
+      {
+        "id": "abrasive",
+        "name": {
+          "zh": "磨粒",
+          "en": "Abrasive grain"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "砂轮中承担微小切削作用的硬颗粒。",
+          "en": "A hard particle that makes tiny cuts in a wheel."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "磨粒怎样固定？",
+              "en": "What holds the grains?"
+            },
+            "answer": {
+              "zh": "结合剂将许多磨粒连接成砂轮。",
+              "en": "A bond holds grains together in the wheel."
+            }
+          },
+          {
+            "question": {
+              "zh": "磨粒之间为什么要有空隙？",
+              "en": "Why leave space between grains?"
+            },
+            "answer": {
+              "zh": "空隙能容纳切屑并帮助磨削液进入。",
+              "en": "Pores provide chip space and let grinding fluid enter."
+            }
+          }
+        ]
+      },
+      {
+        "id": "roughness",
+        "name": {
+          "zh": "粗糙度",
+          "en": "Roughness"
+        },
+        "core": 7,
+        "definition": {
+          "zh": "描述表面较小间距起伏的特性。",
+          "en": "A property of closely spaced surface irregularities."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "直径量具可以代替粗糙度仪吗？",
+              "en": "Can a diameter gauge replace a roughness instrument?"
+            },
+            "answer": {
+              "zh": "不能。测直径并不能分辨表面轮廓的细微变化。",
+              "en": "No. A diameter reading does not resolve fine surface features."
+            }
+          },
+          {
+            "question": {
+              "zh": "比较测量结果前要核对什么？",
+              "en": "What should we check before comparing readings?"
+            },
+            "answer": {
+              "zh": "核对评价参数、测量方向和取样条件。",
+              "en": "Check the parameter, measurement direction and sampling conditions."
+            }
+          }
+        ]
+      },
+      {
+        "id": "datum",
+        "name": {
+          "zh": "工艺基准",
+          "en": "Process datum"
+        },
+        "core": 8,
+        "definition": {
+          "zh": "加工或测量时用来确定其他要素位置的参考。",
+          "en": "A reference for locating features in machining or measurement."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "粗糙的毛坯面可以用作基准吗？",
+              "en": "Can an unfinished surface serve as a reference?"
+            },
+            "answer": {
+              "zh": "首道工序可能需要它，但应检查接触是否可靠。",
+              "en": "It may be needed initially. Check that contact is repeatable."
+            }
+          },
+          {
+            "question": {
+              "zh": "后续怎样提高重复定位能力？",
+              "en": "How can we improve repeat location later?"
+            },
+            "answer": {
+              "zh": "加工出稳定的定位表面，并保持接触面清洁。",
+              "en": "Produce a stable locating face and keep contact surfaces clean."
+            }
+          }
+        ]
+      },
+      {
+        "id": "hard-layer",
+        "name": {
+          "zh": "硬化层",
+          "en": "Hardened layer"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "表面处理后，硬度提高的外层。图中把它简化成厚度均匀的圆环。",
+          "en": "The outer layer made harder by treatment. We show it as a ring of uniform thickness."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "层厚为什么只减去单边磨除量？",
+              "en": "Why subtract only the radial removal?"
+            },
+            "answer": {
+              "zh": "层厚是从表面向心部量的距离。均匀磨去一圈时，每侧的表面都只向内移动一份径向距离。",
+              "en": "Depth is measured from the surface towards the core. When we grind evenly around the rod, each side moves in by one radial distance."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样核查实际硬化层深度？",
+              "en": "How can we check the real depth?"
+            },
+            "answer": {
+              "zh": "可在试样截面上从表面向内逐点测硬度，按规定的硬度界限判断深度。真实硬度可能逐渐变化。",
+              "en": "One method is to test hardness at several points from the surface inwards on a sample section. Use the specified hardness limit to find the depth. Hardness may change gradually."
+            }
+          }
+        ]
+      },
+      {
+        "id": "radial-depth",
+        "name": {
+          "zh": "径向切深",
+          "en": "Radial depth of cut"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "外圆车削一刀去掉的径向厚度，等于加工前后直径差的一半。",
+          "en": "The thickness removed along the radius in one external turning pass. It is half the drop in diameter."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "径向多切 0.10 mm，外径怎样变？",
+              "en": "What if the tool cuts 0.10 mm deeper?"
+            },
+            "answer": {
+              "zh": "外径再小 0.20 mm，因为直径跨过两侧。",
+              "en": "The diameter falls by another 0.20 mm. It spans both sides."
+            }
+          },
+          {
+            "question": {
+              "zh": "它和每转进给量有什么不同？",
+              "en": "How does this differ from feed per turn?"
+            },
+            "answer": {
+              "zh": "切深沿半径量。这里刀具沿轴线前进，每转前进的距离是每转进给量。",
+              "en": "We measure depth along the radius. Here feed is the distance the tool moves along the axis per turn."
+            }
+          }
+        ]
+      },
+      {
+        "id": "machining-stock",
+        "name": {
+          "zh": "加工余量",
+          "en": "Machining allowance"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "为后续加工预留的材料。这里用单边厚度表示外圆余量。",
+          "en": "Material kept for later machining. Here we give the thickness on one side of a cylinder."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么不直接粗车到最终尺寸？",
+              "en": "Why stop rough turning before the final size?"
+            },
+            "answer": {
+              "zh": "还要给磨削留出修正尺寸和表面的空间。",
+              "en": "Grinding still needs material to correct the size and surface."
+            }
+          },
+          {
+            "question": {
+              "zh": "仅凭直径差能看出最薄处的余量吗？",
+              "en": "Does the diameter difference tell us the least stock?"
+            },
+            "answer": {
+              "zh": "不一定。轴线偏移时各处余量不同，要先检查两轴的位置。",
+              "en": "Not always. If the axes are offset, the stock varies around the rod. Check the axes first."
+            }
+          }
+        ]
+      },
+      {
+        "id": "boring",
+        "name": {
+          "zh": "镗削",
+          "en": "Boring"
+        },
+        "definition": {
+          "zh": "镗削用刀具切去已有孔壁上的材料，扩大孔并修正孔的形状或位置。",
+          "en": "Boring removes material from an existing hole. It can enlarge the hole and improve its shape or position."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么镗削能修正一定的孔位偏差？",
+              "en": "How can boring correct a small position error?"
+            },
+            "answer": {
+              "zh": "刀具按机床设定的目标轴线加工，原孔两侧可以切去不同厚度的材料。",
+              "en": "The machine sets the target axis. The tool can remove more material on one side than on the other."
+            }
+          },
+          {
+            "question": {
+              "zh": "原孔有一部分已超出目标圆，还能只靠镗削修好吗？",
+              "en": "What if the old hole already extends outside the target circle?"
+            },
+            "answer": {
+              "zh": "不能。那一侧已经缺少材料，继续切削无法把材料补回来。",
+              "en": "No. Material is already missing on that side. Cutting cannot put it back."
+            }
+          }
+        ],
+        "core": 5
+      }
+    ],
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "lab": "grinding"
+  },
+  "numerical-control-machining-processes": {
+    "station": "quality",
+    "workshop": "process",
+    "quiz": {
+      "question": {
+        "zh": "粗车直径 30.6 mm，目标 30.0 mm，单边余量是多少？",
+        "en": "The rough diameter is 30.6 mm and the target is 30.0 mm. What is the radial stock?"
+      },
+      "choices": [
+        {
+          "zh": "0.6 mm",
+          "en": "0.6 mm"
+        },
+        {
+          "zh": "0.3 mm",
+          "en": "0.3 mm"
+        },
+        {
+          "zh": "1.2 mm",
+          "en": "1.2 mm"
+        }
+      ],
+      "correct": 1,
+      "reason": {
+        "zh": "直径差为 0.6 mm，同轴外圆的单边余量为它的一半。",
+        "en": "The diameter difference is 0.6 mm. With a common axis, half remains on each side."
+      }
+    },
+    "topics": [
+      {
+        "id": "sequence",
+        "name": {
+          "zh": "工艺路线",
+          "en": "Sequence"
+        },
+        "core": 1,
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么要在精加工前重新找正？",
+              "en": "Why check alignment before finishing?"
+            },
+            "answer": {
+              "zh": "这根杆先粗车，再做表面热处理，最后磨削并检验。热处理可能使杆变形，重新装夹也可能让轴线偏移。找正就是检查并调整工件相对加工轴线的位置。",
+              "en": "Here we rough turn, harden the surface, grind and inspect. Heat treatment can distort the rod. Clamping it again may shift its axis. We check and adjust its position before finishing."
+            },
+            "exampleSetting": 200
+          },
+          {
+            "question": {
+              "zh": "轴线偏了，哪一侧的余量最少？",
+              "en": "Which side has the least stock after a shift?"
+            },
+            "answer": {
+              "zh": "图中两轴平行，目标圆心向右偏。右侧余量最少。粗车直径 30.60 毫米，目标直径 30.00 毫米，同心时单边有 0.30 毫米。右侧还要减去偏心距。",
+              "en": "The axes are parallel. The target centre moves right, so the right side has less stock. With diameters of 30.60 and 30.00 mm, the radial stock is 0.30 mm when centred. Subtract the offset on the right."
+            },
+            "exampleSetting": 250
+          },
+          {
+            "question": {
+              "zh": "偏心距达到 0.30 毫米，还能磨到整圈吗？",
+              "en": "Can we grind all around at a 0.30 mm offset?"
+            },
+            "answer": {
+              "zh": "此时两圆内切，最薄处没有材料可去除。偏得更多，目标外圆就会超出已有材料。先复核基准和装夹，再检查各截面余量。",
+              "en": "The circles just touch on one side. There is nothing to remove there. With a larger offset, part of the target falls outside the stock. Check the reference, clamping and stock at several sections."
+            },
+            "exampleSetting": 300
+          }
+        ],
+        "terms": [
+          "setup",
+          "stop",
+          "axis-offset"
+        ],
+        "follow": {
+          "course": "fundamentals-of-mechanical-manufacturing-technology",
+          "topic": "grinding",
+          "label": {
+            "zh": "检查磨削余量",
+            "en": "Check grinding stock"
+          }
+        }
+      },
+      {
+        "id": "fixture",
+        "name": {
+          "zh": "定位与夹紧",
+          "en": "Workholding"
+        },
+        "core": 2,
+        "questions": [
+          {
+            "question": {
+              "zh": "支承块和压紧件的作用一样吗？",
+              "en": "Do the supports and clamp do the same job?"
+            },
+            "answer": {
+              "zh": "定位元件确定工件位置，夹紧件保持工件与定位元件接触。",
+              "en": "Locators set position. A clamp holds the workpiece against them."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "圆杆放在棱形槽中就完全固定了吗？",
+              "en": "Is a round rod fully located in a V-block?"
+            },
+            "answer": {
+              "zh": "只靠理想槽面仍允许沿轴移动和绕轴旋转。",
+              "en": "The ideal faces alone still allow axial travel and rotation about the axis."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "夹紧力越大越好吗？",
+              "en": "Should we always increase clamping force?"
+            },
+            "answer": {
+              "zh": "过大的力会使杆弯曲，松开后弹性恢复可能带来加工误差。",
+              "en": "Excess force can bend the rod. Elastic recovery after release can cause errors."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "stop",
+          "setup"
+        ],
+        "follow": {
+          "course": "fundamentals-of-mechanical-manufacturing-technology",
+          "topic": "turning",
+          "label": {
+            "zh": "试调切削参数",
+            "en": "Try turning"
+          }
+        }
+      },
+      {
+        "id": "wear",
+        "name": {
+          "zh": "刀具与参数",
+          "en": "Tool wear"
+        },
+        "core": 3,
+        "questions": [
+          {
+            "question": {
+              "zh": "图中的点按什么顺序排列？",
+              "en": "What is the order of the dots?"
+            },
+            "answer": {
+              "zh": "每个点代表一件工件同一位置的测量结果。横向是加工顺序，纵向是外径减去 30.000 mm 的差，单位为微米。",
+              "en": "Each dot is a reading at the same location on a different part. The parts are in production order. Height shows the difference from 30.000 mm in micrometres."
+            },
+            "exampleSetting": 1
+          },
+          {
+            "question": {
+              "zh": "第 9 件比第 8 件小，整体趋势就变了吗？",
+              "en": "Part 9 is smaller than part 8. Has the trend changed?"
+            },
+            "answer": {
+              "zh": "一个点回落不足以说明趋势改变。前九件虽有波动，整体仍在上升。应保持测量位置、温度和测力一致。",
+              "en": "One lower reading is not enough. The first nine values vary but generally rise. Keep the position, temperature and measuring force consistent."
+            },
+            "exampleSetting": 9
+          },
+          {
+            "question": {
+              "zh": "第 11 件达到上限，能直接判定刀具磨损吗？",
+              "en": "Part 11 reaches the upper limit. Does that prove tool wear?"
+            },
+            "answer": {
+              "zh": "不能。偏差为 +10 μm，恰在本例上限。量具、温度和装夹也可能影响尺寸。先核查原因，再决定是否调整刀具补偿并复测。",
+              "en": "No. The deviation is +10 μm, right at the limit. The gauge, temperature and setup can also affect the size. Check the cause before changing the tool offset. Then measure again."
+            },
+            "exampleSetting": 11
+          }
+        ],
+        "terms": [
+          "offset",
+          "size-limits",
+          "size-deviation"
+        ],
+        "follow": {
+          "course": "fundamentals-of-mechanical-manufacturing-technology",
+          "topic": "finish",
+          "label": {
+            "zh": "比较表面轮廓",
+            "en": "Compare surfaces"
+          }
+        }
+      },
+      {
+        "id": "quality",
+        "name": {
+          "zh": "粗精加工",
+          "en": "Final check"
+        },
+        "core": 4,
+        "questions": [
+          {
+            "question": {
+              "zh": "粗车后还有多少材料可磨？",
+              "en": "How much stock is left after rough turning?"
+            },
+            "answer": {
+              "zh": "粗车后直径为 30.60 mm，目标为 30.00 mm。同轴时每侧有 0.30 mm。切换到 A、B、C，可检查磨后三处外径。",
+              "en": "The rough diameter is 30.60 mm. The target is 30.00 mm. With a common axis, each side has 0.30 mm left. Check A, B and C after grinding."
+            },
+            "exampleSetting": 0
+          },
+          {
+            "question": {
+              "zh": "外径允许 29.990 至 30.010 mm，C 处超限了吗？",
+              "en": "The limits are 29.990 and 30.010 mm. Is section C outside them?"
+            },
+            "answer": {
+              "zh": "本例忽略测量不确定度，两个边界都算在范围内。C 处正好是上限。B 处为 30.000 mm，还要检查 A 处。",
+              "en": "We ignore measurement uncertainty in this example. Both limits count as inside. C is at the upper limit. B reads 30.000 mm. We still need to check A."
+            },
+            "exampleSetting": 3
+          },
+          {
+            "question": {
+              "zh": "A 处只有 29.989 mm，再磨一刀能补救吗？",
+              "en": "Section A reads 29.989 mm. Can another grinding pass fix it?"
+            },
+            "answer": {
+              "zh": "不能。它比下限小 0.001 mm，再磨只会更小。先核对量具、测量位置和测力，再复测。其他截面合格不能抵消这一处的偏差。",
+              "en": "No. It is 0.001 mm below the lower limit. Grinding removes more material. Check the gauge, position and measuring force. Measure again. Good readings elsewhere cannot cancel this error."
+            },
+            "exampleSetting": 1
+          }
+        ],
+        "terms": [
+          "stock",
+          "offset",
+          "size-limits"
+        ],
+        "follow": {
+          "course": "fundamentals-of-mechanical-manufacturing-technology",
+          "topic": "planning",
+          "label": {
+            "zh": "换个基准量长度",
+            "en": "Check the datum"
+          }
+        }
+      }
+    ],
+    "terms": [
+      {
+        "id": "setup",
+        "name": {
+          "zh": "装夹",
+          "en": "Setup"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "使零件在机床上获得并保持所需位置的过程。",
+          "en": "Locating and holding the workpiece in the required position."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "换一次装夹有什么影响？",
+              "en": "What can change after a new setup?"
+            },
+            "answer": {
+              "zh": "参考位置可能变化，引入重复定位误差。",
+              "en": "The reference position can shift and produce a location error."
+            }
+          },
+          {
+            "question": {
+              "zh": "为何不全部一次装完？",
+              "en": "Why not use just one setup?"
+            },
+            "answer": {
+              "zh": "某些表面被夹具遮挡，刀具可能无法接近。",
+              "en": "The fixture may block tool access to some surfaces."
+            }
+          }
+        ]
+      },
+      {
+        "id": "stop",
+        "name": {
+          "zh": "端挡块",
+          "en": "End stop"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "接触端面来限制工件沿一个轴向移动的定位元件。",
+          "en": "A locator that touches the end face and limits axial motion in one direction."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "它能防止圆杆转动吗？",
+              "en": "Does it stop a round rod rotating?"
+            },
+            "answer": {
+              "zh": "理想光滑端面接触不能单独限制绕轴旋转。",
+              "en": "An ideal smooth end contact alone cannot stop rotation about the axis."
+            }
+          },
+          {
+            "question": {
+              "zh": "加工定向槽时还需要什么？",
+              "en": "What else is needed for an indexed slot?"
+            },
+            "answer": {
+              "zh": "需要确定角度的定位特征或分度装置。",
+              "en": "Use an angular locating feature or an indexing device."
+            }
+          }
+        ]
+      },
+      {
+        "id": "offset",
+        "name": {
+          "zh": "刀具补偿",
+          "en": "Tool offset"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "用于修正刀具实际位置或尺寸与程序参考之间差异的数据。",
+          "en": "Data used to account for differences between the tool and the programmed reference."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "补偿可以解决所有磨损问题吗？",
+              "en": "Can an offset solve all wear problems?"
+            },
+            "answer": {
+              "zh": "它可以修正部分尺寸变化，但无法恢复崩损的刃口。",
+              "en": "It may correct a size shift but cannot repair a chipped edge."
+            }
+          },
+          {
+            "question": {
+              "zh": "修正后怎样确认有效？",
+              "en": "How do we verify the correction?"
+            },
+            "answer": {
+              "zh": "重新检查尺寸和表面，再观察后续零件的变化。",
+              "en": "Check size and finish again. Monitor subsequent parts."
+            }
+          }
+        ]
+      },
+      {
+        "id": "stock",
+        "name": {
+          "zh": "单边余量",
+          "en": "Radial stock"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "外圆加工中沿半径方向保留给后续切削的材料厚度。",
+          "en": "Thickness left in the radial direction for a later external cut."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么把直径差除以二？",
+              "en": "Why halve the diameter difference?"
+            },
+            "answer": {
+              "zh": "对同轴圆柱来说，直径穿过两侧的余量。",
+              "en": "For concentric cylinders the diameter crosses the stock on both sides."
+            }
+          },
+          {
+            "question": {
+              "zh": "偏心时还能这样保证最小余量吗？",
+              "en": "Does this guarantee minimum stock with an offset axis?"
+            },
+            "answer": {
+              "zh": "不能。不同位置的余量可能不同，还需检查最薄的一侧。",
+              "en": "No. Stock may vary around the part. Check the thinnest side."
+            }
+          }
+        ]
+      },
+      {
+        "id": "axis-offset",
+        "name": {
+          "zh": "偏心距",
+          "en": "Axis offset"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "本例中两条平行轴线之间的垂直距离，在横截面上就是两个圆心的距离。",
+          "en": "The shortest distance between two parallel axes. In this cross section it is the distance between the two centres."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么一边减多少，另一边就加多少？",
+              "en": "Why does one side gain what the other loses?"
+            },
+            "answer": {
+              "zh": "只平移目标圆，两个直径都不变。沿圆心连线看，目标圆的两端同向移动相同距离。",
+              "en": "Only the target circle shifts. Both diameters stay the same. Along the line through the centres, both ends move the same distance in the same direction."
+            }
+          },
+          {
+            "question": {
+              "zh": "只测一处截面能排除杆弯曲吗？",
+              "en": "Can one section rule out a bent rod?"
+            },
+            "answer": {
+              "zh": "不能。杆弯曲时，不同截面的圆心位置可能不同。应沿杆长在多个位置检查。",
+              "en": "No. On a bent rod, the centre can shift from section to section. Check several positions along the rod."
+            }
+          }
+        ]
+      },
+      {
+        "id": "size-limits",
+        "name": {
+          "zh": "极限尺寸",
+          "en": "Size limits"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "图纸允许的最小尺寸和最大尺寸。本例只比较局部外径读数。",
+          "en": "The smallest and largest sizes allowed by the drawing. Here we compare local diameter readings only."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "两个极限尺寸相差多少？",
+              "en": "How far apart are the two limits?"
+            },
+            "answer": {
+              "zh": "30.010 mm 减去 29.990 mm，得到 0.020 mm，即 20 μm。这段允许变化量叫尺寸公差。",
+              "en": "Subtract 29.990 mm from 30.010 mm. The difference is 0.020 mm or 20 μm. This allowed variation is the size tolerance."
+            }
+          },
+          {
+            "question": {
+              "zh": "一处在范围内就能判定整根杆合格吗？",
+              "en": "Can one reading confirm the whole rod is acceptable?"
+            },
+            "answer": {
+              "zh": "不能。还要在不同截面和方向复测，并按图纸核对形状和表面要求。",
+              "en": "No. Measure at other sections and in other directions. Check the shape and surface requirements on the drawing."
+            }
+          }
+        ]
+      },
+      {
+        "id": "size-deviation",
+        "name": {
+          "zh": "尺寸偏差",
+          "en": "Size deviation"
+        },
+        "definition": {
+          "zh": "本图用实测直径减去公称直径 30.000 毫米，得到带正负号的偏差。",
+          "en": "Here the deviation is the measured diameter minus the nominal diameter of 30.000 mm. It has a sign."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "测得 30.006 毫米，偏差是多少？",
+              "en": "What is the deviation for 30.006 mm?"
+            },
+            "answer": {
+              "zh": "直径比公称值大 0.006 毫米，偏差为正 6 微米。",
+              "en": "The diameter is 0.006 mm above nominal. The deviation is plus 6 micrometres."
+            }
+          },
+          {
+            "question": {
+              "zh": "偏差为正就超过上限了吗？",
+              "en": "Does a positive deviation mean the part is too large?"
+            },
+            "answer": {
+              "zh": "不一定。本例上偏差是正 10 微米。只按图中尺寸界线判断，正 6 微米仍在范围内。",
+              "en": "No. The upper deviation here is plus 10 micrometres. Plus 6 is within the size limits shown."
+            }
+          }
+        ],
+        "core": 3
+      }
+    ],
+    "connections": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "lab": "sequence"
+  }
+}

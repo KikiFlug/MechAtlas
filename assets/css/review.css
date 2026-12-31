@@ -1,0 +1,142 @@
+.course-intro .review-entry{display:inline-flex;margin-top:14px;color:var(--accent);font-weight:600;text-decoration:none}
+#main #review.page-wrap{
+  width:min(94%,1250px);margin:auto;padding:0 0 2rem;container:review / inline-size;
+  color:var(--ink);font:400 16px/1.5 var(--font-body)
+}
+#review :is(h1,h2,h3,small,p,a,button){margin:0;letter-spacing:normal}
+#review button,#review a,#review summary{background:none;color:var(--link);font:inherit;border:0;padding:0;cursor:pointer;text-decoration:none}
+#review :is(button,a,summary):hover{color:var(--accent)}
+#review :is(button,a,input,summary):focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+#review button:disabled{color:var(--muted);cursor:default}
+#review header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding:1.25rem 0 1.55rem}
+#review header a{justify-self:start;font-size:.94em}
+#review h1{font-size:clamp(22px,2.5cqw,29px);font-weight:650}
+#review .rv-total{justify-self:end;display:flex;align-items:center;gap:16px;color:var(--muted);font-size:.9em}
+#review b{color:var(--complete)}
+#review progress{width:9cqw;height:6px;appearance:none;accent-color:var(--complete)}
+#review progress::-webkit-progress-bar{background:var(--line);border-radius:4px}
+#review progress::-webkit-progress-value{background:var(--complete);border-radius:4px}
+#review .rv-layout{display:grid;grid-template-columns:clamp(218px,24cqw,294px) minmax(0,1fr);border-block:1px solid var(--line)}
+#review aside{border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0;height:clamp(480px,calc(100vh - var(--mast-height) - 150px),730px)}
+#review .rv-modes{display:flex;gap:1.6em;padding:0 12px}
+#review .rv-modes button{font-size:.92em;font-weight:600;padding:1.1em 0;color:var(--muted);border-bottom:2px solid transparent}
+#review .rv-modes button[aria-pressed=true]{color:var(--accent);border-color:currentColor}
+#review input{width:calc(100% - 20px);margin:12px 20px 14px 0;color:var(--ink);font:inherit;font-size:.94em;background:var(--rail);border:1px solid var(--line);border-radius:24px;padding:8px 16px;min-height:40px}
+#review input::placeholder{color:var(--muted)}
+#review .rv-courses{overflow:auto;scrollbar-width:thin;scrollbar-color:var(--line) transparent;overscroll-behavior:contain;padding:3px}
+#review .rv-courses button{display:flex;width:100%;align-items:center;gap:10px;justify-content:space-between;text-align:left;padding:13px 12px;font-size:clamp(14px,1.36cqw,16px);line-height:1.42;border-left:2px solid transparent;color:var(--ink)}
+#review .rv-courses button:hover{background:var(--surface)}
+#review .rv-courses button:focus-visible{outline-offset:-3px}
+#review .rv-courses button[aria-current]{background:linear-gradient(90deg,var(--accent-soft),transparent);border-color:var(--accent);color:var(--accent);font-weight:600}
+#review small,.rv-kind span{color:var(--muted);font-size:14px;font-weight:400;white-space:nowrap;font-variant-numeric:tabular-nums}
+#review .finished small{color:var(--complete)}
+#review .rv-card{display:flex;flex-direction:column;min-width:0;padding:2.1em 3.2cqw 1.5em;background:radial-gradient(ellipse at 28% 42%,#1e3f57,transparent 66%),radial-gradient(circle,#91d7eb12 .9px,transparent 1px) center / 20px 20px}
+#review .rv-title,#review .rv-tools,#review .rv-actions,#review .rv-tools div{display:flex;align-items:center;justify-content:space-between;gap:16px}
+#review h2{font-size:clamp(20px,2.15cqw,27px);line-height:1.32;text-wrap:balance}
+#review .rv-track{display:flex;align-items:center;position:relative;margin:1.25em 0}
+#review .rv-track button{position:relative;flex:1;min-width:0;height:34px;max-width:48px;display:grid;place-items:center}
+#review .rv-track button:before{content:"";position:absolute;left:-50%;width:100%;height:1px;background:var(--edge)}
+#review .rv-track button:first-child:before{display:none}
+#review .rv-track i{position:relative;z-index:1;display:block;width:12px;height:12px;border-radius:100%;background:var(--navy);border:1.5px solid var(--edge)}
+#review .rv-track .known i{background:var(--complete);border-color:var(--complete)}
+#review .rv-track .retry i{background:var(--accent);border-color:var(--accent)}
+#review .rv-track button:is(:hover,[aria-current]) i{outline:2px solid var(--accent);outline-offset:3px;border-color:var(--accent);box-shadow:0 0 14px var(--accent)}
+#review .rv-stage{display:grid;align-items:center;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:3cqw;flex:1;padding:1em 0 2.3em}
+#review .rv-figure{display:grid;gap:12px;text-align:center;font-size:.92em}
+#review .rv-figure div{background:var(--diagram-paper);border:1px solid var(--edge);border-radius:9px;color:var(--diagram-ink);display:grid;place-items:center;overflow:hidden;min-height:9em}
+#review .rv-figure div{width:100%;aspect-ratio:760/410;max-height:calc(36vh + 2px);grid-template-rows:minmax(0,1fr)}
+#review .rv-figure img{width:100%;height:100%;max-height:36vh;object-fit:contain}
+#review .rv-figure:hover div{border-color:var(--accent)}
+#review .rv-kind{color:var(--link);font-weight:550;font-size:.94em;display:flex;align-items:center;gap:18px}
+#review h3{font-size:clamp(19px,2cqw,26px);line-height:1.42;text-wrap:pretty;margin:16px 0 24px;outline:none}
+#review .rv-answer{border-left:2px solid var(--accent);padding-left:16px;margin-bottom:22px}
+#review .rv-answer p{font-size:clamp(15px,1.44cqw,18px);line-height:1.7;color:var(--ink)}
+#review .rv-copy details{margin-top:12px;color:var(--muted);font-size:.89em}
+#review .rv-actions{justify-content:flex-start;flex-wrap:wrap;gap:12px}
+#review :is(.rv-primary,.rv-secondary){font-size:.96em;font-weight:600;border-radius:25px;border:1px solid var(--edge);padding:.68em 1.26em;min-height:44px}
+#review .rv-primary{background:var(--accent);color:var(--rail);border-color:transparent}
+#review .rv-primary:hover{background:var(--accent-hover);color:var(--rail)}
+#review .rv-tools{border-top:1px solid var(--line);padding-top:1.3em;font-size:.91em}
+#review .rv-tools div{flex-wrap:wrap;justify-content:center;gap:8px 1.4em;text-align:center}
+#review .rv-tools button{white-space:nowrap;padding:6px 0}
+#review .rv-local{display:block;text-align:right;margin-top:12px;font-size:.82em;white-space:normal}
+#review .rv-short{display:flex;max-width:55ch;margin:auto}
+#review .rv-finish{margin:auto;text-align:center}
+#review .rv-finish p{margin:20px 0}
+@container review (max-width:940px){
+  #review .rv-stage{display:flex;flex-direction:column;justify-content:center;gap:18px;padding:.5rem 0 1.4rem}
+  #review .rv-figure{width:min(100%,340px);gap:6px}
+  #review .rv-figure div{max-height:calc(22vh + 2px)}
+  #review .rv-figure img{max-height:22vh}
+  #review .rv-copy{width:100%}
+  #review .rv-track{margin:.7em 0}
+  #review .rv-card{padding-top:1.3em}
+  #review .rv-modes{gap:1.1em}
+  #review .rv-total progress{display:none}
+  #review .rv-tools{font-size:.83em}
+}
+@container review (max-width:720px){
+  #review .rv-layout{grid-template-columns:1fr}
+  #review aside{height:auto;display:grid;grid-template-columns:1fr 1fr;align-items:center;border:0}
+  #review .rv-courses{display:flex;grid-column:1/-1}
+  #review .rv-courses button{width:auto;flex:none;max-width:270px}
+}
+/* A shaft lesson normally returns to its topic map. Keep the review trail too. */
+#ma-bubbles .bubble-nav.in-lesson .course-return.from-review{display:inline-flex;white-space:nowrap;font-size:13px}
+#review .rv-media{width:100%;min-width:0}
+#review .rv-pages{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:8px}
+#review .rv-pages button{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1px solid var(--edge);font:24px/1 var(--font-body)}
+#review .rv-pages button:hover{background:var(--surface);border-color:currentColor}
+#review .rv-copy .rv-terms{margin:-6px 0 18px}
+#review .rv-terms p{line-height:1.65;margin-top:.6em;color:var(--ink)}
+@container review (max-width:940px){
+  #review .rv-media{max-width:340px}
+}
+#review .rv-pages .rv-enlarge{width:auto;border-radius:17px;font:500 14px/1 var(--font-body);padding:0 14px;margin-left:4px}
+#review .rv-detail{width:min(92vw,1240px);max-height:94vh;padding:0 14px 14px;background:var(--rail);border:1px solid var(--edge);border-radius:12px}
+#review .rv-detail::backdrop{background:#020a12db}
+#review .rv-detail button{display:block;padding:10px 6px;margin-left:auto}
+#review .rv-detail img{display:block;width:100%;max-height:calc(92vh - 70px);object-fit:contain;background:var(--diagram-paper)}
+#review .rv-copy summary{display:inline-flex;align-items:center;gap:.65em;min-height:30px;list-style:none}
+#review .rv-copy summary::after{content:"";width:.48em;height:.48em;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+#review .rv-copy details[open] summary::after{transform:translateY(2px) rotate(225deg)}
+#review .rv-parent[open] summary{display:flex;width:fit-content}
+
+/* Preserve the step sequence and a usable target even on the longest course. */
+@container review (max-width:940px) {
+  #review .rv-track {overflow-x:auto;overscroll-behavior-inline:contain;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+  #review .rv-track button {min-width:30px;height:38px;outline-offset:-3px}
+  #review .rv-tools a {min-height:32px;display:inline-flex;align-items:center}
+}
+@container review (max-width:460px) {
+  #review header {grid-template-columns:auto minmax(0,1fr);gap:6px 12px;padding:14px 0}
+  #review header a {white-space:nowrap;min-height:30px;display:flex;align-items:center}
+  #review h1 {grid-column:1/-1;grid-row:2;font-size:21px}
+  #review aside {grid-template-columns:auto minmax(0,1fr)}
+  #review .rv-modes {padding:0 8px;gap:12px;white-space:nowrap}
+  #review input {width:100%;min-height:40px;margin:6px 0;font-size:16px}
+  #review .rv-courses {scrollbar-color:var(--edge) transparent}
+  #review .rv-title {align-items:baseline;gap:10px}
+}
+html:has(.rv-detail[open]) {overflow:hidden}
+#review .rv-detail {max-height:calc(100dvh - 18px - env(safe-area-inset-bottom));overscroll-behavior:contain}
+#review .rv-view-tools {display:flex;align-items:center}
+#review .rv-view-tools button:first-child {display:none;margin:0}
+#review .rv-plate {overflow:auto;max-height:calc(94dvh - 72px);overscroll-behavior:contain}
+#review .rv-plate:focus-visible {outline:2px solid var(--focus);outline-offset:2px}
+@media (max-width:740px), (max-height:480px) {
+  #review .rv-detail {width:96vw;max-width:calc(100vw - 16px);padding-inline:8px}
+  #review .rv-view-tools button:first-child {display:block}
+  #review .rv-plate:not(.fitted) img {min-width:650px;max-height:none}
+}
+@media (any-pointer:coarse) {
+  #review input[type=search] {font-size:16px}
+}
+
+#review .rv-links{display:grid;gap:.15em}
+#review .rv-progress{font-size:.92em;padding:.55em .85em}
+#review .rv-weak{display:flex;align-items:center;justify-content:space-between;gap:.5em;border-radius:12px;background:linear-gradient(110deg,var(--accent-soft),transparent);padding:.65em .85em;margin:.45em .8em 0 0;font-size:.92em}
+@container review (max-width:720px){
+  #review .rv-links{grid-column:1/-1;grid-row:2;margin:0 0 .6em;display:flex;align-items:center;gap:1.25em}
+  #review .rv-weak{margin:0}
+}

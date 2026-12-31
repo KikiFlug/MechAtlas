@@ -3210,7 +3210,7 @@
           "paragraphs": [
             {
               "en": "Here, a **section view** (断面图) means only the shape at the cutting plane. Cut across the sleeve body and the section is a ring. Looking along the axis in a sectional view can also show the larger flange behind that ring. This is why the same cutting plane can give different amounts of information. English sources sometimes use section view more broadly; always read the displayed geometry.",
-              "zh": "本站用**断面图**（section view）表示只画剖切面处的形状。横向切过套筒本体，断面为圆环；沿轴向观察的剖视图还可显示圆环后方更大的法兰。因此，同一剖切面可对应信息量不同的图。英文资料有时把 section view 用作更广的称呼，必须结合实际几何内容理解。"
+              "zh": "本站用**断面图**（section view）表示只画剖切面处的形状。横向切过套筒本体，断面为圆环；沿轴向观察的剖视图还可显示圆环后方更大的法兰。因此，同一剖切面可对应信息量不同的图。英文资料中，断面图对应的术语有时含义更广，需结合图中实际画出的形状来判断。"
             },
             {
               "en": "A **half sectional view** (半剖视图) can combine outside and inside information for a suitable symmetric part. Special conventions matter: a rib cut lengthwise is normally not hatched as a thick wall, and a longitudinally cut solid shaft or bolt in an assembly is normally unhatched. These are drawing conventions, not statements that the material is absent.",

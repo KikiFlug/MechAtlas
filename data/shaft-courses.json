@@ -1,0 +1,2077 @@
+{
+  "theoretical-mechanics": {
+    "topics": [
+      {
+        "id": "branches",
+        "name": {
+          "zh": "力学分支",
+          "en": "Mechanics"
+        },
+        "core": 1,
+        "terms": [
+          "equilibrium",
+          "velocity",
+          "acceleration"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "静止的吊箱先查什么？",
+              "en": "What do we check for a hanging load at rest?"
+            },
+            "answer": {
+              "zh": "先用静力学检查外力和外力矩能否平衡。",
+              "en": "Use statics to check that the external forces and moments balance."
+            }
+          },
+          {
+            "question": {
+              "zh": "只知道吊箱的高度随时间变化，能求什么？",
+              "en": "What can a height record tell us?"
+            },
+            "answer": {
+              "zh": "运动学从位置随时间的变化求速度和加速度。",
+              "en": "Kinematics gives velocity and acceleration from position over time."
+            }
+          },
+          {
+            "question": {
+              "zh": "要解释它为什么向上加速呢？",
+              "en": "Why does the load accelerate upwards?"
+            },
+            "answer": {
+              "zh": "用动力学。若只受拉力和重力，拉力必须大于重力。",
+              "en": "Use dynamics. With only tension and weight acting, tension must exceed weight."
+            }
+          }
+        ]
+      },
+      {
+        "id": "models",
+        "name": {
+          "zh": "质点与刚体",
+          "en": "Body models"
+        },
+        "core": 2,
+        "terms": [
+          "particle",
+          "rigid-body"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "什么时候能把车轮画成一个点？",
+              "en": "When can one point represent a wheel?"
+            },
+            "answer": {
+              "zh": "只研究轮心的平移时，可把质量看作集中在轮心。",
+              "en": "For the translation of a balanced wheel, put its mass at the center."
+            }
+          },
+          {
+            "question": {
+              "zh": "要看轮缘标记的运动呢？",
+              "en": "What if we follow a mark on the rim?"
+            },
+            "answer": {
+              "zh": "用刚体模型，保留半径和转动，忽略变形。",
+              "en": "Use a rigid body. Keep the radius and rotation and neglect deformation."
+            }
+          },
+          {
+            "question": {
+              "zh": "轮胎接地处压扁了怎么办？",
+              "en": "What if the tire flattens at the road?"
+            },
+            "answer": {
+              "zh": "研究局部变形就要考虑材料和受力，刚体模型不够。",
+              "en": "To study local deformation, include material behavior and loading. A rigid model misses that change."
+            }
+          }
+        ]
+      },
+      {
+        "id": "moment-arm",
+        "name": {
+          "zh": "力与力矩",
+          "en": "Moments"
+        },
+        "core": 3,
+        "terms": [
+          "lever-arm",
+          "moment"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "垂直向下的力让水平杆怎样转？",
+              "en": "How does the downward force turn the bar?"
+            },
+            "answer": {
+              "zh": "100 N 的力在支点右侧向下作用，产生顺时针力矩。力臂为 10 cm，力矩大小为 10 N·m。",
+              "en": "The 100 N force acts downward to the right of the pivot. Its moment is clockwise. With a 10 cm lever arm, the moment is 10 N·m."
+            },
+            "exampleSetting": 10
+          },
+          {
+            "question": {
+              "zh": "保持力不变，怎样把力矩加倍？",
+              "en": "How can we double the moment at the same force?"
+            },
+            "answer": {
+              "zh": "力臂是支点到力的作用线的垂直距离。力仍为 100 N，力臂从 10 cm 增至 20 cm，力矩就从 10 N·m 增至 20 N·m。",
+              "en": "The lever arm is the perpendicular distance from the pivot to the line of action. Keep the force at 100 N. Doubling the arm from 10 to 20 cm doubles the moment to 20 N·m."
+            },
+            "exampleSetting": 20
+          },
+          {
+            "question": {
+              "zh": "沿杆指向支点推，力矩是多少？",
+              "en": "What if we push along the bar towards the pivot?"
+            },
+            "answer": {
+              "zh": "力矩为零。施力点离支点仍有 20 cm，但力的作用线穿过支点，垂直距离为零。",
+              "en": "The moment is zero. The force still acts 20 cm from the pivot. But its line of action passes through the pivot, so the lever arm is zero."
+            },
+            "exampleSetting": 20
+          }
+        ],
+        "follow": {
+          "course": "mechanics-of-materials",
+          "topic": "torsion",
+          "label": {
+            "zh": "看轴怎样扭转",
+            "en": "See the shaft twist"
+          }
+        }
+      },
+      {
+        "id": "couples",
+        "name": {
+          "zh": "力偶",
+          "en": "Couples"
+        },
+        "core": 4,
+        "terms": [
+          "couple",
+          "moment",
+          "lever-arm"
+        ],
+        "questions": [
+          {
+            "question": {
+              "en": "How can two equal and opposite forces turn the bar?",
+              "zh": "两力等大反向，为什么还能使杆转动？"
+            },
+            "answer": {
+              "en": "When their lines of action are apart, the net force is zero. They form a couple that tends to turn the bar clockwise.",
+              "zh": "两条作用线分开时，合力为零，但两力形成力偶，使杆有顺时针转动的趋势。"
+            }
+          },
+          {
+            "question": {
+              "en": "What if we double the distance between the lines of action?",
+              "zh": "把两条作用线的间距加倍呢？"
+            },
+            "answer": {
+              "en": "With the same forces, the moment doubles. Its magnitude is one force times the perpendicular distance between the lines.",
+              "zh": "力不变时，力偶矩加倍。它的大小等于一个力乘两条作用线的垂直间距。"
+            }
+          },
+          {
+            "question": {
+              "en": "What if the two lines of action coincide?",
+              "zh": "两条作用线重合时还会转吗？"
+            },
+            "answer": {
+              "en": "The forces no longer produce a turning effect. The distance is zero, so both the net force and net moment are zero.",
+              "zh": "这对力不再产生转动作用。间距为零，合力和合力矩都为零。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "supports",
+        "name": {
+          "zh": "支座反力",
+          "en": "Supports"
+        },
+        "core": 5,
+        "terms": [
+          "reaction",
+          "rigid-body"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "光滑滚轮支座能传递什么力？",
+              "en": "What force can a smooth roller support exert?"
+            },
+            "answer": {
+              "zh": "沿支承面法线的反力，水平支承面上就是竖直力。",
+              "en": "It gives a force normal to the surface. On a horizontal surface it is vertical."
+            }
+          },
+          {
+            "question": {
+              "zh": "换成平面铰支座呢？",
+              "en": "What changes with a pin support in a plane?"
+            },
+            "answer": {
+              "zh": "它限制两个方向的平移，允许转动，可画两个反力分量。",
+              "en": "It stops translation in two directions but permits rotation. Draw two reaction components."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么固定端还要画反力矩？",
+              "en": "Why draw a moment at a fixed support?"
+            },
+            "answer": {
+              "zh": "固定端也限制转动，所以能传递力矩。",
+              "en": "It also prevents rotation and can supply a moment."
+            }
+          }
+        ]
+      },
+      {
+        "id": "free-body",
+        "name": {
+          "zh": "受力图",
+          "en": "Free body"
+        },
+        "core": 6,
+        "terms": [
+          "reaction",
+          "equilibrium"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "要画梁的受力图，第一步是什么？",
+              "en": "How do we start a free-body diagram of a beam?"
+            },
+            "answer": {
+              "zh": "先选定梁并把它从周围物体中隔离出来。",
+              "en": "Choose the beam and isolate it from its surroundings."
+            }
+          },
+          {
+            "question": {
+              "zh": "拿掉支座后画什么？",
+              "en": "What replaces the supports?"
+            },
+            "answer": {
+              "zh": "画支座对梁的反力，再补上重力和其他外载荷。",
+              "en": "Draw the support reactions on the beam. Add its weight and other applied loads."
+            }
+          },
+          {
+            "question": {
+              "zh": "梁对支座的力也画在梁上吗？",
+              "en": "Does the beam’s force on the support belong here?"
+            },
+            "answer": {
+              "zh": "不画。它作用在支座上，应画在支座的受力图里。",
+              "en": "No. It acts on the support and belongs on the support diagram."
+            }
+          }
+        ]
+      },
+      {
+        "id": "balance",
+        "name": {
+          "zh": "静力平衡",
+          "en": "Equilibrium"
+        },
+        "core": 7,
+        "terms": [
+          "equilibrium",
+          "moment",
+          "reaction"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "轻梁中央向下受力，两端怎样支承？",
+              "en": "How do the ends support a central load on a light beam?"
+            },
+            "answer": {
+              "zh": "两端竖直反力相等，各承担一半载荷。",
+              "en": "The two vertical reactions are equal. Each carries half the load."
+            }
+          },
+          {
+            "question": {
+              "zh": "只列竖直力平衡够吗？",
+              "en": "Is vertical force balance enough?"
+            },
+            "answer": {
+              "zh": "不够。还要列力矩平衡，平面内也要检查水平力。",
+              "en": "No. Balance the moments and check horizontal forces too."
+            }
+          },
+          {
+            "question": {
+              "zh": "载荷向右支座移，哪个反力变大？",
+              "en": "What changes as the load moves right?"
+            },
+            "answer": {
+              "zh": "对左支座取矩，载荷力臂变长，右支座反力增大。",
+              "en": "Take moments about the left support. The load arm grows, so the right reaction rises."
+            }
+          }
+        ]
+      },
+      {
+        "id": "friction",
+        "name": {
+          "zh": "摩擦",
+          "en": "Friction"
+        },
+        "core": 8,
+        "terms": [
+          "static-friction",
+          "reaction"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "木块有向右滑动的趋势，摩擦力朝哪边？",
+              "en": "A block tends to slide right. Which way is friction?"
+            },
+            "answer": {
+              "zh": "接触面对木块的静摩擦力向左。",
+              "en": "Static friction on the block acts to the left."
+            }
+          },
+          {
+            "question": {
+              "zh": "水平推力很小时，摩擦力一定最大吗？",
+              "en": "Is friction at its limit under a small push?"
+            },
+            "answer": {
+              "zh": "不一定。静止时它只需平衡其余切向作用，直到达到极限。",
+              "en": "No. At rest it balances the other tangential forces up to its limit."
+            }
+          },
+          {
+            "question": {
+              "zh": "超过极限后还能用静摩擦平衡吗？",
+              "en": "Can static friction hold beyond that limit?"
+            },
+            "answer": {
+              "zh": "不能。若没有其他约束，木块会开始滑动，要改用滑动摩擦模型。",
+              "en": "No. Without another restraint the block slides. Use a sliding friction model."
+            }
+          }
+        ]
+      },
+      {
+        "id": "rotation",
+        "name": {
+          "zh": "平动与转动",
+          "en": "Rotation"
+        },
+        "core": 9,
+        "terms": [
+          "rigid-body",
+          "velocity",
+          "angular-speed"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "平动时杆的两端速度有什么关系？",
+              "en": "How do the ends of a translating bar move?"
+            },
+            "answer": {
+              "zh": "同一时刻两端的速度大小和方向都相同。",
+              "en": "At each instant both ends have the same velocity."
+            }
+          },
+          {
+            "question": {
+              "zh": "绕固定轴转动时，离轴越远会怎样？",
+              "en": "What changes farther from a fixed axis?"
+            },
+            "answer": {
+              "zh": "同一刚体的角速度相同，离轴越远，线速度大小越大。",
+              "en": "The angular speed is the same. A point farther from the axis moves faster."
+            }
+          },
+          {
+            "question": {
+              "zh": "转速恒定时，轮缘上的点还有加速度吗？",
+              "en": "Does a rim point accelerate at constant speed?"
+            },
+            "answer": {
+              "zh": "有。速度方向一直改变，加速度指向圆心。",
+              "en": "Yes. Its velocity changes direction. Its acceleration points to the center."
+            }
+          }
+        ]
+      },
+      {
+        "id": "kinematics",
+        "name": {
+          "zh": "速度与加速度",
+          "en": "Motion"
+        },
+        "core": 10,
+        "terms": [
+          "velocity",
+          "acceleration"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "位置随时间曲线的斜率表示什么？",
+              "en": "What does the slope of a position–time curve show?"
+            },
+            "answer": {
+              "zh": "一维运动中，它给出这一时刻的速度。",
+              "en": "In one dimension it gives the velocity at that instant."
+            }
+          },
+          {
+            "question": {
+              "zh": "曲线在最高点变平，速度是多少？",
+              "en": "What is the velocity at a smooth peak?"
+            },
+            "answer": {
+              "zh": "切线水平，所以瞬时速度为零。",
+              "en": "The tangent is horizontal, so the velocity is zero."
+            }
+          },
+          {
+            "question": {
+              "zh": "速度为零意味着加速度为零吗？",
+              "en": "Must acceleration be zero then?"
+            },
+            "answer": {
+              "zh": "不一定。竖直上抛的小球在最高点仍有向下的重力加速度。",
+              "en": "No. A ball thrown upwards still accelerates downwards at the top."
+            }
+          }
+        ]
+      },
+      {
+        "id": "newton",
+        "name": {
+          "zh": "牛顿定律",
+          "en": "Newton’s laws"
+        },
+        "core": 11,
+        "terms": [
+          "momentum",
+          "acceleration"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "水平合力向右，小车怎样加速？",
+              "en": "A cart has a net force to the right. How does it accelerate?"
+            },
+            "answer": {
+              "zh": "在惯性参考系中，加速度向右，大小为合力除以质量。",
+              "en": "In an inertial frame it accelerates right. Divide the net force by the mass."
+            }
+          },
+          {
+            "question": {
+              "zh": "同样的力作用更长时间，会改变什么？",
+              "en": "What changes if the same force acts for longer?"
+            },
+            "answer": {
+              "zh": "恒定合力乘作用时间等于动量变化，作用越久变化越大。",
+              "en": "A constant net force times time gives the change in momentum. More time gives a larger change."
+            }
+          },
+          {
+            "question": {
+              "zh": "小车原来向左运动，开始时会更快吗？",
+              "en": "What if the cart was moving left at first?"
+            },
+            "answer": {
+              "zh": "开始时它会减速，因为加速度与速度方向相反。",
+              "en": "It slows down at first. Acceleration is opposite to velocity."
+            }
+          }
+        ]
+      },
+      {
+        "id": "work-power",
+        "name": {
+          "zh": "功与功率",
+          "en": "Work & power"
+        },
+        "core": 12,
+        "terms": [
+          "work",
+          "power",
+          "torque"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "把重物匀速提升时，拉力做功吗？",
+              "en": "Does the lifting force do work at constant speed?"
+            },
+            "answer": {
+              "zh": "做正功。力和位移同向，重物的重力势能增加。",
+              "en": "Yes. Force and displacement point upwards. The load gains gravitational potential energy."
+            }
+          },
+          {
+            "question": {
+              "zh": "同一重物升高相同距离，用时减半呢？",
+              "en": "What if the same lift takes half the time?"
+            },
+            "answer": {
+              "zh": "忽略损失，做功相同，平均功率加倍。",
+              "en": "Ignoring losses, the work is the same and the average power doubles."
+            }
+          },
+          {
+            "question": {
+              "zh": "轴有转矩但没有转动，机械输出功率是多少？",
+              "en": "What power does a stationary shaft deliver under torque?"
+            },
+            "answer": {
+              "zh": "轴的角速度为零。转矩与角速度的乘积也为零。",
+              "en": "Its angular speed is zero. Torque times angular speed is zero too."
+            }
+          }
+        ]
+      }
+    ],
+    "terms": [
+      {
+        "id": "particle",
+        "name": {
+          "zh": "质点",
+          "en": "Particle"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "保留质量、忽略形状和尺寸的物体模型。",
+          "en": "A model with mass but no size or shape."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "它适合描述什么？",
+              "en": "What can it describe?"
+            },
+            "answer": {
+              "zh": "物体整体的位置和移动。",
+              "en": "The position and motion of the body as a whole."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么不能描述车轮自转？",
+              "en": "Why can it not show wheel spin?"
+            },
+            "answer": {
+              "zh": "一个点没有可观察的朝向。",
+              "en": "A point has no orientation to track."
+            }
+          }
+        ]
+      },
+      {
+        "id": "rigid-body",
+        "name": {
+          "zh": "刚体",
+          "en": "Rigid body"
+        },
+        "core": 9,
+        "definition": {
+          "zh": "任意两点间距离保持不变的理想物体。",
+          "en": "An ideal body with fixed distances between its points."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "刚体可以转动吗？",
+              "en": "Can it turn?"
+            },
+            "answer": {
+              "zh": "可以，朝向能改变，形状保持不变。",
+              "en": "Yes. Orientation can change while shape stays fixed."
+            }
+          },
+          {
+            "question": {
+              "zh": "什么时候要换模型？",
+              "en": "When should we change the model?"
+            },
+            "answer": {
+              "zh": "研究弯曲或拉伸变形时。",
+              "en": "When we need bending or stretching deformation."
+            }
+          }
+        ]
+      },
+      {
+        "id": "couple",
+        "name": {
+          "zh": "力偶",
+          "en": "Couple"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "一对大小相等、方向相反、作用线不重合的平行力。",
+          "en": "Two equal and opposite parallel forces on different lines."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "合力多大？",
+              "en": "What is the net force?"
+            },
+            "answer": {
+              "zh": "零，两个力的矢量和为零。",
+              "en": "Zero. The force vectors cancel."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么还有转动效应？",
+              "en": "Why is there a turning effect?"
+            },
+            "answer": {
+              "zh": "两条作用线之间存在垂直距离。",
+              "en": "The lines of action have a nonzero separation."
+            }
+          }
+        ]
+      },
+      {
+        "id": "reaction",
+        "name": {
+          "zh": "约束反力",
+          "en": "Support reaction"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "支承为阻止某种运动而对物体施加的力或力矩。",
+          "en": "A force or moment from a support that restricts motion."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "如何判断方向？",
+              "en": "How do we decide its direction?"
+            },
+            "answer": {
+              "zh": "先看理想支座限制哪些运动。",
+              "en": "Check which motions the ideal support prevents."
+            }
+          },
+          {
+            "question": {
+              "zh": "反力分量算出负值说明什么？",
+              "en": "What does a negative component mean?"
+            },
+            "answer": {
+              "zh": "实际方向与假设相反，还要确认支座能提供该方向的力。",
+              "en": "It points opposite to our assumption. Check that the support can act that way."
+            }
+          }
+        ]
+      },
+      {
+        "id": "equilibrium",
+        "name": {
+          "zh": "静力平衡",
+          "en": "Static equilibrium"
+        },
+        "core": 7,
+        "definition": {
+          "zh": "物体保持静止，合外力和合外力矩都为零。",
+          "en": "The body stays at rest with zero net force and zero net moment."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "合力为零就够吗？",
+              "en": "Is zero net force enough?"
+            },
+            "answer": {
+              "zh": "不够，力偶仍能产生转动效应。",
+              "en": "No. A couple can still turn the body."
+            }
+          },
+          {
+            "question": {
+              "zh": "取矩点怎样选？",
+              "en": "Where can we take moments?"
+            },
+            "answer": {
+              "zh": "可选任一点，选未知力作用线上的点能简化计算。",
+              "en": "Any point works. A point on an unknown force line simplifies the calculation."
+            }
+          }
+        ]
+      },
+      {
+        "id": "static-friction",
+        "name": {
+          "zh": "静摩擦",
+          "en": "Static friction"
+        },
+        "core": 8,
+        "definition": {
+          "zh": "接触面尚未相对滑动时阻碍滑动趋势的切向力。",
+          "en": "A tangential contact force that opposes impending slip."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "没有滑动趋势时呢？",
+              "en": "What if nothing tends to slide?"
+            },
+            "answer": {
+              "zh": "静摩擦力可以为零。",
+              "en": "Static friction can be zero."
+            }
+          },
+          {
+            "question": {
+              "zh": "接触压力变大，实际摩擦力一定增大吗？",
+              "en": "Does pressing harder always raise actual friction?"
+            },
+            "answer": {
+              "zh": "不一定。常用模型中极限增大，实际值还取决于切向受力。",
+              "en": "No. The limit rises in the usual model. The actual force depends on the tangential load."
+            }
+          }
+        ]
+      },
+      {
+        "id": "velocity",
+        "name": {
+          "zh": "速度",
+          "en": "Velocity"
+        },
+        "core": 10,
+        "definition": {
+          "zh": "位置随时间的变化率，有大小和方向。",
+          "en": "The rate of change of position, with a direction."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "速度和速率有什么区别？",
+              "en": "How does speed differ from velocity?"
+            },
+            "answer": {
+              "zh": "速率只表示速度的大小。",
+              "en": "Speed is the magnitude of velocity."
+            }
+          },
+          {
+            "question": {
+              "zh": "匀速绕圆运动时哪个量改变？",
+              "en": "What changes in uniform circular motion?"
+            },
+            "answer": {
+              "zh": "速率不变，速度的方向改变。",
+              "en": "Speed stays constant but velocity changes direction."
+            }
+          }
+        ]
+      },
+      {
+        "id": "acceleration",
+        "name": {
+          "zh": "加速度",
+          "en": "Acceleration"
+        },
+        "core": 11,
+        "definition": {
+          "zh": "速度随时间的变化率。",
+          "en": "The rate of change of velocity."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "加速度一定使物体更快吗？",
+              "en": "Does it always increase speed?"
+            },
+            "answer": {
+              "zh": "不一定，方向与速度相反时会减速。",
+              "en": "No. Opposite acceleration slows the body down."
+            }
+          },
+          {
+            "question": {
+              "zh": "若它始终垂直于速度呢？",
+              "en": "What if it stays perpendicular to velocity?"
+            },
+            "answer": {
+              "zh": "速度方向改变，速率不变。",
+              "en": "Direction changes while speed stays constant."
+            }
+          }
+        ]
+      },
+      {
+        "id": "momentum",
+        "name": {
+          "zh": "动量",
+          "en": "Momentum"
+        },
+        "core": 11,
+        "definition": {
+          "zh": "质量与速度的乘积。",
+          "en": "Mass times velocity."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "什么能改变动量？",
+              "en": "What changes momentum?"
+            },
+            "answer": {
+              "zh": "合外力在一段时间内的作用。",
+              "en": "A net external force acting over time."
+            }
+          },
+          {
+            "question": {
+              "zh": "系统合外力始终为零呢？",
+              "en": "What if the net external force stays zero?"
+            },
+            "answer": {
+              "zh": "系统总动量不变，内部各物体的动量仍可改变。",
+              "en": "Total momentum stays constant. Individual momenta can change."
+            }
+          }
+        ]
+      },
+      {
+        "id": "work",
+        "name": {
+          "zh": "功",
+          "en": "Work"
+        },
+        "core": 12,
+        "definition": {
+          "zh": "力通过位移传递的能量。",
+          "en": "Energy transferred by a force through displacement."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "恒力沿直线做功怎样算？",
+              "en": "How do we find work along a straight path?"
+            },
+            "answer": {
+              "zh": "用沿位移方向的力分量乘位移大小。",
+              "en": "Multiply the force component along the path by the distance."
+            }
+          },
+          {
+            "question": {
+              "zh": "力垂直于位移呢？",
+              "en": "What if force is perpendicular to displacement?"
+            },
+            "answer": {
+              "zh": "这个方向的分量为零，该力不做功。",
+              "en": "That component is zero, so the force does no work."
+            }
+          }
+        ]
+      },
+      {
+        "id": "power",
+        "name": {
+          "zh": "功率",
+          "en": "Power"
+        },
+        "core": 12,
+        "definition": {
+          "zh": "做功或传递能量的快慢。",
+          "en": "The rate of doing work or transferring energy."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "平均功率怎样求？",
+              "en": "How do we find average power?"
+            },
+            "answer": {
+              "zh": "把所做的功除以用时。",
+              "en": "Divide the work by the time taken."
+            }
+          },
+          {
+            "question": {
+              "zh": "转矩相同，转速加倍呢？",
+              "en": "At the same torque, what if speed doubles?"
+            },
+            "answer": {
+              "zh": "轴的机械功率加倍。",
+              "en": "Shaft power doubles."
+            }
+          }
+        ]
+      },
+      {
+        "id": "angular-speed",
+        "name": {
+          "zh": "角速率",
+          "en": "Angular speed"
+        },
+        "definition": {
+          "zh": "角速率表示转动的快慢，即单位时间内转过的角度大小。",
+          "en": "Angular speed tells us how fast a body turns. It measures the angle swept per unit time."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "同一个刚性轮上，轮缘和靠近轮心的点谁转得快？",
+              "en": "Which turns faster, the rim or a point near the centre?"
+            },
+            "answer": {
+              "zh": "两点在同一时间转过相同的角度，所以角速率相同。",
+              "en": "They turn through the same angle in the same time. Their angular speeds are equal."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么轮缘的线速度更大？",
+              "en": "Why is the rim moving faster along its path?"
+            },
+            "answer": {
+              "zh": "相同转角下，半径越大，走过的弧长越长。离轴距离加倍，线速度大小也加倍。",
+              "en": "At the same angle, a larger radius gives a longer arc. Twice the radius gives twice the linear speed."
+            }
+          }
+        ],
+        "core": 9
+      }
+    ]
+  },
+  "mechanical-design": {
+    "topics": [
+      {
+        "id": "design-checks",
+        "name": {
+          "zh": "设计要求",
+          "en": "Design checks"
+        },
+        "core": 1,
+        "terms": [
+          "safety-factor",
+          "yield-strength"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "这根梁为什么要同时检查载荷和挠度？",
+              "en": "Why check both load and deflection?"
+            },
+            "answer": {
+              "zh": "梁既要承受载荷，也要把弯曲位移控制在允许范围内。",
+              "en": "The beam must carry the load and limit its bending displacement."
+            }
+          },
+          {
+            "question": {
+              "zh": "选安全系数前要明确什么？",
+              "en": "What comes before choosing a safety factor?"
+            },
+            "answer": {
+              "zh": "先明确载荷和失效方式，例如材料开始屈服。",
+              "en": "Identify the load and failure mode, such as yielding."
+            }
+          },
+          {
+            "question": {
+              "zh": "通过屈服检查就能保证定位准确吗？",
+              "en": "Does passing a yield check ensure accurate positioning?"
+            },
+            "answer": {
+              "zh": "不能，弹性变形过大也会让零件偏离位置。",
+              "en": "No. Too much elastic deflection can move the part out of position."
+            }
+          }
+        ]
+      },
+      {
+        "id": "fatigue",
+        "name": {
+          "zh": "疲劳失效",
+          "en": "Fatigue"
+        },
+        "core": 2,
+        "terms": [
+          "fatigue-crack",
+          "stress-concentration"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "轴表面的细线可能表示什么？",
+              "en": "What could the thin line on the shaft indicate?"
+            },
+            "answer": {
+              "zh": "它示意在反复受载处出现的小裂纹。",
+              "en": "It shows a small crack where loads repeat."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么一次没有断，后来却断了？",
+              "en": "Why can a shaft survive once and fail later?"
+            },
+            "answer": {
+              "zh": "每次加载都可能让裂纹继续扩展，剩余承载截面越来越小。",
+              "en": "Repeated loads can grow the crack. Less material remains to carry the load."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么检查轴肩过渡处？",
+              "en": "Why inspect the shoulder transition?"
+            },
+            "answer": {
+              "zh": "直径突变使局部应力升高，圆角能缓和这种集中。",
+              "en": "A sudden diameter change raises local stress. A fillet can reduce the peak."
+            }
+          }
+        ]
+      },
+      {
+        "id": "lubrication",
+        "name": {
+          "zh": "摩擦与润滑",
+          "en": "Lubrication"
+        },
+        "core": 3,
+        "terms": [
+          "oil-film",
+          "wear"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "两个滑动表面之间的蓝层是什么？",
+              "en": "What is the blue layer between the surfaces?"
+            },
+            "answer": {
+              "zh": "它代表润滑油膜，可以减少表面凸起直接接触。",
+              "en": "It represents an oil film. It can reduce contact between surface peaks."
+            }
+          },
+          {
+            "question": {
+              "zh": "油膜太薄时会怎样？",
+              "en": "What if the film gets too thin?"
+            },
+            "answer": {
+              "zh": "局部可能直接接触，摩擦发热和磨损可能加剧。",
+              "en": "Local contact can increase frictional heating and wear."
+            }
+          },
+          {
+            "question": {
+              "zh": "换油能解决轴系不对中吗？",
+              "en": "Can new oil correct shaft misalignment?"
+            },
+            "answer": {
+              "zh": "不能。还要检查轴线位置、支承和载荷分布。",
+              "en": "No. Check shaft alignment, supports and load distribution."
+            }
+          }
+        ]
+      },
+      {
+        "id": "joints",
+        "name": {
+          "zh": "螺栓与键",
+          "en": "Bolts & keys"
+        },
+        "core": 4,
+        "terms": [
+          "preload",
+          "key",
+          "torque"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "轮毂和轴之间的小块起什么作用？",
+              "en": "What does the block between hub and shaft do?"
+            },
+            "answer": {
+              "zh": "它是键，靠侧面接触帮助轴与轮毂传递转矩。",
+              "en": "It is a key. Its sides transmit torque between the shaft and hub."
+            }
+          },
+          {
+            "question": {
+              "zh": "螺栓连接主要怎样夹紧零件？",
+              "en": "How does a bolt clamp parts?"
+            },
+            "answer": {
+              "zh": "拧紧使螺栓伸长并产生预紧力，接合面受到压紧。",
+              "en": "Tightening stretches the bolt. The preload presses the faces together."
+            }
+          },
+          {
+            "question": {
+              "zh": "装了普通平键，还要考虑轴向定位吗？",
+              "en": "Does a plain parallel key locate the hub axially?"
+            },
+            "answer": {
+              "zh": "通常还要另设轴肩或其他轴向定位结构。",
+              "en": "Usually a shoulder or another feature must locate it along the shaft."
+            }
+          }
+        ]
+      },
+      {
+        "id": "shaft-layout",
+        "name": {
+          "zh": "轴的结构",
+          "en": "Shaft layout"
+        },
+        "core": 5,
+        "terms": [
+          "shoulder",
+          "diameter",
+          "stress-concentration",
+          "fillet"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "阶梯轴的台阶有什么用？",
+              "en": "What is the step on this shaft for?"
+            },
+            "answer": {
+              "zh": "轴肩可以限制轮毂或轴承内圈沿轴移动。",
+              "en": "A shoulder can locate a hub or a bearing inner ring axially."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么过渡处避免尖角？",
+              "en": "Why avoid a sharp corner at the step?"
+            },
+            "answer": {
+              "zh": "台阶根部会发生应力集中，局部应力比邻近区域高。用圆角平滑连接两段轴，可以降低应力峰值。",
+              "en": "Stress is higher near the sharp corner. We call this stress concentration. A fillet is a rounded transition at the shoulder. It lowers the peak stress."
+            }
+          },
+          {
+            "question": {
+              "zh": "圆角可以一直加大吗？",
+              "en": "Can we keep increasing the fillet radius?"
+            },
+            "answer": {
+              "zh": "不能。套圈孔口的斜面叫倒角，它要避开圆角。否则套圈会顶在圆角上，端面无法贴紧轴肩。",
+              "en": "No. The ring has a bevel called a chamfer. It must clear the fillet. Otherwise the ring cannot sit flat against the shoulder."
+            }
+          }
+        ]
+      },
+      {
+        "id": "bearing-types",
+        "name": {
+          "zh": "轴承类型",
+          "en": "Bearings"
+        },
+        "core": 6,
+        "terms": [
+          "rolling-bearing",
+          "oil-film",
+          "plain-bearing"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "图中一圈小球承担什么任务？",
+              "en": "What do the balls between the rings do?"
+            },
+            "answer": {
+              "zh": "它们在内外圈之间滚动并传递载荷。",
+              "en": "They roll between the rings and carry load."
+            }
+          },
+          {
+            "question": {
+              "zh": "滑动轴承怎样支承轴？",
+              "en": "How does a plain bearing support a shaft?"
+            },
+            "answer": {
+              "zh": "轴颈与轴瓦相对滑动，合适条件下由润滑膜承载。",
+              "en": "The shaft slides relative to the bearing surface. A lubricant film can carry the load."
+            }
+          },
+          {
+            "question": {
+              "zh": "只看轴径能选定轴承吗？",
+              "en": "Is shaft diameter enough to select a bearing?"
+            },
+            "answer": {
+              "zh": "还要看载荷方向和大小、转速、寿命及润滑。",
+              "en": "Also check load direction and size, speed, life and lubrication."
+            }
+          }
+        ]
+      },
+      {
+        "id": "bearing-loads",
+        "name": {
+          "zh": "载荷方向",
+          "en": "Load direction"
+        },
+        "core": 7,
+        "terms": [
+          "radial-load",
+          "axial-load"
+        ],
+        "questions": [
+          {
+            "question": {
+              "en": "How can we split the inclined load on the bearing?",
+              "zh": "轴承上的斜向载荷可以分成哪两部分？"
+            },
+            "answer": {
+              "en": "The axial component acts along the shaft. The radial component acts at right angles to the shaft.",
+              "zh": "沿轴线的是轴向分量，垂直于轴线的是径向分量。"
+            }
+          },
+          {
+            "question": {
+              "en": "What changes as the same load turns away from the shaft axis towards a right angle?",
+              "zh": "载荷大小不变，方向逐渐转向轴线的垂线呢？"
+            },
+            "answer": {
+              "en": "The radial component grows and the axial one falls. At a right angle, the whole load is radial.",
+              "zh": "径向分量增大，轴向分量减小。转到直角时，全部载荷都是径向的。"
+            }
+          },
+          {
+            "question": {
+              "en": "Why do we need both components to select a bearing?",
+              "zh": "已知合力大小，为什么还要分解后再选轴承？"
+            },
+            "answer": {
+              "en": "Bearings differ in how much radial and axial load they can carry. Check their capacity for the actual combination of loads.",
+              "zh": "不同轴承承受径向和轴向载荷的能力不同。要按实际方向和组合载荷核对承载能力。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "spur-gears",
+        "name": {
+          "zh": "齿轮传动",
+          "en": "Gears"
+        },
+        "core": 8,
+        "terms": [
+          "pitch-circle",
+          "speed-ratio",
+          "torque"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "为什么两只齿轮的箭头相反？",
+              "en": "Why do the arrows point opposite ways?"
+            },
+            "answer": {
+              "zh": "两个外齿轮直接啮合。左轮顺时针转，右轮逆时针转。橙点处两个节圆的速度方向相同。",
+              "en": "These external gears mesh directly. The left turns clockwise and the right turns counterclockwise. At the orange dot both pitch circles move in the same direction."
+            }
+          },
+          {
+            "question": {
+              "zh": "右轮从 20 齿换成 40 齿呢？",
+              "en": "What if the right gear changes from 20 to 40 teeth?"
+            },
+            "answer": {
+              "zh": "左轮每转一圈带过 20 齿。右轮有 40 齿时只转半圈，转速从每分钟 600 转降到 300 转。",
+              "en": "The left gear moves 20 teeth per turn. A 40-tooth gear makes half a turn. Its speed falls from 600 to 300 rpm."
+            }
+          },
+          {
+            "question": {
+              "zh": "忽略损失时，降低转速能得到什么？",
+              "en": "What do we gain by reducing speed without losses?"
+            },
+            "answer": {
+              "zh": "稳态下传递功率不变，转速减半时输出转矩加倍。",
+              "en": "At steady power, half the speed gives twice the torque."
+            }
+          }
+        ]
+      },
+      {
+        "id": "worm-drive",
+        "name": {
+          "zh": "蜗杆传动",
+          "en": "Worm drive"
+        },
+        "core": 9,
+        "terms": [
+          "worm-start",
+          "speed-ratio"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "螺旋形零件怎样带动蜗轮？",
+              "en": "How does the screw-like part drive the wheel?"
+            },
+            "answer": {
+              "zh": "蜗杆旋转，它的螺旋齿推动蜗轮转动。",
+              "en": "The worm turns. Its helical thread pushes the wheel teeth."
+            }
+          },
+          {
+            "question": {
+              "zh": "单头蜗杆转一圈，蜗轮前进多少？",
+              "en": "How far does a single-start worm turn the wheel in one turn?"
+            },
+            "answer": {
+              "zh": "蜗轮前进一个齿距。四十齿蜗轮转过四十分之一圈。",
+              "en": "The wheel advances one tooth pitch. A 40-tooth wheel turns one fortieth of a turn."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么要关注发热？",
+              "en": "Why check temperature?"
+            },
+            "answer": {
+              "zh": "啮合时有明显滑动，摩擦会把部分功率转化为热。",
+              "en": "The teeth slide against each other. Friction turns some power into heat."
+            }
+          }
+        ]
+      },
+      {
+        "id": "belt-chain",
+        "name": {
+          "zh": "带与链",
+          "en": "Belt & chain"
+        },
+        "core": 10,
+        "terms": [
+          "slip",
+          "speed-ratio"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "开口平带怎样传递运动？",
+              "en": "How does an open flat belt transmit motion?"
+            },
+            "answer": {
+              "zh": "带与轮之间靠摩擦传力。带没有交叉，两轮同向转。无打滑时，带速等于两轮的圆周速度。",
+              "en": "Friction moves the belt. It does not cross, so both pulleys turn the same way. Without slip, both rims move at belt speed."
+            }
+          },
+          {
+            "question": {
+              "zh": "把主动轮打滑率调到 10% 呢？",
+              "en": "What if the belt slips by 10% at the driver?"
+            },
+            "answer": {
+              "zh": "本例只有主动轮打滑，带速比主动轮圆周速度低 10%。从动轮跟着带走，转速从每分钟 400 转降到 360 转。",
+              "en": "Only the driver slips here. The belt moves 10% slower than its rim. The driven pulley follows the belt, so its speed falls from 400 to 360 rpm."
+            }
+          },
+          {
+            "question": {
+              "zh": "链传动为什么不同？",
+              "en": "How is a chain different?"
+            },
+            "answer": {
+              "zh": "链条与链轮齿啮合，靠几何接合传力，仍需要适当张紧和润滑。",
+              "en": "The chain engages sprocket teeth. It still needs suitable tension and lubrication."
+            }
+          }
+        ]
+      },
+      {
+        "id": "couplings",
+        "name": {
+          "zh": "联轴器与离合器",
+          "en": "Couplings"
+        },
+        "core": 11,
+        "terms": [
+          "clutch",
+          "torque"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "怎样让两根轴一起传递转矩？",
+              "en": "How can two shafts transmit torque together?"
+            },
+            "answer": {
+              "zh": "联轴器连接两根轴，通常在运行中保持连接。",
+              "en": "A coupling joins the shafts and usually stays connected in operation."
+            }
+          },
+          {
+            "question": {
+              "zh": "需要频繁接合和分离时呢？",
+              "en": "What if we need to connect and disconnect often?"
+            },
+            "answer": {
+              "zh": "可用离合器控制动力通断。",
+              "en": "A clutch can connect or interrupt the drive."
+            }
+          },
+          {
+            "question": {
+              "zh": "摩擦离合器接合时为什么发热？",
+              "en": "Why can a friction clutch heat up during engagement?"
+            },
+            "answer": {
+              "zh": "两侧转速还不同时有相对滑动，摩擦消耗机械能。",
+              "en": "The faces slip while their speeds differ. Friction converts mechanical energy into heat."
+            }
+          }
+        ]
+      },
+      {
+        "id": "springs",
+        "name": {
+          "zh": "弹簧",
+          "en": "Springs"
+        },
+        "core": 12,
+        "terms": [
+          "spring-rate",
+          "strain-energy"
+        ],
+        "questions": [
+          {
+            "question": {
+              "zh": "两端受压的弹簧怎样响应？",
+              "en": "How does a compressed spring respond?"
+            },
+            "answer": {
+              "zh": "它缩短，储存弹性能，并对两端施加恢复力。",
+              "en": "It shortens, stores elastic energy and pushes back on the ends."
+            }
+          },
+          {
+            "question": {
+              "zh": "在线性范围内压缩量加倍呢？",
+              "en": "What if compression doubles in the linear range?"
+            },
+            "answer": {
+              "zh": "从自由长度开始压缩，恢复力大小也加倍。",
+              "en": "Starting from the free length, the restoring force doubles."
+            }
+          },
+          {
+            "question": {
+              "zh": "储存的能量也只加倍吗？",
+              "en": "Does the stored energy just double?"
+            },
+            "answer": {
+              "zh": "不是。线性弹簧的储能与压缩量的平方成正比，因此变成四倍。",
+              "en": "No. The energy of a linear spring varies with compression squared, so it becomes four times as large."
+            }
+          }
+        ]
+      }
+    ],
+    "terms": [
+      {
+        "id": "safety-factor",
+        "name": {
+          "zh": "安全系数",
+          "en": "Safety factor"
+        },
+        "core": 1,
+        "definition": {
+          "zh": "在指定失效条件下，极限能力与实际需求之比。",
+          "en": "The ratio of capacity to demand for a specified failure mode."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "按屈服校核时比较什么？",
+              "en": "What do we compare for yielding?"
+            },
+            "answer": {
+              "zh": "在简单单轴拉伸中比较屈服强度和工作应力。",
+              "en": "For simple tension, compare yield strength with working stress."
+            }
+          },
+          {
+            "question": {
+              "zh": "它能代替疲劳检查吗？",
+              "en": "Does this replace a fatigue check?"
+            },
+            "answer": {
+              "zh": "不能，循环载荷需要单独检查。",
+              "en": "No. Repeated loads need a separate check."
+            }
+          }
+        ]
+      },
+      {
+        "id": "fatigue-crack",
+        "name": {
+          "zh": "疲劳裂纹",
+          "en": "Fatigue crack"
+        },
+        "core": 2,
+        "definition": {
+          "zh": "在反复载荷下形成或逐步扩展的裂纹。",
+          "en": "A crack that forms or grows under repeated loading."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "哪里值得先检查？",
+              "en": "Where should we look first?"
+            },
+            "answer": {
+              "zh": "表面缺口、键槽或轴肩附近。",
+              "en": "Near surface notches, keyways or shoulders."
+            }
+          },
+          {
+            "question": {
+              "zh": "裂纹扩大后有什么变化？",
+              "en": "What changes as it grows?"
+            },
+            "answer": {
+              "zh": "剩余材料承担载荷，最终可能突然断裂。",
+              "en": "Less material carries the load. Sudden fracture can follow."
+            }
+          }
+        ]
+      },
+      {
+        "id": "oil-film",
+        "name": {
+          "zh": "油膜",
+          "en": "Oil film"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "两个表面之间的一层润滑油。",
+          "en": "A layer of lubricating oil between surfaces."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "油膜如何减小磨损？",
+              "en": "How can it reduce wear?"
+            },
+            "answer": {
+              "zh": "把表面隔开，减少直接接触。",
+              "en": "It separates the surfaces and reduces direct contact."
+            }
+          },
+          {
+            "question": {
+              "zh": "低速起动时能保证完全隔开吗？",
+              "en": "Is separation guaranteed at start-up?"
+            },
+            "answer": {
+              "zh": "不能，靠相对运动形成的承载油膜可能还未建立。",
+              "en": "No. A film built by motion may not yet support the load."
+            }
+          }
+        ]
+      },
+      {
+        "id": "wear",
+        "name": {
+          "zh": "磨损",
+          "en": "Wear"
+        },
+        "core": 3,
+        "definition": {
+          "zh": "接触表面在相对运动中逐渐损失或转移材料。",
+          "en": "Gradual loss or transfer of surface material during relative motion."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "磨损会改变什么？",
+              "en": "What can wear change?"
+            },
+            "answer": {
+              "zh": "它能改变零件尺寸和配合间隙。",
+              "en": "It can change dimensions and clearances."
+            }
+          },
+          {
+            "question": {
+              "zh": "间隙过大会怎样？",
+              "en": "What can excessive clearance cause?"
+            },
+            "answer": {
+              "zh": "可能增加振动，降低定位精度。",
+              "en": "It can increase vibration and reduce positioning accuracy."
+            }
+          }
+        ]
+      },
+      {
+        "id": "preload",
+        "name": {
+          "zh": "预紧力",
+          "en": "Bolt preload"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "螺栓拧紧后、外部工作载荷施加前建立的拉力。",
+          "en": "Tension in a tightened bolt before the working load is applied."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "零件之间同时发生什么？",
+              "en": "What happens to the parts?"
+            },
+            "answer": {
+              "zh": "螺栓拉伸，被连接件受压。",
+              "en": "The bolt stretches and the parts are compressed."
+            }
+          },
+          {
+            "question": {
+              "zh": "预紧不足有什么影响？",
+              "en": "What if preload is too low?"
+            },
+            "answer": {
+              "zh": "工作载荷可能使接合面分离。",
+              "en": "The joint faces may separate under load."
+            }
+          }
+        ]
+      },
+      {
+        "id": "key",
+        "name": {
+          "zh": "键",
+          "en": "Key"
+        },
+        "core": 4,
+        "definition": {
+          "zh": "装在轴和轮毂的键槽中，用于传递转矩的零件。",
+          "en": "A part fitted into slots in the shaft and hub to transmit torque."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "平键主要在哪里传力？",
+              "en": "Which surfaces carry load on a parallel key?"
+            },
+            "answer": {
+              "zh": "键的两个侧面分别与轴和轮毂接触传力。",
+              "en": "Its sides carry force between shaft and hub."
+            }
+          },
+          {
+            "question": {
+              "zh": "为什么检查键槽附近的轴？",
+              "en": "Why check the shaft near the slot?"
+            },
+            "answer": {
+              "zh": "开槽削弱了截面，还可能造成应力集中。",
+              "en": "The slot reduces the section and can concentrate stress."
+            }
+          }
+        ]
+      },
+      {
+        "id": "rolling-bearing",
+        "name": {
+          "zh": "滚动轴承",
+          "en": "Rolling bearing"
+        },
+        "core": 6,
+        "definition": {
+          "zh": "通过球或滚子在滚道间传力的支承零件。",
+          "en": "A support that carries load through balls or rollers on raceways."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "保持架起什么作用？",
+              "en": "What does a cage do?"
+            },
+            "answer": {
+              "zh": "使滚动体相互分开并引导其运动。",
+              "en": "It separates and guides the rolling elements."
+            }
+          },
+          {
+            "question": {
+              "zh": "滚动还需要润滑吗？",
+              "en": "Does rolling still need lubrication?"
+            },
+            "answer": {
+              "zh": "需要。接触处仍有摩擦和局部滑动。",
+              "en": "Yes. Friction and local sliding still occur."
+            }
+          }
+        ]
+      },
+      {
+        "id": "radial-load",
+        "name": {
+          "zh": "径向载荷",
+          "en": "Radial load"
+        },
+        "core": 7,
+        "definition": {
+          "zh": "垂直于轴线的载荷分量。",
+          "en": "The load component perpendicular to the shaft axis."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "水平轴上带轮的自重属于哪种？",
+              "en": "What about pulley weight on a horizontal shaft?"
+            },
+            "answer": {
+              "zh": "它竖直向下，属于径向载荷。",
+              "en": "It acts downwards and is radial."
+            }
+          },
+          {
+            "question": {
+              "zh": "换成立轴呢？",
+              "en": "What if the shaft is vertical?"
+            },
+            "answer": {
+              "zh": "自重方向沿轴线，变成轴向载荷。",
+              "en": "Weight acts along the axis and becomes axial."
+            }
+          }
+        ]
+      },
+      {
+        "id": "axial-load",
+        "name": {
+          "zh": "轴向载荷",
+          "en": "Axial load"
+        },
+        "core": 7,
+        "definition": {
+          "zh": "沿轴线方向的载荷分量。",
+          "en": "The load component parallel to the shaft axis."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "支承要限制哪个方向的移动？",
+              "en": "Which motion must the support resist?"
+            },
+            "answer": {
+              "zh": "沿轴线的移动。",
+              "en": "Motion along the shaft."
+            }
+          },
+          {
+            "question": {
+              "zh": "载荷方向可能反转时呢？",
+              "en": "What if the load reverses?"
+            },
+            "answer": {
+              "zh": "检查轴承布置能否承受两个方向的推力。",
+              "en": "Check that the arrangement can carry thrust in both directions."
+            }
+          }
+        ]
+      },
+      {
+        "id": "speed-ratio",
+        "name": {
+          "zh": "传动比",
+          "en": "Speed ratio"
+        },
+        "core": 8,
+        "definition": {
+          "zh": "这里取输入转速大小与输出转速大小的比值。",
+          "en": "Here we divide input speed by output speed, using magnitudes."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "一对外啮合齿轮怎样用齿数求比值？",
+              "en": "How do external gear tooth counts give the ratio?"
+            },
+            "answer": {
+              "zh": "从动轮齿数除以主动轮齿数。",
+              "en": "Divide driven teeth by driver teeth."
+            }
+          },
+          {
+            "question": {
+              "zh": "外啮合时，比值为二表示什么？",
+              "en": "What does a ratio of two mean for this pair of external gears?"
+            },
+            "answer": {
+              "zh": "主动轮转两圈，从动轮反向转一圈。",
+              "en": "The driver turns twice. The other gear turns once in the opposite direction."
+            }
+          }
+        ]
+      },
+      {
+        "id": "worm-start",
+        "name": {
+          "zh": "蜗杆头数",
+          "en": "Worm starts"
+        },
+        "core": 9,
+        "definition": {
+          "zh": "蜗杆上独立螺旋线的条数。",
+          "en": "The number of separate threads on the worm."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "双头蜗杆转一圈呢？",
+              "en": "What does one turn of a two-start worm do?"
+            },
+            "answer": {
+              "zh": "蜗轮前进两个齿距。",
+              "en": "It advances the wheel by two tooth pitches."
+            }
+          },
+          {
+            "question": {
+              "zh": "蜗轮齿数不变，头数加倍呢？",
+              "en": "What if starts double for the same wheel tooth count?"
+            },
+            "answer": {
+              "zh": "减速比减半，相同输入转速下输出转速加倍。",
+              "en": "The reduction ratio halves. Output speed doubles at the same input speed."
+            }
+          }
+        ]
+      },
+      {
+        "id": "slip",
+        "name": {
+          "zh": "打滑",
+          "en": "Belt slip"
+        },
+        "core": 10,
+        "definition": {
+          "zh": "带与轮的接触面发生相对滑动。图中打滑率表示带速比主动轮圆周速度低的百分比。",
+          "en": "The belt slides against the pulley. Here slip is the percentage by which belt speed falls below the driver’s rim speed."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "什么时候容易发生？",
+              "en": "When is it likely?"
+            },
+            "answer": {
+              "zh": "所需切向力大于可提供的摩擦力时。",
+              "en": "When required tangential force exceeds available friction."
+            }
+          },
+          {
+            "question": {
+              "zh": "只测电机转速够吗？",
+              "en": "Is motor speed alone enough?"
+            },
+            "answer": {
+              "zh": "不够，打滑时要测实际带速才能确认输送速度。",
+              "en": "No. Measure belt speed to check transport speed during slip."
+            }
+          }
+        ]
+      },
+      {
+        "id": "clutch",
+        "name": {
+          "zh": "离合器",
+          "en": "Clutch"
+        },
+        "core": 11,
+        "definition": {
+          "zh": "能够按需要接通或断开动力传递的装置。",
+          "en": "A device that connects or disconnects a drive on demand."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "摩擦式怎样传力？",
+              "en": "How does a friction clutch transmit force?"
+            },
+            "answer": {
+              "zh": "压紧接触面，靠摩擦传递转矩。",
+              "en": "It presses faces together and uses friction to transmit torque."
+            }
+          },
+          {
+            "question": {
+              "zh": "分离后从动轴立刻停止吗？",
+              "en": "Does the driven shaft stop immediately on release?"
+            },
+            "answer": {
+              "zh": "不一定。由于惯性，它仍可能继续转动。",
+              "en": "Not necessarily. Inertia can keep it turning."
+            }
+          }
+        ]
+      },
+      {
+        "id": "spring-rate",
+        "name": {
+          "zh": "弹簧刚度",
+          "en": "Spring rate"
+        },
+        "core": 12,
+        "definition": {
+          "zh": "弹簧力变化量与对应变形变化量之比，在线性范围内为常量。",
+          "en": "Force change divided by deflection change. It is constant in the linear range."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "刚度大有什么表现？",
+              "en": "What does a higher rate mean?"
+            },
+            "answer": {
+              "zh": "施加同样的力，弹簧变形较小。",
+              "en": "The same force causes less deflection."
+            }
+          },
+          {
+            "question": {
+              "zh": "刚度大是否保证不会永久变形？",
+              "en": "Does a high rate prevent permanent deformation?"
+            },
+            "answer": {
+              "zh": "不能，还要检查应力是否超过材料的弹性范围。",
+              "en": "No. Check that stress stays in the elastic range."
+            }
+          }
+        ]
+      },
+      {
+        "id": "fillet",
+        "name": {
+          "zh": "轴肩圆角",
+          "en": "Shoulder fillet"
+        },
+        "core": 5,
+        "definition": {
+          "zh": "轴肩根部连接两段表面的圆弧过渡。",
+          "en": "A curved transition at the base of a shaft shoulder."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "圆角为什么能降低局部应力？",
+              "en": "Why does a fillet reduce local stress?"
+            },
+            "answer": {
+              "zh": "它使截面变化更平缓，载荷可以分布在更宽的区域。",
+              "en": "The section changes more gradually. The load can spread over a wider area."
+            }
+          },
+          {
+            "question": {
+              "zh": "怎样确认装配时不干涉？",
+              "en": "How can we check the fit at the corner?"
+            },
+            "answer": {
+              "zh": "核对套圈倒角和轴肩圆角的轮廓，确保端面贴紧时两者仍有间隙。",
+              "en": "Compare the ring chamfer and shaft fillet. The corner needs clearance when the flat faces touch."
+            }
+          }
+        ]
+      },
+      {
+        "id": "pitch-circle",
+        "core": 8,
+        "name": {
+          "zh": "节圆",
+          "en": "Pitch circle"
+        },
+        "definition": {
+          "zh": "用一对相切的假想圆表示齿轮传动。它们彼此作纯滚动，各自的圆就是节圆。",
+          "en": "Imagine two circles rolling together without slipping. Each is a pitch circle for its gear."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "两圆在橙点处怎样运动？",
+              "en": "What happens at the orange contact point?"
+            },
+            "answer": {
+              "zh": "两个节圆在此处的切向速度大小相等、方向相同。",
+              "en": "Both circles have the same tangential speed and direction there."
+            }
+          },
+          {
+            "question": {
+              "zh": "实际轮齿在别处也没有滑动吗？",
+              "en": "Do the real teeth roll without sliding everywhere?"
+            },
+            "answer": {
+              "zh": "渐开线齿轮在节点处纯滚动，其他接触位置通常还有相对滑动。",
+              "en": "For involute gears, rolling is pure at the pitch point. At other contact points the teeth also slide."
+            }
+          }
+        ]
+      },
+      {
+        "id": "plain-bearing",
+        "name": {
+          "zh": "滑动轴承",
+          "en": "Plain bearing"
+        },
+        "definition": {
+          "zh": "滑动轴承靠相对滑动的表面支承载荷。润滑膜可以把两个表面隔开。",
+          "en": "A plain bearing carries a load between surfaces that slide past each other. A lubricant film can separate them."
+        },
+        "questions": [
+          {
+            "question": {
+              "zh": "轴转动时，哪里有相对滑动？",
+              "en": "Where does sliding occur as the shaft turns?"
+            },
+            "answer": {
+              "zh": "轴上受支承的圆柱段叫轴颈。它相对固定的轴瓦内表面运动。",
+              "en": "The supported part of the shaft is the journal. It moves past the inner surface of the fixed bearing."
+            }
+          },
+          {
+            "question": {
+              "zh": "油膜太薄时会怎样？",
+              "en": "What if the oil film is too thin?"
+            },
+            "answer": {
+              "zh": "两个表面的微小凸起可能接触，摩擦和磨损就会增加。",
+              "en": "Small peaks on the surfaces can touch. This can increase friction and wear."
+            }
+          }
+        ],
+        "core": 6
+      }
+    ]
+  }
+}

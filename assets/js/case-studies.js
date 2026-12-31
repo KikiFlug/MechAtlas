@@ -24,32 +24,37 @@ function stepList(site, item) {
   return item.steps.map((step,i) => {
     const course = site.courses.find(c => c.id === step.course);
     return `<li><a id="case-${item.id}-step-${i+1}" href="${stepUrl(site,step)}">
-      <small>${number(i+1)} · ${site.esc(course.nameEn)} / ${site.esc(course.nameZh)}</small>
+      <small>${number(i+1)} · ${site.ui(course.nameEn,course.nameZh)}</small>
       ${bilingual(site,step)}</a></li>`;
   }).join('');
 }
 
 function directory(site, items) {
+  const cardHeading = site.page === 'cases' ? 'h2' : 'h3';
   const cards = items.map((item,i) => `
     <article class="case-card">
       <a class="case-launch" id="case-${item.id}" href="${stepUrl(site,item.steps[0])}">
         <span class="case-no">${number(i+1)}</span>
-        <h3>${bilingual(site,item)}</h3><span aria-hidden="true">↗</span>
+        <${cardHeading}>${bilingual(site,item)}</${cardHeading}><span aria-hidden="true">↗</span>
         <p>${bilingual(site,item.problem)}</p>
       </a>
       <details id="outline-${item.id}">
-        <summary>Steps / 查看 ${item.steps.length} 步与口述练习</summary>
+        <summary>${site.ui(`${item.steps.length} steps and speaking practice`,`查看 ${item.steps.length} 步与口述练习`)}</summary>
         <ol>${stepList(site,item)}</ol>
-        <a id="case-${item.id}-oral" href="${oralUrl(site,item)}">Speaking practice / 自编口述练习 ↗</a>
+        <a id="case-${item.id}-oral" href="${oralUrl(site,item)}">${site.ui('Speaking practice ↗','自编口述练习 ↗','Speaking practice / 自编口述练习 ↗')}</a>
       </details>
     </article>`).join('');
-  site.main.querySelector('.mx-atlas').insertAdjacentHTML('beforeend',`
+  const standalone = site.page === 'cases';
+  const tag = standalone ? 'h1' : 'h2';
+  const contents = `
     <section id="cases" aria-labelledby="case-heading">
-      <p class="eyebrow">CROSS-COURSE CASE STUDIES</p>
-      <h2 id="case-heading">跨课程案例</h2>
-      <p>Choose a question, follow the diagrams and explain it in English. 从工程问题出发，读图解，再用英语说明原理。</p>
+      ${standalone ? '' : '<p class="eyebrow">CROSS-COURSE CASE STUDIES</p>'}
+      <${tag} id="case-heading">${site.ui('Case studies', '跨课程案例','跨课程案例')}</${tag}>
+      <p>${site.ui('Choose a question, follow the diagrams and explain it in English.', '从工程问题出发，读图解，再用英语说明原理。')}</p>
       <div class="case-grid">${cards}</div>
-    </section>`);
+    </section>`;
+  if (standalone) site.main.innerHTML = `<div class="wrap page-wrap case-directory">${contents}</div>`;
+  else site.main.querySelector('.mx-atlas').insertAdjacentHTML('beforeend',contents);
 }
 
 function articleRoute(site, item, index) {
@@ -60,20 +65,20 @@ function articleRoute(site, item, index) {
   const link = (step,arrow) => `<a class="case-step" href="${stepUrl(site,step)}">${arrow} ${bilingual(site,step)}</a>`;
   // Keep the original previous/next anchors in reading order for keyboard navigation.
   section.insertAdjacentHTML('beforeend', `
-    <nav class="study-case${item.id === 'shaft' ? ' shaft-case' : ''}" aria-label="${site.esc(item.zh)}">
+    <nav class="study-case${item.id === 'shaft' ? ' shaft-case' : ''}" aria-label="${site.esc(item.en)} / ${site.esc(item.zh)}">
       <strong>${bilingual(site,item)} · ${index+1} / ${steps.length}</strong>
       <div class="case-question">${bilingual(site,current)}</div>
       <div class="case-bridge">${bilingual(site,current.bridge)}</div>
       ${next ? '' : `<div class="case-recap">
         ${bilingual(site,item.problem)}
         <details id="recap-${item.id}">
-          <summary>Try it first / 先试着说，再查看自编示例</summary>
+          <summary>${site.ui('Try it first', '先试着说，再查看自编示例')}</summary>
           <div>${bilingual(site,item.recap)}</div>
         </details>
       </div>`}
       ${previous ? link(previous,'←') : ''}
-      ${next ? link(next,'→') : `<a class="case-practice" href="${oralUrl(site,item)}">Explain it in English / 进入自编口述练习 ↗</a>`}
-      <a class="case-index" href="${indexUrl(item)}">All cases / 案例目录</a>
+      ${next ? link(next,'→') : `<a class="case-practice" href="${oralUrl(site,item)}">${site.ui('Explain it in English ↗','进入自编口述练习 ↗','Explain it in English / 进入自编口述练习 ↗')}</a>`}
+      <a class="case-index" href="${indexUrl(item)}">${site.ui('All cases', '案例目录')}</a>
     </nav>`);
 }
 
@@ -81,9 +86,10 @@ export function connectCases(site, id) {
   const {page,main} = site;
   const items = studies(site.links);
   if (!items.length) return;
+  if (page === 'cases') return directory(site,items);
   const heading = main.querySelector('.mx-heading');
   if (heading) {
-    heading.insertAdjacentHTML('beforeend',`<a class="case-entry" href="${page==='atlas'?'':'atlas.html'}#cases">Case studies / 跨课程案例 · ${items.length} ↗</a>`);
+    heading.insertAdjacentHTML('beforeend',`<a class="case-entry" href="${page==='atlas'?'':'atlas.html'}#cases">${site.ui('Case studies', '跨课程案例')} · ${items.length} ↗</a>`);
     if (page === 'atlas') directory(site,items);
     return;
   }
@@ -100,7 +106,7 @@ export function connectCases(site, id) {
   if (!entries.length) return;
   questions.insertAdjacentHTML('afterend',`
     <nav class="course-cases" aria-label="跨课程案例">
-      <strong>Apply this course / 跨课程案例</strong>
+      <strong>${site.ui('Apply this course', '跨课程案例')}</strong>
       ${entries.map(item => `<a id="course-case-${item.id}" href="${stepUrl(site,item.steps[0])}">${bilingual(site,item)} ↗</a>`).join('')}
     </nav>`);
 }

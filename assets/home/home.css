@@ -1,0 +1,212 @@
+:root {
+  --studio:#060d14;
+  --copper:var(--accent);
+  --ease:cubic-bezier(.19,.78,.2,1);
+}
+body {background:var(--studio);line-height:1.4}
+a {text-decoration:none}
+button {cursor:pointer;border:0;color:inherit;background:none;padding:0}
+svg {width:1.4em;height:1.4em;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linejoin:round;stroke-linecap:round;flex:none}
+p,h1,h2 {margin:0}
+:focus-visible {outline:2px solid var(--focus);outline-offset:5px}
+[hidden] {display:none!important}
+.slogan {position:absolute;bottom:max(clamp(22px,6.5vh,108px),var(--safe-bottom));left:var(--safe-edge);right:var(--safe-edge);z-index:1;text-align:center;pointer-events:none}
+h1 {font:600 clamp(36px,min(6.65vw,8.6vh),148px)/1.1 Arial,sans-serif;letter-spacing:-.04em;text-shadow:0 4px 36px #020915aa}
+.slogan h1 span,.slogan h1 em {display:inline-block}
+h1 em {font:italic 400 1.06em/1 var(--font-display);letter-spacing:-.04em;color:var(--copper)}
+:lang(zh-CN) .slogan h1 {word-spacing:-.27em;font:600 clamp(36px,min(6vw,8.2vh),120px)/1.25 var(--font-body);letter-spacing:.035em}
+:lang(zh-CN) h1 em {font:inherit}
+/* Let the light cross the glyphs while the words stay still. */
+.scroll-hint {
+  width:fit-content;margin:clamp(14px,2.55vh,40px) auto 0;
+  display:grid;justify-items:center;gap:.45em;
+  font:300 clamp(15px,min(1.45vw,2.3vh),26px)/1.35 var(--font-body);
+  letter-spacing:.025em;color:#a3b5c6;
+}
+:lang(zh-CN) .scroll-hint {letter-spacing:.1em}
+.scroll-hint svg {width:1.12em;height:.56em;stroke-width:1.5}
+/* One sticky scene. The scroll distance controls the model, not the camera frame rate. */
+html {scroll-behavior:auto;scrollbar-width:none}
+html::-webkit-scrollbar {display:none}
+body {--window-height:100vh;--stage-length:312vh;--muted-copy:#c2d1dd}
+@supports (height:100dvh) {body {--window-height:100dvh}}
+main {height:calc(var(--window-height) + var(--stage-length));position:relative}
+#explore {position:absolute;bottom:0;height:1px;width:1px}
+.scene {height:var(--window-height);position:sticky;top:0;overflow:clip;isolation:isolate;
+  background:radial-gradient(ellipse at 43% 34%,#314960,#14273b 39%,var(--studio) 79%);
+}
+canvas,.backdrop,.shade {position:absolute;inset:0;display:block;width:100%;height:100%}
+canvas:focus-visible {outline-offset:-4px}
+.shade {pointer-events:none;background:linear-gradient(#030c1877,transparent 22%,transparent 49%,#030b15c9 83%,#060d14);opacity:var(--shade,1)}
+.backdrop {transition:opacity .4s}
+.live .backdrop {opacity:0;visibility:hidden}
+.still {
+  position:absolute;top:var(--model-center,42%);left:50%;transform:translate(-50%,-50%);
+  height:var(--model-height,58%);width:auto;object-fit:contain;opacity:var(--still,1);
+  mask-image:radial-gradient(ellipse closest-side,#000 76%,transparent)
+}
+.solo {position:absolute;width:min(38vw,46vh);top:39%;transform:translate(-50%,-50%);mix-blend-mode:screen;opacity:var(--split,0)}
+.slogan {opacity:var(--title,1);transform:translateY(var(--offset,0))}
+.callout {
+  position:absolute;z-index:3;pointer-events:none;max-width:min(265px,41vw);
+  border-left:2px solid var(--copper);border-radius:2px 7px 7px 2px;padding:.7em 1.05em;
+  background:#06121fef;box-shadow:0 7px 36px #01081855;
+  font-size:clamp(14px,1.12vw,21px);line-height:1.4;
+}
+.callout strong {font-weight:550}
+.callout p {margin:.38em 0 .22em;color:var(--muted-copy);font-size:.93em}
+.routes {display:contents}
+.routes article {
+  position:absolute;width:43%;top:var(--caption-y,63%);text-align:center;pointer-events:none;
+  transform:translate(-50%,var(--rise,32px));opacity:calc(var(--split,0) * var(--presence,1));
+}
+.routes[inert] article {pointer-events:none}
+h2 {font-size:clamp(25px,min(3.6vw,5.2vh),64px);letter-spacing:-.038em;line-height:1.1;font-weight:550}
+.routes h2 a {display:flex;align-items:center;width:max-content;margin:auto;gap:.42em}
+@media(prefers-reduced-motion:no-preference) {
+  @keyframes rise {from {opacity:0;transform:translateY(20px)}}
+  .mast,.slogan h1 span,.slogan h1 em,.scroll-hint {animation:rise .95s var(--ease) backwards}
+  h1 span {animation-delay:.25s}
+  h1 em {animation-delay:.41s}
+  .scroll-hint {animation-delay:.64s}
+  @keyframes sweep-light {
+    0% {background-position:100% 50%}
+    76%,100% {background-position:0% 50%}
+  }
+  @keyframes drift-down {
+    0%,26%,100% {transform:translateY(0);opacity:.6}
+    56% {transform:translateY(.28em);opacity:1}
+  }
+  @supports (background-clip:text) {
+    .scroll-hint span {
+      background:linear-gradient(105deg,#92a6b9 38%,#c7d8e7 45%,white 49% 51%,#c7d8e7 55%,#92a6b9 62%) 100% 50% / 300% 100%;
+      background-clip:text;color:transparent;
+      animation:sweep-light 3.3s .95s linear infinite;
+    }
+  }
+  .scroll-hint svg {animation:drift-down 3.3s .95s ease-in-out infinite}
+  .slogan[inert] .scroll-hint > * {animation-play-state:paused}
+}
+@media(forced-colors:active) {
+  .scroll-hint span {background:none;color:CanvasText;animation:none}
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {transition:none!important;animation:none!important}
+}
+
+/* Continuous transformation from face-on geometry to linked learning material. */
+/* Only the stage and the map use these values. Do not propagate changes
+   through both complete sets of cards, their text and their SVG trees. */
+.home-courses,.directory .course-fan {
+  --solid:initial;--split:initial;--darken:initial;--map:initial
+}
+.scene:is(.scrolling,.entering) .fan-card {will-change:transform,opacity,filter}
+.scene::before {content:"";position:absolute;inset:0;background:linear-gradient(118deg,#081420,#10263a 73%,#081724);opacity:var(--darken,0)}
+.traces {pointer-events:none}
+canvas:first-of-type {opacity:var(--solid,1)}
+.routes article a {pointer-events:auto}
+.routes[inert] article * {pointer-events:none}
+.routes article h2 {transform:scale(var(--scale,1))}
+.course {left:var(--caption-x,26.2%)}
+.knowledge-map {
+  left:calc(100% - var(--caption-x,26.2%));
+  translate:0 calc(var(--map-heading-shift,0px) * var(--map,0))
+}
+.directory {position:absolute;inset:0;pointer-events:none}
+.directory:not([inert]) :is(a,button) {pointer-events:auto}
+.nodes a.lit {color:var(--copper)}
+.nodes a {position:absolute;left:0;top:0;color:var(--link);width:calc(var(--node-size)*2);height:calc(var(--node-size)*2);display:grid;place-items:center;border-radius:50%}
+.nodes i {background:currentColor;mask:url("../svg/interface/modules.svg") var(--slot) center/1000% 100% no-repeat;width:64%;height:64%;display:block}
+.nodes a span {position:absolute;top:calc(100% + 4px);left:50%;transform:translateX(-50%);font-weight:500;white-space:nowrap;font-size:clamp(12px,min(1.05vw,1.8vh),19px);line-height:1.22;padding:.12em .27em;background:#102538;border-radius:3px;color:var(--ink)}
+/* Keep the icon and its label in one continuous hover target. */
+.nodes a span::before {content:"";position:absolute;inset:-4px 0 100%}
+.nodes a.lit span {color:var(--copper)}
+.nodes a.chosen {outline:2px solid var(--copper);outline-offset:4px}
+
+/* A selected module keeps the same title, traces, links and page controls. */
+html.focused {overflow:hidden}
+.scene.entering :is(.routes,.directory,.home-courses) * {pointer-events:none!important}
+.routes article[inert] * {pointer-events:none}
+.routes article h2 a[aria-current] {cursor:default;color:var(--ink)}
+.graph {opacity:var(--map-alpha)}
+.directory [inert] :is(a,button),.directory button[inert] {pointer-events:none}
+.graph {--node-size:calc(var(--node-radius,14px) * (1 + .34 * var(--map)))}
+.nodes a span {font-size:calc(clamp(12px,min(1.05vw,1.8vh),19px) * (1 + .28 * var(--map)))}
+.nodes a span::after {
+  content:attr(data-count);font-size:.78em;position:absolute;left:50%;top:100%;
+  transform:translateX(-50%);color:var(--muted-copy);opacity:var(--extras);padding:.08em .32em;background:#102538;border-radius:3px;
+}
+.solo {opacity:calc(var(--split,0) * var(--solid,1) * var(--presence,1));transform:translate(-50%,-50%) scale(calc(1 + .44 * var(--part,0)))}
+.solo.left {left:calc(26.2% + 23.8% * var(--part,0))}
+.solo.right {left:calc(73.8% - 23.8% * var(--part,0))}
+
+/* Expanded view. The directory preview hands off at the same screen bounds. */
+.home-courses {
+  --controls:0;--card-alpha:0;
+  position:absolute;inset:var(--mast-height) 0 0;
+  overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;
+  scrollbar-color:var(--line) transparent;line-height:1.65;
+}
+.home-courses[inert] {pointer-events:none;overflow:hidden}
+.home-courses .course-explorer {margin-inline:auto}
+.home-courses .course-glass {opacity:var(--card-alpha)}
+.home-courses :is(.page-intro,.course-empty) {opacity:var(--controls)}
+.home-courses[inert] .page-intro {
+  translate:calc((1 - var(--controls)) * 18px) 0;transition:none
+}
+.home-courses[inert] .course-glass {--spread:calc(var(--unfold,0) * var(--fan-open,1))}
+/* The two headings act as quiet links, with a focus cue that grows from within. */
+.routes h2 a {position:relative;transition:color .32s var(--ease),text-shadow .32s var(--ease)}
+.routes h2 a::after {
+  content:"";position:absolute;top:calc(100% + .27em);inset-inline:0;height:1px;
+  background:linear-gradient(90deg,transparent,var(--copper),transparent);
+  transform:scaleX(0);transition:transform .46s var(--ease)
+}
+.routes h2 a:not([aria-current]):is(:hover,:focus-visible) {color:var(--accent-hover);text-shadow:0 0 24px #ffb47d40}
+.routes h2 a:not([aria-current]):is(:hover,:focus-visible)::after {transform:scaleX(1)}
+.nodes a.pinned {box-shadow:0 0 24px #ffb47d70}
+
+/* The final positions keep the ten vertices on a single circle. Offset
+   only their captions when space between adjacent vertices gets tight. */
+.nodes a span {translate:var(--nudge,0px) 0}
+.nodes a span::after {white-space:nowrap}
+.directory:not(.expanded-map) .nodes a span::after {pointer-events:none}
+.stacked .directory .fan-wheel {top:110%;height:clamp(22px,26cqw,42px)}
+.stacked .knowledge-map {
+  translate:0 calc(var(--divider,0px) * var(--stack,0) + var(--map-heading-shift,0px) * var(--map,0))
+}
+.stacked .directory .fan-swipe {left:calc(50% - 46vw);width:92vw;bottom:-35%}
+.nodes a {--side:1}
+.nodes a:nth-child(n+6) {--side:-1}
+.flanked .nodes a span {
+  translate:calc(var(--nudge,0px) * (1 - var(--map)) + var(--side) * var(--map) * (50% + var(--node-size) + 5px))
+            calc(-1 * var(--map) * (var(--node-size) + 4px + 50% + .58em - var(--lift,0px)));
+  min-width:calc(5.5em * var(--map));text-align:center;
+  font-size:calc(12px + var(--map) * 1px)
+}
+.flanked .nodes a:is(:first-child,:last-child) {--lift:-7px}
+.flanked .nodes a:is(:nth-child(5),:nth-child(6)) {--lift:9px}
+.flanked .nodes a span::before {inset:0 -5px}
+/* In the shortest preview the top pair has room beside each icon.
+   Rejoin the main label track as the directory expands. */
+.compact-preview .nodes a span {margin-top:calc(-2px * (1 - var(--map)));padding-block:.04em}
+.compact-preview .nodes a:is(:first-child,:last-child) span {
+  translate:calc(var(--side) * (50% + var(--node-size) + 4px))
+            calc(-1 * (var(--node-size) + 2px + 50% + var(--map) * (2px + .58em - var(--lift,0px))))
+}
+.compact-preview:not(.flanked) .nodes a:is(:first-child,:last-child) span {
+  translate:calc((1 - var(--map)) * var(--side) * (50% + var(--node-size) + 4px) + var(--map) * var(--nudge))
+            calc((var(--map) - 1) * (var(--node-size) + 2px + 50%))
+}
+.compact-preview .fan-wheel {height:clamp(22px,26cqw,32px)}
+
+@media (max-width:600px) {
+  .routes h2 {font-size:clamp(17px,5vw,25px)}
+  .nodes a span {font-size:calc(11.5px + var(--map) * clamp(.5px,3.8vw - 11.5px,3.5px))}
+}
+@media (max-height:480px) {
+  .routes h2 {font-size:20px}
+  .slogan {bottom:14px}
+  .scroll-hint {margin-top:10px}
+  .slogan h1,:lang(zh-CN) .slogan h1 {font-size:clamp(26px,8.5vh,36px)}
+}

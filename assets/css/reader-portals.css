@@ -1,0 +1,119 @@
+/* The two reading routes sit between the final lesson and the next module. */
+.mx-portals + .mx-next-module > span span {display:inline}
+.mx-portals {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:clamp(12px,1.5vw,22px);
+  margin:clamp(30px,3.5vw,48px) 0 18px
+}
+.mx-portal[data-portal=chapter] {--tone:var(--accent)}
+.mx-portal[data-portal=cases] {--tone:var(--link)}
+.mx-portal {
+  color:var(--tone);
+  background:radial-gradient(ellipse 58% 120% at 82% 90%,color-mix(in srgb,var(--tone) 17%,transparent),transparent),
+    linear-gradient(115deg,var(--surface),var(--rail));
+}
+.mx-portal {
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:12px clamp(14px,2.1vw,32px);
+  min-height:clamp(124px,12vw,166px);
+  gap:8px;
+  text-decoration:none;
+  border:1px solid color-mix(in srgb,var(--tone) 32%,var(--line));
+  border-radius:12px;
+  transition:border-color .4s,box-shadow .4s,transform .45s cubic-bezier(.22,.8,.2,1)
+}
+.mx-portal::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  opacity:.18;
+  background-image:linear-gradient(to right,currentColor 1px,transparent 1px),linear-gradient(currentColor 1px,transparent 1px);
+  background-size:22px 22px;
+  mask-image:linear-gradient(110deg,transparent 35%,black);
+  transition:opacity .5s,transform .9s
+}
+.portal-title {
+  position:relative;
+  color:var(--ink);
+  font:600 clamp(18px,1.68vw,26px)/1.24 var(--font-display);
+  letter-spacing:-.018em;
+  padding:6px 0 18px;
+  text-wrap:balance
+}
+.portal-title [lang=zh-CN] {font-family:var(--font-body);letter-spacing:.045em}
+.portal-title::after {
+  content:"";
+  position:absolute;
+  height:2px;
+  bottom:0;
+  left:0;
+  width:100%;
+  background:var(--tone);
+  transform-origin:left;
+  transform:scaleX(.24);
+  transition:transform .65s cubic-bezier(.2,.8,.25,1)
+}
+.portal-art {
+  flex:none;
+  width:43%;
+  max-width:184px;
+  overflow:visible;
+  color:var(--tone);
+  transform-origin:center;
+  transition:transform .6s cubic-bezier(.2,.8,.2,1),filter .5s
+}
+.portal-leaf,.portal-ribbon,.portal-node,.portal-core {
+  transform-box:fill-box;
+  transform-origin:center;
+  transition:transform .65s cubic-bezier(.2,.85,.25,1.25)
+}
+.portal-leaf {transform-origin:right bottom;transform:scaleX(.9) skewY(-5deg)}
+.portal-pulse {stroke-dasharray:.32 1;stroke-dashoffset:.32}
+.mx-portal:is(:hover,:focus-visible) {
+  border-color:var(--tone);
+  box-shadow:0 12px 28px color-mix(in srgb,var(--rail) 75%,transparent);
+  transform:translateY(-4px)
+}
+.mx-portal:is(:hover,:focus-visible)::before {opacity:.28;transform:translateX(-10px)}
+.mx-portal:is(:hover,:focus-visible) .portal-title::after {transform:scaleX(1)}
+.mx-portal:is(:hover,:focus-visible) .portal-art {
+  transform:translateY(-2px) scale(1.065);
+  filter:drop-shadow(0 4px 9px color-mix(in srgb,var(--tone) 30%,transparent))
+}
+.mx-portal:is(:hover,:focus-visible) .portal-leaf {transform:translateY(-5px)}
+.mx-portal:is(:hover,:focus-visible) .portal-ribbon {transform:translateY(6px)}
+.mx-portal:is(:hover,:focus-visible) .portal-core {transform:translateY(-4px) scale(1.1)}
+.mx-portal:is(:hover,:focus-visible) .portal-node {transform:scale(1.24);transition-delay:var(--delay)}
+.case-directory #cases {margin-top:24px;border:0;padding-top:0}
+.case-directory #case-heading {font:600 clamp(32px,3.5vw,46px)/1.3 var(--font-display);margin:0}
+.case-directory #case-heading+p {color:var(--muted);margin:12px 0 28px}
+@media (prefers-reduced-motion:no-preference) {
+  .mx-portals.is-arriving .mx-portal {animation:portal-in .66s cubic-bezier(.2,.8,.25,1) backwards}
+  .mx-portals.is-arriving .mx-portal + .mx-portal {animation-delay:95ms}
+  .mx-portal:is(:hover,:focus-visible) .portal-pulse {animation:portal-flow .92s ease-out var(--delay) both}
+  @keyframes portal-flow {to {stroke-dashoffset:-1}}
+  @keyframes portal-in {from {opacity:0;transform:translateY(20px) scale(.974)}}
+}
+@media (prefers-reduced-motion:reduce) {
+  .mx-portal,.mx-portal::before,.mx-portal *,.mx-portal *::after {transition:none!important;transform:none!important}
+}
+
+/* Match the transition cover until the model paints its first frame. */
+#machine:not([data-playback]) {opacity:0}
+
+@media (prefers-reduced-motion:no-preference) {
+  .atlas-return svg {transition:transform .24s ease-out}
+  .atlas-return:is(:hover,:focus-visible) svg {transform:translateX(-2px)}
+  .site-header nav .atlas-return:active {transform:scale(.96)}
+}
+@media (max-width:540px) {
+  .mx-portals {grid-template-columns:minmax(0,1fr)}
+  .mx-portal {min-height:110px;padding-inline:18px}
+}

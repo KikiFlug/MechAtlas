@@ -47,12 +47,12 @@ export function connectRehearsal(site,id) {
     button.className='rehearse-start';
     button.dataset.start=step.key;
     button.setAttribute('aria-haspopup','dialog');
-    button.textContent=index ? 'Rehearse from here / 从这里脱稿练习' : 'Rehearse / 开始脱稿练习 →';
+    button.innerHTML=index ? site.ui('Rehearse from here','从这里脱稿练习') : site.ui('Rehearse →','开始脱稿练习 →');
     if (!index) {
       step.at.insertAdjacentHTML('beforebegin',`
         <div class="rehearse-entry">
-          <div><strong>Five questions / 五步口述</strong>
-          <p>Speak first, then check. / 从概述到变式，每次只看一道题。</p></div>
+          <div><strong>${site.ui('Five questions', '五步口述')}</strong>
+          <p>${site.ui('Speak first, then check.', '从概述到变式，每次只看一道题。')}</p></div>
         </div>`);
       step.at.previousElementSibling.append(button);
     } else if (index===1) {
@@ -76,34 +76,36 @@ export function connectRehearsal(site,id) {
     const refs=(step.links || []).map(href=>{
       const aid=new URL(href,location.href).searchParams.get('id');
       const article=site.knowledge.articles[aid];
-      return `<a href="${esc(href)}">Review / 看图解 · ${esc(article.titleEn)} / ${esc(article.titleZh)} ↗</a>`;
+      return `<a href="${esc(href)}">${site.ui('Review','看图解')} · ${site.ui(article.titleEn,article.titleZh)} ↗</a>`;
     }).join('');
     dialog.innerHTML=`
       <header>
-        <div><strong>${esc(course.nameZh)}</strong><span lang="en">${esc(course.nameEn)}</span></div>
-        <button type="button" data-action="close">Close / 退出 ×</button>
+        <div><strong lang="zh-CN">${esc(course.nameZh)}</strong><span lang="en">${esc(course.nameEn)}</span></div>
+        ${site.reader?.button || ""}
+        <button type="button" data-action="close">${site.ui('Close ×','退出 ×','Close / 退出 ×')}</button>
       </header>
       <nav aria-label="Practice steps / 自编口述练习步骤">${steps.map((s,i)=>`
         <button type="button" data-step="${i}" ${i===index?'aria-current="step"':''}>
-          <span lang="en">${s.en}</span><span>${i+1} · ${s.zh}</span>
+          ${i+1} · ${site.ui(s.en,s.zh)}
         </button>`).join('')}
       </nav>
       <div class="rehearse-body">
-        <p class="eyebrow">PRACTICE / 自编练习 · ${index+1} / ${steps.length}</p>
+        <p class="eyebrow">${site.ui('PRACTICE','自编练习')} · ${index+1} / ${steps.length}</p>
         <h2 id="rehearse-title" tabindex="-1"><span lang="en">${esc(step.q.en)}</span>
           <span lang="zh-CN">${esc(step.q.zh)}</span></h2>
         <details>
-          <summary>Check your answer / 核对参考回答</summary>
+          <summary>${site.ui('Check your answer', '核对参考回答')}</summary>
           ${pair(step.a.en,step.a.zh)}
           ${step.check?pair(step.check.en,step.check.zh,'trial-check'):''}
         </details>
         ${refs}
       </div>
       <footer>
-        <button type="button" data-action="previous" ${index?'':'disabled'}>← Back / 上一题</button>
-        <button type="button" data-action="again">Try again / 再说一次</button>
-        <button type="button" data-action="next">${last?'Finish / 结束练习':'Next / 下一题 →'}</button>
+        <button type="button" data-action="previous" ${index?'':'disabled'}>${site.ui('← Back', '上一题')}</button>
+        <button type="button" data-action="again">${site.ui('Try again', '再说一次')}</button>
+        <button type="button" data-action="next">${last?site.ui('Finish','结束练习'):site.ui('Next →','下一题 →')}</button>
       </footer>`;
+    site.reader?.prepare(dialog);
     // One history slot per course. A reload or diagram return opens only the prompt.
     const anchor=prefix+step.key+(origin?.index ? '~'+steps[origin.index].key : '');
     if (location.hash!==anchor) history.replaceState(history.state,'',anchor);

@@ -1,0 +1,76 @@
+{
+  "parts":[
+    {
+      "id":"motor","name":["电动机","Motor"],"module":"power-source",
+      "courses":[["fundamentals-of-electrical-engineering",11],["mechanical-electrical-and-hydraulic-transmission-and-control",3]],
+      "layers":[
+        [["电能怎样让输送带动起来？","How does electricity move the belt?"],["电动机把电能转换成机械能。转子带动输出轴，轴再带动小齿轮。","The motor changes electrical energy into mechanical energy. Its rotor turns the shaft. The shaft drives the small gear."]],
+        [["是什么让转子转动？","What makes the rotor turn?"],["转子是电机里转动的部分。电磁力产生转矩，也就是使轴绕自身转动的力矩。","The rotor is the rotating part of the motor. Magnetic forces produce torque, a turning effect about the shaft axis."]],
+        [["加上重物后，电机为什么可能减速？","Why can the motor slow down under load?"],["若阻碍转动的负载转矩增大，超过电机转矩，轴就会减速。驱动器可以调节电机的电气输入来增加转矩。","The load opposes rotation. If its torque exceeds motor torque, the shaft slows down. A drive can change the electrical input to increase motor torque."]]
+      ]
+    },
+    {
+      "id":"gears","name":["齿轮副","Gears"],"module":"power-path",
+      "courses":[["theory-of-machines-and-mechanisms",8],["mechanical-design",8]],
+      "layers":[
+        [["小齿轮转两圈，大齿轮转几圈？","The pinion turns twice. How far does the large gear turn?"],["主动小齿轮有 14 齿，从动大齿轮有 28 齿。小轮转两圈，大轮反向转一圈。","The small driving gear has 14 teeth. The driven gear has 28. Two turns of the small gear give one turn in the opposite direction."]],
+        [["为什么转速减半？","Why is the speed halved?"],["两个外齿轮的轮齿依次啮合，也就是相互接触并传力。两轮在相同时间内通过啮合处的齿数相同，大轮的齿数是小轮的两倍。","The teeth mesh, or make contact to transmit force. Both gears pass the same number of teeth through the mesh per second. The large gear has twice as many teeth."]],
+        [["转速减半，转矩也减半吗？","Does half the speed mean half the torque?"],["理想稳态下，功率等于转矩乘角速度。角速度是每秒转过的角度。忽略损耗，角速度减半，转矩大小就加倍。","At steady speed, power is torque times angular speed. Angular speed is the angle turned per second. With no losses, half the angular speed gives twice the torque."]]
+      ]
+    },
+    {
+      "id":"belt","name":["输送带","Belt"],"module":"motion",
+      "courses":[["theoretical-mechanics",9],["mechanical-design",10]],
+      "layers":[
+        [["滚筒怎样带动工件前进？","How does the drum move a part?"],["滚筒是支撑输送带的圆筒。主动滚筒靠摩擦带动输送带，工件随带面向右移动。","A drum is a cylinder that supports the belt. Friction between the drive drum and the belt moves the belt. The part travels to the right with it."]],
+        [["怎样由转速得到带速？","How do we find belt speed from drum speed?"],["不打滑时，滚筒每转一圈，输送带前进一个圆周长。带速等于圆周长乘每秒转数。","Without slip, the belt moves one drum circumference per turn. Multiply this distance by the number of turns per second."]],
+        [["滚筒转速正常，带速就一定正常吗？","Can the drum turn normally while the belt runs slowly?"],["可能打滑，也就是接触面发生相对滑动。只测滚筒转速会漏掉这种变化，可以独立测量带面速度来核对。","Yes. The belt can slip, so it moves relative to the drum surface. A drum speed reading alone misses this. Measure the belt surface speed separately to check."]]
+      ]
+    },
+    {
+      "id":"sensor","name":["光电检测","Sensor"],"module":"control",
+      "courses":[["sensing-and-intelligent-testing-technology",2],["microcomputer-control-technology-for-electromechanical-systems",4]],
+      "layers":[
+        [["光束被挡住，能知道什么？","What does a blocked light beam tell us?"],["光电传感器把光的变化变成电信号。工件挡光时，信号改变，控制器就能检测到工件经过。","An optical sensor turns a change in light into an electrical signal. A part blocks the beam and changes the signal. The controller detects the part."]],
+        [["数工件就能测出带速吗？","Can we get belt speed just by counting parts?"],["工件间距不固定时不能。相同带速下，工件排得越密，每秒通过的工件就越多。","Not if the spacing varies. At the same belt speed, more parts pass each second when the gaps are smaller."]],
+        [["怎样把光电脉冲用来测速？","How could we use light pulses to measure speed?"],["可另设探头读取带面等距标记。每经过一个标记就产生一个短电信号，称为脉冲。标记间距乘每秒脉冲数就是平均带速。","A separate sensor can read evenly spaced marks on the belt. Each mark produces a short signal called a pulse. Mark spacing times pulses per second gives average belt speed."]]
+      ]
+    },
+    {
+      "id":"control","name":["控制器","Control"],"module":"control",
+      "courses":[["fundamentals-of-control-engineering-in-mechanical-engineering",2],["design-of-mechatronic-mechanical-systems",5]],
+      "layers":[
+        [["负载变化时，怎样让带速接近目标？","How can we keep belt speed near its target?"],["增加带速测量，把测量值送回控制器。控制器比较目标与测量值，再通过驱动器调节电机，形成闭环。","Add a belt speed sensor. Send its reading back to the controller. It compares the reading with the target and adjusts the motor through the drive. This forms a closed loop."]],
+        [["为什么叫负反馈？","Why is this negative feedback?"],["用目标减去测量值得到偏差。测得速度过低时增加驱动，过高时减小驱动，使偏差趋于减小。","The error is the target minus the reading. A low reading increases the drive command. A high reading reduces it. The action tends to reduce the error."]],
+        [["有反馈就能完全消除偏差吗？","Does feedback always remove the error?"],["比例控制把偏差乘一个系数作为修正量，这个系数叫增益。若持续负载需要额外驱动，单靠比例修正通常还要留下一点偏差。","Proportional control multiplies the error by a number called gain. This gives the correction. A constant extra load can require a small error to keep that correction."]]
+      ]
+    }
+  ],
+  "tasks":[
+    {
+      "id":"load","title":["负载变化","Load change"],"course":["fundamentals-of-control-engineering-in-mechanical-engineering",2],
+      "question":["加重负载后，哪种方式的最终带速更接近目标？","After a load increase, which final speed is closer to the target?"],
+      "options":[["开环","Open loop"],["闭环","Closed loop"],["一样","Equal"]],"correct":1,
+      "reason":["开环按原指令运行。闭环测到减速后增加驱动，抵消部分负载影响。这里假设测速准确。","The open loop keeps its original command. The closed loop detects the drop and increases the drive. This offsets part of the load effect. The speed sensor is accurate here."]
+    },
+    {
+      "id":"gain","title":["比例增益","Proportional gain"],"course":["fundamentals-of-control-engineering-in-mechanical-engineering",7],
+      "question":["把比例增益从 1 提高到 {K}，最终偏差怎样变化？","Raise the proportional gain from 1 to {K}. What happens to the final error?"],
+      "options":[["变大","Larger"],["变为零","Zero"],["减小但仍有偏差","Smaller, not zero"]],"correct":2,
+      "reason":["在这个模型里，增益越大，相同偏差产生的修正越大。偏差为零时比例修正也为零，无法维持额外驱动。真实系统还要考虑延迟和驱动能力。","In this model, higher gain gives more correction for the same error. Zero error gives no extra drive to balance the load. Real systems also have delays and drive limits."]
+    },
+    {
+      "id":"bias","title":["测速偏差","Sensor bias"],"course":["sensing-and-intelligent-testing-technology",4],
+      "question":["传感器读数偏高时，实际带速比准确测速时怎样变化？","If the sensor reads too high, how does actual speed compare with a correct sensor?"],
+      "options":[["更低","Lower"],["更高","Higher"],["不变","Unchanged"]],"correct":0,
+      "reason":["读数偏高会使控制器低估速度不足，给出的驱动偏小。用独立测速结果核对读数，检查并校准传感器。","A high reading makes the speed error look smaller. The controller gives too little drive. Check the reading with an independent measurement and calibrate the sensor."]
+    },
+    {
+      "id":"oral","title":["脱稿口述","Explain aloud"],"course":["design-of-mechatronic-mechanical-systems",7],
+      "question":["输送带变慢了。怎样区分负载增大、打滑和测速不准？","The belt slows down. How would you distinguish extra load, slip and a sensor error?"],
+      "cue":["先说测什么，再说怎样比较，最后解释反馈。","Name the measurements, compare them, then explain the feedback."],
+      "reason":["我会独立测带速，与传感器读数和滚筒表面速度比较。读数不符就检查传感器。带速比滚筒表面慢，可能打滑。两者都下降，再检查负载和驱动能力。闭环用测得的速度调节驱动。","I would measure belt speed separately. I would compare it with the sensor reading and the drum surface speed. A wrong reading suggests a sensor problem. A slower belt than drum surface suggests slip. If both slow down, I would check the load and the drive. The loop adjusts the drive using measured speed."],
+      "follow":[["如果测速装在滚筒上，打滑时会怎样？","What if the sensor measures the drum during slip?"],["它可能报告正常转速，控制器就无法从这个信号发现带速下降。","It may report normal drum speed. The controller cannot detect the drop in belt speed from that signal."]]
+    }
+  ]
+}

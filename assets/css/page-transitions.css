@@ -1,0 +1,70 @@
+/* Shared by every document with the site header. Keep the page behind
+   an in-flight request readable and the entire transition click-through. */
+:root {
+  --route-exit:430ms cubic-bezier(.22,.8,.23,1);
+  --route-enter:380ms cubic-bezier(.2,.8,.2,1);
+  --route-distance:14px;
+  --route-slide:-4vw
+}
+@media (prefers-reduced-motion:no-preference) {
+  @view-transition {navigation:auto}
+  /* Keep the site canvas behind the fading snapshot outside the reveal. */
+  ::view-transition {pointer-events:none;background:var(--paper,#0d2233)}
+  ::view-transition-group(root) {animation:none}
+  ::view-transition-image-pair(root) {isolation:isolate}
+  ::view-transition-old(root),::view-transition-new(root) {mix-blend-mode:normal}
+  ::view-transition-old(root) {animation:route-out var(--route-exit) both}
+  /* One timeline even if the document or its artwork becomes ready mid-frame. */
+  ::view-transition-new(root) {animation:route-reveal var(--route-exit) both}
+  :root[data-route=open]::view-transition-new(root) {--route-alpha:1}
+  /* An empty async reader gets a subtle progress cue only on slow loads. */
+  :is(main.site-main:empty,main:has(> #machine:not([data-playback])),main:has(> .scene[aria-busy=true]))::before {
+    content:"";position:fixed;top:50%;left:calc(50% - 36px);z-index:5;
+    width:72px;height:2px;background:var(--accent,#ffb47d);pointer-events:none;
+    opacity:0;animation:route-loading 1.2s ease-in-out .43s infinite
+  }
+  @keyframes route-loading {
+    from,to {transform:scaleX(.28);opacity:0}
+    50% {transform:scaleX(1);opacity:.75}
+  }
+  :root[data-leaving] main {animation:route-depart var(--route-exit)}
+  :root[data-leaving=return] .atlas-return {animation:atlas-press .26s ease-out}
+  [data-route-enter] {animation:route-enter var(--route-enter)}
+  [data-route-enter=return] {--route-start:translateX(var(--route-slide))}
+  .portal-opening {
+    position:fixed;inset:0;pointer-events:none;z-index:1000;
+    display:grid;place-items:center;overflow:hidden;
+    color:var(--link,#91d7eb);
+    background:radial-gradient(ellipse closest-side,#1c3b51,#0d2233);
+    animation:route-cover var(--route-exit) both
+  }
+  .portal-opening:is([data-portal=chapter],[data-portal=course],[data-portal=home]) {color:var(--accent,#ffb47d)}
+  .portal-opening svg {
+    --surface:#142e43;--surface-hover:#23495f;--surface-raised:#1c3b51;--ink:#eff7fb;
+    width:min(28vw,280px);height:auto;overflow:visible;
+    animation:route-art var(--route-exit) both
+  }
+  :root[data-route=return] .portal-opening svg {--route-origin:scale(.94)}
+  @keyframes route-depart {50% {opacity:.88}}
+  :root[data-route=return]::view-transition-old(root) {--route-away:translateX(min(2vw,24px))}
+  @keyframes route-out {to {opacity:.25;transform:var(--route-away,none)}}
+  @keyframes route-reveal {
+    from {opacity:var(--route-alpha,0);clip-path:var(--route-from,inset(0 round 0px))}
+    to {opacity:1;clip-path:inset(0 round 0px)}
+  }
+  @keyframes route-enter {
+    from {opacity:0;transform:var(--route-start,translateY(var(--route-distance)))}
+    to {opacity:1;transform:none}
+  }
+  @keyframes route-cover {0%,38% {opacity:1} to {opacity:0}}
+  @keyframes route-art {
+    from {transform:var(--route-origin);opacity:0}
+    32% {opacity:1}
+    82% {transform:none;opacity:1}
+    to {transform:scale(1.08);opacity:0}
+  }
+  @keyframes atlas-press {from,to {transform:scale(1)} 35% {transform:scale(.96)}}
+}
+@media (prefers-reduced-motion:reduce) {
+  .portal-opening {display:none}
+}

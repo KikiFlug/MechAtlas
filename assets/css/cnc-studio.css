@@ -1,0 +1,444 @@
+/* Shared course studio. Keep the shared mast, search and notes intact. */
+#cnc-studio{color-scheme:dark;--soft:rgba(149,211,248,.08);width:min(90vw,1120px);margin:auto;font-size:clamp(14px,1.2vw,17px);-webkit-font-smoothing:antialiased}
+body:has(#cnc-studio){background:radial-gradient(ellipse 68vw 60vh at 52% 54vh,#1b4058 0%,#0e2639 50%,transparent 96%),linear-gradient(#06121f,#091b2c 38%,#06111e)}
+body:has(#cnc-studio) #site-header.mast{background:linear-gradient(#06121f 4%,#071725f2 80%,transparent)}
+#cnc-studio .stage{display:flex;flex-direction:column;min-height:calc(100svh - var(--mast-height) - 46px);padding-bottom:clamp(18px,3vh,40px);outline:none}
+#cnc-studio button,#cnc-studio a{display:inline-flex;align-items:center;justify-content:center;gap:.55em;color:inherit;font:inherit;text-decoration:none;cursor:pointer;border:none;background:transparent;padding:0;transition:color .2s,background .2s}
+#cnc-studio button:hover,#cnc-studio a:hover{color:var(--accent)}
+#cnc-studio button:focus-visible,#cnc-studio a:focus-visible,#cnc-studio input:focus-visible{outline:2px solid var(--link);outline-offset:5px;border-radius:6px}
+#cnc-studio button{min-height:38px}
+#cnc-studio h1,#cnc-studio h2,#cnc-studio p{margin:0}
+#cnc-studio h1,#cnc-studio h2{font-size:clamp(26px,2.55vw,40px);line-height:1.32;letter-spacing:-.025em;text-wrap:balance}
+#cnc-studio .ico{flex:none;width:1.22em;height:1.22em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#cnc-studio .foot,#cnc-studio .transport,#cnc-studio .actions,#cnc-studio .steps,#cnc-studio .options,#cnc-studio .ratings,#cnc-studio label,#cnc-studio .result{display:flex;align-items:center;justify-content:space-between}
+/* Course exit, in-course modes and the optional star map stay in fixed slots. */
+#cnc-studio .crumbs{width:min(100%,max(860px,130vh));margin-inline:auto;display:grid;align-items:center;grid-template-columns:1fr auto 1fr;min-height:46px;font-size:.92em;font-weight:560;color:var(--muted)}
+#cnc-studio .crumbs a{color:var(--link);margin:0;font-size:inherit;min-height:40px}
+#cnc-studio .course-return{justify-self:start;width:44px;border-radius:12px}
+#cnc-studio .exit-name,#ma-bubbles.cnc-layer .course-return span[lang]{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+#cnc-studio .deck{width:36px;fill:var(--rail);stroke:currentColor;stroke-width:1.65}
+#cnc-studio .deck rect{transform-origin:20px 29px;transition:transform .26s ease}
+#cnc-studio .deck rect:first-child{transform:rotate(-21deg)}
+#cnc-studio .deck rect:nth-child(2){transform:rotate(21deg)}
+#cnc-studio .deck circle{fill:var(--accent);stroke:none}
+#cnc-studio .course-return:is(:hover,:focus-visible) rect:first-child{transform:rotate(-33deg)}
+#cnc-studio .course-return:is(:hover,:focus-visible) rect:nth-child(2){transform:rotate(33deg)}
+#cnc-studio .course-return:is(:hover,:focus-visible) rect:nth-child(3){transform:translateY(-2px)}
+#cnc-studio .exit,#cnc-studio .to-source .deck{display:none}
+#cnc-studio .to-source .exit{display:block;width:23px;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;fill:none}
+#cnc-studio .star-map{justify-self:end;white-space:nowrap;gap:.5em}
+#cnc-studio .crumbs a:hover{color:var(--accent)}
+#cnc-studio nav{position:relative;display:grid;grid-template-columns:repeat(3,1fr);white-space:nowrap;font-size:1.08em}
+#cnc-studio nav::before{content:"";position:absolute;inset:0 auto 0 0;width:calc(100% / 3);transform:translateX(calc(var(--slot)*100%));transition:transform .32s cubic-bezier(.22,.8,.24,1);border-radius:999px;background:linear-gradient(#ffba831f,#ffba8310);box-shadow:inset 0 1px 0 #ffddbc1a;pointer-events:none}
+#cnc-studio nav button{position:relative;padding:0 clamp(12px,1.85vw,30px);gap:.47em;min-height:40px;color:var(--muted)}
+#cnc-studio .lesson-return,#cnc-studio .kicker,#cnc-studio .link,#cnc-studio .try{color:var(--link)}
+#cnc-studio .lesson-return:hover,#cnc-studio nav button[aria-current]{color:var(--accent)}
+#cnc-studio .lesson-return .ico:first-child{transition:transform .2s}
+#cnc-studio .lesson-return:hover .ico:first-child{transform:translateX(-2px)}
+/* Keep the topic on the page axis even when a question can be reopened. */
+#cnc-studio .topic-heading{text-align:center;margin-top:clamp(14px,max(18svh - 116px,15svh - 10vw),60px)}
+#cnc-studio .topic-position{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:clamp(12px,1.35vw,20px);min-height:44px}
+#cnc-studio .topic-position h1{grid-column:2;font-size:clamp(30px,2.85vw,44px);line-height:1.25}
+#cnc-studio .question-link{grid-column:1;justify-self:end;gap:.26em;min-height:44px;padding:0 .8em;border-radius:24px;font-size:1.12em;background:var(--soft)}
+#cnc-studio .question-link .ico:last-child{width:1.4em;height:1.4em}
+#cnc-studio .topic-heading p{margin-top:.6em;font-size:clamp(18px,1.55vw,25px);line-height:1.45;color:var(--muted);text-wrap:balance}
+/* Keep the plot and playback controls together on short desktop windows. */
+#cnc-studio .topic-heading+.workspace{grid-template-columns:1.36fr 1fr;gap:clamp(28px,4.2vw,72px);width:min(100%,max(800px,160svh - 280px));margin:0 auto auto;padding-block:clamp(22px,10svh - 50px,56px) 0}
+#cnc-studio .topic-heading+.workspace .lab{padding:clamp(14px,12svh - min(8vw,84px),36px) clamp(12px,1.35vw,24px)}
+#cnc-studio .topic-heading+.workspace .copy{gap:clamp(16px,2.6svh,30px);font-size:1.06em}
+#cnc-studio .topic-heading+.workspace .copy p{text-wrap:pretty}
+#cnc-studio .topic-heading+.workspace .copy .try{text-wrap:balance}
+#cnc-studio .topic-heading+.workspace .actions{row-gap:.2em}
+#cnc-studio .heading{text-align:center;margin-top:clamp(12px,3vh,38px)}
+#cnc-studio .heading p{color:var(--muted);margin-top:.38em;font-size:1.06em;text-wrap:balance}
+#cnc-studio .course-meta{display:flex;justify-content:center;align-items:center;gap:1.5em;margin-top:.25em;font-size:.94em;color:var(--muted)}
+#cnc-studio .course-meta button{gap:.3em}
+/* Fit the 2:1 drawing into the space left by the translated heading. */
+#cnc-studio .drawing-space{flex:1 0 340px;container-type:size;display:flex;align-items:center;justify-content:center}
+#cnc-studio .blueprint{position:relative;isolation:isolate;flex:none;width:min(102%,max(650px,192cqh));aspect-ratio:2}
+#cnc-studio .blueprint::before,#cnc-studio .lab::before{content:"";position:absolute;inset:-5% -2%;background:radial-gradient(#91d7eb28 .9px,transparent 1.2px) center/21px 21px;mask-image:radial-gradient(ellipse 55% 58%,black 15%,transparent 92%);z-index:-1;pointer-events:none}
+#cnc-studio .machine{display:block;width:100%;overflow:visible;filter:drop-shadow(0 16px 16px #04121e44)}
+#cnc-studio .lead{color:#96deff;cursor:pointer;transition:color .25s}
+#cnc-studio .lead path{fill:none;stroke:currentColor;stroke-width:1.25;opacity:.56}
+#cnc-studio .lead circle{fill:#112b40;stroke:currentColor;stroke-width:1.5}
+#cnc-studio .lead circle+circle{fill:currentColor;stroke:none}
+#cnc-studio .lead.lit{color:var(--accent);filter:drop-shadow(0 0 6px #ffa35c88)}
+#cnc-studio .lead.lit path{opacity:1;stroke-width:1.8}
+#cnc-studio .hot{position:absolute;width:fit-content;max-width:20%;flex-direction:column;align-items:flex-start;gap:.2em;line-height:1.38;transform:translateY(-50%);text-align:left;min-height:38px;padding-block:4px;transition:color .22s,scale .22s}
+#cnc-studio .hot strong{font-size:clamp(17px,1.58vw,24px);font-weight:660}
+#cnc-studio .hot span{text-wrap:balance;color:var(--muted);font-size:clamp(13px,1.03vw,16px)}
+#cnc-studio .hot.lit{color:var(--accent)}
+#cnc-studio .hot.lit strong{text-shadow:0 0 22px #ffa56655}
+#cnc-studio .hot.cnc,#cnc-studio .hot.origin,#cnc-studio .hot.feedback{right:81.7%;text-align:right;align-items:flex-end}
+#cnc-studio .hot.chain,#cnc-studio .hot.mode,#cnc-studio .hot.path{left:81.7%}
+#cnc-studio .hot.cnc,#cnc-studio .hot.chain{top:18.52%}
+#cnc-studio .hot.origin,#cnc-studio .hot.mode{top:50%}
+#cnc-studio .hot.feedback,#cnc-studio .hot.path{top:81.48%}
+#cnc-studio .foot{gap:1em;margin-top:1.15em}
+#cnc-studio .primary{background:linear-gradient(110deg,#ffc28c,var(--accent));color:var(--rail);padding:.62em 1.35em;min-height:43px;gap:1em;border-radius:999px;font-weight:650;box-shadow:0 5px 28px #ffad6e14}
+#cnc-studio .primary:hover{background:var(--accent-hover);color:var(--rail)}
+#cnc-studio .primary svg{transition:transform .2s}
+#cnc-studio .primary:hover svg{transform:translateX(3px)}
+#cnc-studio .workspace{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,6vw,100px);align-items:center;margin:auto 0;padding:2em 0}
+#cnc-studio .workspace,#cnc-studio .topic-heading,#cnc-studio .blueprint,#cnc-studio .recap{animation:cnc-enter .35s ease-out}
+@keyframes cnc-enter{from{opacity:0;transform:translate(var(--enter-x,0px),4px)}}
+#cnc-studio .lab{position:relative;isolation:isolate;min-width:0;background:linear-gradient(132deg,#77c2f114,#478dc307 60%,#83cef00c);border-radius:28px;padding:clamp(14px,1.8vw,30px);box-shadow:inset 0 1px 1px #bee8ff30,inset 0 -1px 1px #a4deff15,0 20px 48px #020a121f}
+#cnc-studio .plot,#cnc-studio .loop{display:block;width:100%;margin:0 auto}
+#cnc-studio .options,#cnc-studio .transport,#cnc-studio .ratings,#cnc-studio .actions,#cnc-studio label{gap:1em;justify-content:center}
+#cnc-studio .options{min-height:42px;margin-top:.7em}
+#cnc-studio .options button,#cnc-studio .ratings button{font-size:.92em;padding:.4em 1em;border-radius:999px;background:var(--soft)}
+#cnc-studio .options button[aria-pressed=true]{background:#ffb47d21;color:var(--accent);box-shadow:inset 0 0 0 1px #ffb47d66}
+#cnc-studio .transport{margin-top:1em;color:var(--link);gap:.7em}
+#cnc-studio label{font-size:.92em;width:100%;color:var(--muted)}
+#cnc-studio input[type=range]{flex:1;min-width:50px;height:4px;cursor:pointer;accent-color:var(--link);margin:12px 0}
+#cnc-studio output{font-variant-numeric:tabular-nums;min-width:4ch;text-align:right}
+#cnc-studio .tool{width:38px;height:38px;border-radius:50%;flex:none;color:var(--link)}
+#cnc-studio .tool:hover{background:var(--soft)}
+#cnc-studio .copy{display:grid;gap:clamp(14px,2.5vh,30px);align-content:center;justify-items:start}
+#cnc-studio .copy h1{font-size:clamp(24px,2.35vw,36px)}
+#cnc-studio .copy p,#cnc-studio dialog p{line-height:1.85;color:#d5e4ed}
+#cnc-studio .copy .try{font-size:.96em;color:var(--link)}
+#cnc-studio .kicker{font-weight:550;letter-spacing:.035em;font-size:.93em}
+#cnc-studio .steps{font-size:.91em;width:100%;color:var(--muted);gap:.5em}
+#cnc-studio .steps span{position:relative}
+#cnc-studio .steps span.here,#cnc-studio .warm{color:var(--accent)}
+#cnc-studio .steps .here::after{content:"";height:2px;width:1.5em;background:currentColor;position:absolute;top:120%;left:0}
+#cnc-studio .actions{gap:1.5em;flex-wrap:wrap;justify-content:start}
+#cnc-studio .ratings{gap:.55em;flex-wrap:wrap;justify-content:start}
+#cnc-studio .copy small{color:var(--muted)}
+#cnc-studio .recap{width:min(100%,780px);margin:auto;padding:2em 0}
+#cnc-studio .recap h1{margin:.5em 0 1em}
+#cnc-studio .result{width:100%;padding:1em;text-align:left;gap:1em;border-radius:16px}
+#cnc-studio .result:hover{background:var(--soft)}
+#cnc-studio .result small{display:flex;align-items:center;gap:.65em;color:var(--link);white-space:nowrap}
+#cnc-studio dialog{position:fixed;inset:0;width:min(90vw,590px);max-height:90vh;overscroll-behavior:contain;--inset:clamp(28px,3vw,46px);padding:var(--inset);border:0;border-radius:26px;color:var(--ink);background:linear-gradient(125deg,#1c4058f5,#102639fa);box-shadow:0 22px 60px #0007,inset 0 1px 2px #a7e0ff66}
+#cnc-studio dialog[open]{animation:cnc-enter .22s ease-out}
+#cnc-studio dialog::backdrop{background:#030e1a99;backdrop-filter:blur(12px)}
+#cnc-studio dialog :is(.tool,.sheet-parent){position:absolute;top:calc(var(--inset) - 9px);right:calc(var(--inset) - 12px);width:38px;height:38px;border-radius:50%;color:var(--link)}
+#cnc-studio dialog .sheet-parent{left:calc(var(--inset) - 12px);right:auto;background:var(--soft)}
+#cnc-studio dialog :is(.tool,.sheet-parent):hover{color:var(--accent);background:var(--soft)}
+#cnc-studio dialog .sheet-parent~.kicker{padding-left:36px}
+#cnc-studio dialog .sheet-parent~.foot{justify-content:flex-end}
+#cnc-studio dialog .kicker{padding-right:30px}
+#cnc-studio dialog .oral-heading{display:flex;align-items:center;justify-content:space-between;gap:1em;min-height:20px}
+#cnc-studio .oral-heading .reader-language{margin:-9px 0;flex:none;gap:.4em;letter-spacing:normal}
+#cnc-studio .oral-heading svg{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.65}
+#cnc-studio dialog h2{font-size:1.65em;margin:.65em 0}
+#cnc-studio dialog p{margin:1em 0}
+#cnc-studio .loop{max-width:min(100%,48vh)}
+#cnc-studio .note{font-size:.88em;color:var(--muted)}
+html:lang(en) #cnc-studio .heading h1{font-size:clamp(22px,2.3vw,36px)}
+html:lang(en) #cnc-studio .hot strong{font-size:clamp(15px,1.35vw,21px)}
+html:lang(en) #cnc-studio .copy p{line-height:1.62}
+#cnc-studio .options:empty{display:none}
+#cnc-studio .control-notes{font-size:.91em;color:var(--muted)}
+#cnc-studio dialog .foot{gap:.75em;flex-wrap:wrap}
+
+#cnc-studio .choice{width:100%;text-align:left;justify-content:space-between;padding:.8em 0;gap:1.5em}
+#cnc-studio .choice small{display:block;color:var(--muted);margin-top:.25em}
+#cnc-studio .choice .ico{color:var(--link)}
+#cnc-studio dialog .pair{margin:1em 0}
+#cnc-studio .spoken{padding:1em 1.15em;border-radius:18px;background:linear-gradient(110deg,var(--soft),transparent)}
+#cnc-studio .spoken h3{font-size:.9em;font-weight:550;color:var(--link);margin:0 0 .4em}
+#cnc-studio dialog .spoken :is(.pair,p){margin:0;color:var(--ink)}
+#cnc-studio .explanation{margin:.45em 0 .65em}
+#cnc-studio .explanation summary{display:flex;align-items:center;gap:.55em;width:fit-content;min-height:38px;color:var(--link);cursor:pointer}
+#cnc-studio .explanation summary::-webkit-details-marker{display:none}
+#cnc-studio .explanation[open] .ico{transform:rotate(180deg)}
+#cnc-studio .explanation summary:is(:hover,:focus-visible){color:var(--accent)}
+#cnc-studio .ask-term{margin-right:auto;min-height:38px}
+#cnc-studio .ask-links :is(button,a){text-align:left;overflow-wrap:anywhere}
+#cnc-studio dialog .pair p{margin:.65em 0;line-height:1.72}
+#cnc-studio #detail-title:focus{outline:none}
+#cnc-studio dialog a,#cnc-studio .recap a{color:var(--link)}
+#cnc-studio dialog a:hover,#cnc-studio .recap a:hover{color:var(--accent)}
+#cnc-studio .term-list{display:flex;flex-wrap:wrap;gap:.4em 1.1em}
+#cnc-studio .term-list a{text-decoration:underline dotted;text-underline-offset:5px}
+#cnc-studio .actions{gap:.55em 1.25em}
+#cnc-studio .copy .actions{font-size:.93em}
+#cnc-studio .workspace{padding:1.1em 0}
+#cnc-studio .copy{gap:clamp(12px,2vh,26px)}
+#cnc-studio .recap{padding:1.1em 0}
+html:has(#cnc-studio dialog[open]){overflow:hidden}
+@media(prefers-reduced-motion:reduce){
+  #cnc-studio *,#cnc-studio *::before,#cnc-studio *::after{animation:none!important;transition:none!important}
+}
+#cnc-studio .sketch{display:block;width:100%;margin:1em 0;border-radius:14px;background:var(--diagram-paper)}
+#cnc-studio dialog .pair .en{font-family:var(--font-body);font-size:1em}
+
+/* The CNC star map opens from the right. Close it from that same edge. */
+#ma-bubbles.cnc-layer .bubble-nav{padding-inline:max(10px,calc(50% - 45vw))}
+#ma-bubbles.cnc-layer .bubble-nav:not(.in-lesson) .sections{grid-column:2;grid-row:1;align-items:center;gap:0}
+#ma-bubbles.cnc-layer .bubble-nav .course-return{position:relative;display:inline-flex;align-items:center;justify-content:center;justify-self:end;grid-column:3;grid-row:1;order:3;width:40px;height:40px;border-radius:50%;color:var(--link);background:rgba(149,211,248,.08)}
+#ma-bubbles.cnc-layer .course-return::before,#ma-bubbles.cnc-layer .course-return::after{content:"";position:absolute;width:17px;height:1.7px;border-radius:2px;transform:rotate(45deg);background:currentColor}
+#ma-bubbles.cnc-layer .course-return::after{transform:rotate(-45deg)}
+#ma-bubbles.cnc-layer .course-return:hover{color:var(--accent)}
+#ma-bubbles.cnc-layer .in-lesson .course-return{flex:none;margin-left:auto}
+#ma-bubbles.cnc-layer .in-lesson .reader-link{margin-left:0}
+#ma-bubbles.cnc-layer .sections>button[data-do]{margin:0;padding:0 clamp(12px,1.85vw,30px);min-height:40px;border-radius:999px}
+#ma-bubbles.cnc-layer .sections>button[aria-pressed=true]{background:linear-gradient(#ffba831f,#ffba8310);box-shadow:inset 0 1px 0 #ffddbc1a}
+#ma-bubbles.cnc-layer .sections>button[aria-pressed=true]::after{display:none}
+
+/* Keep the connection heading close to its diagram, independent of the footer. */
+@container ma (min-width:696px){
+  #ma-bubbles.cnc-layer .sl-path{align-self:start;--station-size:clamp(88px,11cqw,116px);--station-gap:clamp(2.5cqw,12svh - 7cqw,56px)}
+  #ma-bubbles.cnc-layer .sl-path .head{padding-top:clamp(22px,14svh - 9cqw,68px)}
+  #ma-bubbles.cnc-layer .sl-path .lesson{grid-template-columns:57% minmax(0,1fr);gap:3.2cqw;padding:1.5cqw 4.4% 0 2.6%}
+  #ma-bubbles.cnc-layer .sl-copy{padding:0}
+  #ma-bubbles.cnc-layer .sl-route{padding-block:var(--station-gap) 2cqw}
+  #ma-bubbles.cnc-layer .sl-route:before{top:calc(var(--station-gap) + var(--station-size) / 2)}
+  #ma-bubbles.cnc-layer .sl-route svg{width:var(--station-size);height:var(--station-size)}
+}
+
+/* Materials overview uses four separate plates with four callouts each. */
+#cnc-studio.materials .material-sections{display:flex;justify-content:center;gap:clamp(6px,1.3vw,24px);margin:clamp(8px,1.6svh,20px) auto 0}
+#cnc-studio .material-sections button{padding:.48em 1.12em;border-radius:24px;color:var(--muted);font-size:.98em;font-weight:540}
+#cnc-studio .material-sections button:hover{color:var(--ink)}
+#cnc-studio .material-sections button[aria-pressed=true]{color:var(--link);background:var(--soft)}
+#cnc-studio.materials .blueprint{aspect-ratio:1080/460;width:min(100%,max(650px,226cqh))}
+#cnc-studio.materials .drawing-space{flex-basis:295px}
+#cnc-studio.materials .hot{max-width:18.5%}
+#cnc-studio.materials :is(.slot-0,.slot-2){right:82%;align-items:flex-end;text-align:right}
+#cnc-studio.materials :is(.slot-1,.slot-3){left:82%}
+#cnc-studio.materials :is(.slot-0,.slot-1){top:24.57%}
+#cnc-studio.materials :is(.slot-2,.slot-3){top:75.43%}
+#cnc-studio.materials .options{gap:.6em}
+#cnc-studio.materials .options button{padding:.4em .85em}
+#cnc-studio.materials .steps{flex-wrap:wrap}
+#cnc-studio.materials dialog .foot{flex-wrap:wrap}
+
+/* Linked course diagrams and the two contextual destinations. */
+#cnc-studio dialog:has(.concept-link){width:min(90vw,640px);--inset:clamp(26px,3vw,38px)}
+#cnc-studio dialog:has(.concept-link) h2{margin:.4em 0 .25em}
+#cnc-studio .family-prompt{margin:1em 0 .3em;font-size:1.12em;line-height:1.45;color:var(--link)}
+#cnc-studio dialog .concept-link{background:linear-gradient(100deg,var(--soft),transparent);padding:.8em 1em;border-radius:16px}
+#cnc-studio .concept-link+.concept-link{margin-top:.6em}
+#cnc-studio :is(.related-topic,.concept-link){display:grid;grid-template-columns:1fr;justify-content:stretch;gap:.22em;padding:.55em 0;text-align:left;color:var(--ink)}
+#cnc-studio :is(.related-topic,.concept-link) small{color:var(--muted);line-height:1.4;font-size:.92em}
+#cnc-studio :is(.related-topic,.concept-link) strong{display:flex;align-items:center;justify-content:space-between;gap:1em;font-weight:550;line-height:1.5}
+#cnc-studio :is(.related-topic,.concept-link) .ico{color:var(--link);flex:none}
+#cnc-studio :is(.related-topic,.concept-link):hover strong{color:var(--accent)}
+#cnc-studio.connected .options{flex-wrap:wrap;gap:.45em}
+#cnc-studio.connected .heading h1{text-wrap:balance}
+#cnc-studio.connected .steps{gap:.4em}
+#cnc-studio.connected .hot strong{text-wrap:balance}
+
+/* Pin six topic labels to the drawing's three pairs of leader lines. */
+#cnc-studio .six-points :is(.slot-0,.slot-1){top:15.65%}
+#cnc-studio .six-points :is(.slot-2,.slot-3){top:50%}
+#cnc-studio .six-points :is(.slot-4,.slot-5){top:84.35%}
+#cnc-studio .six-points .slot-4{right:82%;align-items:flex-end;text-align:right}
+#cnc-studio .six-points .slot-5{left:82%}
+
+/* A single link joins the still and its source course. */
+#cnc-studio dialog .cross-heading{display:flex;align-items:center;gap:.55em;margin:1.35em 0 .3em;color:var(--link)}
+#cnc-studio a.cross-figure{display:grid;grid-template-columns:minmax(0,1fr);gap:1em;text-align:center;color:var(--link)}
+#cnc-studio .cross-figure::before{inset:0}
+#cnc-studio .cross-figure span{display:flex;align-items:center;justify-content:center;gap:.65em;font-size:.93em;line-height:1.45;text-wrap:balance}
+#cnc-studio .cross-figure:hover span,#cnc-studio .cross-figure:focus-visible span{color:var(--accent)}
+#cnc-studio .cross-figure + .copy .steps .here::after{max-width:100%}
+
+/* Mock interview. Keep the question alone on stage until the review pass. */
+#cnc-studio .mock-choice{color:var(--accent);background:linear-gradient(105deg,var(--soft),transparent);padding:.85em 1em;border-radius:18px;margin:.7em 0 .3em}
+#cnc-studio .mock-choice:hover{background:var(--soft)}
+#cnc-studio .mock-choice .ico{color:inherit}
+#cnc-studio .mock{width:min(100%,46em);margin:auto;padding:1.3em 0;text-align:center}
+#cnc-studio .mock-meta,#cnc-studio .mock-meta span,#cnc-studio .mock-progress,#cnc-studio .mock-caption,#cnc-studio .mock-ratings{display:flex;align-items:center;gap:.75em}
+#cnc-studio .mock-meta,#cnc-studio .mock-caption{justify-content:space-between;color:var(--link);font-weight:550;font-size:.93em}
+#cnc-studio .mock-progress{font-variant-numeric:tabular-nums}
+#cnc-studio .mock-meta .mock-segments{gap:5px}
+#cnc-studio .mock-segments i{width:1.65em;height:4px;border-radius:4px;background:var(--soft)}
+#cnc-studio .mock-segments .past{background:var(--link)}
+#cnc-studio .mock-segments .now{background:var(--accent);box-shadow:0 0 10px #ffab7360}
+#cnc-studio .mock-body{margin-top:clamp(18px,3vh,42px)}
+#cnc-studio .asking .mock-body{margin-top:clamp(32px,8vh,100px)}
+#cnc-studio .mock-context{color:var(--muted);text-wrap:balance}
+#cnc-studio .mock-phase{color:var(--accent);margin:1em 0 .6em;font-weight:600;letter-spacing:.025em}
+#cnc-studio .mock h1{font-size:clamp(24px,2.15vw,34px);line-height:1.42}
+#cnc-studio .asking h1{font-size:clamp(28px,2.85vw,44px)}
+#cnc-studio .mock-actions{margin-top:clamp(30px,6vh,72px);display:grid;justify-items:center;gap:.7em}
+#cnc-studio .mock .sketch{width:min(100%,380px);margin:1em auto 0}
+#cnc-studio .mock-reference{margin:1.5em 0;text-align:left;background:linear-gradient(115deg,#9ad7ff1a,var(--soft));padding:1.15em 1.7em 1.4em;border-radius:24px;box-shadow:inset 0 1px 2px #d3efff1a,0 12px 36px #06121e21}
+#cnc-studio .mock-reference .pair{margin:.55em 0 0}
+#cnc-studio .mock-reference .pair p{font:inherit;line-height:1.75;color:var(--ink)}
+#cnc-studio .mock-reference .explanation{margin:.7em 0 0;font-size:.95em}
+#cnc-studio .mock-ratings{justify-content:center;flex-wrap:wrap}
+#cnc-studio .mock-ratings button{min-height:44px;padding:.65em 1.5em;border-radius:100px;background:var(--soft);color:var(--ink)}
+#cnc-studio .mock-ratings button:last-child{color:var(--accent);background:#ffae6c17}
+#cnc-studio .mock-ratings button:hover{background:#93d7ff30;color:var(--link)}
+#cnc-studio .mock-recap .weak small{color:var(--accent)}
+#cnc-studio .mock-recap .foot{flex-wrap:wrap;margin-top:2em}
+@media (prefers-reduced-motion:no-preference){
+  #cnc-studio .mock-body{animation:cnc-enter .28s ease-out}
+}
+#cnc-studio .mock-picker summary{display:inline-flex;align-items:center;gap:.6em;min-height:40px;color:var(--link);cursor:pointer}
+#cnc-studio .mock-picker summary::-webkit-details-marker{display:none}
+#cnc-studio .mock-picker summary:hover,#cnc-studio .mock-picker [aria-current]{color:var(--accent)}
+#cnc-studio .mock-picker[open] .ico{transform:rotate(180deg)}
+#cnc-studio .mock-picker div{display:flex;flex-wrap:wrap;justify-content:center;gap:.35em 1.45em;padding:.55em 1.25em;background:var(--soft);border-radius:18px}
+#cnc-studio .mock-parent{color:var(--muted);margin-bottom:.5em;text-wrap:balance}
+/* Let the drawing and explanation share a row in short desktop windows. */
+@media (min-width:960px){
+  #cnc-studio .checking:has(.sketch){width:min(100%,980px)}
+  #cnc-studio .checking .mock-body:has(.sketch){display:grid;grid-template-columns:minmax(350px,40%) 1fr;align-items:center;column-gap:1.5em}
+  #cnc-studio .checking .mock-body:has(.sketch)>:not(.sketch,.mock-reference){grid-column:1/-1}
+  #cnc-studio .checking .sketch{margin:1.5em auto}
+}
+@media (max-height:780px){
+  #cnc-studio .checking .mock-body{margin-top:1em}
+  #cnc-studio .checking .mock-phase{margin:.65em 0 .4em}
+  #cnc-studio .checking .mock-reference{margin:1em 0;padding-block:.85em 1em}
+}
+
+/* Keep the guided diagrams and the independent oral round on one case row. */
+#cnc-studio .scenario-options{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:1.1em}
+#cnc-studio .scenario-options .choice{justify-content:start;gap:.45em}
+#cnc-studio .scenario-options .choice .ico{width:1em}
+#cnc-studio .scenario-choice{font-size:.91em;color:var(--link);padding:0 .9em;border-radius:24px;background:var(--soft)}
+#cnc-studio .scenario-choice:is(:hover,:focus-visible){color:var(--accent)}
+#cnc-studio .scenario.asking{width:min(100%,54em)}
+#cnc-studio .scenario.asking h1{font-size:clamp(25px,2.35vw,38px)}
+#cnc-studio .scenario.checking{width:min(100%,1020px)}
+#cnc-studio .scenario.checking .mock-body{display:grid;grid-template-columns:1fr 1.08fr;column-gap:clamp(24px,4vw,64px);align-items:center}
+#cnc-studio .scenario.checking :is(.mock-context,.mock-phase,h1){grid-column:1/-1}
+#cnc-studio .scenario.checking h1{margin:0 auto 1em;max-width:39em;font-size:clamp(21px,1.78vw,30px)}
+#cnc-studio .scenario .cross-figure{grid-row:span 2;gap:.5em;padding:1em}
+#cnc-studio .scenario .mock-reference{align-self:end;background:none;box-shadow:none;padding:0;margin:0 0 1.25em}
+#cnc-studio .scenario .mock-ratings{align-self:start;justify-content:start;gap:.6em}
+#cnc-studio .scenario .mock-ratings button{padding:.6em clamp(.65em,1.35vw,1.5em)}
+#cnc-studio .scenario-recap .result{font-size:.95em;line-height:1.55;padding:.7em .8em}
+#cnc-studio .scenario-recap .result b{color:var(--link);font-size:.92em;margin-right:.8em;font-weight:550}
+@media (max-height:800px){
+  #cnc-studio .scenario.checking{width:min(100%,940px);padding:.6em 0}
+  #cnc-studio .scenario.checking .mock-body{margin-top:.6em}
+  #cnc-studio .scenario.checking h1{margin-bottom:.7em}
+  #cnc-studio .scenario.checking .mock-phase{margin:.45em 0}
+  #cnc-studio .scenario-recap h1{margin-bottom:.5em}
+  #cnc-studio .scenario-recap .foot{margin-top:1em}
+}
+#cnc-studio .scenario .given{display:block;margin-bottom:.7em;color:var(--muted);font-size:.78em;line-height:1.55;font-weight:480;letter-spacing:0}
+#cnc-studio .scenario .quantity{white-space:nowrap}
+
+/* The personal list shares the interview typography, ratings and diagram controls. */
+#cnc-studio .recap-top,#cnc-studio .weak-head,#cnc-studio .weak-nav,#cnc-studio .weak-filters{display:flex;align-items:center;gap:.7em 1.2em;flex-wrap:wrap}
+#cnc-studio .recap-top,#cnc-studio .weak-head,#cnc-studio .weak-nav{justify-content:space-between}
+#cnc-studio .recap-top .kicker{padding-right:0}
+#cnc-studio .weak-link{font-size:.92em;min-height:38px;color:var(--link)}
+#cnc-studio .weak-link:hover{color:var(--accent)}
+#cnc-studio.weak-review{padding:0;width:min(90vw,940px)}
+#cnc-studio .weak-nav{min-height:46px;font-size:.94em;color:var(--muted)}
+#cnc-studio .weak-nav .course-return{width:auto;color:var(--link);min-height:40px}
+#cnc-studio .weak-list{padding:clamp(26px,5vh,62px) 0}
+#cnc-studio .weak-filters{margin:1.6em 0 .9em;gap:.5em}
+#cnc-studio .weak-filters button{min-height:40px;color:var(--muted);padding:0 1.15em;border-radius:30px;font-weight:550}
+#cnc-studio .weak-filters [aria-pressed=true]{color:var(--accent);background:#ffae6c17}
+#cnc-studio .weak-filters span{font-variant-numeric:tabular-nums;font-size:.95em}
+#cnc-studio .weak-note{font-size:.93em;color:var(--muted);line-height:1.6}
+#cnc-studio .weak-items{margin:1.4em 0;display:grid;gap:.55em}
+#cnc-studio .weak-items .result{padding:1.15em 1.45em;line-height:1.6;background:linear-gradient(115deg,var(--soft),#8acfff05);border-radius:20px}
+#cnc-studio .weak-items .result:hover{background:var(--soft)}
+#cnc-studio .weak-items small{display:block;margin-bottom:.32em;font-size:.88em;white-space:normal}
+#cnc-studio .weak-score{display:flex;align-items:center;gap:.75em;white-space:nowrap;color:var(--muted);font-size:.91em}
+#cnc-studio .score-0 .weak-score{color:var(--accent)}
+#cnc-studio .weak-empty{margin:auto;text-align:center;padding:clamp(3em,10vh,8em) 0}
+#cnc-studio .weak-empty :is(h1,h2){margin:.7em auto}
+#cnc-studio .weak-empty p{color:var(--muted);max-width:36em;line-height:1.8;margin:0 auto 2em}
+#cnc-studio.weak-review .asking h1{font-size:clamp(25px,2.4vw,38px)}
+#cnc-studio.weak-review .mock-caption a{min-height:38px}
+
+/* Full interview planning and review share the studio's oral practice stage. */
+#cnc-studio a.session-entry{padding:.8em 1em;color:var(--link);border-radius:18px}
+#cnc-studio a.session-entry:hover{background:var(--soft);color:var(--accent)}
+#cnc-studio.session{width:min(90vw,1020px)}
+#cnc-studio .session-plan,#cnc-studio .session-summary{margin:auto;width:100%;padding:1.2em 0}
+#cnc-studio .session-plan .weak-note{margin-top:.65em}
+#cnc-studio .session-columns{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(20px,4vw,64px);margin:clamp(16px,3.6vh,44px) 0}
+#cnc-studio .session-sets,#cnc-studio .session-outline{display:grid;align-content:space-between;row-gap:.32em}
+#cnc-studio .session-set{font-weight:550;color:var(--muted);min-height:clamp(39px,5.8vh,65px);justify-content:start;text-align:left;line-height:1.4;border-radius:16px;padding:.52em 1.1em}
+#cnc-studio .session-set[aria-pressed=true]{background:linear-gradient(105deg,#ffb87821,#ffb87803);color:var(--accent)}
+#cnc-studio .session-set[aria-pressed=true]::after{content:'→';margin-left:auto}
+#cnc-studio .session-outline{padding:1.3em 1.7em;gap:.65em;border-radius:26px;box-shadow:inset 0 1px 2px #c0e8ff1f;background:linear-gradient(120deg,#a6deff17,#84ccfc06)}
+#cnc-studio .session-course{display:flex;align-items:baseline;gap:1.1em;line-height:1.4}
+#cnc-studio .session-course>span{color:var(--muted);font-variant-numeric:tabular-nums;font-size:.88em}
+#cnc-studio .session-course strong{font-weight:560;display:block;text-wrap:pretty}
+#cnc-studio .session-course select{display:block;font:inherit;font-size:.93em;cursor:pointer;min-height:30px;margin-left:-.3em;color:var(--link);background:transparent;border:none}
+#cnc-studio .session-course option{background:var(--rail);color:var(--ink)}
+#cnc-studio .session-course select:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+#cnc-studio .case-end strong{color:var(--accent)}
+#cnc-studio .session-actions{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:1.5em}
+#cnc-studio .session-actions .resume{color:var(--link)}
+#cnc-studio .session-summary{max-width:50em}
+#cnc-studio .session-summary h1{margin:.4em 0 .85em}
+#cnc-studio .session-group{background:var(--soft);margin:.55em 0;border-radius:18px}
+#cnc-studio .session-group summary{display:flex;cursor:pointer;align-items:center;justify-content:space-between;gap:1em;min-height:3.8em;padding:.75em 1.4em}
+#cnc-studio .session-group strong{font-weight:550}
+#cnc-studio .session-group summary span{color:var(--link);white-space:nowrap}
+#cnc-studio .session-group summary:hover strong,#cnc-studio .session-group summary .missed{color:var(--accent)}
+#cnc-studio .session-summary .session-actions{margin-top:1.6em}
+#cnc-studio .session-summary .session-actions button:first-child{margin-right:auto}
+#cnc-studio .session-group .result{line-height:1.5;padding:.85em 1.4em}
+#cnc-studio.session .checking .mock-parent{font-size:.94em}
+#cnc-studio.session .checking h1{font-size:clamp(21px,1.85vw,29px)}
+#cnc-studio.session .checking{width:min(100%,56em)}
+@media (max-height:800px){
+  #cnc-studio .session-columns{margin:1.1em 0}
+  #cnc-studio .session-outline{padding:1em 1.3em;gap:.35em}
+  #cnc-studio.session .checking .mock-body{margin-top:.5em}
+}
+
+/* The two practice banks use independent self-ratings. */
+#cnc-studio .progress-links{display:flex;align-items:center;gap:.65em 1.25em;flex-wrap:wrap}
+#cnc-studio .progress-link{font-size:.92em;color:var(--link);min-height:38px}
+#cnc-studio .progress-link:hover{color:var(--accent)}
+#cnc-studio.progress-page{width:min(90vw,1040px);font-variant-numeric:tabular-nums}
+#cnc-studio .progress-body{padding:clamp(20px,4vh,54px) 0 4em}
+#cnc-studio .progress-heading,#cnc-studio .course-heading{display:flex;align-items:center;justify-content:space-between;gap:.8em;flex-wrap:wrap}
+#cnc-studio .progress-heading a{color:var(--link);min-height:40px}
+#cnc-studio .progress-heading a:hover{color:var(--accent)}
+#cnc-studio .progress-options{display:flex;align-items:center;gap:.25em}
+#cnc-studio .progress-options button{color:var(--muted);padding:.5em 1.05em;min-height:40px;border-radius:24px;font-size:.95em;font-weight:560}
+#cnc-studio .progress-options button:hover{color:var(--link)}
+#cnc-studio .progress-options button[aria-pressed=true]{background:color-mix(in srgb,var(--accent) 10%,transparent);color:var(--accent)}
+#cnc-studio .progress-glass{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(26px,5vw,80px);margin:1.6em 0 2em;padding:clamp(24px,3vw,46px) clamp(22px,3.5vw,52px);background:linear-gradient(115deg,#9ad7ff17,#8acfff04);border-radius:28px;box-shadow:inset 0 1px 2px #d3efff20,0 16px 40px #06121e20}
+#cnc-studio .rating-summary{display:flex;align-items:center;gap:clamp(16px,2.6vw,44px)}
+#cnc-studio .rating-summary ul{padding:0;margin:0;flex:1;display:grid;gap:1.1em}
+#cnc-studio .rating-summary li{display:flex;align-items:center;gap:.65em;color:var(--muted);font-weight:500;line-height:1.3;white-space:nowrap}
+#cnc-studio .rating-summary li:before{content:'';width:.62em;height:.62em;border-radius:50%;background:var(--tone)}
+#cnc-studio .rating-summary b{margin-left:auto;color:var(--ink)}
+#cnc-studio .grade-2{--tone:var(--complete)}
+#cnc-studio .grade-1{--tone:var(--link)}
+#cnc-studio .grade-0{--tone:var(--accent)}
+#cnc-studio .grade-3{--tone:var(--edge)}
+#cnc-studio .rating-wheel{position:relative;display:grid;place-content:center;text-align:center;width:clamp(138px,16vw,194px);aspect-ratio:1}
+#cnc-studio .rating-wheel svg{position:absolute;inset:0;width:100%;transform:rotate(-90deg)}
+#cnc-studio .rating-wheel circle{stroke:var(--tone);fill:none;stroke-width:10}
+#cnc-studio .rating-wheel span{font-size:.94em;color:var(--muted)}
+#cnc-studio .rating-wheel strong{font-size:clamp(23px,2.35vw,36px);line-height:1.4}
+#cnc-studio .rating-wheel small{font-size:.52em;color:var(--muted);font-weight:500}
+#cnc-studio .suggestion h2{font-size:clamp(21px,2vw,30px);margin:.45em 0 .28em}
+#cnc-studio .suggestion p{color:var(--muted);line-height:1.5;text-wrap:pretty}
+#cnc-studio .suggestion a.primary{margin-top:1.35em}
+#cnc-studio .course-heading h2{font-size:clamp(19px,1.6vw,25px)}
+#cnc-studio .course-heading h2 span{color:var(--link);font-size:.84em;margin-left:.4em}
+#cnc-studio .course-breakdown{margin:1.1em 0 2em}
+#cnc-studio .course-breakdown details{border-radius:18px;scroll-margin-top:calc(var(--mast-height) + 1em)}
+#cnc-studio .course-breakdown summary{display:grid;grid-template-columns:minmax(0,1fr) 22% 5em 7em 1em;align-items:center;gap:1em;min-height:4.3em;padding:.8em 1.2em;cursor:pointer;border-radius:18px;line-height:1.5}
+#cnc-studio .course-breakdown summary::-webkit-details-marker{display:none}
+#cnc-studio .course-breakdown summary:focus-visible{outline:2px solid var(--link)}
+#cnc-studio .course-breakdown details[open],#cnc-studio .course-breakdown details:not([open]) summary:hover{background:var(--soft)}
+#cnc-studio .course-breakdown details[open] svg{transform:rotate(180deg)}
+#cnc-studio .course-breakdown summary strong{font-size:1.04em;font-weight:580;text-wrap:pretty}
+#cnc-studio .course-breakdown summary>span{font-size:.93em;color:var(--muted);text-align:right}
+#cnc-studio .rating-bar{display:flex;height:6px;border-radius:8px;overflow:hidden}
+#cnc-studio .rating-bar i{background:var(--tone)}
+#cnc-studio .course-breakdown .to-practise{color:var(--accent)}
+#cnc-studio .topic-list{padding:0 1.2em 1em}
+#cnc-studio a.topic-line{display:grid;grid-template-columns:minmax(0,1fr) auto 1em;justify-content:stretch;gap:1em;padding:.7em 0 .7em .9em;line-height:1.5;color:var(--link)}
+#cnc-studio a.topic-line:hover{color:var(--accent)}
+#cnc-studio .topic-line small{font-size:.9em;color:var(--muted)}
+#cnc-studio .progress-note{max-width:52em}
+@media(max-width:900px){
+  #cnc-studio .progress-glass{gap:26px;padding:22px}
+  #cnc-studio .rating-wheel{width:123px}
+  #cnc-studio .course-breakdown summary{grid-template-columns:minmax(0,1fr) 16% 4em 6em 1em;gap:.7em}
+}

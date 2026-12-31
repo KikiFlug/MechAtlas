@@ -1,0 +1,72 @@
+[
+  {
+    "id":"material","name":["材料选择","Materials"],"aliases":["选材","弹性模量","刚度","活塞杆","piston rod","elastic modulus","stiffness"],
+    "courses":[["engineering-materials-and-forming-technology",3],["mechanics-of-materials",5],["engineering-materials-and-forming-technology",4]],
+    "articles":["engineering-materials","stress-strain-curve","microstructure-heat-treatment"],
+    "layers":[
+      [["同样受拉，哪根杆伸得更长？","Which rod stretches more under the same pull?"],["两根杆的长度和直径相同。在弹性范围内，铝合金杆的伸长量约为钢杆的三倍。拖动拉力，比较两端的位移。","Both rods have the same length and diameter. In the elastic range, the aluminium alloy rod stretches about three times as much as the steel rod here. Change the pull and compare the ends."]],
+      [["为什么相同的拉力会产生不同的伸长量？","Why does the same force give different extensions?"],["应力是轴向力除以截面积，应变是伸长量除以原长。在线弹性范围内，两者的比值叫弹性模量。模量越大，同样应力下的应变越小。","Stress is axial force divided by area. Strain is extension divided by original length. In the linear elastic range, stress divided by strain is the elastic modulus. A higher modulus gives less strain at the same stress."]],
+      [["伸得少，能说明更不容易断吗？","Does less stretch mean the rod is harder to break?"],["刚度描述抵抗变形的能力，强度决定可承受的应力水平。还要检查屈服、疲劳和表面磨损。屈服意味着卸载后会留下永久变形。","Stiffness measures resistance to deformation. Strength tells us how much stress a material can take. We also check yielding, fatigue and surface wear. After yielding, some deformation remains when the load is removed."]]
+    ],
+    "model":["均匀直杆受轴向拉力，长度 L = 300 mm，直径 D = 30 mm。截面积 A = πD²/4。伸长量 ΔL = FL/(EA)，F 为拉力，E 为弹性模量。取钢 210 GPa、铝合金 70 GPa 作教学近似。忽略温度和端部效应。","Uniform rods in axial tension. Length L = 300 mm, diameter D = 30 mm. Area A = πD²/4. Extension ΔL = FL/(EA). F is the pull and E is elastic modulus. We use 210 GPa for steel and 70 GPa for aluminium alloy as examples. We neglect temperature and end effects."],
+    "quiz":{"q":["同一根杆，拉力减半后，弹性伸长量怎样变？","Halve the pull on the same rod. What happens to elastic extension?"],"choices":[["减半","It halves"],["不变","No change"],["加倍","It doubles"]],"key":0,
+    "why":["材料和尺寸不变时，弹性伸长量与拉力成正比。","With the same material and size, elastic extension is proportional to force."],
+    "oral":["如果只能改变直径，怎样减小伸长量？","How would you reduce extension by changing the diameter?"],"answer":["我会增大直径。截面积随直径的平方增大，同样拉力下应力就会降低。","I would increase the diameter. Area increases with the square of diameter. The same pull then gives less stress."]}
+  },
+  {
+    "id":"process","name":["制造路线","Process"],"aliases":["毛坯","工艺规划","精加工","定位","粗加工","machining allowance","blank","finishing"],
+    "courses":[["fundamentals-of-mechanical-manufacturing-technology",8],["numerical-control-machining-processes",2],["mechanical-drawing-and-digital-representation-part-ii",7]],
+    "articles":["roughing-finishing-inspection","machining-quality-planning","cnc-process-planning"],
+    "layers":[
+      [["一根棒料怎样变成活塞杆？","How does a bar become a piston rod?"],["从毛坯开始。先建立定位基准，再粗车去掉大部分材料，精加工达到图样要求，最后检验。点选工序，看外径与剩余加工量。","Start with a blank. Establish a reference for locating it. Rough turning removes most material. Finishing brings the rod to the drawing requirements. Then inspect it. Select a stage to see the diameter." ]],
+      [["定位和夹紧各解决什么问题？","What do locating and clamping do?"],["定位用基准面或轴线确定工件相对刀具的位置。夹紧把工件保持在这个位置。过大的夹紧力可能使细长杆变形。","Locating sets the position of the part relative to the tool using a reference face or axis. Clamping holds it there. Too much clamping force can bend a slender rod."]],
+      [["外径合格，还要检查什么？","Is a correct diameter enough?"],["还要按图样检查直线度和表面粗糙度。直线度限制弯曲偏差，粗糙度反映表面细小起伏。尺寸合格的杆也可能弯曲，影响滑动和密封。","Check straightness and surface roughness against the drawing. Straightness limits departure from a straight line. Roughness describes fine surface variations. A rod of the right size may still bend and affect sliding or sealing."]]
+    ],
+    "model":["本例只跟踪一段外圆的名义直径。单边余量是当前直径与目标直径之差的一半。精加工可包含磨削。热处理、涂层和多次检验应按零件要求另行规划。","This example follows the nominal diameter of one cylindrical section. Radial allowance is half the difference between current and target diameters. Finishing may include grinding. Heat treatment, coatings and extra inspections depend on the drawing."],
+    "quiz":{"q":["粗车后直径 30.6 mm，目标 30 mm。单边余量是多少？","The rough diameter is 30.6 mm. The target is 30 mm. What is the radial allowance?"],"choices":[["0.6 mm","0.6 mm"],["0.3 mm","0.3 mm"],["1.2 mm","1.2 mm"]],"key":1,
+    "why":["直径差跨过两侧。每侧还要去掉 0.3 mm。","The diameter difference covers two sides. Remove 0.3 mm on each side."],
+    "oral":["为什么要留精加工余量？","Why leave material for finishing?"],"answer":["粗加工去除大部分材料。剩下的薄层给精加工留出修正尺寸和改善表面的空间。","Roughing removes most material. The thin layer left over lets me correct the size and improve the surface."]}
+  },
+  {
+    "id":"turning","name":["车削加工","Turning"],"aliases":["车床","加工","切削速度","进给量","背吃刀量","数控加工","feed","cutting speed","lathe","CNC"],
+    "courses":[["fundamentals-of-mechanical-manufacturing-technology",3],["numerical-control-machining-processes",3],["numerical-control-technology-and-systems",3]],
+    "articles":["turning-milling","machining-cutting","cnc-process-planning"],
+    "layers":[
+      [["怎样车出直径 30.6 mm 的外圆？","How can we turn the rod to 30.6 mm?"],["工件旋转，刀具沿轴向进给。背吃刀量是刀具沿半径方向切入的深度。调节它，让已加工段达到粗车目标。","The workpiece rotates. The tool feeds along its axis. Depth of cut is the radial depth removed. Adjust it to reach the rough diameter."]],
+      [["转速和进给量有什么区别？","How do spindle speed and feed differ?"],["转速是工件每分钟转过的圈数。每转进给量是每转一圈刀具前进的距离。两者相乘得到每分钟的轴向进给速度。","Spindle speed is the number of revolutions per minute. Feed per revolution is the distance the tool advances in one turn. Their product is the axial feed speed."]],
+      [["切削速度相同，直径变小后转速该怎样变？","At constant cutting speed, what happens to rpm as diameter falls?"],["切削速度是切削处的圆周线速度。直径减小，每转走过的圆周距离就变短，因此要保持线速度就需要更高转速。","Cutting speed is the surface speed at the cut. A smaller diameter covers less distance per turn. It needs more revolutions per minute for the same surface speed."]]
+    ],
+    "model":["用一次理想外圆车削说明几何关系。毛坯直径 D = 36 mm，切深 a，车后直径 D − 2a。按切前直径估算切削速度 πDn/1000，单位 m/min。n 为每分钟转数，f 为每转进给量，轴向进给速度为 fn。刀具及切深示意放大。","One ideal turning pass. Initial diameter D = 36 mm. The cut depth is a. Final diameter is D − 2a. We estimate cutting speed as πDn/1000 in m/min at the initial diameter. n is rpm and f is feed per turn. Axial feed speed is fn. Tool and depth are enlarged for clarity."],
+    "quiz":{"q":["毛坯直径 36 mm，切入 2.7 mm，车后直径是多少？","The blank diameter is 36 mm. A radial cut removes 2.7 mm. What diameter remains?"],"choices":[["33.3 mm","33.3 mm"],["30.6 mm","30.6 mm"],["30.0 mm","30.0 mm"]],"key":1,
+    "why":["工件转一圈，整个圆周都被切掉同样的厚度，直径减少 5.4 mm。","The cut removes a layer around the whole circumference. Diameter falls by 5.4 mm."],
+    "oral":["如果直径已经小于要求，还能靠继续车削修正吗？","Can more turning correct an undersized diameter?"],"answer":["不能。车削只能再去掉材料。我会先复核测量和刀具位置。","No. Turning removes more material. I would first check the measurement and tool position."]}
+  },
+  {
+    "id":"fit","name":["公差配合","Fits"],"aliases":["孔轴配合","公差带","间隙","过盈","互换性","tolerance","clearance","interference","transition fit"],
+    "courses":[["interchangeability-and-technical-measurement",2],["interchangeability-and-technical-measurement",4],["mechanical-drawing-and-digital-representation-part-i",7]],
+    "articles":["clearance-transition-interference-fits","interchangeability-dimensional-tolerances","geometrical-tolerances-roughness"],
+    "layers":[
+      [["活塞杆能在导向套里自由滑动吗？","Can the rod slide inside the guide sleeve?"],["用孔径减去杆径。正值表示有直径间隙，负值表示存在过盈。切换公差带，再拖动实测尺寸，比较不同孔轴组合。","Subtract rod diameter from bore diameter. A positive value gives diametral clearance. A negative value means interference. Switch the tolerance zones and change the measured sizes."]],
+      [["一对零件有间隙，整批都一定有吗？","Does one loose pair guarantee clearance for every pair?"],["公差带表示尺寸允许的范围。用最小孔减去最大轴，得到最小尺寸差。只有最不利组合也不产生过盈，才能保证没有尺寸干涉。","A tolerance zone gives the allowed size range. Subtract the largest shaft from the smallest bore. If this worst case has no interference, none of the allowed size pairs has it."]],
+      [["为什么要在不同截面测量？","Why measure at several sections?"],["同一截面沿不同方向量，可以发现直径差。沿轴向多处测量，可以发现锥度趋势。有限次直径测量不能完整证明圆度和圆柱度合格。","Measurements in different directions may show diameter changes. Several sections can reveal taper. A few diameter readings cannot fully verify roundness or cylindricity."]]
+    ],
+    "model":["公称直径 30 mm。公差带为自设数值，偏差以微米表示，1 μm = 0.001 mm。比较的是直径差，居中时单侧径向间隙为其一半。图中间隙与重叠放大显示。过渡和过盈只作对比，滑动还受形状、温度和润滑影响。","Nominal diameter is 30 mm. The example deviations are in micrometres. 1 μm = 0.001 mm. The difference is diametral. For a centred shaft, radial clearance is half of it. Gaps and overlaps are enlarged. Transition and interference are comparisons only. Shape, temperature and lubrication also affect sliding."],
+    "quiz":{"q":["最小孔 30.010 mm，最大轴 30.000 mm。最小直径间隙是多少？","The smallest bore is 30.010 mm. The largest shaft is 30.000 mm. Find the minimum diametral clearance."],"choices":[["5 μm","5 μm"],["10 μm","10 μm"],["20 μm","20 μm"]],"key":1,
+    "why":["两直径之差为 0.010 mm，即 10 μm。居中时单侧间隙才是 5 μm。","The diameter difference is 0.010 mm, or 10 μm. Only the radial gap of a centred pair is 5 μm."],
+    "oral":["过渡配合为什么可能出现两种结果？","Why can a transition fit give two results?"],"answer":["两条公差带重叠。实际尺寸组合不同，可能有间隙，也可能有过盈。","The tolerance zones overlap. The actual sizes can give either clearance or interference."]}
+  },
+  {
+    "id":"hydraulic","name":["液压驱动","Hydraulics"],"aliases":["液压缸","液压系统","换向阀","压力","流量","活塞杆","cylinder","flow","pressure","hydraulic drive"],
+    "courses":[["mechanical-electrical-and-hydraulic-transmission-and-control",6],["mechanical-electrical-and-hydraulic-transmission-and-control",8],["fluid-mechanics-and-fundamentals-of-thermal-engineering",2]],
+    "articles":["basic-hydraulic-circuits","hydraulic-components","hydraulic-pumps-valves"],
+    "layers":[
+      [["同一根杆怎样伸出和缩回？","How does the same rod extend and retract?"],["换向阀改变油路。压力油进入无杆腔，活塞向右；改向后压力油进入有杆腔，活塞向左。另一腔的油同时流回油箱。","A directional valve changes the oil paths. Oil entering the cap end pushes the piston right. Oil entering the rod end pushes it left. The other chamber drains to the tank."]],
+      [["为什么缩回更快，力却更小？","Why is retraction faster but weaker?"],["活塞杆占去一部分面积。同样的进油流量通过更小的有效面积，速度更高。同样的进油压力下，忽略回压和摩擦，输出力更小。","The rod takes up part of the piston area. The same inlet flow gives higher speed on a smaller area. At equal inlet pressure, the ideal force is smaller if return pressure and friction are negligible."]],
+      [["进油和回油流量相同吗？","Are inlet flow and return flow equal?"],["两侧活塞速度相同，流量等于有效面积乘速度。伸出时有杆腔排油较少，缩回时无杆腔排油较多。","Both piston faces move at the same speed. Flow equals effective area times speed. Less oil leaves the rod end during extension. More oil leaves the cap end during retraction."]]
+    ],
+    "model":["双作用单杆缸，缸径 50 mm，杆径 30 mm，行程 100 mm。无杆腔面积为活塞圆面积，有杆腔再减去杆截面积。理想力 F = pA，速度 v = Q/A。p 为进油表压，Q 为进油流量，A 为进油侧有效面积。忽略回压、泄漏、摩擦和压缩。数值对应运动段，油路仅表示端口连接。","Double-acting cylinder with a 50 mm bore, 30 mm rod and 100 mm stroke. Use the full piston area on the cap side. Subtract the rod area on the rod side. Ideal force F = pA and speed v = Q/A. p is inlet gauge pressure, Q is inlet flow and A is the active area. We neglect back pressure, leakage, friction and compression. Values describe travel. Lines show port connections only."],
+    "quiz":{"q":["进油流量不变，哪个方向完成相同行程更快？","At the same inlet flow, which direction takes less time for the same stroke?"],"choices":[["伸出","Extension"],["相同","Same time"],["缩回","Retraction"]],"key":2,
+    "why":["缩回时有效面积小，相同行程需要的进油体积更小。","Retraction uses a smaller area. The same stroke needs less oil."],
+    "oral":["如果只提高进油压力，流量保持不变，什么会改变？","What changes if only inlet pressure rises and flow stays constant?"],"answer":["在这个理想模型里，力会增大，速度不变。实际压力还取决于负载和系统限制。","In this ideal model, force increases and speed stays the same. Actual pressure also depends on the load and system limits."]}
+  }
+]

@@ -1,2 +1,66 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>图解机械 · MechAtlas</title><link rel="icon" href="assets/svg/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/css/styles.css"><link rel="stylesheet" href="assets/css/machine-explorer.css"><script src="assets/js/machine-concepts.js" defer></script><script src="assets/js/machine-explorer.js" defer></script><script src="assets/js/app.js" defer></script></head><body data-page="atlas"><a class="skip" href="#main">跳到正文 / Skip to content</a><div id="site-header"></div><main id="main" class="site-main"></main><div id="site-footer"></div></body></html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <style>@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+  <meta name="description" lang="en" content="Explore a 3D conveyor, inspect its parts and follow illustrated guides to power, transmission, manufacturing and control." data-description-zh="观察三维输送加工线，拆看部件，通过配套图解理解动力、传动、制造与控制。">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>3D Machine · MechAtlas</title>
+  <link rel="icon" href="assets/svg/favicon.svg" type="image/svg+xml">
+  <script>
+    // Fetch the two large modules in parallel with the viewer, only in 3D mode.
+    if (!location.hash && !new URLSearchParams(location.search).has('reading') && !window.frameElement?.classList.contains('film-frame')) {
+      for(const file of ['vendor/three.core.min.js','vendor/three.module.min.js','viewer.js?v=hover-1']){
+        const dependency=document.createElement('script');
+        dependency.type='module';
+        if(file.startsWith('viewer.js'))dependency.fetchPriority='high';
+        dependency.src='assets/js/atlas3d/'+file;
+        document.head.append(dependency);
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css?v=stability-1">
+  <link rel="stylesheet" href="assets/css/machine-explorer.css?v=stability-1">
+  <link rel="stylesheet" href="assets/css/atlas-3d.css?v=hover-1">
+  <link rel="stylesheet" href="assets/css/reading-language.css?v=motion-1">
+  <link rel="stylesheet" href="assets/css/reader-portals.css?v=stability-1">
+  <link rel="stylesheet" href="assets/css/navigation.css?v=motion-1">
+  <script id="route-motion" type="module" async blocking="render" src="assets/js/page-transitions.js?v=motion-1"></script>
+  <script src="assets/js/navigation.js?v=motion-1" defer fetchpriority="high"></script>
+  <script type="module" src="assets/js/atlas3d/start.js?v=motion-1"></script>
+</head>
+<body data-page="atlas">
+  <header id="site-header"></header>
+  <main id="main" class="site-main">
+    <canvas id="machine" tabindex="0" aria-label="三维输送加工线。按住中键拖动旋转，滚轮缩放，悬停查看零件，左键拆装，右键进入模块。方向键旋转，数字 1 至 0 选择模块，回车拆装，空格暂停，Esc 复位。Shift 加回车进入图解。"></canvas>
+    <span id="machine-status" role="status" class="machine-status"></span>
+    <aside class="machine-hud" hidden lang="en">
+      <div id="part-tip" role="tooltip" lang="en">
+        <strong></strong>
+        <span></span>
+      </div>
+      <div id="mouse-guide">
+        <span><svg viewBox="0 0 24 32" aria-hidden="true">
+          <rect x="2" y="1" width="20" height="30" rx="10"/>
+          <path d="M2 14h20M12 1v13"/><path class="press" d="M4 12v-1a8 8 0 0 1 6.5-7.85V12z"/>
+        </svg><span>Left-click to disassemble</span></span>
+        <span><svg viewBox="0 0 24 32" aria-hidden="true">
+          <rect x="2" y="1" width="20" height="30" rx="10"/>
+          <path d="M2 14h20M12 1v13"/><path class="press" d="M20 12v-1a8 8 0 0 0-6.5-7.85V12z"/>
+        </svg><span>Right-click to open the module</span></span>
+        <span><svg viewBox="0 0 24 32" aria-hidden="true">
+          <rect x="2" y="1" width="20" height="30" rx="10"/>
+          <path d="M2 14h5m10 0h5M12 1v4"/><rect class="press" x="9.5" y="5" width="5" height="10" rx="2.5"/>
+        </svg><span>Drag with the middle button to rotate</span></span>
+      </div>
+      <button type="button" id="guide-toggle" aria-controls="mouse-guide" aria-expanded="false" aria-label="Mouse controls">
+        <svg viewBox="0 0 24 28" aria-hidden="true">
+          <rect x="3" y="1" width="18" height="26" rx="9"/>
+          <path d="M3 13h18M12 1v12"/><rect class="press" x="10" y="5" width="4" height="6" rx="2"/>
+        </svg>
+      </button>
+    </aside>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>
